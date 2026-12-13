@@ -468,6 +468,24 @@
     ]
   },
   {
+    "id": "industry-2608-27033",
+    "paperId": "2608-27033",
+    "title": "Riemann-1.0",
+    "published": "2026-08-27",
+    "discovered": "2026-12-13",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/html/2608.27033",
+    "summary": "Uses a causal sequence of visual observations, robot states and actions for online control and action-conditioned simulation. Pretraining moves from inferred actions in human video to measured robot trajectories.",
+    "company": "Riemann Dynamics",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://riemann-dynamics.github.io/Riemann-1.0-Website/",
+      "https://arxiv.org/html/2608.27033",
+      "https://arxiv.org/abs/2608.27033"
+    ]
+  },
+  {
     "id": "industry-gemini-robotics-2-safety-2026",
     "paperId": "gemini-robotics-2-safety-2026",
     "title": "Gemini Robotics 2 Safety",

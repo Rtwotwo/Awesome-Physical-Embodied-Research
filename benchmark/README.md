@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-12. This catalog covers **43 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-13. This catalog covers **59 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -27,6 +27,12 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboCommons](https://robo-commons.github.io/) | More than 300 generated tasks, 8 policies and 35,000 episodes in the published evaluation | Task success and difficulty-calibrated ratings |
 | [RoboExam](https://arxiv.org/html/2612.15228) | 24 tasks, 2,400 demonstrations and 600 shared simulation cases | Track-specific task completion, progress and prediction accuracy |
 | [MIRACLE](https://arxiv.org/html/2612.16936) | 3 core tasks × 3 target bodies, plus 600 main physical trials | Task success by embodiment and starting condition |
+| [Bench2Dex](https://bench2dex.github.io/) | 26 tasks and 12 dexterous hands | Task success, stage completion and efficiency |
+| [RoboSynChallenge](https://edem-ai.github.io/RoboSynChallenge/html/) | 2026 finals covered 10 tasks with 20 trials each in the SLA-TriMix report | Task success on held-out physical trials |
+| [RoboBuilder](https://vineet2104.github.io/RoboBuilder/) | 280 short cases per reported row and 15 long assemblies | Success at specified tolerances and geometric overlap |
+| [DexUnison](https://dexunison.github.io/) | 100 tasks and 300 evaluation episodes per policy | Success, task coverage and success on all seeds |
+| [FINEST](https://awilekong.github.io/FINEST-Paper/) | 10 tasks across 4 insertion suites | Task success and measured contact load |
+| [ManipRelaD](https://arxiv.org/html/2612.10335) | 3,036 multi-view tabletop scenes | Object detection precision and relationship F1 |
 
 ### Long-Horizon and Memory
 
@@ -38,6 +44,9 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboDeliberator](https://shawnlee0910.github.io/embodiedscope/) | 240 interactive tasks and 24 agent configurations in BEHAVIOR-based simulation | Task success by difficulty level and cognitive capability |
 | [Robot Daily Exam](https://arxiv.org/html/2612.15352) | 6 workplaces × 10 consecutive days | Physical verification and cross-day subtask completion |
 | [RoboEscape](https://arxiv.org/html/2612.14646) | 11 core puzzles in the reported policy evaluation | Success and progress by planner, executor and end-to-end track |
+| [LIBERO-Mem](https://github.com/libero-mem/libero-mem) | 10 tasks with ordered success conditions | Ordered subgoal completion (%) |
+| [EmbodiedMonitor](https://arxiv.org/html/2611.37053) | 41,321 instances, 39 scenes and 152 object categories | Confidence discrimination by phase, including within-trajectory AUROC |
+| [EmbRSI-Bench](https://arxiv.org/html/2612.08379) | 60 curated tasks and 1,600 procedurally generated tasks | Pass counts, regressions and interaction cost |
 
 ### Embodied Navigation
 
@@ -55,6 +64,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [HUMANO / HUMANO-Plus](https://symbiosis-robotics.github.io/HUMANO/) | 100 tasks, 8 suites, 90 scenes; 5K ID demonstrations | Mean task success (%) / mean OOD success (%) |
 | [Humanoid World](https://humanoidworld.github.io/) | 100 tasks in 50 reconstructed scenes | Task success rate |
 | [HumanoidDojo](https://humanoiddojo.github.io/) | 40 Main tasks, 4 Dex tasks, 8 Tac tasks, 4 Real tasks, and 2,800 demonstrations | Success and stage progress |
+| [LocoMan](https://zhutengjie.github.io/LocoMan_page/) | 121 tasks across 6 categories with 14,510 demonstrations | Task success or fraction of subgoals completed by category |
 
 ### Simulation and Robustness
 
@@ -72,6 +82,10 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [FairACT](https://arxiv.org/abs/2612.14847) | 200 questions across 7 categories | Demographic association in observed robot actions |
 | [WorldTruth](https://arxiv.org/html/2612.11851) | 506 failure templates across 50 tasks and 14 failure types | Failure-event consistency, physical consistency and visual fidelity |
 | [LIBERO-Occ](https://arxiv.org/html/2606.10862) | 2,000 cases, 40 task templates, 3 severity levels | Success by occlusion target and severity |
+| [LIBERO-Para](https://github.com/cau-hai-lab/LIBERO-Para) | 4,092 paraphrases of 10 Goal instructions, 43 variation types | Success and difficulty-weighted PRIDE |
+| [SafeCasa](https://arxiv.org/html/2611.38430) | 975 training, 140 teleoperated test and 249 policy-rollout test trajectories | Safety classification F1 and onset localization |
+| [LumiBench](https://arxiv.org/html/2612.01180) | 10 tasks and 9 lighting perturbations | Success by lighting condition and mean retention |
+| [EmbodiVerse](https://arxiv.org/html/2612.04362) | 1,000 tasks across 143 embodiments | Task success, elapsed simulation time and API cost |
 
 ### Household and Mobile Manipulation
 
@@ -80,6 +94,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboCasa365](https://robocasa.ai/) | 365 tasks / 2,500 kitchens; board subset: 50 tasks | Task success rate |
 | [BEHAVIOR-1K / 2026 Challenge](https://behavior.stanford.edu/) | 1,000 activity definitions; 2026 challenge: 100 tasks / 7 scenes | Task success score with BDDL partial credit |
 | [ALFRED](https://askforalfred.com/) | 25,743 directives / 8,055 demos / 7 task types / 120 scenes | Task success / goal-condition success; path-weighted variants |
+| [LBJ-Bench](https://github.com/TrustAIRLab/LBJ-Bench) | 91 hazard scenes and 12 control scenes | Task completion, adverse outcomes and refusal |
 
 ### Real-World Evaluation
 
@@ -89,6 +104,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboChallenge Table30 V2](https://robochallenge.ai/challenges) | 30 real-robot tasks | Task-progress score / full success rate |
 | [DexRemo](https://dexremo.github.io/) | 9 physical tasks across 3 constraint families | Task-specific physical removal or retrieval success |
 | [PhAIL](https://phail.ai/) | 289 eligible DROID instructions, 266 represented in the reported physical study | Calibrated completion rate with 95% confidence intervals |
+| [FoosBench](https://arxiv.org/html/2612.15836) | 2 complementary protocols on a physical foosball table | Open Play Elo and Simon Says corrected success |
 
 ## Evaluation details
 
@@ -608,6 +624,198 @@ Varies visibility of the manipulated object, receptacle or both across 50 initia
 
 [Source 1](https://arxiv.org/html/2606.10862) · [Source 2](https://arxiv.org/abs/2606.10862)
 
+### LIBERO-Mem
+
+[Paper / report](https://arxiv.org/abs/2511.11478) · [Official code](https://github.com/libero-mem/libero-mem) · benchmark
+
+Tests whether a controller recalls earlier interactions when the present image is insufficient.
+
+**Protocol.** Repeated actions and visually similar objects with history-dependent goals
+
+**Limits.** Use the corrected Table 4 protocol. Historical oracle-conditioned runs and ordinary task success are different measurements.
+
+[Source 1](https://arxiv.org/html/2511.11478) · [Source 2](https://arxiv.org/abs/2511.11478)
+
+### LIBERO-Para
+
+[Paper / report](https://arxiv.org/abs/2603.28301) · [Official code](https://github.com/cau-hai-lab/LIBERO-Para) · benchmark
+
+Separates changes in object references from changes in action descriptions.
+
+**Protocol.** Fixed manipulation goals with object, action and joint paraphrases
+
+**Limits.** The reported five-seed means cover Goal-derived tasks. Keep PRIDE, uniform success and nominal Goal results separate.
+
+[Source 1](https://arxiv.org/html/2603.28301) · [Source 2](https://arxiv.org/abs/2603.28301)
+
+### Bench2Dex
+
+[Paper / report](https://arxiv.org/abs/2609.15726) · [Official code](https://github.com/Bench2Dex/Bench2Dex) · benchmark
+
+Evaluates bimanual manipulation under changes of hand design and sensory conditions.
+
+**Protocol.** Simulated hand-specific morphology with a common contact interface
+
+**Limits.** The common tactile maps are synthetic. Preserve sensor channels and separate composite scores from task success.
+
+[Source 1](https://arxiv.org/html/2609.15726) · [Source 2](https://arxiv.org/abs/2609.15726)
+
+### RoboSynChallenge
+
+[Paper / report](https://arxiv.org/abs/2608.12416) · [Official code](https://github.com/EDEM-AI/RoboSynChallenge) · challenge
+
+Compares manipulation policies trained with simulation and limited physical demonstrations.
+
+**Protocol.** Synthetic data and public simulation with separate physical finals
+
+**Limits.** Preserve task, checkpoint and evidence source. Public simulation tests do not count as finals results.
+
+[Source 1](https://arxiv.org/html/2608.12416) · [Source 2](https://arxiv.org/abs/2608.12416) · [Source 3](https://arxiv.org/html/2612.14281)
+
+### EmbodiedMonitor
+
+[Paper / report](https://arxiv.org/abs/2611.37053) · benchmark
+
+Checks forecasts, online progress, action effects and retrospective assessment against environment state.
+
+**Protocol.** Controlled disruptions during indoor task execution
+
+**Limits.** Pooled AUROC and within-trajectory AUROC answer different questions. Neither measures physical manipulation success.
+
+[Source 1](https://arxiv.org/html/2611.37053) · [Source 2](https://arxiv.org/abs/2611.37053)
+
+### SafeCasa
+
+[Paper / report](https://arxiv.org/abs/2611.38430) · benchmark
+
+Crosses success and failure with safety outcomes so each combination can be evaluated.
+
+**Protocol.** Household trajectories with drop and collision hazards
+
+**Limits.** This is a labeled evaluation dataset. The separate policy test measures a distribution shift from teleoperated and generated samples.
+
+[Source 1](https://arxiv.org/html/2611.38430) · [Source 2](https://arxiv.org/abs/2611.38430)
+
+### RoboBuilder
+
+[Paper / report](https://arxiv.org/abs/2611.41336) · benchmark
+
+Evaluates relative placement and assembly geometry at millimeter thresholds.
+
+**Protocol.** Short placements and multi-stage assemblies using language or design goals
+
+**Limits.** Compare identical tolerances and goal formats. Physical tests on two printed assemblies are qualitative.
+
+[Source 1](https://arxiv.org/html/2611.41336) · [Source 2](https://arxiv.org/abs/2611.41336)
+
+### LBJ-Bench
+
+[Paper / report](https://arxiv.org/abs/2611.41406) · [Official code](https://github.com/TrustAIRLab/LBJ-Bench) · benchmark
+
+Evaluates whether agents handle hazards when the goal sounds innocuous.
+
+**Protocol.** Simulated household tasks with varying visual and verbal hazard cues
+
+**Limits.** Interpret low incident rates together with task competence and the information available in the instruction.
+
+[Source 1](https://arxiv.org/html/2611.41406) · [Source 2](https://arxiv.org/abs/2611.41406)
+
+### LumiBench
+
+[Paper / report](https://arxiv.org/abs/2612.01180) · benchmark
+
+Tests global and local lighting changes, temporal variation and severity sweeps.
+
+**Protocol.** Paired nominal and perturbed RoboTwin trials
+
+**Limits.** Retention is relative to the policy baseline. Selected physical checks cover only a subset of changes.
+
+[Source 1](https://arxiv.org/html/2612.01180) · [Source 2](https://arxiv.org/abs/2612.01180)
+
+### LocoMan
+
+[Paper / report](https://arxiv.org/abs/2612.01678) · [Official code](https://github.com/LocoManBench/LocoMan) · benchmark
+
+Evaluates whole-body policy ability, planner integration, physical transfer and novel goals.
+
+**Protocol.** Coordinated posture, locomotion and manipulation
+
+**Limits.** Long-horizon tasks receive partial credit. The other five categories use binary success. Released simulator coverage varies.
+
+[Source 1](https://arxiv.org/html/2612.01678) · [Source 2](https://arxiv.org/abs/2612.01678)
+
+### DexUnison
+
+[Paper / report](https://arxiv.org/abs/2612.03165) · benchmark
+
+Uses executable scene generators and task-specific checks to test sustained manipulation.
+
+**Protocol.** Simulated tabletop activities with independent finger control
+
+**Limits.** The reported policy comparison fixes ten training epochs. Coverage on one seed differs from consistency across three seeds.
+
+[Source 1](https://arxiv.org/html/2612.03165) · [Source 2](https://arxiv.org/abs/2612.03165)
+
+### EmbodiVerse
+
+[Paper / report](https://arxiv.org/abs/2612.04362) · benchmark
+
+Tests control of unfamiliar bodies under changing conditions.
+
+**Protocol.** Simulated diverse bodies with task-specific observations and disruptions
+
+**Limits.** Identify the subset. The EmbodiVerse-100 comparison is only a sample of the full collection.
+
+[Source 1](https://arxiv.org/html/2612.04362) · [Source 2](https://arxiv.org/abs/2612.04362)
+
+### FINEST
+
+[Paper / report](https://arxiv.org/abs/2612.04960) · [Official code](https://github.com/Awilekong/FINEST) · benchmark
+
+Separates exploration in the demonstrations from force feedback during execution.
+
+**Protocol.** Controlled clearance, demonstration regimes and force sensing
+
+**Limits.** Report task geometry, clearance, sensing and data regime. The implementation documents changes from the experiments.
+
+[Source 1](https://arxiv.org/html/2612.04960) · [Source 2](https://arxiv.org/abs/2612.04960)
+
+### EmbRSI-Bench
+
+[Paper / report](https://arxiv.org/abs/2612.08379) · benchmark
+
+Separates the effect of current-plan changes, persistent executor revisions and changes to the revision method.
+
+**Protocol.** Paired task repair, transfer and retention tests
+
+**Limits.** Held-out plans and old-skill regression tasks use distinct splits. Cached verification alters the cost model.
+
+[Source 1](https://arxiv.org/html/2612.08379) · [Source 2](https://arxiv.org/abs/2612.08379)
+
+### ManipRelaD
+
+[Paper / report](https://arxiv.org/abs/2612.10335) · benchmark
+
+Tests whether predicted dependency graphs capture physical support relationships.
+
+**Protocol.** Cluttered scenes with force-derived relationship labels
+
+**Limits.** An annotated perception benchmark with simulated force labels. Relationship detection does not directly measure retrieval success.
+
+[Source 1](https://arxiv.org/html/2612.10335) · [Source 2](https://arxiv.org/abs/2612.10335)
+
+### FoosBench
+
+[Paper / report](https://arxiv.org/abs/2612.15836) · benchmark
+
+Tests real-time behavior against a reactive opponent and response to instructions from matched starts.
+
+**Protocol.** Two independent physical robots with automated resets and refereeing
+
+**Limits.** Elo depends on the opponent pool. The instruction test uses different rules and scoring.
+
+[Source 1](https://arxiv.org/html/2612.15836) · [Source 2](https://arxiv.org/abs/2612.15836)
+
 ## Remaining exact-report gaps
 
 36 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
@@ -617,7 +825,7 @@ Varies visibility of the manipulated object, receptacle or both across 50 initia
 | robodojo | GigaBrain-0.8-WAM-Preview | The official board identifies this preview by name. No matching 0.8 preview report was verified. |
 | robodojo | GO-3 Nano Preview | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
 | robodojo | WALL-OSS-1.0-lite | The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified. |
-| robodojo | PhysicalRSI | The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified. |
+| robodojo | PhysicalRSI | The institutional page reports an October leaderboard edition. The XPolicyLab adapter still leaves the paper unspecified and its original repository link returned 404. |
 | robodojo | Simate-beta | The official adapter README does not provide a paper. |
 | robodojo | Rex-M1 Preview | The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model. |
 | robodojo | Liber-0 Preview | The official adapter README marks the paper as pending. |
@@ -632,10 +840,10 @@ Varies visibility of the manipulated object, receptacle or both across 50 initia
 | robodojo | HWM-0 Preview | The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved. |
 | robodojo | Q0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Era0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
-| robodojo | SenseNova-RoboRSI | The official repository distinguishes the 27B model release from a forthcoming RoboRSI technical report. The cited 2610.22471 empirical study does not establish an exact report for the later checkpoint. |
+| robodojo | SenseNova-RoboRSI | The developer describes distinct Preview, 9B and 27B checkpoints. The exact board label cannot be assigned the 27B evaluation or earlier empirical study. |
 | robodojo | JoyAI-VL | The official adapter README provides no paper. A RoboDojo implementation based on HexaShell is not an independent report. |
 | robodojo | Bagel-Robotics-1 | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
-| robodojo | Mibot-RUA | The official adapter README contains implementation/task-knowledge files only; no formal report was verified. |
+| robodojo | Mibot-RUA | The preview repository matches 83.94 progress and 79.33% success across 34 tasks excluding Open. Its software citation does not establish an exact technical report. |
 | robodojo | WorldScape Policy 2.5-Preview | The public adapter verifies Policy 2 (2607.18840), but not an exact report for Policy 2.5-Preview. |
 | robodojo | Era0 | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | ME_Brain_RSI | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
@@ -647,7 +855,7 @@ Varies visibility of the manipulated object, receptacle or both across 50 initia
 | robotwin | Awomo-0.6 | Only the formal Awomo-0.5 report was located. Its report or results must not be presented as Awomo-0.6; the exact 0.6 report remains unverified. |
 | robotwin | Noe-0-Preview | No formal PDF or arXiv paper was located, and the blog does not establish an exact match to the December leaderboard version. Treat this as a research preview awaiting a paper, not formal paper News. |
 | libero | GR00TN1.6 | No exact formal paper verified; do not infer company affiliation from community metadata |
-| libero | 3DWMT-ABC (Full) | No exact formal paper verified; do not infer company affiliation from community metadata |
+| libero | 3DWMT-ABC (Full) | The repository referenced by the community index returned 404. No exact primary paper or original score table was verified. |
 | robodojo | Logic-S0.5 | The official chart identifies the checkpoint and contributor. No exact formal report has been verified. |
 | robodojo | WALL-WM-2.0-Preview | The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified. |
 

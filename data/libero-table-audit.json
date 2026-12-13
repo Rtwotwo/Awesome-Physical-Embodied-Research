@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-13",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -736,6 +736,266 @@
       },
       "checkedAt": "2026-12-12",
       "protocol": "2,000 episodes with an offline supervised agent using color images, no external 3D tools and direct continuous action chunks."
+    },
+    {
+      "resultId": "libero:primary:flashrua-local",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.13580",
+      "location": "Table 3",
+      "score": 60.0,
+      "details": {},
+      "checkedAt": "2026-12-13",
+      "protocol": "One action per decision using gpt-6.2-astra and RoboBrain2.0-7B for binary stopping. One outcome per task. Excludes the queue-based latency study.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:flashrua-cloud",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.13580",
+      "location": "Table 3",
+      "score": 50.0,
+      "details": {},
+      "checkedAt": "2026-12-13",
+      "protocol": "One action per decision using gpt-6.2-astra and gpt-6.2-sol for binary stopping. One outcome per task. Excludes the queue-based latency study.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:caap-final",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.40563",
+      "location": "Table 1",
+      "score": 49.6,
+      "details": {
+        "objectP": 59.2,
+        "objectT": 53.2,
+        "goalP": 54.0,
+        "goalT": 17.2,
+        "spatialP": 51.6,
+        "spatialT": 62.2
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Zero-shot evaluation at the end of a trial. DeepSeek-V4.1-Flash-1017. P and T follow the paper columns.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:caap-ever",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.40563",
+      "location": "Table 1",
+      "score": 53.9,
+      "details": {
+        "objectP": 60.0,
+        "objectT": 55.2,
+        "goalP": 62.0,
+        "goalT": 26.8,
+        "spatialP": 54.0,
+        "spatialT": 65.4
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Zero-shot evaluation counting success at any point. DeepSeek-V4.1-Flash-1017. P and T follow the paper columns.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:caap-adapted",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.40563",
+      "location": "Table 2",
+      "score": 73.1,
+      "details": {
+        "objectP": 97.0,
+        "objectT": 79.8,
+        "goalP": 63.4,
+        "goalT": 58.8,
+        "spatialP": 71.6,
+        "spatialT": 67.8
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Fifteen online adaptation trials and validation, totaling 34 rollouts per task before evaluation. DeepSeek-V4.1-Flash-1017. P and T follow the paper columns.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:eslot-goal",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2511.11478",
+      "location": "Version 4, Table 3",
+      "score": 83.0,
+      "details": {},
+      "checkedAt": "2026-12-13",
+      "protocol": "32-token configuration. Task success on the nominal Goal suite. The December 2026 revision supplies the reviewed tables.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-mem:primary:eslot-corrected",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2511.11478",
+      "location": "Version 4, Table 4",
+      "score": 36.6,
+      "details": {},
+      "checkedAt": "2026-12-13",
+      "protocol": "Corrected implementation, 32 tokens. This is the mean fraction of subgoals completed. Historical oracle-conditioned results are excluded.",
+      "metric": "Subgoal completion (%)"
+    },
+    {
+      "resultId": "libero-para:primary:openvla-oft-goal",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2603.28301",
+      "location": "Tables 2 and 3",
+      "score": 64.7,
+      "details": {
+        "nominalGoal": 97.9,
+        "pride": 58.8
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 97.9% and the separate difficulty-weighted PRIDE score was 58.8.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-para:primary:openvla-oft-mixed",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2603.28301",
+      "location": "Tables 2 and 3",
+      "score": 63.7,
+      "details": {
+        "nominalGoal": 96.1,
+        "pride": 56.3
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 96.1% and the separate difficulty-weighted PRIDE score was 56.3.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-para:primary:pi0.5",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2603.28301",
+      "location": "Tables 2 and 3",
+      "score": 71.4,
+      "details": {
+        "nominalGoal": 97.6,
+        "pride": 65.4
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 97.6% and the separate difficulty-weighted PRIDE score was 65.4.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-para:primary:pi0.5-expert-only",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2603.28301",
+      "location": "Tables 2 and 3",
+      "score": 39.1,
+      "details": {
+        "nominalGoal": 78.6,
+        "pride": 32.0
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 78.6% and the separate difficulty-weighted PRIDE score was 32.0.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-para:primary:x-vla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2603.28301",
+      "location": "Tables 2 and 3",
+      "score": 62.1,
+      "details": {
+        "nominalGoal": 97.8,
+        "pride": 52.7
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 97.8% and the separate difficulty-weighted PRIDE score was 52.7.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-para:primary:vla-adapter",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2603.28301",
+      "location": "Tables 2 and 3",
+      "score": 46.3,
+      "details": {
+        "nominalGoal": 98.2,
+        "pride": 36.1
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 98.2% and the separate difficulty-weighted PRIDE score was 36.1.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-para:primary:xiaomi-robotics-0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2603.28301",
+      "location": "Tables 2 and 3",
+      "score": 76.0,
+      "details": {
+        "nominalGoal": 98.8,
+        "pride": 69.2
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 98.8% and the separate difficulty-weighted PRIDE score was 69.2.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:riemann",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2608.27033",
+      "location": "Table 5",
+      "score": 99.0,
+      "details": {
+        "spatial": 99.6,
+        "object": 100.0,
+        "goal": 97.6,
+        "long": 98.6
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Four suites of ten tasks with 50 demonstrations per task. The displayed aggregate is the authors’ rounded value.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:longwam-no-video",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/pdf/2610.10528",
+      "location": "Table 1 in the PDF",
+      "score": 97.3,
+      "details": {
+        "spatial": 98.0,
+        "object": 99.5,
+        "goal": 97.0,
+        "long": 94.5
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Action denoising without future video denoising.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:longwam-cod",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/pdf/2610.10528",
+      "location": "Table 1 in the PDF",
+      "score": 97.8,
+      "details": {
+        "spatial": 98.6,
+        "object": 99.8,
+        "goal": 96.8,
+        "long": 95.8
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Joint denoising of future video and actions. Table 1 gives 95.8% for Long. The discussion gives 97.8%, which matches the table average.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:longwam-idm",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/pdf/2610.10528",
+      "location": "Table 1 in the PDF",
+      "score": 99.5,
+      "details": {
+        "spatial": 99.5,
+        "object": 100.0,
+        "goal": 98.0,
+        "long": 99.5
+      },
+      "checkedAt": "2026-12-13",
+      "protocol": "Predicts future video latents before denoising actions. The reported 99.5% average differs from the 99.25% arithmetic mean of the displayed cells.",
+      "metric": "Success (%)"
     }
   ]
 }

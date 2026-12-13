@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-12. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-13. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -66,6 +66,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **What reaches the controller?** [GeoAlign-WAM](https://arxiv.org/html/2612.16256) retains pointmaps at deployment while removing its future-prediction branch. [G0.7](https://www.galaxea-ai.com/en/model-g07.html) can skip future video in fast mode or generate it in inverse dynamics mode. [WM4VLA](https://arxiv.org/html/2612.17132) explicitly forecasts the next observation during execution, so forecasting latency contributes to the horizon it must predict.
 - **Where does the agent intervene?** [Unified-RUA](https://arxiv.org/html/2612.16356) directly decodes continuous motion from color observations. [PyRUA-Coder](https://arxiv.org/html/2612.17172) chooses between individual commands and executable multi-step programs. [OpenSauce](https://arxiv.org/abs/2612.17072) transfers written skills across platform interfaces. [ALTER](https://arxiv.org/abs/2612.16706) instead edits the policy parameters after learning a task.
 - **Which comparison isolates the change?** [STARFlow Table 3](https://arxiv.org/html/2612.16334) holds clean training data fixed and adds plans, raising Hard success from 8.8% to 10.8%. The 88.6% result in Table 1 uses 500 extra randomized demonstrations per task and actions alone. Attributing that larger difference to planning would confound the intervention with the training distribution.
+
+## December 13 evidence update
+
+- **What persists after a trial?** [CaAP](https://arxiv.org/html/2611.40563) saves tools and lessons. [Grounded RSI](https://arxiv.org/html/2611.39595) rewrites the instructions read by a frozen model. [Self-Upgrading Embodied Agents](https://arxiv.org/html/2611.31117) changes a weight tensor in a text-based household environment. [EmbRSI-Bench](https://arxiv.org/html/2612.08379) separates repairs to an individual plan from changes that affect future tasks.
+- **What does a successful episode mean?** [LIBERO-Mem](https://arxiv.org/html/2511.11478) credits ordered subgoals. [LIBERO-Para](https://arxiv.org/html/2603.28301) tests language variations on fixed goals. [LumiBench](https://arxiv.org/html/2612.01180) measures how much of each policy’s original performance survives lighting changes. A high retention value can coexist with low task success.
+- **When is video generated?** [Long-WAM](https://arxiv.org/pdf/2610.10528) compares no future denoising, joint prediction and video-first inverse dynamics. [Riemann-1.0](https://arxiv.org/html/2608.27033) uses one causal model for control and simulation. Its RoboTwin evaluation follows training on both clean and randomized demonstrations, so the clean and randomized test scores cannot be labeled as clean-only training.
+- **Which tasks contribute to the mean?** [LoopROS](https://arxiv.org/html/2612.16642) includes eight Open tasks in a five-category mean. [Mibot-RUA](https://github.com/ffanyt/Mibot-RUA-Preview) reports four categories excluding Open. The near equality of their headline scores gives no basis for an ordering under a shared protocol.
 
 ## Evidence issues and follow-up
 

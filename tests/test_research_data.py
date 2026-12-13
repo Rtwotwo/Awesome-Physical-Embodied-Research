@@ -81,6 +81,25 @@ class ResearchDataTests(unittest.TestCase):
             self.assertTrue(any(line.startswith(prefix) and '](' + row['evidence'] + ')' in line
                                 for line in lines), row['id'])
 
+    def test_paper_only_results_keep_their_protocols(self):
+        rows = {r['id']: r for r in load('leaderboard.json')}
+        loop = rows['robodojo:primary:loopros-five']
+        self.assertIsNone(loop['officialRank'])
+        self.assertEqual(loop['details']['open'], 73.0)
+        self.assertEqual((loop['score'], loop['successRate']), (83.88, 80.33))
+        memory = rows['libero-mem:primary:eslot-corrected']
+        self.assertEqual(memory['metric'], 'Subgoal completion (%)')
+        self.assertEqual(memory['paperRevision'], '2026-12-07')
+        mixed = rows['robotwin:primary:riemann']['details']
+        self.assertEqual(mixed, {'cleanEval': 94.6, 'randomizedEval': 94.0})
+        self.assertEqual(rows['libero-para:primary:xiaomi-robotics-0']['details']['pride'], 69.2)
+
+    def test_displayed_average_conflict_is_documented(self):
+        row = next(r for r in load('leaderboard.json') if r['id']=='libero:primary:longwam-idm')
+        self.assertEqual(row['score'], 99.5)
+        self.assertEqual(sum(row['details'].values()) / 4, 99.25)
+        self.assertIn('99.25%', row['notes'])
+
     def test_primary_correction_retains_community_values(self):
         bpp=next(r for r in load('leaderboard.json') if r['id']=='libero:behavior-prompting-policy')
         self.assertEqual(bpp['details']['spatial'],97.4)

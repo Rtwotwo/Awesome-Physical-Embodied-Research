@@ -112,19 +112,20 @@
     "paperId": null,
     "paper": null,
     "paperRelation": "unresolved",
-    "project": "https://github.com/yanming03/PhysicalRSI",
+    "project": "https://mmlab.hk/research/PhysicalRSI",
     "type": "agent-vla",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified.",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": "The institutional page reports an October leaderboard edition. The XPolicyLab adapter still leaves the paper unspecified and its original repository link returned 404.",
+    "method": "An agent selects a composition of reusable skills from frozen memory at episode start.",
+    "limits": "The October comparison and the current official Agent track have different coverage. The adapter lists no exact paper.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PhysicalRSI/README.md",
-      "https://github.com/yanming03/PhysicalRSI"
+      "https://github.com/yanming03/PhysicalRSI",
+      "https://mmlab.hk/research/PhysicalRSI"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-13"
   },
   {
     "id": "robodojo:Awomo-0.5",
@@ -1481,19 +1482,19 @@
     "paperId": null,
     "paper": null,
     "paperRelation": "unresolved",
-    "project": null,
+    "project": "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
     "type": "agent-vla",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "The official repository distinguishes the 27B model release from a forthcoming RoboRSI technical report. The cited 2610.22471 empirical study does not establish an exact report for the later checkpoint.",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": "The developer describes distinct Preview, 9B and 27B checkpoints. The exact board label cannot be assigned the 27B evaluation or earlier empirical study.",
+    "method": "Combines learned action proposals with agent-generated control programs.",
+    "limits": "Preserve the leaderboard label without inferring a parameter count or substituting a release-guide score.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
       "https://github.com/OpenSenseNova/SenseNova-RoboRSI/blob/main/docs/sensenova-roborsi-27b.md"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-13"
   },
   {
     "id": "robodojo:JoyAI-VL",
@@ -1590,15 +1591,16 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "The official adapter README contains implementation/task-knowledge files only; no formal report was verified.",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": "The preview repository matches 83.94 progress and 79.33% success across 34 tasks excluding Open. Its software citation does not establish an exact technical report.",
+    "method": "Uses a coding agent with frozen task knowledge at evaluation time, color views and robot state.",
+    "limits": "The four-category simulation result excludes Open. The linked repository describes the Preview implementation and does not supply a version-specific report.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Mibot_RUA/README.md",
-      "https://github.com/ffanyt/Mibot-RUA-Preview"
+      "https://github.com/ffanyt/Mibot-RUA-Preview",
+      "https://github.com/ffanyt/Mibot-RUA-Preview/blob/main/CITATION.cff"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-13"
   },
   {
     "id": "robodojo:WorldScape Policy 2.5-Preview",
@@ -2846,14 +2848,15 @@
     "paperId": null,
     "paper": null,
     "paperRelation": "unresolved",
-    "project": "https://github.com/solofang/3DWMT",
+    "project": null,
     "method": null,
-    "limits": "Locating a paper verifies its identity only; community scores and training conditions still require checking against the original paper.",
-    "unresolvedReason": "No exact formal paper verified; do not infer company affiliation from community metadata",
+    "limits": "Keep the community score unverified until the original evaluation is available.",
+    "unresolvedReason": "The repository referenced by the community index returned 404. No exact primary paper or original score table was verified.",
     "sources": [
-      "https://vlaleaderboard.com/benchmark/libero"
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://github.com/solofang/3DWMT"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-13"
   },
   {
     "id": "libero:rotvla",

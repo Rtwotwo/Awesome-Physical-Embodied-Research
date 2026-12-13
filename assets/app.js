@@ -133,7 +133,9 @@ function renderBenchmarks() {
   if (firstWithResults) select.value = firstWithResults;
 }
 
-const detailUnits = { pairs: '', attempted: '', excluded: '', valid: '', estimatedSeconds: ' s' };
+const detailUnits = { pairs: '', attempted: '', excluded: '', valid: '', pride: '', estimatedSeconds: ' s' };
+
+const detailLabels = { pride: 'PRIDE', nominalGoal: 'Nominal Goal', cleanEval: 'Clean test', randomizedEval: 'Randomized test' };
 
 function renderLeaderboard() {
   const benchmarkId = $('#leaderboardBenchmark').value;
@@ -153,7 +155,7 @@ function renderLeaderboard() {
   $('#leaderboardBody').innerHTML = entries.map(entry => {
     const paper = state.papers.find(p => p.id === entry.paperId);
     let detail = Object.entries(entry.details || {})
-      .map(([key, value]) => `${key}: ${value}${detailUnits[key] ?? (Number.isFinite(value) ? '%' : '')}`)
+      .map(([key, value]) => `${detailLabels[key] ?? key}: ${value}${detailUnits[key] ?? (Number.isFinite(value) ? '%' : '')}`)
       .join(' / ');
     if (entry.benchmarkId === 'robodojo') detail = `SR ${entry.successRate}%`;
     if (entry.benchmarkId === 'robotwin' && Number.isFinite(entry.details?.clean) && Number.isFinite(entry.details?.randomized)) {
@@ -161,7 +163,7 @@ function renderLeaderboard() {
     }
     return `<tr>
       <td><span class="rank">${entry.officialRank ?? '—'}</span></td>
-      <td><strong>${escapeHTML(entry.method)}</strong><small>${escapeHTML(entry.date)}</small>${paper ? `<a href="#paper/${encodeURIComponent(paper.id)}">${entry.paperRelation === 'family_report' ? 'Family reference' : 'Paper analysis'} ↗</a>` : '<small>Exact-version paper unverified</small>'}</td>
+      <td><strong>${escapeHTML(entry.method)}</strong><small>${escapeHTML(entry.date)}</small>${paper ? `<a href="#paper/${encodeURIComponent(paper.id)}">${entry.paperRelation === 'family_report' ? 'Family reference' : entry.paperRelation === 'benchmark_paper' ? 'Benchmark paper' : 'Paper analysis'} ↗</a>` : '<small>Exact-version paper unverified</small>'}</td>
       <td>${escapeHTML(entry.team)}</td><td>${escapeHTML(entry.split)}<details><summary>Evaluation conditions</summary><p>${escapeHTML(entry.protocol)}</p><p>${escapeHTML(entry.notes || '')}</p></details></td>
       <td><strong>${entry.score}</strong><small>${escapeHTML(detail)}</small></td>
       <td>${escapeHTML(labels[entry.status] || entry.status)}</td>

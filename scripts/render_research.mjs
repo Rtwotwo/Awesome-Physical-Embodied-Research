@@ -45,7 +45,7 @@ for(const [benchmark, title] of Object.entries(boardTitles)) {
       if (benchmark === 'robotwin' && Number.isFinite(e.details?.clean) && Number.isFinite(e.details?.randomized)) {
         metrics = `${e.score}% avg; ${e.details.clean}% C2C / ${e.details.randomized}% C2R`;
       }
-      board+=`| ${esc(e.method)} | ${link(metrics,e.evidence)} | ${p ? link(p.name,e.paper || p.paper)+(e.paperRelation==='family_report' ? ' (family reference)' : '') : 'Exact paper unverified / see mapping below'} | ${esc(e.status)}; ${esc(e.notes)} |\n`;
+      board+=`| ${esc(e.method)} | ${link(metrics,e.evidence)} | ${p ? link(p.name,e.paper || p.paper)+(e.paperRelation==='family_report' ? ' (family reference)' : e.paperRelation==='benchmark_paper' ? ' (benchmark study)' : '') : 'Exact paper unverified / see mapping below'} | ${esc(e.status)}; ${esc(e.notes)} |\n`;
     }
     board+='\n';
   }

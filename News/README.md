@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-12**. **57** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-13**. **58** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -44,6 +44,12 @@ Coverage: **2026-01-01—2026-12-12**. **57** complete company technical reports
 | 2026-10-24 | Manifold AI | [WorldScape-R²SI](https://r2si.worldscape.io/report.pdf) | Improves a robot agent by revising reusable skills and retraining a reactive controller from selected execution records. |
 | 2026-10-23 | Alibaba DAMO | [RynnUnify](https://arxiv.org/pdf/2610.32965) | Interleaved video-language reasoning connects spatial understanding to long-horizon visual planning, with extensions for agent decisions and world-action modeling. |
 | 2026-10-19 | ACE Robotics | [ACE-Brain-0.6](https://arxiv.org/pdf/2610.27040) | Constructs verifiable spatial grounding supervision at scale to improve a compact embodied reasoning model. |
+
+## 2026-08
+
+| Date | Company | Technical report | Technical focus |
+|---|---|---|---|
+| 2026-08-27 | Riemann Dynamics | [Riemann-1.0](https://arxiv.org/html/2608.27033) | Uses a causal sequence of visual observations, robot states and actions for online control and action-conditioned simulation. Pretraining moves from inferred actions in human video to measured robot trajectories. |
 
 ## 2026-07
 

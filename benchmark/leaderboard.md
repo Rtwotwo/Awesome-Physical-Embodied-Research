@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-12. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 52.
+Checked: 2026-12-13. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 70.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -149,6 +149,12 @@ Checked: 2026-12-12. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | STARFlow Policy | [11.31 Score / 6.79% SR](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Table 17. The authors evaluated their own policy in simulation and cited November 22 reference rows. No board rank assigned. |
+
+### Primary · LoopROS five-category simulation study
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LoopROS | [83.88 Score / 80.33% SR](https://arxiv.org/html/2612.16642) | [LoopROS](https://arxiv.org/abs/2612.16642) | primary-table-checked; Checked Table 1 and Tables S1–S3. Ten scored episodes per task with equal weighting across five categories. Includes Open. The official Agent comparison omits Open. No official rank assigned. |
 
 ## RoboTwin 2.0
 
@@ -322,6 +328,26 @@ Checked: 2026-12-12. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | LingBot-VA · re-noise-and-label | [86.8% · Randomized · 28 tasks](https://arxiv.org/html/2612.17052) | [Re-noise-and-label](https://arxiv.org/abs/2612.17052) | primary-table-checked; Checked Table 2(a). One unguided video step and two action steps with a corrected noise level and label. 1,400 matched pairs in the further set. Released and uncorrected settings are reference values. |
 | LingBot-VA · re-noise-and-label | [96.4% · Clean · 18 tasks](https://arxiv.org/html/2612.17052) | [Re-noise-and-label](https://arxiv.org/abs/2612.17052) | primary-table-checked; Checked Table 2(a). One unguided video step and two action steps with a corrected noise level and label. 900 matched pairs in the further set. Released and uncorrected settings are reference values. |
+
+### Primary · Reconstruction and local search
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SimWorld as Policy | [99.2% · 50 tasks × 15 cases](https://arxiv.org/html/2612.04911) | [SimWorld as Policy](https://arxiv.org/abs/2612.04911) | primary-table-checked; Checked Tables 2 and 5. 744 successes in 750 cases. The frozen base policy uses execution-time simulation search. This evaluation does not establish an official Clean or Randomized challenge score. Reviewed revision 2026-12-10. |
+
+### Primary · Mixed clean and randomized demonstrations
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Riemann-1.0 | [94.3% · Clean 94.6% / Randomized 94.0%](https://arxiv.org/html/2608.27033) | [Riemann-1.0](https://arxiv.org/abs/2608.27033) | primary-table-checked; Checked Table 4. 50 bimanual tasks with 50 clean and 500 randomized demonstrations per task. Both evaluation splits use this mixed training condition. |
+
+### Primary · Long-WAM synchronous inference
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Long-WAM · w/o V | [92% · Clean 92.4% / Randomized 91.6%](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 2 in the PDF. Action denoising without future video denoising. Synchronous paper evaluation. Excludes asynchronous and optimized latency variants. Clean-only training was not established. |
+| Long-WAM · CoD | [93.6% · Clean 94.0% / Randomized 93.1%](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 2 in the PDF. Joint denoising of future video and actions. Synchronous paper evaluation. Excludes asynchronous and optimized latency variants. Clean-only training was not established. |
+| Long-WAM · IDM | [94.4% · Clean 94.7% / Randomized 94.2%](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 2 in the PDF. Predicts future video latents before denoising actions. Synchronous paper evaluation. Excludes asynchronous and optimized latency variants. Clean-only training was not established. |
 
 ## LIBERO
 
@@ -613,6 +639,33 @@ Checked: 2026-12-12. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | Unified-RUA-4B | [95.4% · Spatial / Object / Goal / LIBERO-10](https://arxiv.org/html/2612.16356) | [Unified-RUA](https://arxiv.org/abs/2612.16356) | primary-table-checked; Checked Section 4 and Table 1. 2,000 episodes with an offline supervised agent using color images, no external 3D tools and direct continuous action chunks. |
 
+### Primary · Binary stopping without queues
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| FlashRUA · Local | [60% · Spatial only · 10 tasks](https://arxiv.org/html/2612.13580) | [FlashRUA](https://arxiv.org/abs/2612.13580) | primary-table-checked; Checked Table 3. One action per decision using gpt-6.2-astra and RoboBrain2.0-7B for binary stopping. One outcome per task. Excludes the queue-based latency study. Reviewed revision 2026-12-10. |
+| FlashRUA · Cloud | [50% · Spatial only · 10 tasks](https://arxiv.org/html/2612.13580) | [FlashRUA](https://arxiv.org/abs/2612.13580) | primary-table-checked; Checked Table 3. One action per decision using gpt-6.2-astra and gpt-6.2-sol for binary stopping. One outcome per task. Excludes the queue-based latency study. Reviewed revision 2026-12-10. |
+
+### Primary · Object memory on Goal
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Naive E-SlotSSM | [83% · Goal only · 10 tasks](https://arxiv.org/html/2511.11478) | [Embodied-SlotSSM](https://arxiv.org/abs/2511.11478) | primary-table-checked; Checked Version 4, Table 3. 32-token configuration. Task success on the nominal Goal suite. The December 2026 revision supplies the reviewed tables. Reviewed revision 2026-12-07. |
+
+### Primary · Riemann four-suite evaluation
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Riemann-1.0 | [99% · Spatial / Object / Goal / Long](https://arxiv.org/html/2608.27033) | [Riemann-1.0](https://arxiv.org/abs/2608.27033) | primary-table-checked; Checked Table 5. Four suites of ten tasks with 50 demonstrations per task. The displayed aggregate is the authors’ rounded value. |
+
+### Primary · Long-WAM inference ablation
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Long-WAM · w/o V | [97.3% · Spatial / Object / Goal / Long](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 1 in the PDF. Action denoising without future video denoising. |
+| Long-WAM · CoD | [97.8% · Spatial / Object / Goal / Long](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 1 in the PDF. Joint denoising of future video and actions. Table 1 gives 95.8% for Long. The discussion gives 97.8%, which matches the table average. |
+| Long-WAM · IDM | [99.5% · Spatial / Object / Goal / Long](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 1 in the PDF. Predicts future video latents before denoising actions. The reported 99.5% average differs from the 99.25% arithmetic mean of the displayed cells. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -620,6 +673,24 @@ Checked: 2026-12-12. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | SpecRUA | [87.9% · 240 paired LIBERO-Pro cases](https://arxiv.org/html/2612.14929) | [SpecRUA](https://arxiv.org/abs/2612.14929) | primary-table-checked; Checked Section 3 and Table 1. Matched case and seed comparison with ORA. Estimated latency is 644.2 seconds; raw wall-clock time is reported separately. |
+
+### Primary · CaAP Final state
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CaAP · Final state | [49.6% · Object, Goal and Spatial · six splits](https://arxiv.org/html/2611.40563) | [CaAP](https://arxiv.org/abs/2611.40563) | primary-table-checked; Checked Table 1. Zero-shot evaluation at the end of a trial. DeepSeek-V4.1-Flash-1017. P and T follow the paper columns. |
+
+### Primary · CaAP Ever achieved
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CaAP · Ever achieved | [53.9% · Object, Goal and Spatial · six splits](https://arxiv.org/html/2611.40563) | [CaAP](https://arxiv.org/abs/2611.40563) | primary-table-checked; Checked Table 1. Zero-shot evaluation counting success at any point. DeepSeek-V4.1-Flash-1017. P and T follow the paper columns. |
+
+### Primary · CaAP Adapted
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CaAP · Adapted | [73.1% · Object, Goal and Spatial · six splits](https://arxiv.org/html/2611.40563) | [CaAP](https://arxiv.org/abs/2611.40563) | primary-table-checked; Checked Table 2. Fifteen online adaptation trials and validation, totaling 34 rollouts per task before evaluation. DeepSeek-V4.1-Flash-1017. P and T follow the paper columns. |
 
 ## LIBERO-Plus
 
@@ -667,6 +738,56 @@ Checked: 2026-12-12. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | Viewpoint Imagination | [65.05% · Spatial / Goal / Object / LIBERO-10](https://arxiv.org/html/2606.10862) | [LIBERO-Occ](https://arxiv.org/abs/2606.10862) | primary-table-checked; Checked Table 2, Ours row. Occluded evaluation with a generated view. The ground-truth complementary view baseline is excluded. |
 
+## LIBERO-Mem
+
+### Primary · Ordered subgoal completion
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Naive E-SlotSSM · corrected | [36.6% · 10 memory tasks](https://arxiv.org/html/2511.11478) | [Embodied-SlotSSM](https://arxiv.org/abs/2511.11478) | primary-table-checked; Checked Version 4, Table 4. Corrected implementation, 32 tokens. This is the mean fraction of subgoals completed. Historical oracle-conditioned results are excluded. Reviewed revision 2026-12-07. |
+
+## LIBERO-Para
+
+### Primary · LIBERO-Para benchmark study
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| OpenVLA-OFT goal | [64.7% · Goal-derived paraphrases](https://arxiv.org/html/2603.28301) | [LIBERO-Para](https://arxiv.org/abs/2603.28301) (benchmark study) | primary-table-checked; Checked Tables 2 and 3. Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 97.9% and the separate difficulty-weighted PRIDE score was 58.8. |
+| OpenVLA-OFT mixed | [63.7% · Goal-derived paraphrases](https://arxiv.org/html/2603.28301) | [LIBERO-Para](https://arxiv.org/abs/2603.28301) (benchmark study) | primary-table-checked; Checked Tables 2 and 3. Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 96.1% and the separate difficulty-weighted PRIDE score was 56.3. |
+| π0.5 | [71.4% · Goal-derived paraphrases](https://arxiv.org/html/2603.28301) | [LIBERO-Para](https://arxiv.org/abs/2603.28301) (benchmark study) | primary-table-checked; Checked Tables 2 and 3. Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 97.6% and the separate difficulty-weighted PRIDE score was 65.4. |
+| π0.5 expert-only | [39.1% · Goal-derived paraphrases](https://arxiv.org/html/2603.28301) | [LIBERO-Para](https://arxiv.org/abs/2603.28301) (benchmark study) | primary-table-checked; Checked Tables 2 and 3. Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 78.6% and the separate difficulty-weighted PRIDE score was 32.0. |
+| X-VLA | [62.1% · Goal-derived paraphrases](https://arxiv.org/html/2603.28301) | [LIBERO-Para](https://arxiv.org/abs/2603.28301) (benchmark study) | primary-table-checked; Checked Tables 2 and 3. Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 97.8% and the separate difficulty-weighted PRIDE score was 52.7. |
+| VLA-Adapter | [46.3% · Goal-derived paraphrases](https://arxiv.org/html/2603.28301) | [LIBERO-Para](https://arxiv.org/abs/2603.28301) (benchmark study) | primary-table-checked; Checked Tables 2 and 3. Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 98.2% and the separate difficulty-weighted PRIDE score was 36.1. |
+| Xiaomi-Robotics-0 | [76% · Goal-derived paraphrases](https://arxiv.org/html/2603.28301) | [LIBERO-Para](https://arxiv.org/abs/2603.28301) (benchmark study) | primary-table-checked; Checked Tables 2 and 3. Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 98.8% and the separate difficulty-weighted PRIDE score was 69.2. |
+
+## Bench2Dex
+
+### Primary · Four perturbation channels
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PyRUA-Dex | [60.6% · 26 tasks](https://arxiv.org/html/2611.33144) | [PyRUA-Dex](https://arxiv.org/abs/2611.33144) | primary-table-checked; Checked Table 1. Mean task success over four channels using observation-driven programs. The separate composite score is 72.9. No demonstrations were supplied. |
+
+## RoboSynChallenge
+
+### Primary · 2026 physical finals
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SLA-TriMix | [53% · Ten tasks with 20 trials each](https://arxiv.org/html/2612.14281) | [SLA-TriMix](https://arxiv.org/abs/2612.14281) | primary-table-checked; Checked Table 4. 106 successes in 200 physical finals trials. Three stages of training use both synthetic and physical demonstrations. |
+
+## LumiBench
+
+### Primary · Nine illumination perturbations
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RDT | [81.3% · Mean retention · ten tasks](https://arxiv.org/html/2612.01180) | [LumiBench](https://arxiv.org/abs/2612.01180) (benchmark study) | primary-table-checked; Checked Table I. Mean retention relative to baseline across nine conditions. Nominal success was 42.6%. This is not the perturbed task success rate. |
+| OpenVLA-OFT | [88.3% · Mean retention · ten tasks](https://arxiv.org/html/2612.01180) | [LumiBench](https://arxiv.org/abs/2612.01180) (benchmark study) | primary-table-checked; Checked Table I. Mean retention relative to baseline across nine conditions. Nominal success was 46.7%. This is not the perturbed task success rate. |
+| FastWAM | [46.1% · Mean retention · ten tasks](https://arxiv.org/html/2612.01180) | [LumiBench](https://arxiv.org/abs/2612.01180) (benchmark study) | primary-table-checked; Checked Table I. Mean retention relative to baseline across nine conditions. Nominal success was 54.3%. This is not the perturbed task success rate. |
+| π0.5 | [90.4% · Mean retention · ten tasks](https://arxiv.org/html/2612.01180) | [LumiBench](https://arxiv.org/abs/2612.01180) (benchmark study) | primary-table-checked; Checked Table I. Mean retention relative to baseline across nine conditions. Nominal success was 73.9%. This is not the perturbed task success rate. |
+| LingBot-VA | [79% · Mean retention · ten tasks](https://arxiv.org/html/2612.01180) | [LumiBench](https://arxiv.org/abs/2612.01180) (benchmark study) | primary-table-checked; Checked Table I. Mean retention relative to baseline across nine conditions. Nominal success was 48.7%. This is not the perturbed task success rate. |
+
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
 ## Complete model-to-paper mapping
@@ -680,7 +801,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | EmbodiedEvo | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.18867) |
 | robodojo | WALL-OSS-1.0-lite | unresolved | The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified. |
 | robodojo | VPP2 | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.10270) |
-| robodojo | PhysicalRSI | unresolved | The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified. |
+| robodojo | PhysicalRSI | unresolved | The institutional page reports an October leaderboard edition. The XPolicyLab adapter still leaves the paper unspecified and its original repository link returned 404. |
 | robodojo | Awomo-0.5 | exact_model_report | [Paper / report](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) |
 | robodojo | Simate-beta | unresolved | The official adapter README does not provide a paper. |
 | robodojo | Rex-M1 Preview | unresolved | The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model. |
@@ -745,12 +866,12 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | SOLVE | exact_model_report | [Paper / report](https://arxiv.org/abs/2611.34750) |
 | robodojo | Agent-as-Policy | exact_model_report | [Paper / report](https://arxiv.org/abs/2609.12541) |
 | robodojo | Era0-Preview | unresolved | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
-| robodojo | SenseNova-RoboRSI | unresolved | The official repository distinguishes the 27B model release from a forthcoming RoboRSI technical report. The cited 2610.22471 empirical study does not establish an exact report for the later checkpoint. |
+| robodojo | SenseNova-RoboRSI | unresolved | The developer describes distinct Preview, 9B and 27B checkpoints. The exact board label cannot be assigned the 27B evaluation or earlier empirical study. |
 | robodojo | JoyAI-VL | unresolved | The official adapter README provides no paper. A RoboDojo implementation based on HexaShell is not an independent report. |
 | robodojo | Bagel-Robotics-1 | unresolved | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | SANA-Robot | exact_model_report | [Paper / report](https://arxiv.org/abs/2611.28943) |
 | robodojo | Motubrain 2.0 | exact_model_report | [Paper / report](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf) |
-| robodojo | Mibot-RUA | unresolved | The official adapter README contains implementation/task-knowledge files only; no formal report was verified. |
+| robodojo | Mibot-RUA | unresolved | The preview repository matches 83.94 progress and 79.33% success across 34 tasks excluding Open. Its software citation does not establish an exact technical report. |
 | robodojo | WorldScape Policy 2.5-Preview | unresolved | The public adapter verifies Policy 2 (2607.18840), but not an exact report for Policy 2.5-Preview. |
 | robodojo | HexaShell | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.23479v3) |
 | robodojo | Era0 | unresolved | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
@@ -820,7 +941,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | libero | ThinkAct | model_paper | [Paper / report](https://arxiv.org/abs/2507.16815) |
 | libero | OpenVLA-OFT | model_paper | [Paper / report](https://arxiv.org/abs/2502.19645) |
 | libero | CoT-VLA | model_paper | [Paper / report](https://arxiv.org/abs/2503.22020) |
-| libero | 3DWMT-ABC (Full) | unresolved | No exact formal paper verified; do not infer company affiliation from community metadata |
+| libero | 3DWMT-ABC (Full) | unresolved | The repository referenced by the community index returned 404. No exact primary paper or original score table was verified. |
 | libero | RotVLA | model_paper | [Paper / report](https://arxiv.org/abs/2605.13403) |
 | libero | PredVLA | model_paper | [Paper / report](https://arxiv.org/abs/2608.26673) |
 | libero | ImageWAM | model_paper | [Paper / report](https://arxiv.org/abs/2606.19531) |

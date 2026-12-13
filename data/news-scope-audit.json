@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-12",
-  "previousEntryCount": 93,
-  "includedCount": 57,
-  "catalogOnlyCount": 36,
+  "checkedAt": "2026-12-13",
+  "previousEntryCount": 101,
+  "includedCount": 58,
+  "catalogOnlyCount": 43,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -1766,8 +1766,10 @@
         "https://horizonrobotics.github.io/HWM/",
         "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
         "https://github.com/HorizonRobotics/HWM/commit/c250044d22c196454d925ee6c8e5ad701993c8fa",
-        "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2"
-      ]
+        "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2",
+        "https://github.com/HorizonRobotics/HWM/blob/main/assets/hwm-0-technical-report-preview.pdf"
+      ],
+      "checkedAt": "2026-12-13"
     },
     {
       "paperId": null,
@@ -1778,8 +1780,10 @@
       "reason": "The company release and implementation establish availability. The reviewed evidence does not establish a separate complete technical report.",
       "sources": [
         "https://github.com/Spirit-AI-Tech/spirit-v1.8",
-        "https://www.prnewswire.com/news-releases/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count-302959854.html"
-      ]
+        "https://www.prnewswire.com/news-releases/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count-302959854.html",
+        "https://www.spirit-ai.com/en/research/spirit-v1-8"
+      ],
+      "checkedAt": "2026-12-13"
     },
     {
       "paperId": null,
@@ -1890,6 +1894,115 @@
       "sources": [
         "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
         "https://arxiv.org/abs/2612.17172"
+      ]
+    },
+    {
+      "paperId": "2608-27033",
+      "name": "Riemann-1.0",
+      "paper": "https://arxiv.org/abs/2608.27033",
+      "previousPublicationType": null,
+      "decision": "include-complete-report",
+      "reason": "Riemann Dynamics publishes a dedicated model release linking the full organization-authored Riemann-1.0 document. It presents the training infrastructure, executable policy and simulator, and quantitative real and simulated results. The date is the first public arXiv submission.",
+      "sources": [
+        "https://riemann-dynamics.github.io/Riemann-1.0-Website/",
+        "https://arxiv.org/html/2608.27033",
+        "https://arxiv.org/abs/2608.27033"
+      ],
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://riemann-dynamics.github.io/Riemann-1.0-Website/",
+        "documentUrl": "https://arxiv.org/html/2608.27033",
+        "sections": [
+          "Section 2, data infrastructure and mixed supervision",
+          "Sections 3–4, causal architecture, action generation and staged training",
+          "Section 5 and Tables 1–5, physical trials, held-out instructions and simulation benchmarks"
+        ],
+        "scope": "Complete model description with progressive supervision, real-world manipulation and transfer, and the RoboCasa365, RoboTwin 2.0 and LIBERO evaluations.",
+        "checkedAt": "2026-12-13",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "2610-10528",
+      "name": "Long-WAM",
+      "paper": "https://arxiv.org/abs/2610.10528",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The NVIDIA lab publishes the research implementation. The paper studies context scaling and system optimizations. A separate formal company report release for this collaboration was not verified.",
+      "sources": [
+        "https://nvlabs.github.io/LongLive/Long-WAM/",
+        "https://arxiv.org/abs/2610.10528",
+        "https://github.com/NVlabs/LongLive/tree/main/Long-WAM"
+      ]
+    },
+    {
+      "paperId": "2612-14281",
+      "name": "SLA-TriMix",
+      "paper": "https://arxiv.org/abs/2612.14281",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "This is a competition submission describing a team entry. Its title and real finals scores do not establish an organizational model release.",
+      "sources": [
+        "https://arxiv.org/html/2612.14281",
+        "https://arxiv.org/abs/2612.14281"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "SYNWorld V0.5",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The announcement explicitly describes a formal report as future work. The linked technical article provides background but does not verify that subsequent report.",
+      "sources": [
+        "https://synapxdynamics.ai/news/46",
+        "https://synapxdynamics.ai/static/blog-pages/2/index.html"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "GEN-1.5",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The official research blog explains one-shot learning. A formal standalone company report was not identified.",
+      "sources": [
+        "https://generalistai.com/blog/gen-1.5"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "GEN-1.6",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The official pretraining article does not establish an independently released full model report.",
+      "sources": [
+        "https://generalistai.com/blog/gen-1.6"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "Mibot-RUA",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The preview repository documents the board score and action interface. The available software citation does not identify a complete technical report.",
+      "sources": [
+        "https://github.com/ffanyt/Mibot-RUA-Preview",
+        "https://github.com/ffanyt/Mibot-RUA-Preview/blob/main/CITATION.cff"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "SenseNova-RoboRSI",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The public agent release and model-specific guides do not link a complete company report for the exact leaderboard entry. The earlier study covers a different evaluation.",
+      "sources": [
+        "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
+        "https://github.com/OpenSenseNova/SenseNova-RoboRSI/blob/main/docs/sensenova-roborsi-27b.md"
       ]
     }
   ]
