@@ -4,6 +4,30 @@ Each record separates methods, evaluation conditions, and interpretation limits.
 
 [Model landscape](model-landscape-2026.md) · [Complete paper catalog](../README.md#papers)
 
+## RAS-WAM
+
+[Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models](https://arxiv.org/abs/2612.18449) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Weights future video supervision by task region during training. At deployment the controller uses the Fast-WAM action path without region masks or future video generation.
+
+**Interpretation limits.** Table 1 separates pooled success from a category mean. Table 2 tests only five RoboTwin tasks with unseen instructions. Video fidelity and control success can move in different directions.
+
+- **libero-plus / RAS-WAM**: 58.67 Success (%); Primary · Region-weighted supervision · pooled perturbation trials; primary-table-checked; paper date 2026-12-11. Checked Table 1. At weight 0.75 the pooled success is 58.67%. The equally weighted category mean is 60.16%. Fast-WAM under the same recipe reports 50.25% pooled. No future video generation at deployment. [Original results](https://arxiv.org/html/2612.18449)
+- **robotwin / RAS-WAM**: 86.6 Success (%); Primary · Five randomized tasks · unseen instructions; primary-table-checked; paper date 2026-12-11. Checked Table 2. Each task uses 500 randomized training demonstrations. The five task rates are 65, 88, 95, 96 and 89 percent in paper order. Fast-WAM averages 82.20% on this subset. No full-suite comparison. [Original results](https://arxiv.org/html/2612.18449)
+
+[Source 1](https://arxiv.org/html/2612.18449) · [Source 2](https://arxiv.org/abs/2612.18449)
+
+## AL-PPO
+
+[Active Listening: Learning to Move for Embodied Target Speech Extraction](https://arxiv.org/abs/2612.18140) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Learns to reposition a microphone array from recent audio and beamformer observations to isolate a target speaker. Motion changes the sound captured at the next step.
+
+**Interpretation limits.** The 3,000 simulated test episodes vary reverberation. The additional interferer test measures separation and collisions, leaving transfer to physical rooms open.
+
+
+[Source 1](https://arxiv.org/html/2612.18140) · [Source 2](https://arxiv.org/abs/2612.18140)
+
 ## GAS
 
 [Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations](https://arxiv.org/abs/2612.17334) · 2026-12-10 · Official abstract and bibliographic record
@@ -507,6 +531,39 @@ Uses guided diffusion to preview distinct outcomes a robot policy can reach so t
 
 [Source 1](https://arxiv.org/html/2612.17166) · [Source 2](https://arxiv.org/abs/2612.17166) · [Source 3](https://compass-hri.github.io/)
 
+## OPTIC
+
+[What to Follow in In-Context Imitation Learning](https://arxiv.org/abs/2612.16879) · 2026-12-10 · Method and evaluation sections or original results tables
+
+Changes which object or position a demonstration shares with a test scene to identify what an imitation policy follows. The training pairings reuse recorded episodes.
+
+**Interpretation limits.** Three simulated suites isolate object and spatial cues. Their controlled conflicts limit extrapolation to demonstrations with other relevant cues.
+
+
+[Source 1](https://arxiv.org/html/2612.16879) · [Source 2](https://arxiv.org/abs/2612.16879) · [Source 3](https://xianjiedai.github.io/what-to-follow-page)
+
+## LabFixer
+
+[LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories](https://arxiv.org/abs/2612.16223) · 2026-12-10 · Official abstract and bibliographic record
+
+Adds a shared execution layer that corrects localization and alignment errors without retraining the underlying manipulation policies.
+
+**Interpretation limits.** The abstract reports five policies across 17 simulated tasks. The measurements do not establish transfer to physical workspaces.
+
+
+[Source 1](https://arxiv.org/abs/2612.16223)
+
+## DebrisBench
+
+[DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste](https://arxiv.org/abs/2612.16100) · 2026-12-10 · Method and evaluation sections or original results tables
+
+Combines repeated grasp attempts with material recognition to study sorting irregular debris. The planner uses depth and remembers unsuccessful attempts.
+
+**Interpretation limits.** Pile clearance depends on the allowed attempts. Material recognition uses photographs. The physical trial counts 84 pieces separately from simulated grasp success.
+
+
+[Source 1](https://arxiv.org/html/2612.16100) · [Source 2](https://arxiv.org/abs/2612.16100)
+
 ## FORM-HOI
 
 [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683) · 2026-12-09 · Official abstract and bibliographic record
@@ -552,6 +609,17 @@ Aligns synthetic bimanual demonstrations with real camera and control settings, 
 
 [Source 1](https://arxiv.org/html/2612.14281) · [Source 2](https://arxiv.org/abs/2612.14281)
 
+## Action Chunking and Activity Sparsity
+
+[Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato](https://arxiv.org/abs/2612.15903) · 2026-12-09 · Method and evaluation sections or original results tables
+
+Compares how chunk length affects imitation from human demonstrations and reinforcement learning trajectories. The analysis relates inactive action dimensions to open-loop error.
+
+**Interpretation limits.** The study separates prediction and execution horizons. Correlations across the selected tasks do not establish a universal optimal chunk length.
+
+
+[Source 1](https://arxiv.org/html/2612.15903) · [Source 2](https://arxiv.org/abs/2612.15903)
+
 ## SimNet++
 
 [SimNet++: From Real Captures to Physically Interactive Worlds](https://arxiv.org/abs/2612.13621) · 2026-12-08 · Method and evaluation sections or original results tables
@@ -562,6 +630,17 @@ Reconstructs editable, articulated scene models from multi-view captures and che
 
 
 [Source 1](https://arxiv.org/html/2612.13621) · [Source 2](https://arxiv.org/abs/2612.13621) · [Source 3](https://kaldir.vc.cit.tum.de/simnetpp)
+
+## CIVI
+
+[Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13510) · 2026-12-08 · Method and evaluation sections or original results tables
+
+Distills a teacher that fuses force and torque histories with visual tokens into a renderer. Contact signals gate the image changes passed to the downstream policy.
+
+**Interpretation limits.** Contact sensing remains necessary at execution. The simulation comparisons and physical trials have distinct trial budgets. Each task shares a frozen renderer across downstream policies.
+
+
+[Source 1](https://arxiv.org/html/2612.13510) · [Source 2](https://arxiv.org/abs/2612.13510)
 
 ## WorldTruth
 
@@ -595,6 +674,39 @@ Uses simulated contact forces to label support relationships, then predicts a gr
 
 
 [Source 1](https://arxiv.org/html/2612.10335) · [Source 2](https://arxiv.org/abs/2612.10335)
+
+## FireNav
+
+[FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments](https://arxiv.org/abs/2612.12106) · 2026-12-07 · Method and evaluation sections or original results tables
+
+Couples a dynamic fire simulator with cooperative object and person search. Teams combine range, visual and thermal observations in a shared hazard map.
+
+**Interpretation limits.** The two physical quadrupeds face simulated hazards. Table 4 reports single-seed language model configurations separately from three-seed baselines.
+
+
+[Source 1](https://arxiv.org/html/2612.12106) · [Source 2](https://arxiv.org/abs/2612.12106) · [Source 3](https://firenav.github.io/)
+
+## Embodied Timing
+
+[Embodied timing turns a robotic tug-of-war into cooperative transport](https://arxiv.org/abs/2612.17484) · 2026-12-05 · Method and evaluation sections or original results tables
+
+Uses motor current to adapt the timing of pulls by spring-coupled robots. Shifts in phase allow the group to move a shared load and change direction without explicit communication.
+
+**Interpretation limits.** Physical trials and simulations isolate timing and coupling. The predicted reversal under stronger braking depends on the model and simulation assumptions.
+
+
+[Source 1](https://arxiv.org/html/2612.17484) · [Source 2](https://arxiv.org/abs/2612.17484)
+
+## Harness4D
+
+[Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim](https://arxiv.org/abs/2612.08678) · 2026-12-05 · Method and evaluation sections or original results tables
+
+Uses a coding agent to reconstruct editable scenes from monocular video. The agent checks mesh intersections and consistency across occlusion before accepting refinements.
+
+**Interpretation limits.** Drive-20 fixes a per-clip budget across programmatic agents. Core-20 is a separate diagnostic sample. The measurements describe reconstruction quality and physical plausibility.
+
+
+[Source 1](https://arxiv.org/html/2612.08678) · [Source 2](https://arxiv.org/abs/2612.08678)
 
 ## PRISM-RSI
 
@@ -667,6 +779,17 @@ Pairs nominal manipulation trials with changes in lighting mechanism and severit
 
 [Source 1](https://arxiv.org/html/2612.01180) · [Source 2](https://arxiv.org/abs/2612.01180)
 
+## Agentic AI for Long-Horizon Robotic Tasks
+
+[Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746) · 2026-12-01 · Survey taxonomy and comparative evidence in Table 1
+
+Compares planning structure, feedback, grounding, persistent memory and coordination across 21 robot agent frameworks.
+
+**Interpretation limits.** Table 1 is a qualitative classification. Only a subset of studies compare against controllers on the same tasks. The survey provides no shared leaderboard.
+
+
+[Source 1](https://arxiv.org/html/2612.01746) · [Source 2](https://arxiv.org/abs/2612.01746)
+
 ## Harness²
 
 [Harness²: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation](https://arxiv.org/abs/2611.41846) · 2026-11-30 · Method and evaluation sections or original results tables
@@ -714,6 +837,39 @@ Lets a program decide when to observe execution and when to return control to an
 
 [Source 1](https://arxiv.org/html/2611.40563) · [Source 2](https://arxiv.org/abs/2611.40563) · [Source 3](https://hollow2003.github.io/CaAP-ProjectPage/)
 
+## MAUNA
+
+[Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot](https://arxiv.org/abs/2612.00384) · 2026-11-30 · Official abstract and bibliographic record
+
+Maps spoken and handwritten instructions to registered robot skills through a layered control system for existing workspaces.
+
+**Interpretation limits.** The abstract describes three physical demonstrations at separate stations. It gives no standardized benchmark or comparative success rate.
+
+
+[Source 1](https://arxiv.org/abs/2612.00384)
+
+## AgentAssemble
+
+[AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly](https://arxiv.org/abs/2611.40798) · 2026-11-30 · Method and evaluation sections or original results tables
+
+Assembles articulated assets from part meshes and kinematic templates. An inner loop checks each assembly and an outer loop revises the reusable skill instructions from earlier failures.
+
+**Interpretation limits.** Table 2 covers 40 held-out objects. The improvement concerns the skill procedure and simulated joint geometry. It does not establish policy weight updates or physical assembly success.
+
+
+[Source 1](https://arxiv.org/html/2611.40798) · [Source 2](https://arxiv.org/abs/2611.40798) · [Source 3](https://alaya-lab.github.io/AgentAssemble/)
+
+## Towards Agentic Embodied Intelligence
+
+[Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518) · 2026-11-30 · Survey taxonomy and interface comparisons in Tables 1–4
+
+Organizes embodied autonomy by how systems represent plans, condition on observations and connect decisions to action generators.
+
+**Interpretation limits.** The proposed autonomy levels classify architectures. A level alone gives no measured success rate or guarantee of deployment reliability.
+
+
+[Source 1](https://arxiv.org/html/2611.40518) · [Source 2](https://arxiv.org/abs/2611.40518) · [Source 3](https://agenticei.github.io/AEI-Survey-page/)
+
 ## Embodied Virtual-to-Real Agents
 
 [Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds](https://arxiv.org/abs/2611.39809) · 2026-11-29 · Survey framework and comparison of research directions
@@ -735,6 +891,17 @@ Rewrites a frozen language model’s textual instructions using measured robot o
 
 
 [Source 1](https://arxiv.org/html/2611.39595) · [Source 2](https://arxiv.org/abs/2611.39595)
+
+## Agentic Robotics
+
+[Agentic Robotics: A Functional Perspective](https://arxiv.org/abs/2611.39572) · 2026-11-29 · Survey framework in Sections 2–6
+
+Analyzes how state representation, action interfaces, decision making and execution feedback determine which capabilities a robot can coordinate.
+
+**Interpretation limits.** The survey compares functional roles across systems with different physical constraints. It supplies no controlled head-to-head policy evaluation.
+
+
+[Source 1](https://arxiv.org/html/2611.39572) · [Source 2](https://arxiv.org/abs/2611.39572)
 
 ## CaTS
 
@@ -769,6 +936,45 @@ Aligns self-assessments before, during and after execution with simulator state 
 
 [Source 1](https://arxiv.org/html/2611.37053) · [Source 2](https://arxiv.org/abs/2611.37053)
 
+## SeGo-WAM
+
+[SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice](https://arxiv.org/abs/2611.35609) · 2026-11-26 · Method and evaluation sections or original results tables
+
+Predicts future semantics, depth and actions together. Appearance prediction supplies training supervision. Deployment retains color observations for semantic features and drops the color generation stream.
+
+**Interpretation limits.** Simulated tasks use ground-truth depth. Hardware uses estimated depth. The clean-action experiment also pretrains visual encoders on randomized observations. Its randomization test differs from training on both demonstration sets.
+
+- **libero / SeGo-WAM**: 99.3 Success (%); Primary · Color and ground-truth depth · four suites; primary-table-checked; paper date 2026-11-26. Checked Table 2 and Table S1. Simulation supplies ground-truth depth alongside color. No large-scale embodied action pretraining. The same checkpoint transfers to Plus without further tuning. [Original results](https://arxiv.org/html/2611.35609)
+- **libero-plus / SeGo-WAM**: 79.7 Success (%); Primary · Color and ground-truth depth · transfer; primary-table-checked; paper date 2026-11-26. Checked Table 2 and Table S1. Simulation supplies ground-truth depth alongside color. Trial-weighted success across seven perturbation types with the unchanged LIBERO checkpoint. [Original results](https://arxiv.org/html/2611.35609)
+- **robotwin / SeGo-WAM · C2R**: 73.12 Success (%); Primary · Color and ground-truth depth · C2R; primary-table-checked; paper date 2026-11-26. C2C 91.04%, C2R 55.2%. Checked Section 4.1 and Tables 1 and S1. Simulation supplies ground-truth depth alongside color. Clean demonstrations only. Frozen visual encoders saw clean and randomized observations without actions. Equal weighting of Easy and Hard. [Original results](https://arxiv.org/html/2611.35609)
+- **robotwin / SeGo-WAM · Full**: 94.06 Success (%); Primary · Color and ground-truth depth · Full; primary-table-checked; paper date 2026-11-26. Checked Section 4.1 and Tables 1 and S1. Simulation supplies ground-truth depth alongside color. Training includes clean and randomized demonstrations. Both tests are in distribution. Equal weighting of Easy and Hard. Clean test 94.54%, randomized test 93.58%. [Original results](https://arxiv.org/html/2611.35609)
+
+[Source 1](https://arxiv.org/html/2611.35609) · [Source 2](https://arxiv.org/abs/2611.35609) · [Source 3](https://rainyrobo.github.io/SeGo-WAM/)
+
+## RehearsalWorld
+
+[Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models](https://arxiv.org/abs/2611.34288) · 2026-11-25 · Method and evaluation sections or original results tables
+
+Refines point trajectories from an initial color and depth observation and a sequence of actions. Object grouping and grasp memory constrain three-dimensional motion before video synthesis.
+
+**Interpretation limits.** Tables 1 and 2 evaluate contact consistency, motion errors and generated videos. The image quality scores do not measure closed-loop control.
+
+
+[Source 1](https://arxiv.org/html/2611.34288) · [Source 2](https://arxiv.org/abs/2611.34288) · [Source 3](https://metaengine-world.github.io/RehearsalWorld/)
+
+## M²-WAM
+
+[M²-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models](https://arxiv.org/abs/2611.33710) · 2026-11-25 · Method and evaluation sections or original results tables
+
+Stores recent observations and executed action prefixes in bounded queues. Gated updates consolidate evicted entries into fixed-size associative memory for later action generation.
+
+**Interpretation limits.** Five selected MIKASA-Robo tasks, nine RMBench tasks and general bimanual manipulation test different uses of history. The three physical tasks use 50 consecutive trials per policy and task.
+
+- **rmbench / M²-WAM**: 65.78 Success (%); Primary · Hierarchical visual and action memory; primary-table-checked; paper date 2026-11-25. Checked Section 4.1 and Table 2. Average across nine tasks that require a single past observation or accumulated history. Real robot tests use a separate trial budget. [Original results](https://arxiv.org/html/2611.33710)
+- **robotwin / M²-WAM**: 91.24 Success (%); Primary · Hierarchical memory · paper evaluation; primary-table-checked; paper date 2026-11-25. Checked Section 4.1 and Table 3. One multi-task policy trains on 50 clean and 500 randomized demonstrations per task across all 50 tasks. The mean combines clean and randomized success with 100 episodes per task. The table does not establish a matching ranked submission. Clean test 91.78%, randomized test 90.7%. [Original results](https://arxiv.org/html/2611.33710)
+
+[Source 1](https://arxiv.org/html/2611.33710) · [Source 2](https://arxiv.org/abs/2611.33710)
+
 ## G0.7
 
 [G0.7: Scaling Up a Fast World Action Model with Long Context](https://arxiv.org/abs/2611.31822) · 2026-11-24 · Method and evaluation sections or original results tables
@@ -802,6 +1008,19 @@ Analyzes wasted steps in a household agent’s own execution history, edits a we
 
 
 [Source 1](https://arxiv.org/html/2611.31117) · [Source 2](https://arxiv.org/abs/2611.31117)
+
+## RMR-VLA
+
+[RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2611.30145) · 2026-11-23 · Method and evaluation sections or original results tables
+
+Writes a recurrent text trace of task state and subgoals. Rollout rewards update reasoning token decisions while action generation remains deterministic.
+
+**Interpretation limits.** The evaluated variant uses reinforcement learning after supervised trace training. The two memory suites have different episode budgets. LIBERO-Mem includes ordered goals and must stay separate from standard LIBERO.
+
+- **robomme / RMR-VLA + GRPO**: 66.46 Success (%); Primary · Recurrent traces · rollout refinement; primary-table-checked; paper date 2026-11-23. Checked Section 4.1 and Table 2. Three evaluation seeds. Supervised demonstrations have trace labels. During evaluation the controller writes its own state and subgoals. [Original results](https://arxiv.org/html/2611.30145)
+- **libero-mem / RMR-VLA + GRPO**: 90.08 Success (%); Primary · Recurrent traces · object memory; primary-table-checked; paper date 2026-11-23. Checked Section 4.1 and Table 3. Averages tasks and three evaluation seeds. Keep the paper’s relaxed-success marker for comparison rows distinct from the reported method. [Original results](https://arxiv.org/html/2611.30145)
+
+[Source 1](https://arxiv.org/html/2611.30145) · [Source 2](https://arxiv.org/abs/2611.30145) · [Source 3](https://ideny42.github.io/RMR-VLA-page/)
 
 ## Long-WAM
 
@@ -3713,6 +3932,18 @@ A low-frequency video planner maintains rolling KV memory while a high-frequency
 
 [Source 1](https://arxiv.org/abs/2606.09811) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/AHA_WAM/README.md) · [Source 3](https://github.com/serene-sivy/AHA-WAM)
 
+## C³ache
+
+[C³ache: Accelerating World Action Models with Cross Inference Chunk Cache](https://arxiv.org/abs/2606.08962) · 2026-06-08 · Method and evaluation sections or original results tables
+
+Reuses denoising residuals from earlier action chunks without retraining. The cache schedule controls how often the model recomputes features as a rollout progresses.
+
+**Interpretation limits.** The reported speedups depend on the backbone and refresh schedule. The main Fast-WAM experiments skip future prediction at action inference. The RoboTwin experiment uses 20 episodes per task and setting.
+
+- **libero / C³ache · Fast-WAM**: 97.45 Success (%); Primary · Residual reuse · 7 cached steps, refresh 0; primary-table-checked; paper date 2026-06-08. Checked Section 4.1 and Table 1. The [0,6] configuration reports 2.10 times baseline speed. The uncached baseline scores 96.90%. Other refresh settings are separate ablations. [Original results](https://arxiv.org/html/2606.08962)
+
+[Source 1](https://arxiv.org/html/2606.08962) · [Source 2](https://arxiv.org/abs/2606.08962)
+
 ## Cosmos 3
 
 [Cosmos 3: Omnimodal World Models for Physical AI](https://arxiv.org/abs/2606.02800) · 2026-06-01 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
@@ -4015,6 +4246,17 @@ Household mobile manipulation with atomic tasks and novel task compositions. Boa
 
 
 [Source 1](https://arxiv.org/abs/2603.04356) · [Source 2](https://robocasa.ai/) · [Source 3](https://robocasa.ai/leaderboard.html) · [Source 4](https://github.com/robocasa-benchmark/leaderboard/blob/main/README.md)
+
+## RoboMME
+
+[RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies](https://arxiv.org/abs/2603.04639) · 2026-03-04 · Method and evaluation sections or original results tables
+
+Tests whether policies can count repeated actions, recover hidden state, follow earlier references and remember a demonstrated procedure. The study varies memory representations and integration methods.
+
+**Interpretation limits.** The 16 simulation tasks have distinct memory demands. The physical experiments in Table 4 use a separate protocol.
+
+
+[Source 1](https://arxiv.org/html/2603.04639) · [Source 2](https://arxiv.org/abs/2603.04639) · [Source 3](https://robomme.github.io/)
 
 ## MEM
 

@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-13. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-14. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -73,6 +73,12 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **What does a successful episode mean?** [LIBERO-Mem](https://arxiv.org/html/2511.11478) credits ordered subgoals. [LIBERO-Para](https://arxiv.org/html/2603.28301) tests language variations on fixed goals. [LumiBench](https://arxiv.org/html/2612.01180) measures how much of each policy’s original performance survives lighting changes. A high retention value can coexist with low task success.
 - **When is video generated?** [Long-WAM](https://arxiv.org/pdf/2610.10528) compares no future denoising, joint prediction and video-first inverse dynamics. [Riemann-1.0](https://arxiv.org/html/2608.27033) uses one causal model for control and simulation. Its RoboTwin evaluation follows training on both clean and randomized demonstrations, so the clean and randomized test scores cannot be labeled as clean-only training.
 - **Which tasks contribute to the mean?** [LoopROS](https://arxiv.org/html/2612.16642) includes eight Open tasks in a five-category mean. [Mibot-RUA](https://github.com/ffanyt/Mibot-RUA-Preview) reports four categories excluding Open. The near equality of their headline scores gives no basis for an ordering under a shared protocol.
+
+## December 14 evidence update
+
+- **Which signals survive deployment?** [RAS-WAM](https://arxiv.org/html/2612.18449) uses task masks to weight video training losses and generates actions without synthesizing future frames. [SeGo-WAM](https://arxiv.org/html/2611.35609) still predicts future semantics and depth alongside actions. Its simulator provides ground-truth depth. On hardware it estimates depth from color images.
+- **What does the controller remember?** [RMR-VLA](https://arxiv.org/html/2611.30145) writes and updates text traces, then learns from rollout rewards on trace tokens. [M²-WAM](https://arxiv.org/html/2611.33710) retains recent observations and executed actions while compressing older events. [C³ache](https://arxiv.org/html/2606.08962) saves denoising computations across chunks to reduce inference cost. Its timing result measures computational reuse.
+- **What changes between attempts?** [AgentAssemble](https://arxiv.org/html/2611.40798) revises instructions for constructing articulated assets. [Harness4D](https://arxiv.org/html/2612.08678) checks and revises reconstructed scenes. Both evaluate digital artifacts. Their reported improvements cannot establish a gain in physical task completion.
 
 ## Evidence issues and follow-up
 

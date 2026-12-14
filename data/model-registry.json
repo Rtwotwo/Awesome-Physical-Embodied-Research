@@ -1237,14 +1237,15 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source.",
+    "unresolvedReason": "The official adapter names a Spirit v1.5 report but still lists its arXiv identifier as TBD. The later Spirit v1.8 release cannot establish this checkpoint.",
     "method": null,
     "limits": null,
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spirit_v15/README.md"
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spirit_v15/README.md",
+      "https://www.spirit-ai.com/en/research/spirit-v1-8"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-14"
   },
   {
     "id": "robodojo:TinyVLA",
@@ -1385,15 +1386,16 @@
     "type": "vlm-wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved.",
+    "unresolvedReason": "The official page still links a preview. Table 2 labels HWM-0 and reports 48.20 progress and 40.89% success. The exact relationship to the differently scored Preview entry remains unverified.",
     "method": null,
     "limits": null,
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
-      "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2"
+      "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2",
+      "https://horizonrobotics.github.io/HWM/"
     ],
-    "verifiedAt": "2026-12-11"
+    "verifiedAt": "2026-12-14"
   },
   {
     "id": "robodojo:Q0-Preview",

@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-13",
+  "checkedAt": "2026-12-14",
   "coverage": {
     "robodojo-sim": 85,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 70,
-    "benchmark-resources": 59,
+    "libero-primary-tables": 75,
+    "benchmark-resources": 63,
     "unresolved-model-reports": 36
   },
   "knownIssues": [
@@ -264,13 +264,24 @@
       "benchmark": "robodojo",
       "model": "Spirit v1.5",
       "relation": "unresolved",
-      "reason": "The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source."
+      "reason": "The official adapter names a Spirit v1.5 report but still lists its arXiv identifier as TBD. The later Spirit v1.8 release cannot establish this checkpoint.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spirit_v15/README.md",
+        "https://www.spirit-ai.com/en/research/spirit-v1-8"
+      ]
     },
     {
       "benchmark": "robodojo",
       "model": "HWM-0 Preview",
       "relation": "unresolved",
-      "reason": "The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved."
+      "reason": "The official page still links a preview. Table 2 labels HWM-0 and reports 48.20 progress and 40.89% success. The exact relationship to the differently scored Preview entry remains unverified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
+        "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2",
+        "https://horizonrobotics.github.io/HWM/"
+      ]
     },
     {
       "benchmark": "robodojo",
@@ -412,9 +423,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-13",
-    "robodojo": "All 85 simulation and 14 physical rows match. LoopROS reports a five-category result in Tables 1 and S3. Its inclusion of Open prevents a direct comparison with the official Agent score.",
-    "robotwin": "All 39 entries, 50 tasks and 26 timeline items match. SimWorld as Policy, Riemann-1.0 and Long-WAM results remain paper-specific.",
-    "libero": "New original tables cover LIBERO-Mem, LIBERO-Para, CaAP, FlashRUA, Riemann-1.0 and Long-WAM. Preserve the Long-WAM table and prose discrepancy. No community verification status changed."
+    "checkedAt": "2026-12-14",
+    "robodojo": "All 85 simulation and 14 physical entries match the published source. No new exact paper for Spirit v1.5 or HWM-0 Preview.",
+    "robotwin": "All 39 entries, 50 task definitions and 26 timeline records match. Separate the five-task RAS-WAM test, the two depth-conditioned SeGo-WAM recipes and the memory study.",
+    "libero": "Checked SeGo-WAM, RAS-WAM, RMR-VLA and C³ache tables. Preserve differences in inputs, task counts and aggregation. Community rows remain unchanged."
   }
 }

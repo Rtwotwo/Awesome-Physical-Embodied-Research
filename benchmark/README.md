@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-13. This catalog covers **59 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-14. This catalog covers **63 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -33,6 +33,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [DexUnison](https://dexunison.github.io/) | 100 tasks and 300 evaluation episodes per policy | Success, task coverage and success on all seeds |
 | [FINEST](https://awilekong.github.io/FINEST-Paper/) | 10 tasks across 4 insertion suites | Task success and measured contact load |
 | [ManipRelaD](https://arxiv.org/html/2612.10335) | 3,036 multi-view tabletop scenes | Object detection precision and relationship F1 |
+| [DebrisBench](https://github.com/jiuyixu25/DebrisBench) | 100 test scenes per tier or set and 84 pieces in the physical trial | Pile clearance rate |
+| [OPTIC](https://xianjiedai.github.io/what-to-follow-page) | 3 suites, 3 generalization levels and 3 demonstration types | Success by demonstration type |
 
 ### Long-Horizon and Memory
 
@@ -47,6 +49,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LIBERO-Mem](https://github.com/libero-mem/libero-mem) | 10 tasks with ordered success conditions | Ordered subgoal completion (%) |
 | [EmbodiedMonitor](https://arxiv.org/html/2611.37053) | 41,321 instances, 39 scenes and 152 object categories | Confidence discrimination by phase, including within-trajectory AUROC |
 | [EmbRSI-Bench](https://arxiv.org/html/2612.08379) | 60 curated tasks and 1,600 procedurally generated tasks | Pass counts, regressions and interaction cost |
+| [RoboMME](https://robomme.github.io/) | 16 tasks and 1,600 demonstrations | Task success rate |
 
 ### Embodied Navigation
 
@@ -55,6 +58,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [Habitat Navigation Challenge (2023)](https://aihabitat.org/challenge/2023/) | 216 HM3D-Semantics scenes: 145/36/35 train/val/test | Success / SPL (success weighted by path length) |
 | [HomeRobot OVMM](https://ovmm.github.io/) | 50 initial simulation scenes; seen/unseen object splits | End-to-end and stage-specific success rate |
 | [VLN-CE](https://jacobkrantz.github.io/vlnce/) | R2R-CE v1-3: 10,819 train / 778 val-seen / 1,839 val-unseen / 3,408 test episodes | Success / SPL; navigation error and nDTW |
+| [FireNav](https://firenav.github.io/) | 1,000 ObjectNav and 623 PersonNav episodes in 36 HM3DSem scenes | Success, path efficiency and hazard exposure |
 
 ### Humanoid and Whole-Body Control
 
@@ -816,6 +820,54 @@ Tests real-time behavior against a reactive opponent and response to instruction
 
 [Source 1](https://arxiv.org/html/2612.15836) · [Source 2](https://arxiv.org/abs/2612.15836)
 
+### RoboMME
+
+[Paper / report](https://arxiv.org/abs/2603.04639) · [Official code](https://github.com/RoboMME/robomme_benchmark) · benchmark
+
+Tests whether a policy can act on information missing from the current frame. Preserve the memory mechanism and episode count.
+
+**Protocol.** Counting, permanence, reference and imitation tasks in simulation
+
+**Limits.** Keep physical results and extensions separate. Training trace labels and rollout feedback affect comparisons between policies.
+
+[Source 1](https://arxiv.org/html/2603.04639) · [Source 2](https://arxiv.org/abs/2603.04639)
+
+### DebrisBench
+
+[Paper / report](https://arxiv.org/abs/2612.16100) · [Official code](https://github.com/jiuyixu25/DebrisBench) · benchmark
+
+Measures how many pieces a gripper clears under a fixed attempt budget. Report the grasp success rate and material recognition separately.
+
+**Protocol.** Simulated clutter removal with attempt budgets, photographed material samples and a physical check
+
+**Limits.** Table 1 uses two attempts per object for its main comparison. Physical piece counts cannot substitute for simulated pile clearance.
+
+[Source 1](https://arxiv.org/html/2612.16100) · [Source 2](https://arxiv.org/abs/2612.16100)
+
+### OPTIC
+
+[Paper / report](https://arxiv.org/abs/2612.16879) · [Official code](https://github.com/xianjiedai/OPTIC) · benchmark
+
+Compares matches on both cues, position only and object only. Hold the training pairing fixed when interpreting each result.
+
+**Protocol.** Placement, pouring and insertion in LIBERO with demonstration cues varied independently
+
+**Limits.** The same recorded episodes can induce different behavior when paired differently. This diagnostic uses its own tasks and scoring.
+
+[Source 1](https://arxiv.org/html/2612.16879) · [Source 2](https://arxiv.org/abs/2612.16879)
+
+### FireNav
+
+[Paper / report](https://arxiv.org/abs/2612.12106) · benchmark
+
+FireWorld simulates changing hazards. FireNav evaluates team search with visual, depth, thermal and radar observations.
+
+**Protocol.** Shared maps with clean or dynamic simulated hazards in Habitat
+
+**Limits.** Table 4 mixes one-seed and three-seed experiments with explicit markers. Physical quadruped tests use simulated hazards.
+
+[Source 1](https://arxiv.org/html/2612.12106) · [Source 2](https://arxiv.org/abs/2612.12106)
+
 ## Remaining exact-report gaps
 
 36 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
@@ -836,8 +888,8 @@ Tests real-time behavior against a reactive opponent and response to instruction
 | robodojo | DeepSeek-Flash | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | GROOT-N1.7 | The current official README's Paper link points to GR00T N1 (2503.14734), not a dedicated N1.7 report. |
 | robodojo | GPT-5.5 | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
-| robodojo | Spirit v1.5 | The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source. |
-| robodojo | HWM-0 Preview | The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved. |
+| robodojo | Spirit v1.5 | The official adapter names a Spirit v1.5 report but still lists its arXiv identifier as TBD. The later Spirit v1.8 release cannot establish this checkpoint. |
+| robodojo | HWM-0 Preview | The official page still links a preview. Table 2 labels HWM-0 and reports 48.20 progress and 40.89% success. The exact relationship to the differently scored Preview entry remains unverified. |
 | robodojo | Q0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Era0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | SenseNova-RoboRSI | The developer describes distinct Preview, 9B and 27B checkpoints. The exact board label cannot be assigned the 27B evaluation or earlier empirical study. |

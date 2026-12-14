@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13",
+  "checkedAt": "2026-12-14",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -995,6 +995,87 @@
       },
       "checkedAt": "2026-12-13",
       "protocol": "Predicts future video latents before denoising actions. The reported 99.5% average differs from the 99.25% arithmetic mean of the displayed cells.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:ras-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.18449",
+      "location": "Table 1",
+      "score": 58.67,
+      "details": {
+        "initialization": 60.58,
+        "camera": 18.07,
+        "language": 82.5,
+        "noise": 43.54,
+        "background": 61.34,
+        "layout": 68.07,
+        "lighting": 87.04
+      },
+      "checkedAt": "2026-12-14",
+      "protocol": "At weight 0.75 the pooled success is 58.67%. The equally weighted category mean is 60.16%. Fast-WAM under the same recipe reports 50.25% pooled. No future video generation at deployment.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:sego-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.35609",
+      "location": "Table 2 and Table S1",
+      "score": 99.3,
+      "details": {
+        "spatial": 99.6,
+        "object": 99.8,
+        "goal": 99.6,
+        "long": 98.2
+      },
+      "checkedAt": "2026-12-14",
+      "protocol": "Simulation supplies ground-truth depth alongside color. No large-scale embodied action pretraining. The same checkpoint transfers to Plus without further tuning.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:sego-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.35609",
+      "location": "Table 2 and Table S1",
+      "score": 79.7,
+      "details": {
+        "camera": 58.41,
+        "robot": 56.19,
+        "language": 87.05,
+        "lighting": 98.95,
+        "background": 97.21,
+        "noise": 90.32,
+        "layout": 80.59
+      },
+      "checkedAt": "2026-12-14",
+      "protocol": "Simulation supplies ground-truth depth alongside color. Trial-weighted success across seven perturbation types with the unchanged LIBERO checkpoint.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-mem:primary:rmr-grpo",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.30145",
+      "location": "Section 4.1 and Table 3",
+      "score": 90.08,
+      "details": {},
+      "checkedAt": "2026-12-14",
+      "protocol": "Averages tasks and three evaluation seeds. Keep the paper’s relaxed-success marker for comparison rows distinct from the reported method.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:c3ache-7-0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2606.08962",
+      "location": "Section 4.1 and Table 1",
+      "score": 97.45,
+      "details": {
+        "spatial": 97.4,
+        "object": 100,
+        "goal": 97.2,
+        "long": 95.2
+      },
+      "checkedAt": "2026-12-14",
+      "protocol": "The [0,6] configuration reports 2.10 times baseline speed. The uncached baseline scores 96.90%. Other refresh settings are separate ablations.",
       "metric": "Success (%)"
     }
   ]

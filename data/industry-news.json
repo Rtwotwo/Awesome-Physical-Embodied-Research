@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-13",
-  "verifiedAt": "2026-12-13",
+  "coverageEnd": "2026-12-14",
+  "verifiedAt": "2026-12-14",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -2213,6 +2213,220 @@
       "checkedAt": "2026-12-13",
       "sources": [
         "https://github.com/OpenSenseNova/SenseNova-RoboRSI/blob/main/docs/sensenova-roborsi-27b.md"
+      ]
+    },
+    {
+      "name": "RAS-WAM",
+      "paper": "https://arxiv.org/abs/2612.18449",
+      "project": null,
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.18449"
+      ]
+    },
+    {
+      "name": "AL-PPO",
+      "paper": "https://arxiv.org/abs/2612.18140",
+      "project": null,
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.18140"
+      ]
+    },
+    {
+      "name": "Embodied Timing",
+      "paper": "https://arxiv.org/abs/2612.17484",
+      "project": "https://github.com/Arthicha/TugOfCargoTransport",
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.17484"
+      ]
+    },
+    {
+      "name": "SeGo-WAM",
+      "paper": "https://arxiv.org/abs/2611.35609",
+      "project": "https://rainyrobo.github.io/SeGo-WAM/",
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2611.35609",
+        "https://rainyrobo.github.io/SeGo-WAM/"
+      ]
+    },
+    {
+      "name": "RMR-VLA",
+      "paper": "https://arxiv.org/abs/2611.30145",
+      "project": "https://ideny42.github.io/RMR-VLA-page/",
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2611.30145",
+        "https://ideny42.github.io/RMR-VLA-page/"
+      ]
+    },
+    {
+      "name": "M²-WAM",
+      "paper": "https://arxiv.org/abs/2611.33710",
+      "project": null,
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2611.33710"
+      ]
+    },
+    {
+      "name": "C³ache",
+      "paper": "https://arxiv.org/abs/2606.08962",
+      "project": null,
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2606.08962"
+      ]
+    },
+    {
+      "name": "RehearsalWorld",
+      "paper": "https://arxiv.org/abs/2611.34288",
+      "project": "https://metaengine-world.github.io/RehearsalWorld/",
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2611.34288",
+        "https://metaengine-world.github.io/RehearsalWorld/"
+      ]
+    },
+    {
+      "name": "CIVI",
+      "paper": "https://arxiv.org/abs/2612.13510",
+      "project": null,
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.13510"
+      ]
+    },
+    {
+      "name": "Action Chunking and Activity Sparsity",
+      "paper": "https://arxiv.org/abs/2612.15903",
+      "project": null,
+      "reason": "A benchmark or diagnostic study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.15903"
+      ]
+    },
+    {
+      "name": "AgentAssemble",
+      "paper": "https://arxiv.org/abs/2611.40798",
+      "project": "https://alaya-lab.github.io/AgentAssemble/",
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2611.40798",
+        "https://alaya-lab.github.io/AgentAssemble/"
+      ]
+    },
+    {
+      "name": "Harness4D",
+      "paper": "https://arxiv.org/abs/2612.08678",
+      "project": "https://github.com/zcychar/Harness4D",
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.08678"
+      ]
+    },
+    {
+      "name": "Agentic AI for Long-Horizon Robotic Tasks",
+      "paper": "https://arxiv.org/abs/2612.01746",
+      "project": null,
+      "reason": "A comparative survey of existing systems. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.01746"
+      ]
+    },
+    {
+      "name": "Towards Agentic Embodied Intelligence",
+      "paper": "https://arxiv.org/abs/2611.40518",
+      "project": "https://agenticei.github.io/AEI-Survey-page/",
+      "reason": "A comparative survey of existing systems. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2611.40518",
+        "https://agenticei.github.io/AEI-Survey-page/"
+      ]
+    },
+    {
+      "name": "Agentic Robotics",
+      "paper": "https://arxiv.org/abs/2611.39572",
+      "project": null,
+      "reason": "A comparative survey of existing systems. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2611.39572"
+      ]
+    },
+    {
+      "name": "MAUNA",
+      "paper": "https://arxiv.org/abs/2612.00384",
+      "project": null,
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": []
+    },
+    {
+      "name": "LabFixer",
+      "paper": "https://arxiv.org/abs/2612.16223",
+      "project": null,
+      "reason": "A research method or experimental study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": []
+    },
+    {
+      "name": "RoboMME",
+      "paper": "https://arxiv.org/abs/2603.04639",
+      "project": "https://robomme.github.io/",
+      "reason": "A benchmark or diagnostic study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2603.04639",
+        "https://robomme.github.io/"
+      ]
+    },
+    {
+      "name": "DebrisBench",
+      "paper": "https://arxiv.org/abs/2612.16100",
+      "project": "https://github.com/jiuyixu25/DebrisBench",
+      "reason": "A benchmark or diagnostic study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.16100"
+      ]
+    },
+    {
+      "name": "OPTIC",
+      "paper": "https://arxiv.org/abs/2612.16879",
+      "project": "https://xianjiedai.github.io/what-to-follow-page",
+      "reason": "A benchmark or diagnostic study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.16879",
+        "https://xianjiedai.github.io/what-to-follow-page"
+      ]
+    },
+    {
+      "name": "FireNav",
+      "paper": "https://arxiv.org/abs/2612.12106",
+      "project": "https://firenav.github.io/",
+      "reason": "A benchmark or diagnostic study. No complete organizational technical report established for this work.",
+      "checkedAt": "2026-12-14",
+      "sources": [
+        "https://arxiv.org/html/2612.12106",
+        "https://firenav.github.io/"
       ]
     }
   ],

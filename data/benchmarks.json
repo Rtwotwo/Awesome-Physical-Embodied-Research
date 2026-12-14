@@ -1300,5 +1300,93 @@
       "https://arxiv.org/abs/2612.15836"
     ],
     "verifiedAt": "2026-12-13"
+  },
+  {
+    "id": "robomme",
+    "name": "RoboMME",
+    "category": "Long-Horizon and Memory",
+    "track": "History-dependent manipulation",
+    "setting": "Counting, permanence, reference and imitation tasks in simulation",
+    "primaryMetric": "Task success rate",
+    "homepage": "https://robomme.github.io/",
+    "paper": "https://arxiv.org/abs/2603.04639",
+    "code": "https://github.com/RoboMME/robomme_benchmark",
+    "scale": "16 tasks and 1,600 demonstrations",
+    "access": "See primary source",
+    "description": "Tests whether a policy can act on information missing from the current frame. Preserve the memory mechanism and episode count.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Keep physical results and extensions separate. Training trace labels and rollout feedback affect comparisons between policies.",
+    "protocolSources": [
+      "https://arxiv.org/html/2603.04639",
+      "https://arxiv.org/abs/2603.04639"
+    ],
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "debrisbench",
+    "name": "DebrisBench",
+    "category": "Manipulation and Generalization",
+    "track": "Grasping and sorting",
+    "setting": "Simulated clutter removal with attempt budgets, photographed material samples and a physical check",
+    "primaryMetric": "Pile clearance rate",
+    "homepage": "https://github.com/jiuyixu25/DebrisBench",
+    "paper": "https://arxiv.org/abs/2612.16100",
+    "code": "https://github.com/jiuyixu25/DebrisBench",
+    "scale": "100 test scenes per tier or set and 84 pieces in the physical trial",
+    "access": "See primary source",
+    "description": "Measures how many pieces a gripper clears under a fixed attempt budget. Report the grasp success rate and material recognition separately.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 1 uses two attempts per object for its main comparison. Physical piece counts cannot substitute for simulated pile clearance.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.16100",
+      "https://arxiv.org/abs/2612.16100"
+    ],
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "optic",
+    "name": "OPTIC",
+    "category": "Manipulation and Generalization",
+    "track": "In-context imitation",
+    "setting": "Placement, pouring and insertion in LIBERO with demonstration cues varied independently",
+    "primaryMetric": "Success by demonstration type",
+    "homepage": "https://xianjiedai.github.io/what-to-follow-page",
+    "paper": "https://arxiv.org/abs/2612.16879",
+    "code": "https://github.com/xianjiedai/OPTIC",
+    "scale": "3 suites, 3 generalization levels and 3 demonstration types",
+    "access": "See primary source",
+    "description": "Compares matches on both cues, position only and object only. Hold the training pairing fixed when interpreting each result.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The same recorded episodes can induce different behavior when paired differently. This diagnostic uses its own tasks and scoring.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.16879",
+      "https://arxiv.org/abs/2612.16879"
+    ],
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "firenav",
+    "name": "FireNav",
+    "category": "Embodied Navigation",
+    "track": "Cooperative object and person search",
+    "setting": "Shared maps with clean or dynamic simulated hazards in Habitat",
+    "primaryMetric": "Success, path efficiency and hazard exposure",
+    "homepage": "https://firenav.github.io/",
+    "paper": "https://arxiv.org/abs/2612.12106",
+    "code": null,
+    "scale": "1,000 ObjectNav and 623 PersonNav episodes in 36 HM3DSem scenes",
+    "access": "See primary source",
+    "description": "FireWorld simulates changing hazards. FireNav evaluates team search with visual, depth, thermal and radar observations.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 4 mixes one-seed and three-seed experiments with explicit markers. Physical quadruped tests use simulated hazards.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.12106",
+      "https://arxiv.org/abs/2612.12106"
+    ],
+    "verifiedAt": "2026-12-14"
   }
 ]

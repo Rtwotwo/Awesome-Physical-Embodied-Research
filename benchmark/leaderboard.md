@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-13. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 70.
+Checked: 2026-12-14. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 75.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -349,6 +349,30 @@ Checked: 2026-12-13. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 | Long-WAM · CoD | [93.6% · Clean 94.0% / Randomized 93.1%](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 2 in the PDF. Joint denoising of future video and actions. Synchronous paper evaluation. Excludes asynchronous and optimized latency variants. Clean-only training was not established. |
 | Long-WAM · IDM | [94.4% · Clean 94.7% / Randomized 94.2%](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 2 in the PDF. Predicts future video latents before denoising actions. Synchronous paper evaluation. Excludes asynchronous and optimized latency variants. Clean-only training was not established. |
 
+### Primary · Five randomized tasks · unseen instructions
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RAS-WAM | [86.6% · 5 tasks × 100 randomized episodes](https://arxiv.org/html/2612.18449) | [RAS-WAM](https://arxiv.org/abs/2612.18449) | primary-table-checked; Checked Table 2. Each task uses 500 randomized training demonstrations. The five task rates are 65, 88, 95, 96 and 89 percent in paper order. Fast-WAM averages 82.20% on this subset. No full-suite comparison. |
+
+### Primary · Color and ground-truth depth · C2R
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SeGo-WAM · C2R | [73.12% avg; 91.04% C2C / 55.2% C2R](https://arxiv.org/html/2611.35609) | [SeGo-WAM](https://arxiv.org/abs/2611.35609) | primary-table-checked; Checked Section 4.1 and Tables 1 and S1. Simulation supplies ground-truth depth alongside color. Clean demonstrations only. Frozen visual encoders saw clean and randomized observations without actions. Equal weighting of Easy and Hard. |
+
+### Primary · Color and ground-truth depth · Full
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SeGo-WAM · Full | [94.06% · 50 tasks × 100 trials per condition](https://arxiv.org/html/2611.35609) | [SeGo-WAM](https://arxiv.org/abs/2611.35609) | primary-table-checked; Checked Section 4.1 and Tables 1 and S1. Simulation supplies ground-truth depth alongside color. Training includes clean and randomized demonstrations. Both tests are in distribution. Equal weighting of Easy and Hard. Clean test 94.54%, randomized test 93.58%. |
+
+### Primary · Hierarchical memory · paper evaluation
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| M²-WAM | [91.24% · Clean and randomized tests](https://arxiv.org/html/2611.33710) | [M²-WAM](https://arxiv.org/abs/2611.33710) | primary-table-checked; Checked Section 4.1 and Table 3. One multi-task policy trains on 50 clean and 500 randomized demonstrations per task across all 50 tasks. The mean combines clean and randomized success with 100 episodes per task. The table does not establish a matching ranked submission. Clean test 91.78%, randomized test 90.7%. |
+
 ## LIBERO
 
 ### Primary · LaRA-VLA
@@ -666,6 +690,18 @@ Checked: 2026-12-13. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 | Long-WAM · CoD | [97.8% · Spatial / Object / Goal / Long](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 1 in the PDF. Joint denoising of future video and actions. Table 1 gives 95.8% for Long. The discussion gives 97.8%, which matches the table average. |
 | Long-WAM · IDM | [99.5% · Spatial / Object / Goal / Long](https://arxiv.org/pdf/2610.10528) | [Long-WAM](https://arxiv.org/abs/2610.10528) | primary-table-checked; Checked Table 1 in the PDF. Predicts future video latents before denoising actions. The reported 99.5% average differs from the 99.25% arithmetic mean of the displayed cells. |
 
+### Primary · Color and ground-truth depth · four suites
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SeGo-WAM | [99.3% · 40 tasks × 50 trials](https://arxiv.org/html/2611.35609) | [SeGo-WAM](https://arxiv.org/abs/2611.35609) | primary-table-checked; Checked Table 2 and Table S1. Simulation supplies ground-truth depth alongside color. No large-scale embodied action pretraining. The same checkpoint transfers to Plus without further tuning. |
+
+### Primary · Residual reuse · 7 cached steps, refresh 0
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| C³ache · Fast-WAM | [97.45% · Four suites · 2,000 episodes](https://arxiv.org/html/2606.08962) | [C³ache](https://arxiv.org/abs/2606.08962) | primary-table-checked; Checked Section 4.1 and Table 1. The [0,6] configuration reports 2.10 times baseline speed. The uncached baseline scores 96.90%. Other refresh settings are separate ablations. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -724,6 +760,26 @@ Checked: 2026-12-13. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | STARFlow Policy | [72.6% · Seven perturbations](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Table 7. Same checkpoint as nominal LIBERO. The overall figure is computed across instances. |
 
+### Primary · Region-weighted supervision · pooled perturbation trials
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RAS-WAM | [58.67% · Seven perturbations across four suites](https://arxiv.org/html/2612.18449) | [RAS-WAM](https://arxiv.org/abs/2612.18449) | primary-table-checked; Checked Table 1. At weight 0.75 the pooled success is 58.67%. The equally weighted category mean is 60.16%. Fast-WAM under the same recipe reports 50.25% pooled. No future video generation at deployment. |
+
+### Primary · Color and ground-truth depth · transfer
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SeGo-WAM | [79.7% · 10,030 perturbation trials](https://arxiv.org/html/2611.35609) | [SeGo-WAM](https://arxiv.org/abs/2611.35609) | primary-table-checked; Checked Table 2 and Table S1. Simulation supplies ground-truth depth alongside color. Trial-weighted success across seven perturbation types with the unchanged LIBERO checkpoint. |
+
+## RMBench
+
+### Primary · Hierarchical visual and action memory
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| M²-WAM | [65.78% · 9 tasks × 100 episodes](https://arxiv.org/html/2611.33710) | [M²-WAM](https://arxiv.org/abs/2611.33710) | primary-table-checked; Checked Section 4.1 and Table 2. Average across nine tasks that require a single past observation or accumulated history. Real robot tests use a separate trial budget. |
+
 ## LIBERO-Occ
 
 ### Primary · Occlusion with pointmap inputs
@@ -745,6 +801,12 @@ Checked: 2026-12-13. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | Naive E-SlotSSM · corrected | [36.6% · 10 memory tasks](https://arxiv.org/html/2511.11478) | [Embodied-SlotSSM](https://arxiv.org/abs/2511.11478) | primary-table-checked; Checked Version 4, Table 4. Corrected implementation, 32 tokens. This is the mean fraction of subgoals completed. Historical oracle-conditioned results are excluded. Reviewed revision 2026-12-07. |
+
+### Primary · Recurrent traces · object memory
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RMR-VLA + GRPO | [90.08% · 10 tasks × 40 episodes per task](https://arxiv.org/html/2611.30145) | [RMR-VLA](https://arxiv.org/abs/2611.30145) | primary-table-checked; Checked Section 4.1 and Table 3. Averages tasks and three evaluation seeds. Keep the paper’s relaxed-success marker for comparison rows distinct from the reported method. |
 
 ## LIBERO-Para
 
@@ -787,6 +849,14 @@ Checked: 2026-12-13. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 | FastWAM | [46.1% · Mean retention · ten tasks](https://arxiv.org/html/2612.01180) | [LumiBench](https://arxiv.org/abs/2612.01180) (benchmark study) | primary-table-checked; Checked Table I. Mean retention relative to baseline across nine conditions. Nominal success was 54.3%. This is not the perturbed task success rate. |
 | π0.5 | [90.4% · Mean retention · ten tasks](https://arxiv.org/html/2612.01180) | [LumiBench](https://arxiv.org/abs/2612.01180) (benchmark study) | primary-table-checked; Checked Table I. Mean retention relative to baseline across nine conditions. Nominal success was 73.9%. This is not the perturbed task success rate. |
 | LingBot-VA | [79% · Mean retention · ten tasks](https://arxiv.org/html/2612.01180) | [LumiBench](https://arxiv.org/abs/2612.01180) (benchmark study) | primary-table-checked; Checked Table I. Mean retention relative to baseline across nine conditions. Nominal success was 48.7%. This is not the perturbed task success rate. |
+
+## RoboMME
+
+### Primary · Recurrent traces · rollout refinement
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RMR-VLA + GRPO | [66.46% · 16 tasks × 50 episodes per task](https://arxiv.org/html/2611.30145) | [RMR-VLA](https://arxiv.org/abs/2611.30145) | primary-table-checked; Checked Section 4.1 and Table 2. Three evaluation seeds. Supervised demonstrations have trace labels. During evaluation the controller writes its own state and subgoals. |
 
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
@@ -854,14 +924,14 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | DM0 | exact_model_report | [Paper / report](https://arxiv.org/abs/2602.14974) |
 | robodojo | Dexora-1B | exact_model_report | [Paper / report](https://arxiv.org/abs/2605.18722) |
 | robodojo | A1 | exact_model_report | [Paper / report](https://arxiv.org/abs/2604.05672) |
-| robodojo | Spirit v1.5 | unresolved | The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source. |
+| robodojo | Spirit v1.5 | unresolved | The official adapter names a Spirit v1.5 report but still lists its arXiv identifier as TBD. The later Spirit v1.8 release cannot establish this checkpoint. |
 | robodojo | TinyVLA | exact_model_report | [Paper / report](https://arxiv.org/abs/2409.12514) |
 | robodojo | OpenVLA-OFT | exact_model_report | [Paper / report](https://arxiv.org/abs/2502.19645) |
 | robodojo | WorldScape-R²SI | model_paper | [Paper / report](https://r2si.worldscape.io/report.pdf) |
 | robodojo | HexaShell-Preview | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.23479v2) |
 | robodojo | EWAM | exact_model_report | [Paper / report](https://arxiv.org/abs/2609.39973) |
 | robodojo | PyRUA-Lean | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.01939) |
-| robodojo | HWM-0 Preview | unresolved | The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved. |
+| robodojo | HWM-0 Preview | unresolved | The official page still links a preview. Table 2 labels HWM-0 and reports 48.20 progress and 40.89% success. The exact relationship to the differently scored Preview entry remains unverified. |
 | robodojo | Q0-Preview | unresolved | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | SOLVE | exact_model_report | [Paper / report](https://arxiv.org/abs/2611.34750) |
 | robodojo | Agent-as-Policy | exact_model_report | [Paper / report](https://arxiv.org/abs/2609.12541) |
