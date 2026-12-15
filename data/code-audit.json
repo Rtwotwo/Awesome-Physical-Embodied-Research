@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "unverified": 261,
-    "released": 200,
-    "pending": 20,
-    "partial": 62,
+    "unverified": 274,
+    "released": 211,
+    "pending": 22,
+    "partial": 68,
     "project-only": 32
   },
   "entries": [
@@ -10583,6 +10583,709 @@
         {
           "role": "paper",
           "url": "https://arxiv.org/abs/2612.12106"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18668",
+      "status": "pending",
+      "implementation": null,
+      "repository": "https://github.com/UBTECH-Robot/Thinker-RSI",
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "The UBTECH repository announces a forthcoming release. No implementation files were visible.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18668"
+        },
+        {
+          "role": "author-link",
+          "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/UBTECH-Robot/Thinker-RSI"
+        },
+        {
+          "role": "release-status",
+          "url": "https://github.com/UBTECH-Robot/Thinker-RSI",
+          "detail": "The UBTECH repository announces a forthcoming release. No implementation files were visible."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18550",
+      "status": "released",
+      "implementation": "https://github.com/DexForce/EmbodiChain",
+      "repository": "https://github.com/DexForce/EmbodiChain",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-15",
+      "note": "The company repository contains gen_sim, lab, learning, planning and data pipeline modules.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18550"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/DexForce/EmbodiChain"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/DexForce/EmbodiChain/tree/main/embodichain",
+          "detail": "The company repository contains gen_sim, lab, learning, planning and data pipeline modules."
+        }
+      ]
+    },
+    {
+      "paperId": "2609-14973",
+      "status": "partial",
+      "implementation": "https://github.com/DeepCybo-PhysAI/PhysBrainEvalKit",
+      "repository": "https://github.com/DeepCybo-PhysAI/PhysBrainEvalKit",
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "The report links the evaluation kit with benchmark modules and scripts including eval_3dsrbench.py and eval_blink.py.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2609.14973"
+        },
+        {
+          "role": "author-link",
+          "url": "https://deepcybo-physai.github.io/PhysBrain-1.5/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/DeepCybo-PhysAI/PhysBrainEvalKit"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/DeepCybo-PhysAI/PhysBrainEvalKit/tree/main/benchmark",
+          "detail": "The report links the evaluation kit with benchmark modules and scripts including eval_3dsrbench.py and eval_blink.py."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18207",
+      "status": "partial",
+      "implementation": "https://github.com/miro-dynamics/mirohand",
+      "repository": "https://github.com/miro-dynamics/mirohand",
+      "license": "MiroHand Model and Code License 1.0",
+      "checkedAt": "2026-12-15",
+      "note": "The official inference package includes predictor.py, geometry and modeling. Training was not established.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18207"
+        },
+        {
+          "role": "author-link",
+          "url": "https://mirod.ai/en/blog/mirohand-1-0"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/miro-dynamics/mirohand"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/miro-dynamics/mirohand/tree/main/mirohand",
+          "detail": "The official inference package includes predictor.py, geometry and modeling. Training was not established."
+        }
+      ]
+    },
+    {
+      "paperId": "2607-08448",
+      "status": "released",
+      "implementation": "https://github.com/RLinf/RPent",
+      "repository": "https://github.com/RLinf/RPent",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-15",
+      "note": "The author-linked framework includes code_policy, memory, planner and evaluation. The current repository covers multiple studies.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2607.08448"
+        },
+        {
+          "role": "author-link",
+          "url": "https://harnessvla.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/RLinf/RPent"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/RLinf/RPent/tree/main/rpent",
+          "detail": "The author-linked framework includes code_policy, memory, planner and evaluation. The current repository covers multiple studies."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18627",
+      "status": "partial",
+      "implementation": "https://github.com/RLinf/RUAInfer",
+      "repository": "https://github.com/RLinf/RUAInfer",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-15",
+      "note": "The project links RUAInfer with Lento configurations for A800, B300 and H100. Only serving infrastructure was verified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18627"
+        },
+        {
+          "role": "author-link",
+          "url": "https://lento-1.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/RLinf/RUAInfer"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/RLinf/RUAInfer/tree/main/configs/lento",
+          "detail": "The project links RUAInfer with Lento configurations for A800, B300 and H100. Only serving infrastructure was verified."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-20074",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.20074"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-20497",
+      "status": "released",
+      "implementation": "https://github.com/leilegelei1/nav-rua",
+      "repository": "https://github.com/leilegelei1/nav-rua",
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "The paper links the navigation agent server, run store and OpenNav and ObjectNav batch runners.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.20497"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/leilegelei1/nav-rua"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/leilegelei1/nav-rua/tree/main/nav_robot_agent",
+          "detail": "The paper links the navigation agent server, run store and OpenNav and ObjectNav batch runners."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-20788",
+      "status": "partial",
+      "implementation": "https://github.com/RLinf/APXinf-robo",
+      "repository": "https://github.com/RLinf/APXinf-robo",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-15",
+      "note": "The linked implementation contains engine.py, precision comparison and hardware integrations. The routing training pipeline was not verified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.20788"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/RLinf/APXinf-robo"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/RLinf/APXinf-robo/tree/main/src/apxinf_robo",
+          "detail": "The linked implementation contains engine.py, precision comparison and hardware integrations. The routing training pipeline was not verified."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-20904",
+      "status": "pending",
+      "implementation": null,
+      "repository": "https://github.com/kaist-ami/RTGR",
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "The authors explicitly announce a future code release in the repository README.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.20904"
+        },
+        {
+          "role": "author-link",
+          "url": "https://rtgr-robot.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/kaist-ami/RTGR"
+        },
+        {
+          "role": "release-status",
+          "url": "https://github.com/kaist-ami/RTGR",
+          "detail": "The authors explicitly announce a future code release in the repository README."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-20951",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.20951"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-19550",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.19550"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18192",
+      "status": "released",
+      "implementation": "https://github.com/PKU-VaLuE-Lab/CoGrow",
+      "repository": "https://github.com/PKU-VaLuE-Lab/CoGrow",
+      "license": "MIT",
+      "checkedAt": "2026-12-15",
+      "note": "The official core contains algorithms, planning, routing, training and evaluation.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18192"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/PKU-VaLuE-Lab/CoGrow"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/PKU-VaLuE-Lab/CoGrow/tree/main/cogrow_core",
+          "detail": "The official core contains algorithms, planning, routing, training and evaluation."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18043",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18043"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17806",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17806"
+        }
+      ]
+    },
+    {
+      "paperId": "2611-40769",
+      "status": "released",
+      "implementation": "https://github.com/roboverify/roboverify",
+      "repository": "https://github.com/roboverify/roboverify",
+      "license": "MIT",
+      "checkedAt": "2026-12-15",
+      "note": "Agent, encoding, grasp and suite code are available. Adapted dependencies retain separate licenses.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.40769"
+        },
+        {
+          "role": "author-link",
+          "url": "https://roboverify.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/roboverify/roboverify"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/roboverify/roboverify/tree/main/src/roboverify",
+          "detail": "Agent, encoding, grasp and suite code are available. Adapted dependencies retain separate licenses."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-19034",
+      "status": "released",
+      "implementation": "https://github.com/sarapieri/plami",
+      "repository": "https://github.com/sarapieri/plami",
+      "license": "CC BY-NC 4.0",
+      "checkedAt": "2026-12-15",
+      "note": "The official implementation includes agent, policy, simulator and tool modules. Research and non-commercial use only.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.19034"
+        },
+        {
+          "role": "author-link",
+          "url": "https://www.di.ens.fr/willow/research/plami/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/sarapieri/plami"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/sarapieri/plami/tree/main/plami",
+          "detail": "The official implementation includes agent, policy, simulator and tool modules. Research and non-commercial use only."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17522",
+      "status": "released",
+      "implementation": "https://github.com/starVLA/starRoboEval",
+      "repository": "https://github.com/starVLA/starRoboEval",
+      "license": "MIT",
+      "checkedAt": "2026-12-15",
+      "note": "The paper links the benchmark integration with AgentPolicies, benchkit and benchmark adapters.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17522"
+        },
+        {
+          "role": "author-link",
+          "url": "https://starvla.github.io/blogs/starRoboEval/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/starVLA/starRoboEval"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/starVLA/starRoboEval/tree/starBenchserver/benchkit",
+          "detail": "The paper links the benchmark integration with AgentPolicies, benchkit and benchmark adapters."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17848",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17848"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18131",
+      "status": "partial",
+      "implementation": "https://github.com/MadeAgents/VenomAgent",
+      "repository": "https://github.com/MadeAgents/VenomAgent",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-15",
+      "note": "The linked prototype exposes perception, memory and runtime components.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18131"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/MadeAgents/VenomAgent"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/MadeAgents/VenomAgent/tree/main/main_agent",
+          "detail": "The linked prototype exposes perception, memory and runtime components."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-19531",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.19531"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-20732",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.20732"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17541",
+      "status": "released",
+      "implementation": "https://github.com/worv-ai/collaparte",
+      "repository": "https://github.com/worv-ai/collaparte",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-15",
+      "note": "The benchmark implementation includes tasks.py, execution.py, evaluate.py and partner timing controls.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17541"
+        },
+        {
+          "role": "author-link",
+          "url": "https://worv-ai.github.io/collaparte/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/worv-ai/collaparte"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/worv-ai/collaparte/tree/main/fermata",
+          "detail": "The benchmark implementation includes tasks.py, execution.py, evaluate.py and partner timing controls."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-20459",
+      "status": "released",
+      "implementation": "https://github.com/MemoryDP/MemoryDP",
+      "repository": "https://github.com/MemoryDP/MemoryDP",
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "The project provides policy code, the SABench environment and data collection scripts.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.20459"
+        },
+        {
+          "role": "author-link",
+          "url": "https://memorydp.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/MemoryDP/MemoryDP"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/MemoryDP/MemoryDP/tree/main/memorydp",
+          "detail": "The project provides policy code, the SABench environment and data collection scripts."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18403",
+      "status": "released",
+      "implementation": "https://github.com/liujiahao2077/WorldMemory",
+      "repository": "https://github.com/liujiahao2077/WorldMemory",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-15",
+      "note": "The author project links model, training data and benchmark modules.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18403"
+        },
+        {
+          "role": "author-link",
+          "url": "https://worldmemory-anonymous.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/liujiahao2077/WorldMemory"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/liujiahao2077/WorldMemory/tree/main/src/world_memory",
+          "detail": "The author project links model, training data and benchmark modules."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-19475",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.19475"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-19032",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.19032"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18079",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18079"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18062",
+      "status": "partial",
+      "implementation": "https://github.com/wmtlab/DexGS",
+      "repository": "https://github.com/wmtlab/DexGS",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-15",
+      "note": "The repository contains reverse policy training, demonstration and checkpoint files.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18062"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/wmtlab/DexGS"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/wmtlab/DexGS/tree/main/reverse-trajectory",
+          "detail": "The repository contains reverse policy training, demonstration and checkpoint files."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18391",
+      "status": "released",
+      "implementation": "https://github.com/Sound2Place/Sound2Place-Code",
+      "repository": "https://github.com/Sound2Place/Sound2Place-Code",
+      "license": "MIT",
+      "checkedAt": "2026-12-15",
+      "note": "The project provides policy training, audio modeling and physical evaluation code. Dependencies and weights have separate terms.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18391"
+        },
+        {
+          "role": "author-link",
+          "url": "https://sound2place.github.io/Sound2Place"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Sound2Place/Sound2Place-Code"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Sound2Place/Sound2Place-Code/tree/main/sac_train",
+          "detail": "The project provides policy training, audio modeling and physical evaluation code. Dependencies and weights have separate terms."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18396",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18396"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18505",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-15",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18505"
         }
       ]
     }

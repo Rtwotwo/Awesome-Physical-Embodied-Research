@@ -1388,5 +1388,137 @@
       "https://arxiv.org/abs/2612.12106"
     ],
     "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "currentdojo",
+    "name": "CurrentDojo",
+    "category": "Real-World Evaluation",
+    "track": "Physical agent control",
+    "setting": "Unitree G1, Tianji M6S with dexterous hands, fixed and mobile YAM",
+    "primaryMetric": "Mean task progress and full completion",
+    "homepage": "https://current-robotics.com/currentdojo",
+    "paper": "https://arxiv.org/abs/2612.19531",
+    "code": null,
+    "scale": "18 tasks on 4 physical platforms across 6 capabilities",
+    "access": "See primary source",
+    "description": "Measures instruction following, active perception, locomotion with manipulation, terrain traversal, dexterity and tool use. Tasks receive equal weight.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "A high partial progress score can coexist with failed completions. The platforms have different action interfaces.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.19531",
+      "https://arxiv.org/abs/2612.19531"
+    ],
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "nav2manip",
+    "name": "Nav2Manip-Bench",
+    "category": "Household and Mobile Manipulation",
+    "track": "Navigation through grasping",
+    "setting": "Seen and unseen environments with short and long routes",
+    "primaryMetric": "Violation-free success rate",
+    "homepage": "https://pku-epic.github.io/Nav2Manip-Web/",
+    "paper": "https://arxiv.org/abs/2612.20732",
+    "code": null,
+    "scale": "1,600 episodes in 40 scenes across 4 splits",
+    "access": "See primary source",
+    "description": "Measures continuous navigation followed by grasping. Fine and coarse instructions receive separate averages.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The simulator results and zero-shot physical demonstrations have different coverage.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.20732",
+      "https://arxiv.org/abs/2612.20732"
+    ],
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "collaparte",
+    "name": "CollaParte",
+    "category": "Simulation and Robustness",
+    "track": "Partner timing",
+    "setting": "One controlled arm and a partner whose motion can pause or change speed",
+    "primaryMetric": "Success by timing condition",
+    "homepage": "https://worv-ai.github.io/collaparte/",
+    "paper": "https://arxiv.org/abs/2612.17541",
+    "code": "https://github.com/worv-ai/collaparte",
+    "scale": "10 tasks and 2,000 simulated episodes per policy",
+    "access": "See primary source",
+    "description": "Tests whether the controller can wait for its partner before continuing. Compare original timing, pause ranges and speed changes independently.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Privileged information and physical pause interventions use separate protocols.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.17541",
+      "https://arxiv.org/abs/2612.17541"
+    ],
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "takeover-520",
+    "name": "TakeOver-520",
+    "category": "Manipulation and Generalization",
+    "track": "Recovery from policy failure",
+    "setting": "A recovery agent takes over from failed policy states in three simulators",
+    "primaryMetric": "Recovery success",
+    "homepage": "https://roboverify.github.io/",
+    "paper": "https://arxiv.org/abs/2611.40769",
+    "code": "https://github.com/roboverify/roboverify",
+    "scale": "520 failure cases from 35 tasks across RoboDojo, RoboCasa and PolaRiS",
+    "access": "See primary source",
+    "description": "Uses 220, 180 and 120 episodes with control budgets of 300, 400 and 300 respectively.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The starting distribution is selected by policy failure. Native and subgoal checks differ by suite.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.40769",
+      "https://arxiv.org/abs/2611.40769"
+    ],
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "sabench",
+    "name": "SABench",
+    "category": "Long-Horizon and Memory",
+    "track": "State ambiguity",
+    "setting": "Repeated visual observations with different correct next actions",
+    "primaryMetric": "Task success rate",
+    "homepage": "https://memorydp.github.io/",
+    "paper": "https://arxiv.org/abs/2612.20459",
+    "code": "https://github.com/MemoryDP/MemoryDP",
+    "scale": "4 simulated tasks in clean and randomized conditions",
+    "access": "See primary source",
+    "description": "Tests whether policies recover the relevant event from observation and action history when present observations are ambiguous.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Report the clean and randomized variants separately. The accompanying RMBench comparison covers only five tasks.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.20459",
+      "https://arxiv.org/abs/2612.20459"
+    ],
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "roboseubench",
+    "name": "roboSEUBench",
+    "category": "Simulation and Robustness",
+    "track": "Disturbance recovery",
+    "setting": "Single disturbances interrupt ongoing manipulation",
+    "primaryMetric": "Success after disturbance",
+    "homepage": "https://arxiv.org/html/2612.17848",
+    "paper": "https://arxiv.org/abs/2612.17848",
+    "code": null,
+    "scale": "38 single-event upsets across multiple simulators",
+    "access": "See primary source",
+    "description": "Compares programs, continuously queried agents and on-demand recovery. Count synthesis, nominal runtime and intervention costs separately.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Single-event trials leave compound disturbances open. The physical xArm7 test has a separate evaluation budget.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.17848",
+      "https://arxiv.org/abs/2612.17848"
+    ],
+    "verifiedAt": "2026-12-15"
   }
 ]

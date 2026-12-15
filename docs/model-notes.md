@@ -4,6 +4,113 @@ Each record separates methods, evaluation conditions, and interpretation limits.
 
 [Model landscape](model-landscape-2026.md) · [Complete paper catalog](../README.md#papers)
 
+## AGenCode
+
+[AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](https://arxiv.org/abs/2612.20951) · 2026-12-13 · Method and evaluation sections or original results tables
+
+Coding agents test candidate control scripts on training instances and revise them using execution feedback. The final controller is a fixed program that responds to observations.
+
+**Interpretation limits.** All five tasks receive simulation tests. Only selected tasks have physical trials. The development budget and the cost of executing a fixed script are separate.
+
+
+[Source 1](https://arxiv.org/html/2612.20951) · [Source 2](https://arxiv.org/abs/2612.20951)
+
+## RTGR
+
+[RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching](https://arxiv.org/abs/2612.20904) · 2026-12-13 · Method and evaluation sections or original results tables
+
+Requests hands-on guidance for failed motion segments, grounds the taught movements in code and retrieves the skills for different objects and placements.
+
+**Interpretation limits.** The physical study requires an available teacher. Transfer is measured separately from task completion after teaching.
+
+
+[Source 1](https://arxiv.org/html/2612.20904) · [Source 2](https://arxiv.org/abs/2612.20904) · [Source 3](https://rtgr-robot.github.io/)
+
+## APXInf-RACE
+
+[APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution](https://arxiv.org/abs/2612.20788) · 2026-12-13 · Method and evaluation sections or original results tables
+
+Learns when a small local model should hand a decision to a cloud model. Offline search produces routing rules for each task and the edge engine executes them during deployment.
+
+**Interpretation limits.** The search and evaluation seeds differ. Fewer remote calls need not shorten total episode time. The physical latency study covers two tasks.
+
+- **libero-pro / APXInf-RACE**: 86.8 Success (%); Primary · Edge and cloud routing · search before testing; primary-table-checked; paper date 2026-12-13. Checked Tables I and II. Search uses seed 0. Evaluation uses seed 1 with three repeats. Table II reports 3.73 cloud calls and 416 seconds per episode. [Original results](https://arxiv.org/html/2612.20788)
+- **robotwin / APXInf-RACE**: 57 Success (%); Primary · Edge and cloud routing · search before testing; primary-table-checked; paper date 2026-12-13. Checked Tables I and II. The first seed is reserved for search and the next two for evaluation. The reported 0.68 cloud calls per episode refer to this workload. [Original results](https://arxiv.org/html/2612.20788)
+
+[Source 1](https://arxiv.org/html/2612.20788) · [Source 2](https://arxiv.org/abs/2612.20788)
+
+## Nav2Manip
+
+[Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model](https://arxiv.org/abs/2612.20732) · 2026-12-13 · Method and evaluation sections or original results tables
+
+Connects route following and grasping with asymmetric temporal memory. Historical observations inform current features while correlated action noise supports whole-body coordination.
+
+**Interpretation limits.** Success requires avoiding violations. Fine and coarse instruction results each average four splits. The hardware demonstration is separate from the simulated protocol.
+
+- **nav2manip / Nav2Manip · Fine**: 45.6 Violation-free success (%); Primary · Navigation to grasp · fine instructions; primary-table-checked; paper date 2026-12-13. Checked Table 1. Average across seen and unseen scenes under short and long routes. Success requires satisfying the task without violations. [Original results](https://arxiv.org/html/2612.20732)
+- **nav2manip / Nav2Manip · Coarse**: 38.5 Violation-free success (%); Primary · Navigation to grasp · coarse instructions; primary-table-checked; paper date 2026-12-13. Checked Table 1. Average across seen and unseen scenes under short and long routes. Success requires satisfying the task without violations. [Original results](https://arxiv.org/html/2612.20732)
+
+[Source 1](https://arxiv.org/html/2612.20732) · [Source 2](https://arxiv.org/abs/2612.20732) · [Source 3](https://pku-epic.github.io/Nav2Manip-Web/)
+
+## Nav-RUA
+
+[Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks](https://arxiv.org/abs/2612.20497) · 2026-12-13 · Method and evaluation sections or original results tables
+
+Uses a frozen model and navigation tools to build a persistent scene atlas. Geometry and semantic evidence can be reloaded across tasks in the same environment.
+
+**Interpretation limits.** The controlled instruction and object search studies use separate 100-episode samples. The sequential atlas experiment changes the time budget and cannot isolate the effect of memory.
+
+
+[Source 1](https://arxiv.org/html/2612.20497) · [Source 2](https://arxiv.org/abs/2612.20497)
+
+## MemoryDP
+
+[MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation](https://arxiv.org/abs/2612.20459) · 2026-12-13 · Method and evaluation sections or original results tables
+
+Uses memory tokens and a prefix of past actions to distinguish repeated observations that require different next moves.
+
+**Interpretation limits.** Table I evaluates only five RMBench tasks. The four SABench tasks have distinct clean and randomized evaluations.
+
+- **rmbench / MemoryDP3**: 80 Success (%); Primary · History disambiguation · clean; primary-table-checked; paper date 2026-12-13. Checked Table I. Point-cloud variant. The five-task RMBench subset and the four clean SABench tasks have separate averages. [Original results](https://arxiv.org/html/2612.20459)
+- **sabench / MemoryDP3**: 96.8 Success (%); Primary · History disambiguation · clean; primary-table-checked; paper date 2026-12-13. Checked Table I. Point-cloud variant. The five-task RMBench subset and the four clean SABench tasks have separate averages. [Original results](https://arxiv.org/html/2612.20459)
+- **sabench / MemoryDP3 · randomized**: 64 Success (%); Primary · History disambiguation · randomized; primary-table-checked; paper date 2026-12-13. Checked Table I. The row marked (r) tests the randomized configuration. The clean score uses the same four task names. [Original results](https://arxiv.org/html/2612.20459)
+
+[Source 1](https://arxiv.org/html/2612.20459) · [Source 2](https://arxiv.org/abs/2612.20459) · [Source 3](https://memorydp.github.io/)
+
+## Self-Shot
+
+[Self-Shot In-Context Learning for Robot-Use Agents](https://arxiv.org/abs/2612.20074) · 2026-12-12 · Method and evaluation sections or original results tables
+
+Builds an in-context demonstration during deployment. A review step checks before-and-after images and keeps successful gripper interactions with their actions for later episodes.
+
+**Interpretation limits.** Each stream starts empty and carries experience across episodes. The 42-task progress score includes Open. One-shot expert demonstrations are available only for a 34-task subset.
+
+- **robodojo / Self-Shot**: 53.82 Task progress score; Primary · Self-generated context · all tasks; primary-table-checked; paper date 2026-12-12. Checked Table 2. GPT-6.2 Astra at medium reasoning effort. Starts with empty context, then reuses experience. The 34-task expert-data comparison is a different subset. [Original results](https://arxiv.org/html/2612.20074)
+
+[Source 1](https://arxiv.org/html/2612.20074) · [Source 2](https://arxiv.org/abs/2612.20074) · [Source 3](https://ai-nuts.github.io/self-shot/)
+
+## DemoEvo
+
+[DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills](https://arxiv.org/abs/2612.19550) · 2026-12-12 · Method and evaluation sections or original results tables
+
+Starts from one demonstration and edits a program in simulation, first with privileged poses and then with camera observations. A separate step distills the edits into reusable instructions.
+
+**Interpretation limits.** The transfer study uses two target words. Results for offline programs and online agents with distilled skills have different execution budgets.
+
+
+[Source 1](https://arxiv.org/html/2612.19550) · [Source 2](https://arxiv.org/abs/2612.19550) · [Source 3](https://xinchen-stars.github.io/demoevo-website/)
+
+## CurrentDojo
+
+[Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531) · 2026-12-12 · Method and evaluation sections or original results tables
+
+Tests how language models coordinate viewpoint changes, walking, reaching and finger contact across four physical platforms.
+
+**Interpretation limits.** The benchmark averages task progress and full completion separately. Platform-specific tasks have different degrees of freedom and locomotion capabilities.
+
+
+[Source 1](https://arxiv.org/html/2612.19531) · [Source 2](https://arxiv.org/abs/2612.19531) · [Source 3](https://current-robotics.com/currentdojo)
+
 ## RAS-WAM
 
 [Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models](https://arxiv.org/abs/2612.18449) · 2026-12-11 · Method and evaluation sections or original results tables
@@ -27,6 +134,215 @@ Learns to reposition a microphone array from recent audio and beamformer observa
 
 
 [Source 1](https://arxiv.org/html/2612.18140) · [Source 2](https://arxiv.org/abs/2612.18140)
+
+## Bri4Dge
+
+[Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering](https://arxiv.org/abs/2612.19475) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Generates video and point trajectories together. A reasoning agent edits predicted points before regeneration, and the controller decodes actions from the resulting trajectory representation.
+
+**Interpretation limits.** Anticipating an error before execution depends on the world model. Stage completion and closed-loop task success have different denominators.
+
+
+[Source 1](https://arxiv.org/html/2612.19475) · [Source 2](https://arxiv.org/abs/2612.19475) · [Source 3](https://lol-png.github.io/bri4dge/)
+
+## PLAMI
+
+[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Delegates subtasks to a frozen controller. A monitoring agent reviews structured execution reports and visual summaries to decide whether to retry or intervene directly.
+
+**Interpretation limits.** Success and intervention cost depend on the available control tools. RoboCasa365 and RoboVoLo results are separate from the physical UR5 experiments.
+
+
+[Source 1](https://arxiv.org/html/2612.19034) · [Source 2](https://arxiv.org/abs/2612.19034) · [Source 3](https://www.di.ens.fr/willow/research/plami/)
+
+## Visual Thought Action
+
+[Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.19032) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Generates a visual plan and compresses it into action-conditioned memory through inverse dynamics. A faster controller reuses the plan during feedback control.
+
+**Interpretation limits.** RoboDojo-Open averages eight tasks. The clean-only RoboTwin training protocol measures generalization to randomized scenes. Hardware tests use separate conditions.
+
+- **robotwin / Visual Thought Action**: 85.08 Success (%); Primary · Clean-only training · visual planning; primary-table-checked; paper date 2026-12-11. C2C 86.36%, C2R 83.8%. Checked Table II. Clean demonstrations only. The clean and randomized success rates differ by 2.56 percentage points. [Original results](https://arxiv.org/html/2612.19032)
+
+[Source 1](https://arxiv.org/html/2612.19032) · [Source 2](https://arxiv.org/abs/2612.19032) · [Source 3](https://visual-thought-action-model.github.io/)
+
+## Thinker-RSI
+
+[Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Combines a reasoning agent, a skill library and a real-time controller. Harness updates retrieve past evidence and revise recovery guidance. Policy updates train on verified action segments and observed outcomes.
+
+**Interpretation limits.** The ten-task color and depth review and the two-task self-improvement study use different samples. Walker C1 hardware results have their own protocol. The two-task success rate cannot represent the full RoboDojo board.
+
+- **robodojo / Thinker-RSI · base**: 45 Success (%); Primary · Forecast review · ten tasks; primary-table-checked; paper date 2026-12-11. Checked Table 1. Color and depth forecasts for trajectory review. Reports 45 successes in 100 trials. This is a study subset. [Original results](https://arxiv.org/html/2612.18668)
+- **robodojo / Thinker-RSI · both updates**: 90 Success (%); Primary · Memory and policy improvement · two tasks; primary-table-checked; paper date 2026-12-11. Checked Table 2. 18 successes in 20 trials on stacking bowls and pouring balls into a vase. The color and depth baseline reaches 60% and harness updates alone reach 80% on these same two tasks. [Original results](https://arxiv.org/html/2612.18668)
+
+[Source 1](https://arxiv.org/html/2612.18668) · [Source 2](https://arxiv.org/abs/2612.18668) · [Source 3](https://thinkercosmos.ubtrobot.com/thinker-rsi)
+
+## Lento 1.0
+
+[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Trains a compact robot-use agent to generate executable commands through a small interface for grounding, action and feedback. The runtime limits visual history and monitors the ongoing motion.
+
+**Interpretation limits.** The ten simulation splits use different metrics. LIBERO and RoboTwin appear in training. LIBERO-Pro is held out. The reported physical latency excludes network time.
+
+- **libero / Lento 1.0**: 84.87 Success (%); Primary · Minimal interface · three seeds; primary-table-checked; paper date 2026-12-11. Checked Table 1 and Table 9. Agent trained on executable cells. The training mixture includes LIBERO-130 and RoboTwin. The table reports aggregate success without a four-suite breakdown or an official rank. [Original results](https://arxiv.org/html/2612.18627)
+- **libero-pro / Lento 1.0**: 76.67 Success (%); Primary · Minimal interface · three seeds; primary-table-checked; paper date 2026-12-11. Checked Table 1 and Table 9. Agent trained on executable cells. The training mixture includes LIBERO-130 and RoboTwin. The table reports aggregate success without a four-suite breakdown or an official rank. [Original results](https://arxiv.org/html/2612.18627)
+- **robotwin / Lento 1.0**: 64 Success (%); Primary · Minimal interface · three seeds; primary-table-checked; paper date 2026-12-11. Checked Table 1 and Table 9. Agent trained on executable cells. The training mixture includes LIBERO-130 and RoboTwin. The table reports aggregate success without a four-suite breakdown or an official rank. [Original results](https://arxiv.org/html/2612.18627)
+
+[Source 1](https://arxiv.org/html/2612.18627) · [Source 2](https://arxiv.org/abs/2612.18627) · [Source 3](https://lento-1.github.io/)
+
+## EmbodiChain
+
+[EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Combines scene reconstruction, generative task construction, simulation and model training in one platform. The report measures scene coverage, simulation costs and transfer separately.
+
+**Interpretation limits.** The startup comparison retains caches and uses one launch per configuration. Throughput, scene construction coverage and robot task completion measure different stages.
+
+
+[Source 1](https://arxiv.org/html/2612.18550) · [Source 2](https://arxiv.org/abs/2612.18550)
+
+## SHADOW
+
+[SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients](https://arxiv.org/abs/2612.18505) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Uses contact and terrain guidance to train whole-body motion tracking. A student controller reads onboard depth images during physical locomotion.
+
+**Interpretation limits.** The physical demonstration uses a Unitree G1. Simulated tracking errors and push recovery trials do not directly measure field reliability.
+
+
+[Source 1](https://arxiv.org/html/2612.18505) · [Source 2](https://arxiv.org/abs/2612.18505)
+
+## WorldMemory
+
+[WorldMemory: Unifying Recall and Prediction in World Action Models](https://arxiv.org/abs/2612.18403) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Uses a recurrent visual diffusion transformer to predict future observations and reconstruct selected past clips. Both objectives train the memory used for action selection.
+
+**Interpretation limits.** RMBench uses joint training on nine tasks. RoboMemArena uses a separate 26-task policy and a larger demonstration budget. Physical trials follow another protocol.
+
+- **rmbench / WorldMemory · with memory pretraining**: 86.67 Success (%); Primary · Joint nine-task training · memory pretraining ablation; primary-table-checked; paper date 2026-12-11. Checked Table 1. One policy jointly trained on 50 demonstrations per task. Keep per-task baselines and physical trials separate. [Original results](https://arxiv.org/html/2612.18403)
+- **rmbench / WorldMemory · without memory pretraining**: 85.22 Success (%); Primary · Joint nine-task training · memory pretraining ablation; primary-table-checked; paper date 2026-12-11. Checked Table 1. One policy jointly trained on 50 demonstrations per task. Keep per-task baselines and physical trials separate. [Original results](https://arxiv.org/html/2612.18403)
+
+[Source 1](https://arxiv.org/html/2612.18403) · [Source 2](https://arxiv.org/abs/2612.18403) · [Source 3](https://worldmemory-anonymous.github.io/)
+
+## Σ-0
+
+[Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](https://arxiv.org/abs/2612.18396) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Translates human and robot demonstrations into achieved body, wrist and fingertip geometry. Whole-body tracking converts these common targets into movements on the deployment robot.
+
+**Interpretation limits.** The study includes a first-stage result for a longer sorting sequence. It cannot establish completion of the entire sequence.
+
+
+[Source 1](https://arxiv.org/html/2612.18396) · [Source 2](https://arxiv.org/abs/2612.18396) · [Source 3](https://shengyin1224.github.io/sigma0-humanoid/)
+
+## Sound2Place
+
+[Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards](https://arxiv.org/abs/2612.18391) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Uses audio as feedback on object contact and trains placement behavior to reduce impact while keeping the object stable.
+
+**Interpretation limits.** The physical trials use an audio criterion across four object categories. The simulation study also checks outcomes using an independent physics criterion.
+
+
+[Source 1](https://arxiv.org/html/2612.18391) · [Source 2](https://arxiv.org/abs/2612.18391) · [Source 3](https://sound2place.github.io/Sound2Place)
+
+## MiroHand
+
+[MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction](https://arxiv.org/abs/2612.18207) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Combines image, depth and camera geometry to recover metric hand meshes from first-person recordings. The model separates camera-space reconstruction from world-space placement.
+
+**Interpretation limits.** Table 1 distinguishes camera and world errors. The initial checkpoint and the camera pose estimation variant have different outputs. Robot retargeting examples do not measure task success.
+
+
+[Source 1](https://arxiv.org/html/2612.18207) · [Source 2](https://arxiv.org/abs/2612.18207) · [Source 3](https://mirod.ai/en/blog/mirohand-1-0)
+
+## CoGrow
+
+[CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks](https://arxiv.org/abs/2612.18192) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Uses execution feedback to find weak steps in long tasks. The planner revises executable instructions while affected controllers learn the skills those steps require.
+
+**Interpretation limits.** The available skills differ across environments. Reorganizing pretrained skills and training new controllers are distinct interventions.
+
+
+[Source 1](https://arxiv.org/html/2612.18192) · [Source 2](https://arxiv.org/abs/2612.18192)
+
+## VENOM
+
+[VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory](https://arxiv.org/abs/2612.18131) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Coordinates continuous perception, dialogue, task deadlines and memory through shared state. Event subscriptions let components respond at different rates.
+
+**Interpretation limits.** The evaluation protocol tracks fulfillment, historical evidence and truthful reporting separately. A proposed scoring protocol does not establish a physical manipulation success rate.
+
+
+[Source 1](https://arxiv.org/html/2612.18131) · [Source 2](https://arxiv.org/abs/2612.18131)
+
+## GLA
+
+[A Generalist via Latent Actions for Real-World Robot Manipulation](https://arxiv.org/abs/2612.18079) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Infers latent actions from heterogeneous videos and uses them alongside robot action prediction for pretraining. The action-labeled data and video streams provide different supervision.
+
+**Interpretation limits.** LIBERO uses joint training on four suites with more trials for Long. Plus and Para reuse the checkpoint without adaptation. The zero-shot evaluations use other environments.
+
+- **libero / GLA**: 99.2 Success (%); Primary · Joint four-suite fine-tuning · unequal episode counts; primary-table-checked; paper date 2026-12-11. Checked Table 2 and simulation setup. One policy trained jointly for 30,000 steps. The authors specify 20 episodes per task on the first three suites and 50 on Long. Keep their reported cells and average. [Original results](https://arxiv.org/html/2612.18079)
+- **libero-plus / GLA**: 92.9 Success (%); Primary · Unadapted transfer · seven factors; primary-table-checked; paper date 2026-12-11. Checked Table 4 and evaluation setup. Reuses the standard LIBERO checkpoint. The episode count differs from the 10,030 trials reported by other studies. [Original results](https://arxiv.org/html/2612.18079)
+- **libero-para / GLA**: 85 Success (%); Primary · Unadapted transfer · paraphrases; primary-table-checked; paper date 2026-12-11. Checked Table 1 and evaluation setup. Maximum 300 steps per episode using the standard LIBERO checkpoint with no further training. [Original results](https://arxiv.org/html/2612.18079)
+
+[Source 1](https://arxiv.org/html/2612.18079) · [Source 2](https://arxiv.org/abs/2612.18079)
+
+## DexGS
+
+[DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training](https://arxiv.org/abs/2612.18062) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Learns dynamic grasp trajectories by reversing synthesized motions and adapts a goal-free controller for tabletop picking and human handovers.
+
+**Interpretation limits.** Physical transfer follows fine-tuning on the full RealDex set. The public implementation verified here covers reverse trajectory generation.
+
+
+[Source 1](https://arxiv.org/html/2612.18062) · [Source 2](https://arxiv.org/abs/2612.18062)
+
+## RePract
+
+[Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Selects simulation models that reproduce observed failures and perturbs initial layouts to collect recovery states for repeated practice.
+
+**Interpretation limits.** The six-task transfer study moves from Isaac Sim to MuJoCo. The hardware experiments report smaller per-task trial counts.
+
+
+[Source 1](https://arxiv.org/html/2612.18043) · [Source 2](https://arxiv.org/abs/2612.18043) · [Source 3](https://repract.github.io/)
+
+## ReCaP
+
+[ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](https://arxiv.org/abs/2612.17848) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Compiles routine robot behavior into resumable programs. A runtime monitor calls a recovery agent when a disturbance interrupts execution.
+
+**Interpretation limits.** The taxonomy covers 38 single-event disturbances. Repeated deployment amortizes initial synthesis costs. Simultaneous faults are outside this comparison.
+
+
+[Source 1](https://arxiv.org/html/2612.17848) · [Source 2](https://arxiv.org/abs/2612.17848)
+
+## Weight-Space Programming
+
+[Sim-to-Real Policy Repair using Weight-Space Programming](https://arxiv.org/abs/2612.17806) · 2026-12-11 · Method and evaluation sections or original results tables
+
+Uses logged training and deployment rollouts to guide a language model that edits controller parameters to compensate for deployment shifts.
+
+**Interpretation limits.** The comparison fixes the available rollout budget across repairs. The 16 simulated shifts and the physical Spot tasks have distinct success criteria.
+
+
+[Source 1](https://arxiv.org/html/2612.17806) · [Source 2](https://arxiv.org/abs/2612.17806)
 
 ## GAS
 
@@ -63,14 +379,14 @@ Maps different humanoid bodies into canonical coordinates and uses differentiabl
 
 ## WarpGeo-VLA
 
-[Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206) · 2026-12-10 · Official abstract and bibliographic record
+[Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206) · 2026-12-10 · Version 2 method and experimental sections
 
 Predicts future scene geometry from color observations and uses it to refine navigation actions for an aerial robot.
 
 **Interpretation limits.** Navigation success and path agreement measure different properties. Results are specific to the evaluated aerial navigation suites.
 
 
-[Source 1](https://arxiv.org/abs/2612.17206)
+[Source 1](https://arxiv.org/html/2612.17206) · [Source 2](https://arxiv.org/abs/2612.17206)
 
 ## PyRUA-Coder 1.0
 
@@ -119,14 +435,14 @@ Parses natural language into motion commands and learns residual wheel-speed cor
 
 ## OpenSauce
 
-[From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) · 2026-12-10 · Official abstract and bibliographic record
+[From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) · 2026-12-10 · Version 2 method and experimental sections
 
 Distills local robot development experience into reusable written skills and keeps platform-specific operations in separate interfaces.
 
 **Interpretation limits.** Transfers across eight simulators and two physical embodiments involve adapting explicit skills. The receiving agent does not retrain model weights.
 
 
-[Source 1](https://arxiv.org/abs/2612.17072)
+[Source 1](https://arxiv.org/html/2612.17072) · [Source 2](https://arxiv.org/abs/2612.17072)
 
 ## Re-noise-and-label
 
@@ -478,14 +794,14 @@ Learns compact executable control plans through world-model rollouts and fits a 
 
 ## OnCue
 
-[OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation](https://arxiv.org/abs/2612.16075) · 2026-12-10 · Official abstract and bibliographic record
+[OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation](https://arxiv.org/abs/2612.16075) · 2026-12-10 · Version 2 method and experimental sections
 
 Feeds counterfactual arm joint states to a frozen whole-body policy so a separate controller can execute precise arm movements.
 
 **Interpretation limits.** The manipulation controller changes the joint feedback supplied to the policy while retaining physical inertial measurements. Billiards on hardware is separate from the simulated tasks.
 
 
-[Source 1](https://arxiv.org/abs/2612.16075)
+[Source 1](https://arxiv.org/html/2612.16075) · [Source 2](https://arxiv.org/abs/2612.16075)
 
 ## BodyHarness
 
@@ -564,16 +880,41 @@ Combines repeated grasp attempts with material recognition to study sorting irre
 
 [Source 1](https://arxiv.org/html/2612.16100) · [Source 2](https://arxiv.org/abs/2612.16100)
 
+## CollaParte
+
+[Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners](https://arxiv.org/abs/2612.17541) · 2026-12-10 · Method and evaluation sections or original results tables
+
+Splits bimanual demonstrations between a controlled arm and an independent partner. Pauses and speed changes reveal when the controller leaves a waiting pose prematurely.
+
+**Interpretation limits.** Each policy has a 2,000-episode simulation budget. Physical pause trials and interventions that use privileged timing must be interpreted separately.
+
+
+[Source 1](https://arxiv.org/html/2612.17541) · [Source 2](https://arxiv.org/abs/2612.17541) · [Source 3](https://worv-ai.github.io/collaparte/)
+
+## starRoboEval
+
+[What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?](https://arxiv.org/abs/2612.17522) · 2026-12-10 · Method and evaluation sections or original results tables
+
+Measures how an unmodified frontier model behaves through a common control interface across eleven simulation benchmarks, retaining their native success criteria.
+
+**Interpretation limits.** Five initial states per LIBERO task and five layouts per RoboDojo task support a harness comparison. The latter measures completion across all tasks, including Open.
+
+- **robodojo / GPT-6 Astra · starRoboEval**: 20 Success (%); Primary · Native policy · all tasks; primary-table-checked; paper date 2026-12-10. Checked Table 1. 42 successes in 210 trials including Open. Different harness and aggregation from the official Agent board. [Original results](https://arxiv.org/html/2612.17522)
+- **libero / GPT-6 Astra · starRoboEval**: 34.5 Success (%); Primary · Native policy · four suites; primary-table-checked; paper date 2026-12-10. Checked Tables 1 and 4. 69 successes in 200 cases. Each suite uses 50 initial states. [Original results](https://arxiv.org/html/2612.17522)
+- **robotwin / GPT-6 Astra · starRoboEval**: 17.2 Success (%); Primary · Native policy · short evaluation; primary-table-checked; paper date 2026-12-10. Checked Table 1. 43 successes in 250 trials. The paper does not report an official Clean50 rank for this experiment. [Original results](https://arxiv.org/html/2612.17522)
+
+[Source 1](https://arxiv.org/html/2612.17522) · [Source 2](https://arxiv.org/abs/2612.17522) · [Source 3](https://starvla.github.io/blogs/starRoboEval/)
+
 ## FORM-HOI
 
-[FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683) · 2026-12-09 · Official abstract and bibliographic record
+[FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](https://arxiv.org/abs/2612.15683) · 2026-12-09 · Version 2 method and experimental sections
 
 Reconstructs four-dimensional human and object motion without markers to supply interaction data for embodied learning.
 
 **Interpretation limits.** The dataset covers 43.6 hours, 50 participants and 96 objects. The reported robot transfer evidence is from simulation.
 
 
-[Source 1](https://arxiv.org/abs/2612.15683)
+[Source 1](https://arxiv.org/html/2612.15683) · [Source 2](https://arxiv.org/abs/2612.15683)
 
 ## FoosBench
 
@@ -870,6 +1211,17 @@ Organizes embodied autonomy by how systems represent plans, condition on observa
 
 [Source 1](https://arxiv.org/html/2611.40518) · [Source 2](https://arxiv.org/abs/2611.40518) · [Source 3](https://agenticei.github.io/AEI-Survey-page/)
 
+## RoboVerify
+
+[RoboVerify: A Self-Verification Harness for Agentic Robotics](https://arxiv.org/abs/2611.40769) · 2026-11-30 · Method and evaluation sections or original results tables
+
+Samples multiple recovery actions and verifies them before allowing a tool-using agent to continue from a failed policy state.
+
+**Interpretation limits.** The 520 episodes begin at failures of earlier policies. Recovery probability is conditional on this selection, and the three suites use different budgets.
+
+
+[Source 1](https://arxiv.org/html/2611.40769) · [Source 2](https://arxiv.org/abs/2611.40769) · [Source 3](https://roboverify.github.io/)
+
 ## Embodied Virtual-to-Real Agents
 
 [Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds](https://arxiv.org/abs/2611.39809) · 2026-11-29 · Survey framework and comparison of research directions
@@ -1050,6 +1402,18 @@ Converts simulated contact geometry into shared tactile observations for bimanua
 
 [Source 1](https://arxiv.org/html/2609.15726) · [Source 2](https://arxiv.org/abs/2609.15726) · [Source 3](https://bench2dex.github.io/)
 
+## PhysBrain 1.5
+
+[PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models](https://arxiv.org/abs/2609.14973) · 2026-09-14 · Method and evaluation sections or original results tables
+
+Encodes text, end-effector motion and dense visual targets as discrete sequences. Shared next-token training connects physical understanding, action generation and visual prediction.
+
+**Interpretation limits.** The report evaluates understanding and presents action and prediction examples. The subsequent bimanual controller uses the two-billion-parameter backbone. Its RoboDojo scores belong to separate fine-tuned checkpoints.
+
+- **robodojo / PhysBrain-1.5-VLA-3B**: 50.47 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 45.78%. Family reference only; not the exact checkpoint described in this paper. The board evaluated model.pt on 42 tasks with three seeds. The later model-1214.pt reports 53.21 progress and 48.17% success outside this board row. The September paper describes the backbone. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/html/2609.14973) · [Source 2](https://arxiv.org/abs/2609.14973) · [Source 3](https://deepcybo-physai.github.io/PhysBrain-1.5/)
+
 ## Riemann-1.0
 
 [Riemann-1.0: An Embodied World Action Model for Physical AI](https://arxiv.org/abs/2608.27033) · 2026-08-27 · Method and evaluation sections or original results tables
@@ -1073,6 +1437,23 @@ Pairs a synthetic manipulation data pipeline with held-out physical trials to me
 
 
 [Source 1](https://arxiv.org/html/2608.12416) · [Source 2](https://arxiv.org/abs/2608.12416) · [Source 3](https://edem-ai.github.io/RoboSynChallenge/html/)
+
+## Harness VLA
+
+[Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents](https://arxiv.org/abs/2607.08448) · 2026-07-09 · Method and evaluation sections or original results tables
+
+A coding agent decomposes instructions into manipulation primitives, uses execution memory and selectively calls a frozen vision-language-action controller for local motion.
+
+**Interpretation limits.** The original paper varies both the coding agent and the frozen backend. The December RoboDojo submission has an official exception marker and its exact runtime is not specified by the July paper.
+
+- **robodojo / HarnessVLA**: 76.85 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-14. Full success rate: 71.81%. Family reference only; not the exact checkpoint described in this paper. Official asterisk for task-specific time budgets. The four-category Agent average excludes Open. The RPent paper describes the method family. Its exact December configuration is unverified. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **libero / Harness VLA · CC**: 96 Success (%); Primary · Frozen controller · agent wrapper; primary-table-checked; paper date 2026-07-09. Checked Table 2. Ten seeds per task with the frozen pi05_libero130_fullshot backend. The paper identifies the coding agent as CC. [Original results](https://arxiv.org/html/2607.08448)
+- **libero-pro / Harness VLA · Codex**: 72.1 Success (%); Primary · Harness VLA · instruction and position perturbations; primary-table-checked; paper date 2026-07-09. Checked Table 3. Four suites with instruction redirection and position swaps, including LIBERO-10. Comparisons missing the two long-horizon cells have different coverage. [Original results](https://arxiv.org/html/2607.08448)
+- **libero-pro / Harness VLA · CC**: 82.4 Success (%); Primary · Harness VLA · instruction and position perturbations; primary-table-checked; paper date 2026-07-09. Checked Table 3. Four suites with instruction redirection and position swaps, including LIBERO-10. Comparisons missing the two long-horizon cells have different coverage. [Original results](https://arxiv.org/html/2607.08448)
+- **robotwin / Harness VLA · Codex**: 58 Success (%); Primary · Frozen LingBot-VLA backend · randomized test; primary-table-checked; paper date 2026-07-09. Checked Table 6. The agent delegates primitives to a frozen post-trained controller. Reports only clean-to-random performance. [Original results](https://arxiv.org/html/2607.08448)
+- **robotwin / Harness VLA · CC**: 58.4 Success (%); Primary · Frozen LingBot-VLA backend · randomized test; primary-table-checked; paper date 2026-07-09. Checked Table 6. The agent delegates primitives to a frozen post-trained controller. Reports only clean-to-random performance. [Original results](https://arxiv.org/html/2607.08448)
+
+[Source 1](https://arxiv.org/html/2607.08448) · [Source 2](https://arxiv.org/abs/2607.08448) · [Source 3](https://harnessvla.github.io/)
 
 ## LIBERO-Occ
 
@@ -1900,8 +2281,9 @@ Separates information gathering, memory, physical reasoning and execution verifi
 
 Uses a linear-time action-conditioned world model to simulate robot interactions and generate rollouts for policy improvement.
 
-**Interpretation limits.** Reported gains compare the authors’ training procedures and do not constitute official board entries.
+**Interpretation limits.** Table 1 measures downstream control on two clean RoboTwin tasks. Each synthetic method supplies 25 trajectories per task. The mean cannot establish a full-suite ranking.
 
+- **robotwin / LinearEWM**: 98 Success (%); Primary · Synthetic data · two clean tasks; primary-table-checked; paper date 2026-12-07. Checked Table 1. Downstream policy trained with 25 synthetic trajectories per task. The authors test 100 clean trials each for Adjust bottle and Click bell. No randomized score or full-suite ranking. [Original results](https://arxiv.org/html/2612.10559)
 
 [Source 1](https://arxiv.org/html/2612.10559)
 
@@ -3044,7 +3426,7 @@ Combines linear global memory with sliding-window attention, using historical st
 
 **Interpretation limits.** The authors' 48.8% memory-ablation result is not the official Memory-column value. Hardware-specific latency does not generalize to other devices.
 
-- **robodojo / SANA-Robot**: 34.31 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 27.09%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / SANA-Robot**: 34.31 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 27.09%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2611.28943) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/SANA_Robot/README.md) · [Source 4](https://nvlabs.github.io/Sana/Robot/)
 
@@ -3080,7 +3462,7 @@ Learns future changes relative to the current observation in a frozen visual enc
 
 **Interpretation limits.** The authors report RoboDojo 13.41 Score / 9.40% SR, whereas this official snapshot shows 12.67 / 8.87; the sources must be distinguished. This note uses the abstract and official model page, without a full table-by-table paper audit.
 
-- **robodojo / ResWAM**: 12.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 8.87%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / ResWAM**: 12.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 8.87%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2611.19559) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/OPTML-Group/ResWAM)
 
@@ -3158,7 +3540,7 @@ Discrete-action pretraining connects multimodal semantics to continuous flow-mat
 
 **Interpretation limits.** The authors' RoboTwin experiments may differ from the official Clean50 snapshot; deployment videos include accelerated playback.
 
-- **robodojo / Meituan-Robotics-0**: 21.68 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 15.73%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Meituan-Robotics-0**: 21.68 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 15.73%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2611.08577)
 
@@ -3368,8 +3750,8 @@ Jointly trains a pretrained video generator and an action branch, combining visu
 
 **Interpretation limits.** Separate RoboDojo standard/randomized generalization, Open, and overall averages. A high standard-scene score does not establish that open-ended tasks are solved.
 
-- **robodojo / VPP2**: 39.26 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 32.26%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / VPP2-Preview**: 31.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 25.62%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / VPP2**: 39.26 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 32.26%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / VPP2-Preview**: 31.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 25.62%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2610.10270) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/VPP2/README.md) · [Source 4](https://github.com/roboterax/video-prediction-policy-2)
 
@@ -3439,7 +3821,7 @@ Asymmetric joint attention lets action tokens read semantic, current/future visu
 
 **Interpretation limits.** Depth-wise refers to network depth, not depth-sensor input. Distinguish the robot-data and human-video pretraining regimes.
 
-- **robodojo / EWAM**: 15.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 9.37%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / EWAM**: 15.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 9.37%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / EWAM**: 77.12 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 82.16%, C2R 72.08%. Depth-wise refers to network depth, not depth-sensor input. Distinguish the robot-data and human-video pretraining regimes. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2609.39973) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EWAM/README.md) · [Source 3](https://github.com/Wanghao00pro/EWAM)
@@ -3464,7 +3846,7 @@ Integrates video, semantic, and 4D geometric priors into action learning through
 
 **Interpretation limits.** Geometric teachers and future supervision are used during training; deployment does not require generating future video at every step.
 
-- **robodojo / InternW0-Δ**: 30.77 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 23.91%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / InternW0-Δ**: 30.77 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 23.91%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / InternW0-Δ**: 38.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 31.7%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
 [Source 1](https://arxiv.org/abs/2609.31394)
@@ -3500,7 +3882,7 @@ An understanding expert guides joint visual-dynamics and action generation throu
 
 **Interpretation limits.** RGB, depth, normals, and optical-flow supervision vary with data availability; benchmark inputs are not necessarily identical.
 
-- **robodojo / MachEmbodied-U0**: 17.78 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 11.51%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / MachEmbodied-U0**: 17.78 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 11.51%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2609.25627)
 
@@ -3512,7 +3894,7 @@ Combines hierarchical memory, a cognitive core, and event-driven action/world pr
 
 **Interpretation limits.** The public implementation mainly covers action-model training and inference. The planned full cognitive/robotic system must not be described as entirely open source.
 
-- **robodojo / ME-Brain-1.0**: 21.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 15.99%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / ME-Brain-1.0**: 21.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 15.99%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2609.24271) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Brain_1/README.md) · [Source 4](https://github.com/MachEmbodied/Focus-VLWA)
 
@@ -3548,7 +3930,7 @@ A modular world-action pretraining approach with public models and training impl
 
 **Interpretation limits.** The alpha model corresponds to the framework paper; shared naming does not justify substituting results from later versions.
 
-- **robodojo / OpenWAM-α**: 17.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 11.92%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / OpenWAM-α**: 17.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 11.92%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / OpenWAM-α**: 37.6 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 24.4%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
 [Source 1](https://arxiv.org/abs/2609.07398) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/OpenWAM/README.md) · [Source 4](https://github.com/OpenWAM-Official/OpenWAM)
@@ -3561,7 +3943,7 @@ Retains timestamped video history directly as VLM context, conditions the action
 
 **Interpretation limits.** Full history adds context and memory costs, and speed depends on cache reuse; action frequency alone is insufficient to compare inference latency.
 
-- **robodojo / SimpleMemVLA**: 12.58 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 9.27%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / SimpleMemVLA**: 12.58 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 9.27%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2609.05533)
 
@@ -3608,7 +3990,7 @@ Uses a shared autoregressive decoder for reasoning and action tokens, combining 
 
 **Interpretation limits.** An unspecified GalaxeaVLA version on RoboTwin cannot automatically be mapped to G0.5.
 
-- **robodojo / GalaxeaVLA (G0.5)**: 20.23 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 14.88%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / GalaxeaVLA (G0.5)**: 20.23 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 14.88%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2608.11739)
 
@@ -3654,7 +4036,7 @@ Uses kinematic information for expert routing and current visual observations fo
 
 **Interpretation limits.** The adapter's limited-task or dual-configuration experiments are not equivalent to a complete 35-task evaluation.
 
-- **robodojo / KinRT**: 13.02 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / KinRT**: 13.02 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2607.26807) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/KinRT/README.md) · [Source 4](https://github.com/gleeacast/KinRT)
 
@@ -3689,7 +4071,7 @@ Scales real-robot trajectories beyond 100,000 hours to study how data growth aff
 
 **Interpretation limits.** Check pretraining coverage, downstream adaptation volume, and actual control frequency together; data hours alone do not establish capability.
 
-- **robodojo / Xiaomi-Robotics-1**: 20.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 13.93%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Xiaomi-Robotics-1**: 20.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 13.93%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2607.15330) · [Source 2](https://robotics.xiaomi.com/xiaomi-robotics-1.html)
 
@@ -3800,7 +4182,7 @@ Jointly trains understanding, latent foresight, and action, distilling predictiv
 
 **Interpretation limits.** Teacher distillation differs from online video generation. Training-time video supervision must not be described as a video rollout at every deployed step.
 
-- **robodojo / InternVLA-A1.5**: 11.15 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 7.14%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / InternVLA-A1.5**: 11.15 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 7.14%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2607.04988) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/InternVLA_A1_5/README.md) · [Source 4](https://github.com/InternRobotics/InternVLA-A-series)
 
@@ -3846,7 +4228,7 @@ Builds sparse evidence memory using foundational visual anchors and future-keyfr
 
 **Interpretation limits.** RoboTwin-MeM memory tasks differ from the standard 50-task benchmark.
 
-- **robodojo / EventVLA**: 4.97 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 2.81%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / EventVLA**: 4.97 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 2.81%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / EventVLA**: 40.66 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 65.58%, C2R 15.74%. RoboTwin-MeM memory tasks differ from the standard 50-task benchmark. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2606.20092) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EventVLA/README.md) · [Source 3](https://ganlin-yang.github.io/EventVLA.github.io/)
@@ -3915,7 +4297,7 @@ Places VLA policies within a complete robot-learning workflow covering data coll
 
 **Interpretation limits.** UMI data and deployment-stack settings affect results; model names cannot substitute for execution-frequency and input specifications.
 
-- **robodojo / Hy-Embodied-0.5-VLA**: 13.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Hy-Embodied-0.5-VLA**: 13.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2606.14409) · [Source 2](https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA)
 
@@ -3927,7 +4309,7 @@ A low-frequency video planner maintains rolling KV memory while a high-frequency
 
 **Interpretation limits.** The paper's 92.8% is not a result under this board's Clean50 protocol. The current 64.32% clean / 3.2% randomized result shows a large appearance-generalization gap.
 
-- **robodojo / AHA-WAM**: 4.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 2.39%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / AHA-WAM**: 4.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 2.39%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / AHA-WAM**: 33.76 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 64.32%, C2R 3.2%. The paper's 92.8% is not a result under this board's Clean50 protocol. The current 64.32% clean / 3.2% randomized result shows a large appearance-generalization gap. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2606.09811) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/AHA_WAM/README.md) · [Source 3](https://github.com/serene-sivy/AHA-WAM)
@@ -3975,7 +4357,7 @@ Combines bimanual dexterous teleoperation, embodiment-matched simulation data, a
 
 **Interpretation limits.** Dexterous two-hand and low-dimensional gripper tasks differ in complexity; simulation and real-world data contributions need independent ablations.
 
-- **robodojo / Dexora-1B**: 0.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Dexora-1B**: 0.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2605.18722)
 
@@ -4033,7 +4415,7 @@ Organizes control around an embodied-reasoning backbone, an open action tokenize
 
 **Interpretation limits.** Verify open data, models, and training stacks separately; geometric-reasoning time and action-expert time are not interchangeable.
 
-- **robodojo / MolmoAct2**: 8.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 5.03%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / MolmoAct2**: 8.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 5.03%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2605.02881)
 
@@ -4056,7 +4438,7 @@ Jointly predicts multiview RGB-D futures and actions; asynchronous denoising use
 
 **Interpretation limits.** The paper's original RoboTwin results and the current Clean50 board are not interchangeable. Predicting depth does not imply measured depth input.
 
-- **robodojo / X-WAM**: 7.69 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 3.83%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / X-WAM**: 7.69 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 3.83%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / X-WAM**: 47.91 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 69.98%, C2R 25.84%. The paper's original RoboTwin results and the current Clean50 board are not interchangeable. Predicting depth does not imply measured depth input. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2604.26694) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_WAM/README.md) · [Source 3](https://sharinka0715.github.io/X-WAM/)
@@ -4135,7 +4517,7 @@ Stops vision-language computation early based on intermediate-layer action consi
 
 **Interpretation limits.** Early-exit policies and hardware alter the speed-success tradeoff; maximum acceleration is not a constant across tasks.
 
-- **robodojo / A1**: 0.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / A1**: 0.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2604.05672)
 
@@ -4147,11 +4529,11 @@ Provides modular backbone and action-head infrastructure for combining VLMs or W
 
 **Interpretation limits.** The technical report describes a framework. The board does not identify the OFT, GR00T, or pi branch, so one branch cannot explain every reported result.
 
-- **robodojo / StarVLA-PI_v3**: 10.81 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 7.51%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / VLAct**: 10.65 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 7.58%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / StarVLA-GR00T**: 8.25 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 4.67%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / StarVLA-OFT**: 8.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 4.82%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / StarVLA**: 6.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 3.24%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / StarVLA-PI_v3**: 10.81 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 7.51%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / VLAct**: 10.65 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 7.58%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / StarVLA-GR00T**: 8.25 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 4.67%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / StarVLA-OFT**: 8.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 4.82%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / StarVLA**: 6.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 3.24%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / StarVLA**: 4.1 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 1.7%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 - **robotwin / starVLA**: 24.84 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 46.52%, C2R 3.16%. The technical report describes a framework. The board does not identify the OFT, GR00T, or pi branch, so one branch cannot explain every reported result. [Original results](https://robotwin-platform.github.io/leaderboard)
 
@@ -4207,7 +4589,7 @@ Organizes world-action modeling around actions, using future visual information 
 
 **Interpretation limits.** Evaluate action-centric efficiency gains alongside the video backbone, sampling steps, and hardware.
 
-- **robodojo / GigaWorld-Policy-0**: 6.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 3.27%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / GigaWorld-Policy-0**: 6.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 3.27%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2603.17240)
 
@@ -4219,7 +4601,7 @@ Retains joint video modeling during training but omits future-video generation a
 
 **Interpretation limits.** This board reports 77.76% clean / 1.92% randomized. Strong clean-scene performance does not establish robustness to randomized appearance; 190 ms refers to the paper's setup.
 
-- **robodojo / Fast-WAM**: 3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 2.03%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Fast-WAM**: 3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 2.03%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / FastWAM**: 39.84 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 77.76%, C2R 1.92%. This board reports 77.76% clean / 1.92% randomized. Strong clean-scene performance does not establish robustness to randomized appearance; 190 ms refers to the paper's setup. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2603.16666) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/FastWAM/README.md) · [Source 3](https://github.com/yuantianyuan01/FastWAM)
@@ -4299,7 +4681,7 @@ Combines embodied, web and driving data in pretraining, with a flow-matching act
 
 **Interpretation limits.** This is DM0, not an exact DM0.5 report. Table30 Specialist and Generalist evaluations are separate from RoboDojo scores.
 
-- **robodojo / DM0**: 0.45 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0.05%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / DM0**: 0.45 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 0.05%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / DM0**: 0 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
 [Source 1](https://arxiv.org/abs/2602.14974)
@@ -4323,7 +4705,7 @@ Jointly pretrains on vision-language and cross-embodiment robot data, adapts to 
 
 **Interpretation limits.** Real-time execution relies on joint training and deployment design; two precise bimanual real-robot tasks do not establish zero-shot performance on every task.
 
-- **robodojo / Xiaomi-Robotics-0**: 6.93 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 4.18%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Xiaomi-Robotics-0**: 6.93 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 4.18%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / Xiaomi-Robotics-0**: 7.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 3.9%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 - **robotwin / Xiaomi Robotics-0**: 40.54 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 62.86%, C2R 18.22%. Runtime depends on hardware and deployment settings; this board evaluates success rate only. [Original results](https://robotwin-platform.github.io/leaderboard)
 
@@ -4337,7 +4719,7 @@ Unifies six data sources into UniACT; action-manifold learning uses a DiT to pre
 
 **Interpretation limits.** ABot-M0 and the subsequent M0.5 must be recorded separately; this row is not M0.5.
 
-- **robodojo / ABot-M0**: 3.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 1.73%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / ABot-M0**: 3.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 1.73%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / Abot-M0**: 43.88 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 57.4%, C2R 30.36%. ABot-M0 and the subsequent M0.5 must be recorded separately; this row is not M0.5. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2602.11236) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Abot_M0/README.md) · [Source 3](https://github.com/amap-cvlab/ABot-Manipulation)
@@ -4395,7 +4777,7 @@ Pretrains a generalist policy on roughly 20,000 hours of real data from multiple
 
 **Interpretation limits.** The abstract and project page differ in the number of real-robot platforms. Downstream tasks use post-training demonstrations and are not fully zero-shot.
 
-- **robodojo / LingBot-VLA**: 5.5 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / LingBot-VLA**: 5.5 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2601.18692) · [Source 2](https://technology.robbyant.com/lingbot-vla)
 
@@ -4452,7 +4834,7 @@ Coordinates scene-understanding, visual-future, and action experts through share
 
 **Interpretation limits.** Joint prediction does not mean every expert uses identical data at every stage; keep static, dynamic, and simulation evaluations separate.
 
-- **robodojo / InternVLA-A1**: 2.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 1.08%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / InternVLA-A1**: 2.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 1.08%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / InternVLA-A1**: 12 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 7.2%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
 [Source 1](https://arxiv.org/abs/2601.02456)
@@ -4465,7 +4847,7 @@ Jointly models text, video, actions, and geometry, linking control to long-horiz
 
 **Interpretation limits.** Self-improvement primarily changes tools, skills, and instructions while WAM weights remain frozen. The PDF credits GensPI Technology, which differs from the repository organization. The initial release date remains unverified, so it is excluded from company News for now.
 
-- **robodojo / Motubrain 2.0**: 41.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 33.91%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Motubrain 2.0**: 41.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 33.91%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / Motubrain 2.0**: 87.29 Mean success (%); cotrain · RGB-D; official-snapshot; board update 2026-12-02. C2C 91.42%, C2R 83.16%. The board uses the DMD variant at 91.42/83.16; do not substitute the teacher's 90.66/80.30. Self-improvement edits orchestration while weights remain fixed. Preserve the board's measured-depth setting. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf) · [Source 2](https://github.com/shengshu-ai/Motubrain-2.0)
@@ -4490,7 +4872,7 @@ Encodes actions as image patches, directly reusing an image-generation backbone'
 
 **Interpretation limits.** Organizes multisource data by atomic skills and post-trains separately for each benchmark. Awomo-0.6 must not be linked to this 0.5 report. The previously misattributed arXiv identifier 2609.25961 belongs to PatchWAM.
 
-- **robodojo / Awomo-0.5**: 35.34 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 29.64%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Awomo-0.5**: 35.34 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 29.64%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) · [Source 2](https://awomo-westlakedi.github.io/Awomo-0.5-page/)
 
@@ -4586,7 +4968,7 @@ Aligns intermediate VLA visual features with a frozen 3D model's geometric repre
 
 **Interpretation limits.** First released in 2025. Training-only depth/geometric supervision must not be labeled as measured depth input at inference.
 
-- **robodojo / Spatial Forcing**: 12.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 8.04%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Spatial Forcing**: 12.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 8.04%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / Spatial Forcing**: 51.96 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 77.18%, C2R 26.74%. First released in 2025. Training-only depth/geometric supervision must not be labeled as measured depth input at inference. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2510.12276) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spatial_Forcing/README.md) · [Source 3](https://spatial-forcing.github.io/)
@@ -4599,7 +4981,7 @@ Uses learnable soft prompts for each data source, with standard Transformers and
 
 **Interpretation limits.** First released in 2025; a single ALOHA benchmark cannot establish cross-embodiment capability by itself.
 
-- **robodojo / X-VLA**: 10.13 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 6.52%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / X-VLA**: 10.13 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 6.52%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / X-VLA**: 7.6 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 3.3%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 - **robotwin / X-VLA**: 44.45 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 67.96%, C2R 20.95%. First released in 2025; a single ALOHA benchmark cannot establish cross-embodiment capability by itself. [Original results](https://robotwin-platform.github.io/leaderboard)
 - **libero / x-VLA**: 98.1 Success (%); Primary · x-VLA; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Full X-VLA configuration, distinct from the separately reported PEFT/LoRA setting. [Original results](https://arxiv.org/html/2510.10274v1)
@@ -4673,7 +5055,7 @@ Combines a cross-embodiment open-world dataset with a dual-system vision-languag
 
 **Interpretation limits.** This report resolves the explicitly named RoboDojo G0 model. Unversioned RoboTwin GalaxeaVLA still needs checkpoint confirmation; G0 is not G0.5. First published in 2025.
 
-- **robodojo / GalaxeaVLA (G0)**: 5.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / GalaxeaVLA (G0)**: 5.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / GalaxeaVLA (G0)**: 9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 4.4%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
 [Source 1](https://arxiv.org/abs/2509.00576)
@@ -4686,7 +5068,7 @@ Uses human manipulation experience to learn bimanual diffusion policies, supplem
 
 **Interpretation limits.** Keep human-to-robot action mappings and post-training data volume traceable.
 
-- **robodojo / H-RDT**: 0.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0.12%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / H-RDT**: 0.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 0.12%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2507.23523)
 
@@ -4721,7 +5103,7 @@ Explores compact, accessible vision-language-action policies and asynchronous ex
 
 **Interpretation limits.** RoboDojo Single Task rows must be separated from multitask policies.
 
-- **robodojo / SmolVLA (Single Task)**: 1.82 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-09. Full success rate: 0.85%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / SmolVLA (Single Task)**: 1.82 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-14. Full success rate: 0.85%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **libero / smolVLA(0.45b)**: 87.3 Success (%); Primary · smolVLA(0.45b); primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. 0.45B model, multitask simulation training, initialized from the VLM without robotics pretraining for this experiment. RoboDojo Single Task conditions do not apply to this row. [Original results](https://arxiv.org/html/2506.01844v1)
 
 [Source 1](https://arxiv.org/abs/2506.01844)
@@ -4745,7 +5127,7 @@ Jointly trains on heterogeneous robot, web, and high-level semantic tasks to pre
 
 **Interpretation limits.** First released in 2025; not classified as a new 2026 paper.
 
-- **robodojo / Pi-05**: 11.44 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 6.93%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Pi-05**: 11.44 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 6.93%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / Pi-05**: 22.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 12.8%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 - **robotwin / π0.5**: 58.33 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 70.66%, C2R 46%. First released in 2025; not classified as a new 2026 paper. [Original results](https://robotwin-platform.github.io/leaderboard)
 - **libero / Pi0.5**: 96.85 Success (%); Primary · Pi0.5; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Full-dataset SFT baseline in the pi_RL evaluation paper, not Flow-Noise online RL or the original pi0.5 introduction. The paper prints 96.9%; 96.85% is the unrounded mean. [Original results](https://arxiv.org/html/2510.25889)
@@ -4772,7 +5154,7 @@ Builds large-scale robot manipulation data and a training/evaluation platform fo
 
 **Interpretation limits.** GO-3 Nano's reference to GE-Act does not establish a separate report for Nano; register each version independently.
 
-- **robodojo / GO-1**: 0.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0.53%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / GO-1**: 0.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 0.53%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2503.06669)
 
@@ -4784,7 +5166,7 @@ Optimizes OpenVLA's action representations, output heads, and training recipe fo
 
 **Interpretation limits.** Subsequent RL methods retrain the same base model; not all OpenVLA-OFT results correspond to the same checkpoint.
 
-- **robodojo / OpenVLA-OFT**: 0.21 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / OpenVLA-OFT**: 0.21 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **libero / OpenVLA-OFT**: 97.1 Success (%); Primary · OpenVLA-OFT; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Separate suite-specific LoRA fine-tuning, unsuccessful demonstrations filtered, best evaluated checkpoint selected. Third-person/wrist images, proprioception, language, continuous L1 actions, chunk length eight, full-chunk execution; 500 trials per suite. [Original results](https://arxiv.org/html/2502.19645v1)
 
 [Source 1](https://arxiv.org/abs/2502.19645) · [Source 2](https://openvla-oft.github.io/)
@@ -4819,7 +5201,7 @@ Adds flow-matching action generation to a pretrained VLM, with cross-robot train
 
 **Interpretation limits.** First released in 2024; a 2026 revision does not make it a new 2026 model. This board uses task-specific SFT.
 
-- **robodojo / Pi-0**: 3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 1.53%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Pi-0**: 3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 1.53%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / Pi-0**: 5.8 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-09. Full success rate: 1.7%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 - **robotwin / π0**: 31.38 Mean success (%); sft · RGB; official-snapshot; board update 2026-12-02. C2C 46.42%, C2R 16.34%. First released in 2024; a 2026 revision does not make it a new 2026 model. This board uses task-specific SFT. [Original results](https://robotwin-platform.github.io/leaderboard)
 - **libero / Pi0**: 94.15 Success (%); Primary · Pi0; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Fine-tuned pi0 baseline in the OFT evaluation paper, with third-person/wrist images, proprioception and language. The paper prints 94.2%; 94.15% is the unrounded mean. Model-introduction and score sources are different. [Original results](https://arxiv.org/html/2502.19645v1)
@@ -4834,7 +5216,7 @@ Combines a diffusion Transformer with a physically interpretable unified action 
 
 **Interpretation limits.** This board row uses a separately fine-tuned checkpoint for each task and must be separated from cotrain results.
 
-- **robodojo / RDT**: 0.51 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0.13%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / RDT**: 0.51 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 0.13%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / RDT**: 24.11 Mean success (%); sft · RGB; official-snapshot; board update 2026-12-02. C2C 34.5%, C2R 13.72%. This board row uses a separately fine-tuned checkpoint for each task and must be separated from cotrain results. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2410.07864) · [Source 2](https://rdt-robotics.github.io/rdt-robotics/)
@@ -4858,7 +5240,7 @@ Studies low-latency, data-efficient robot manipulation through a compact vision-
 
 **Interpretation limits.** Compare small-model speed and data efficiency with task, hardware, and pretraining volume held in view.
 
-- **robodojo / TinyVLA**: 0.22 Task progress score; sim · Policy; official-snapshot; board update 2026-12-09. Full success rate: 0.07%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / TinyVLA**: 0.22 Task progress score; sim · Policy; official-snapshot; board update 2026-12-14. Full success rate: 0.07%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
 [Source 1](https://arxiv.org/abs/2409.12514)
 
@@ -4926,7 +5308,7 @@ Uses a Transformer to generate action chunks, reducing accumulated errors in lon
 
 **Interpretation limits.** A 2023 baseline trained separately for each task on this board; separate it from multitask foundation-model protocols.
 
-- **robodojo / ACT (Single Task)**: 1.08 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-09. Full success rate: 0.47%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / ACT (Single Task)**: 1.08 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-14. Full success rate: 0.47%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robotwin / ACT**: 15.74 Mean success (%); sft · RGB; official-snapshot; board update 2026-12-02. C2C 29.74%, C2R 1.74%. A 2023 baseline trained separately for each task on this board; separate it from multitask foundation-model protocols. [Original results](https://robotwin-platform.github.io/leaderboard)
 
 [Source 1](https://arxiv.org/abs/2304.13705) · [Source 2](https://tonyzhaozh.github.io/aloha/)

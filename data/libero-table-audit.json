@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -1076,6 +1076,139 @@
       },
       "checkedAt": "2026-12-14",
       "protocol": "The [0,6] configuration reports 2.10 times baseline speed. The uncached baseline scores 96.90%. Other refresh settings are separate ablations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:star-native",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.17522",
+      "location": "Tables 1 and 4",
+      "score": 34.5,
+      "details": {
+        "spatial": 18,
+        "object": 50,
+        "goal": 44,
+        "long": 26
+      },
+      "checkedAt": "2026-12-15",
+      "protocol": "69 successes in 200 cases. Each suite uses 50 initial states.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:harness-cc",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2607.08448",
+      "location": "Table 2",
+      "score": 96,
+      "details": {
+        "spatial": 97,
+        "object": 100,
+        "goal": 94,
+        "long": 93
+      },
+      "checkedAt": "2026-12-15",
+      "protocol": "Ten seeds per task with the frozen pi05_libero130_fullshot backend. The paper identifies the coding agent as CC.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:harness-codex",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2607.08448",
+      "location": "Table 3",
+      "score": 72.1,
+      "details": {},
+      "checkedAt": "2026-12-15",
+      "protocol": "Four suites with instruction redirection and position swaps, including LIBERO-10. Comparisons missing the two long-horizon cells have different coverage.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:harness-cc",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2607.08448",
+      "location": "Table 3",
+      "score": 82.4,
+      "details": {},
+      "checkedAt": "2026-12-15",
+      "protocol": "Four suites with instruction redirection and position swaps, including LIBERO-10. Comparisons missing the two long-horizon cells have different coverage.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:lento",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.18627",
+      "location": "Table 1 and Table 9",
+      "score": 84.87,
+      "details": {},
+      "checkedAt": "2026-12-15",
+      "protocol": "Agent trained on executable cells. The training mixture includes LIBERO-130 and RoboTwin. The table reports aggregate success without a four-suite breakdown or an official rank.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:lento",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.18627",
+      "location": "Table 1 and Table 9",
+      "score": 76.67,
+      "details": {},
+      "checkedAt": "2026-12-15",
+      "protocol": "Agent trained on executable cells. The training mixture includes LIBERO-130 and RoboTwin. The table reports aggregate success without a four-suite breakdown or an official rank.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:apxinf-race",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.20788",
+      "location": "Tables I and II",
+      "score": 86.8,
+      "details": {},
+      "checkedAt": "2026-12-15",
+      "protocol": "Search uses seed 0. Evaluation uses seed 1 with three repeats. Table II reports 3.73 cloud calls and 416 seconds per episode.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:gla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.18079",
+      "location": "Table 2 and simulation setup",
+      "score": 99.2,
+      "details": {
+        "spatial": 99.4,
+        "object": 100,
+        "goal": 98.6,
+        "long": 98.8
+      },
+      "checkedAt": "2026-12-15",
+      "protocol": "One policy trained jointly for 30,000 steps. The authors specify 20 episodes per task on the first three suites and 50 on Long. Keep their reported cells and average.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:gla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.18079",
+      "location": "Table 4 and evaluation setup",
+      "score": 92.9,
+      "details": {
+        "background": 98.7,
+        "camera": 83.7,
+        "language": 92.1,
+        "layout": 88.7,
+        "lighting": 99.1,
+        "noise": 94.4,
+        "robot": 97
+      },
+      "checkedAt": "2026-12-15",
+      "protocol": "Reuses the standard LIBERO checkpoint. The episode count differs from the 10,030 trials reported by other studies.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-para:primary:gla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.18079",
+      "location": "Table 1 and evaluation setup",
+      "score": 85,
+      "details": {},
+      "checkedAt": "2026-12-15",
+      "protocol": "Maximum 300 steps per episode using the standard LIBERO checkpoint with no further training.",
       "metric": "Success (%)"
     }
   ]

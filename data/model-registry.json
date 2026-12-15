@@ -286,12 +286,14 @@
     "officialStarred": false,
     "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
-    "limits": null,
+    "limits": "The starRoboEval paper measures a different harness on all 42 tasks. It cannot establish the board submission.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GPT_6_Astra_Direct_EEF/README.md"
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GPT_6_Astra_Direct_EEF/README.md",
+      "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
+      "https://arxiv.org/abs/2612.17522"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-15"
   },
   {
     "id": "robodojo:DM0.5",
@@ -1697,12 +1699,13 @@
     "isAgent": true,
     "officialStarred": true,
     "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
-    "method": null,
-    "limits": null,
+    "method": "The official audit documents task-specific programs and controllers.",
+    "limits": "The official asterisk excludes this agent from standard ranks. Use the corrected December 14 progress and success values.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-15"
   },
   {
     "id": "robodojo:ResWAM",
@@ -3354,17 +3357,18 @@
     "paper": null,
     "paperRelation": "unresolved",
     "project": null,
-    "type": "unknown",
+    "type": "wam",
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": "The official chart identifies the checkpoint and contributor. No exact formal report has been verified.",
-    "method": "Official simulation Policy entry from LogicOrigin.",
+    "method": "The official simulation chart identifies a world action model. Exact paper unverified.",
     "limits": "Progress and complete-task success are separate board metrics. Simulation evidence does not establish physical performance.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "https://robodojo-benchmark.com/leaderboard?bench=sim"
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js"
     ],
-    "verifiedAt": "2026-12-11"
+    "verifiedAt": "2026-12-15"
   },
   {
     "id": "robodojo:WALL-WM-2.0-Preview",
@@ -3386,5 +3390,51 @@
       "https://huggingface.co/x-square-robot/wall-wm-2.0-robodojo"
     ],
     "verifiedAt": "2026-12-12"
+  },
+  {
+    "id": "robodojo:HarnessVLA",
+    "benchmarkId": "robodojo",
+    "model": "HarnessVLA",
+    "paperId": "2607-08448",
+    "paper": "https://arxiv.org/abs/2607.08448",
+    "paperRelation": "family_report",
+    "project": "https://github.com/RLinf/RPent",
+    "type": "agent-wam",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": null,
+    "method": "RPent combines an agent with learned control. The board classifies this submission as an agent with a world action model.",
+    "limits": "Official asterisk for task-specific time budgets. The four-category Agent average excludes Open. The RPent paper describes the method family. Its exact December configuration is unverified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
+      "https://github.com/RLinf/RPent",
+      "https://arxiv.org/abs/2607.08448"
+    ],
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "robodojo:PhysBrain-1.5-VLA-3B",
+    "benchmarkId": "robodojo",
+    "model": "PhysBrain-1.5-VLA-3B",
+    "paperId": "2609-14973",
+    "paper": "https://arxiv.org/abs/2609.14973",
+    "paperRelation": "family_report",
+    "project": "https://github.com/DeepCybo-PhysAI/PhysBrain-1.5-VLA-3B",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "A bimanual controller uses the PhysBrain 1.5-2B backbone with camera images, robot state and text.",
+    "limits": "The board evaluated model.pt on 42 tasks with three seeds. The later model-1214.pt reports 53.21 progress and 48.17% success outside this board row. The September paper describes the backbone.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
+      "https://github.com/DeepCybo-PhysAI/PhysBrain-1.5-VLA-3B",
+      "https://arxiv.org/abs/2609.14973"
+    ],
+    "verifiedAt": "2026-12-15"
   }
 ]

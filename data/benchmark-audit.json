@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "coverage": {
-    "robodojo-sim": 85,
+    "robodojo-sim": 87,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 75,
-    "benchmark-resources": 63,
+    "libero-primary-tables": 85,
+    "benchmark-resources": 69,
     "unresolved-model-reports": 36
   },
   "knownIssues": [
@@ -20,7 +20,7 @@
     {
       "leaderboard": "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "data": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-CvH5aL0l.js",
+      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
       "benchmarkPaper": "https://arxiv.org/abs/2607.04434"
     },
     "https://robotwin-platform.github.io/data/robotwin_leaderboard.json"
@@ -420,12 +420,38 @@
       "model": "WALL-WM-2.0-Preview",
       "relation": "unresolved",
       "reason": "The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "HarnessVLA",
+      "relation": "family_report",
+      "reason": "Official asterisk for task-specific time budgets. The four-category Agent average excludes Open. The RPent paper describes the method family. Its exact December configuration is unverified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
+        "https://github.com/RLinf/RPent",
+        "https://arxiv.org/abs/2607.08448"
+      ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "PhysBrain-1.5-VLA-3B",
+      "relation": "family_report",
+      "reason": "The board evaluated model.pt on 42 tasks with three seeds. The later model-1214.pt reports 53.21 progress and 48.17% success outside this board row. The September paper describes the backbone.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
+        "https://github.com/DeepCybo-PhysAI/PhysBrain-1.5-VLA-3B",
+        "https://arxiv.org/abs/2609.14973"
+      ]
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-14",
-    "robodojo": "All 85 simulation and 14 physical entries match the published source. No new exact paper for Spirit v1.5 or HWM-0 Preview.",
-    "robotwin": "All 39 entries, 50 task definitions and 26 timeline records match. Separate the five-task RAS-WAM test, the two depth-conditioned SeGo-WAM recipes and the memory study.",
-    "libero": "Checked SeGo-WAM, RAS-WAM, RMR-VLA and C³ache tables. Preserve differences in inputs, task counts and aggregation. Community rows remain unchanged."
+    "checkedAt": "2026-12-15",
+    "robodojo": "Compared 87 simulation and 14 physical entries. Added PhysBrain-1.5-VLA-3B and starred HarnessVLA. Updated ME_Brain_RSI and preserved the separate progress and success metrics.",
+    "robotwin": "All 39 entries, 50 tasks and 26 timeline items match. New observations retain paper-specific trial budgets and agent protocols.",
+    "libero": "Checked original tables for GLA, Lento 1.0, Harness VLA, APXInf-RACE and starRoboEval. Keep Plus, Para and PRO separate from standard evaluations. No community verification upgrades."
   }
 }

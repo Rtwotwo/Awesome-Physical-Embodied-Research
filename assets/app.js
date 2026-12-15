@@ -157,7 +157,9 @@ function renderLeaderboard() {
     let detail = Object.entries(entry.details || {})
       .map(([key, value]) => `${detailLabels[key] ?? key}: ${value}${detailUnits[key] ?? (Number.isFinite(value) ? '%' : '')}`)
       .join(' / ');
-    if (entry.benchmarkId === 'robodojo') detail = `SR ${entry.successRate}%`;
+    if (entry.benchmarkId === 'robodojo') {
+      detail = Number.isFinite(entry.successRate) ? `SR ${entry.successRate}%` : entry.metric;
+    }
     if (entry.benchmarkId === 'robotwin' && Number.isFinite(entry.details?.clean) && Number.isFinite(entry.details?.randomized)) {
       detail = `C2C ${entry.details.clean}% / C2R ${entry.details.randomized}%`;
     }

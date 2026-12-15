@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-14. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-15. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -79,6 +79,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **Which signals survive deployment?** [RAS-WAM](https://arxiv.org/html/2612.18449) uses task masks to weight video training losses and generates actions without synthesizing future frames. [SeGo-WAM](https://arxiv.org/html/2611.35609) still predicts future semantics and depth alongside actions. Its simulator provides ground-truth depth. On hardware it estimates depth from color images.
 - **What does the controller remember?** [RMR-VLA](https://arxiv.org/html/2611.30145) writes and updates text traces, then learns from rollout rewards on trace tokens. [M²-WAM](https://arxiv.org/html/2611.33710) retains recent observations and executed actions while compressing older events. [C³ache](https://arxiv.org/html/2606.08962) saves denoising computations across chunks to reduce inference cost. Its timing result measures computational reuse.
 - **What changes between attempts?** [AgentAssemble](https://arxiv.org/html/2611.40798) revises instructions for constructing articulated assets. [Harness4D](https://arxiv.org/html/2612.08678) checks and revises reconstructed scenes. Both evaluate digital artifacts. Their reported improvements cannot establish a gain in physical task completion.
+
+## December 15 evidence update
+
+- **What improves after deployment?** [Self-Shot](https://arxiv.org/html/2612.20074) assembles a demonstration from past interactions. [Nav-RUA](https://arxiv.org/html/2612.20497) retains a spatial atlas. [Thinker-RSI](https://arxiv.org/html/2612.18668) separates memory guidance from training on verified action segments and subsequent observations. On the same two tasks, success rises from 60% to 80% with memory guidance and to 90% with both updates. The wider ten-task study uses a separate baseline.
+- **How much work runs remotely?** [Lento 1.0](https://arxiv.org/html/2612.18627) reduces the action interface and visual history. [APXInf-RACE](https://arxiv.org/html/2612.20788) routes decisions between local and remote models. On LIBERO-PRO it reduces cloud calls from 18.35 to 3.73 per episode while total time rises from 225 to 416 seconds.
+- **How is the future used?** [WorldMemory](https://arxiv.org/html/2612.18403) reconstructs past clips and predicts future scenes during training. [Visual Thought Action](https://arxiv.org/html/2612.19032) generates a visual plan and reuses it for multiple actions. [Bri4Dge](https://arxiv.org/html/2612.19475) lets an agent edit predicted trajectories before regeneration.
+- **Which model earned the score?** [DeepCybo](https://github.com/DeepCybo-PhysAI/PhysBrain-1.5-VLA-3B) identifies the exact default weights evaluated by RoboDojo. The original [PhysBrain 1.5 report](https://arxiv.org/html/2609.14973) describes the backbone. Preserve the distinction between that report, the board submission and the later checkpoint.
 
 ## Evidence issues and follow-up
 

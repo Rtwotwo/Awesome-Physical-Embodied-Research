@@ -1,5 +1,42 @@
 [
   {
+    "id": "industry-2612-18668",
+    "paperId": "2612-18668",
+    "title": "Thinker-RSI",
+    "published": "2026-12-11",
+    "discovered": "2026-12-15",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/html/2612.18668",
+    "summary": "Combines a reasoning agent, a skill library and a real-time controller. Harness updates retrieve past evidence and revise recovery guidance. Policy updates train on verified action segments and observed outcomes.",
+    "company": "UBTECH",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://thinkercosmos.ubtrobot.com/thinker-rsi",
+      "https://arxiv.org/html/2612.18668",
+      "https://arxiv.org/abs/2612.18668"
+    ]
+  },
+  {
+    "id": "industry-2612-18550",
+    "paperId": "2612-18550",
+    "title": "EmbodiChain",
+    "published": "2026-12-11",
+    "discovered": "2026-12-15",
+    "type": "technical-report",
+    "reportKind": "platform-report",
+    "url": "https://arxiv.org/html/2612.18550",
+    "summary": "Combines scene reconstruction, generative task construction, simulation and model training in one platform. The report measures scene coverage, simulation costs and transfer separately.",
+    "company": "DexForce",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://github.com/DexForce/EmbodiChain",
+      "https://arxiv.org/html/2612.18550",
+      "https://arxiv.org/abs/2612.18550",
+      "https://dexforce.github.io/embodichain-site/downloads/2026-12-11/EmbodiChain-Technical-Report.pdf"
+    ]
+  },
+  {
     "id": "industry-2612-13193",
     "paperId": "2612-13193",
     "title": "Robota-RSI",
@@ -465,6 +502,24 @@
       "https://arxiv.org/abs/2610.27040",
       "https://github.com/DAXIAORobotics/ACE-Brain-0.6",
       "https://arxiv.org/pdf/2610.27040"
+    ]
+  },
+  {
+    "id": "industry-2609-14973",
+    "paperId": "2609-14973",
+    "title": "PhysBrain 1.5",
+    "published": "2026-09-14",
+    "discovered": "2026-12-15",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/html/2609.14973",
+    "summary": "Encodes text, end-effector motion and dense visual targets as discrete sequences. Shared next-token training connects physical understanding, action generation and visual prediction.",
+    "company": "DeepCybo",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://deepcybo-physai.github.io/PhysBrain-1.5/",
+      "https://arxiv.org/html/2609.14973",
+      "https://arxiv.org/abs/2609.14973"
     ]
   },
   {

@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-14**. **58** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-15**. **61** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -8,6 +8,8 @@ Coverage: **2026-01-01—2026-12-14**. **58** complete company technical reports
 
 | Date | Company | Technical report | Technical focus |
 |---|---|---|---|
+| 2026-12-11 | UBTECH | [Thinker-RSI](https://arxiv.org/html/2612.18668) | Combines a reasoning agent, a skill library and a real-time controller. Harness updates retrieve past evidence and revise recovery guidance. Policy updates train on verified action segments and observed outcomes. |
+| 2026-12-11 | DexForce | [EmbodiChain](https://arxiv.org/html/2612.18550) | Combines scene reconstruction, generative task construction, simulation and model training in one platform. The report measures scene coverage, simulation costs and transfer separately. |
 | 2026-12-08 (report release) | NVIDIA | [Robota-RSI](https://arxiv.org/pdf/2612.13193) | Consolidates agent-authored tools into reusable skills and adapts harness strategies through execution feedback while holding model weights fixed. |
 | 2026-12-04 (report release) | Amazon | [FAR-1](https://far.amazon/FAR_1_tech_report.pdf) | An autoregressive any-to-any model with native support for text, images, depth, segmentation, and robot actions, providing a shared foundation for embodied perception, understanding, and world generation. |
 | 2026-12-04 | RoboScience | [BennuFork](https://arxiv.org/pdf/2612.07080) | Forks and selects agent-developed robot programs against held-out layouts to produce controllers that run without language-model inference. |
@@ -44,6 +46,12 @@ Coverage: **2026-01-01—2026-12-14**. **58** complete company technical reports
 | 2026-10-24 | Manifold AI | [WorldScape-R²SI](https://r2si.worldscape.io/report.pdf) | Improves a robot agent by revising reusable skills and retraining a reactive controller from selected execution records. |
 | 2026-10-23 | Alibaba DAMO | [RynnUnify](https://arxiv.org/pdf/2610.32965) | Interleaved video-language reasoning connects spatial understanding to long-horizon visual planning, with extensions for agent decisions and world-action modeling. |
 | 2026-10-19 | ACE Robotics | [ACE-Brain-0.6](https://arxiv.org/pdf/2610.27040) | Constructs verifiable spatial grounding supervision at scale to improve a compact embodied reasoning model. |
+
+## 2026-09
+
+| Date | Company | Technical report | Technical focus |
+|---|---|---|---|
+| 2026-09-14 | DeepCybo | [PhysBrain 1.5](https://arxiv.org/html/2609.14973) | Encodes text, end-effector motion and dense visual targets as discrete sequences. Shared next-token training connects physical understanding, action generation and visual prediction. |
 
 ## 2026-08
 

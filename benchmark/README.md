@@ -1,12 +1,12 @@
 # Benchmark Guide
 
-Checked 2026-12-14. This catalog covers **63 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-15. This catalog covers **69 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
 ## What the results cover
 
-The published snapshots contain 85 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
+The published snapshots contain 87 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
 
 RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark protocols; the community index used for discovery is not an official overall model ranking. Other resources below have protocol documentation, but no new model-score snapshot is claimed for them. A benchmark resource, simulator platform, challenge edition, and model-score index are distinct objects.
 
@@ -35,6 +35,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [ManipRelaD](https://arxiv.org/html/2612.10335) | 3,036 multi-view tabletop scenes | Object detection precision and relationship F1 |
 | [DebrisBench](https://github.com/jiuyixu25/DebrisBench) | 100 test scenes per tier or set and 84 pieces in the physical trial | Pile clearance rate |
 | [OPTIC](https://xianjiedai.github.io/what-to-follow-page) | 3 suites, 3 generalization levels and 3 demonstration types | Success by demonstration type |
+| [TakeOver-520](https://roboverify.github.io/) | 520 failure cases from 35 tasks across RoboDojo, RoboCasa and PolaRiS | Recovery success |
 
 ### Long-Horizon and Memory
 
@@ -50,6 +51,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [EmbodiedMonitor](https://arxiv.org/html/2611.37053) | 41,321 instances, 39 scenes and 152 object categories | Confidence discrimination by phase, including within-trajectory AUROC |
 | [EmbRSI-Bench](https://arxiv.org/html/2612.08379) | 60 curated tasks and 1,600 procedurally generated tasks | Pass counts, regressions and interaction cost |
 | [RoboMME](https://robomme.github.io/) | 16 tasks and 1,600 demonstrations | Task success rate |
+| [SABench](https://memorydp.github.io/) | 4 simulated tasks in clean and randomized conditions | Task success rate |
 
 ### Embodied Navigation
 
@@ -90,6 +92,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [SafeCasa](https://arxiv.org/html/2611.38430) | 975 training, 140 teleoperated test and 249 policy-rollout test trajectories | Safety classification F1 and onset localization |
 | [LumiBench](https://arxiv.org/html/2612.01180) | 10 tasks and 9 lighting perturbations | Success by lighting condition and mean retention |
 | [EmbodiVerse](https://arxiv.org/html/2612.04362) | 1,000 tasks across 143 embodiments | Task success, elapsed simulation time and API cost |
+| [CollaParte](https://worv-ai.github.io/collaparte/) | 10 tasks and 2,000 simulated episodes per policy | Success by timing condition |
+| [roboSEUBench](https://arxiv.org/html/2612.17848) | 38 single-event upsets across multiple simulators | Success after disturbance |
 
 ### Household and Mobile Manipulation
 
@@ -99,6 +103,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [BEHAVIOR-1K / 2026 Challenge](https://behavior.stanford.edu/) | 1,000 activity definitions; 2026 challenge: 100 tasks / 7 scenes | Task success score with BDDL partial credit |
 | [ALFRED](https://askforalfred.com/) | 25,743 directives / 8,055 demos / 7 task types / 120 scenes | Task success / goal-condition success; path-weighted variants |
 | [LBJ-Bench](https://github.com/TrustAIRLab/LBJ-Bench) | 91 hazard scenes and 12 control scenes | Task completion, adverse outcomes and refusal |
+| [Nav2Manip-Bench](https://pku-epic.github.io/Nav2Manip-Web/) | 1,600 episodes in 40 scenes across 4 splits | Violation-free success rate |
 
 ### Real-World Evaluation
 
@@ -109,6 +114,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [DexRemo](https://dexremo.github.io/) | 9 physical tasks across 3 constraint families | Task-specific physical removal or retrieval success |
 | [PhAIL](https://phail.ai/) | 289 eligible DROID instructions, 266 represented in the reported physical study | Calibrated completion rate with 95% confidence intervals |
 | [FoosBench](https://arxiv.org/html/2612.15836) | 2 complementary protocols on a physical foosball table | Open Play Elo and Simon Says corrected success |
+| [CurrentDojo](https://current-robotics.com/currentdojo) | 18 tasks on 4 physical platforms across 6 capabilities | Mean task progress and full completion |
 
 ## Evaluation details
 
@@ -867,6 +873,78 @@ FireWorld simulates changing hazards. FireNav evaluates team search with visual,
 **Limits.** Table 4 mixes one-seed and three-seed experiments with explicit markers. Physical quadruped tests use simulated hazards.
 
 [Source 1](https://arxiv.org/html/2612.12106) · [Source 2](https://arxiv.org/abs/2612.12106)
+
+### CurrentDojo
+
+[Paper / report](https://arxiv.org/abs/2612.19531) · benchmark
+
+Measures instruction following, active perception, locomotion with manipulation, terrain traversal, dexterity and tool use. Tasks receive equal weight.
+
+**Protocol.** Unitree G1, Tianji M6S with dexterous hands, fixed and mobile YAM
+
+**Limits.** A high partial progress score can coexist with failed completions. The platforms have different action interfaces.
+
+[Source 1](https://arxiv.org/html/2612.19531) · [Source 2](https://arxiv.org/abs/2612.19531)
+
+### Nav2Manip-Bench
+
+[Paper / report](https://arxiv.org/abs/2612.20732) · benchmark
+
+Measures continuous navigation followed by grasping. Fine and coarse instructions receive separate averages.
+
+**Protocol.** Seen and unseen environments with short and long routes
+
+**Limits.** The simulator results and zero-shot physical demonstrations have different coverage.
+
+[Source 1](https://arxiv.org/html/2612.20732) · [Source 2](https://arxiv.org/abs/2612.20732)
+
+### CollaParte
+
+[Paper / report](https://arxiv.org/abs/2612.17541) · [Official code](https://github.com/worv-ai/collaparte) · benchmark
+
+Tests whether the controller can wait for its partner before continuing. Compare original timing, pause ranges and speed changes independently.
+
+**Protocol.** One controlled arm and a partner whose motion can pause or change speed
+
+**Limits.** Privileged information and physical pause interventions use separate protocols.
+
+[Source 1](https://arxiv.org/html/2612.17541) · [Source 2](https://arxiv.org/abs/2612.17541)
+
+### TakeOver-520
+
+[Paper / report](https://arxiv.org/abs/2611.40769) · [Official code](https://github.com/roboverify/roboverify) · benchmark
+
+Uses 220, 180 and 120 episodes with control budgets of 300, 400 and 300 respectively.
+
+**Protocol.** A recovery agent takes over from failed policy states in three simulators
+
+**Limits.** The starting distribution is selected by policy failure. Native and subgoal checks differ by suite.
+
+[Source 1](https://arxiv.org/html/2611.40769) · [Source 2](https://arxiv.org/abs/2611.40769)
+
+### SABench
+
+[Paper / report](https://arxiv.org/abs/2612.20459) · [Official code](https://github.com/MemoryDP/MemoryDP) · benchmark
+
+Tests whether policies recover the relevant event from observation and action history when present observations are ambiguous.
+
+**Protocol.** Repeated visual observations with different correct next actions
+
+**Limits.** Report the clean and randomized variants separately. The accompanying RMBench comparison covers only five tasks.
+
+[Source 1](https://arxiv.org/html/2612.20459) · [Source 2](https://arxiv.org/abs/2612.20459)
+
+### roboSEUBench
+
+[Paper / report](https://arxiv.org/abs/2612.17848) · benchmark
+
+Compares programs, continuously queried agents and on-demand recovery. Count synthesis, nominal runtime and intervention costs separately.
+
+**Protocol.** Single disturbances interrupt ongoing manipulation
+
+**Limits.** Single-event trials leave compound disturbances open. The physical xArm7 test has a separate evaluation budget.
+
+[Source 1](https://arxiv.org/html/2612.17848) · [Source 2](https://arxiv.org/abs/2612.17848)
 
 ## Remaining exact-report gaps
 

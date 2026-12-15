@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-14",
-  "verifiedAt": "2026-12-14",
+  "coverageEnd": "2026-12-15",
+  "verifiedAt": "2026-12-15",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -31,6 +31,73 @@
     "XPeng Robotics"
   ],
   "entries": [
+    {
+      "paperId": "2612-18668",
+      "date": "2026-12-11",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-11",
+      "companies": [
+        "UBTECH"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Combines a reasoning agent, a skill library and a real-time controller. Harness updates retrieve past evidence and revise recovery guidance. Policy updates train on verified action segments and observed outcomes.",
+      "companyEvidence": "The UBTECH project identifies the system and the December 11 Thinker Team document explicitly identifies itself as a technical report. It documents the control stack, learning mechanisms and hardware evaluation.",
+      "sources": [
+        "https://thinkercosmos.ubtrobot.com/thinker-rsi",
+        "https://arxiv.org/html/2612.18668",
+        "https://arxiv.org/abs/2612.18668"
+      ],
+      "verifiedAt": "2026-12-15",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://thinkercosmos.ubtrobot.com/thinker-rsi",
+        "documentUrl": "https://arxiv.org/html/2612.18668",
+        "sections": [
+          "3.1 Harness architecture",
+          "3.2–3.3 Memory reuse and policy learning",
+          "4.2 Manipulation experiments",
+          "4.4 Real-world hybrid control"
+        ],
+        "scope": "Tables 1 and 2 use different task subsets. Table 8 covers physical Walker C1 trials. Token and call averages condition on success.",
+        "checkedAt": "2026-12-15",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "2612-18550",
+      "date": "2026-12-11",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-11",
+      "companies": [
+        "DexForce"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Combines scene reconstruction, generative task construction, simulation and model training in one platform. The report measures scene coverage, simulation costs and transfer separately.",
+      "companyEvidence": "DexForce publishes the full platform technical report from its official repository. The document describes simulation, task generation, model training and measured performance under specified hardware conditions.",
+      "sources": [
+        "https://github.com/DexForce/EmbodiChain",
+        "https://arxiv.org/html/2612.18550",
+        "https://arxiv.org/abs/2612.18550",
+        "https://dexforce.github.io/embodichain-site/downloads/2026-12-11/EmbodiChain-Technical-Report.pdf"
+      ],
+      "verifiedAt": "2026-12-15",
+      "reportEvidence": {
+        "kind": "platform-report",
+        "officialUrl": "https://github.com/DexForce/EmbodiChain",
+        "documentUrl": "https://arxiv.org/html/2612.18550",
+        "sections": [
+          "2 System Architecture",
+          "3.3 Generative Simulation",
+          "4.1 Engine Performance and Fidelity",
+          "4.5 Application Studies and Sim-to-Real Transfer"
+        ],
+        "scope": "Table 6 measures startup with retained caches. Table 10 includes additional layouts in scene generation coverage. Simulation throughput and physical transfer have distinct evaluation units.",
+        "checkedAt": "2026-12-15",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
     {
       "paperId": "2612-13193",
       "date": "2026-12-08",
@@ -891,6 +958,39 @@
         "scope": "Constructs verifiable spatial grounding supervision at scale to improve a compact embodied reasoning model.",
         "checkedAt": "2026-12-09",
         "verificationScope": "The official publication, technical method and measured evaluation were checked."
+      }
+    },
+    {
+      "paperId": "2609-14973",
+      "date": "2026-09-14",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-09-14",
+      "companies": [
+        "DeepCybo"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Encodes text, end-effector motion and dense visual targets as discrete sequences. Shared next-token training connects physical understanding, action generation and visual prediction.",
+      "companyEvidence": "The official project links the DeepCybo Team technical report and the evaluation kit. It documents tokenization, staged training, data composition and original benchmark tables.",
+      "sources": [
+        "https://deepcybo-physai.github.io/PhysBrain-1.5/",
+        "https://arxiv.org/html/2609.14973",
+        "https://arxiv.org/abs/2609.14973"
+      ],
+      "verifiedAt": "2026-12-15",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://deepcybo-physai.github.io/PhysBrain-1.5/",
+        "documentUrl": "https://arxiv.org/html/2609.14973",
+        "sections": [
+          "2 Model Architecture",
+          "3 Data",
+          "4 Training",
+          "5 Evaluation"
+        ],
+        "scope": "Tables 4 and 5 cover embodied and general understanding. The December RoboDojo controller is a downstream checkpoint outside these tables.",
+        "checkedAt": "2026-12-15",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
       }
     },
     {
@@ -2428,6 +2528,315 @@
         "https://arxiv.org/html/2612.12106",
         "https://firenav.github.io/"
       ]
+    },
+    {
+      "name": "MiroHand",
+      "paper": "https://arxiv.org/abs/2612.18207",
+      "project": "https://mirod.ai/en/blog/mirohand-1-0",
+      "reason": "The release describes a joint reconstruction paper and inference weights. No separate formal organizational report designation verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18207",
+        "https://mirod.ai/en/blog/mirohand-1-0"
+      ]
+    },
+    {
+      "name": "Harness VLA",
+      "paper": "https://arxiv.org/abs/2607.08448",
+      "project": "https://harnessvla.github.io/",
+      "reason": "The RPent team cites the original method paper. Its December leaderboard implementation is a distinct release.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2607.08448",
+        "https://harnessvla.github.io/"
+      ]
+    },
+    {
+      "name": "Lento 1.0",
+      "paper": "https://arxiv.org/abs/2612.18627",
+      "project": "https://lento-1.github.io/",
+      "reason": "A collaborative research paper with a model and system card in Table 8. No separate formal company report designation verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18627",
+        "https://lento-1.github.io/"
+      ]
+    },
+    {
+      "name": "Self-Shot",
+      "paper": "https://arxiv.org/abs/2612.20074",
+      "project": "https://ai-nuts.github.io/self-shot/",
+      "reason": "Research on Self-Shot documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.20074",
+        "https://ai-nuts.github.io/self-shot/"
+      ]
+    },
+    {
+      "name": "Nav-RUA",
+      "paper": "https://arxiv.org/abs/2612.20497",
+      "project": "https://github.com/leilegelei1/nav-rua",
+      "reason": "Research on Nav-RUA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.20497"
+      ]
+    },
+    {
+      "name": "APXInf-RACE",
+      "paper": "https://arxiv.org/abs/2612.20788",
+      "project": "https://github.com/RLinf/APXinf-robo",
+      "reason": "Research on APXInf-RACE documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.20788"
+      ]
+    },
+    {
+      "name": "RTGR",
+      "paper": "https://arxiv.org/abs/2612.20904",
+      "project": "https://rtgr-robot.github.io/",
+      "reason": "Research on RTGR documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.20904",
+        "https://rtgr-robot.github.io/"
+      ]
+    },
+    {
+      "name": "AGenCode",
+      "paper": "https://arxiv.org/abs/2612.20951",
+      "project": null,
+      "reason": "Research on AGenCode documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.20951"
+      ]
+    },
+    {
+      "name": "DemoEvo",
+      "paper": "https://arxiv.org/abs/2612.19550",
+      "project": "https://xinchen-stars.github.io/demoevo-website/",
+      "reason": "Research on DemoEvo documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.19550",
+        "https://xinchen-stars.github.io/demoevo-website/"
+      ]
+    },
+    {
+      "name": "CoGrow",
+      "paper": "https://arxiv.org/abs/2612.18192",
+      "project": "https://github.com/PKU-VaLuE-Lab/CoGrow",
+      "reason": "Research on CoGrow documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18192"
+      ]
+    },
+    {
+      "name": "RePract",
+      "paper": "https://arxiv.org/abs/2612.18043",
+      "project": "https://repract.github.io/",
+      "reason": "Research on RePract documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18043",
+        "https://repract.github.io/"
+      ]
+    },
+    {
+      "name": "Weight-Space Programming",
+      "paper": "https://arxiv.org/abs/2612.17806",
+      "project": null,
+      "reason": "Research on Weight-Space Programming documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.17806"
+      ]
+    },
+    {
+      "name": "RoboVerify",
+      "paper": "https://arxiv.org/abs/2611.40769",
+      "project": "https://roboverify.github.io/",
+      "reason": "Research on RoboVerify documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2611.40769",
+        "https://roboverify.github.io/"
+      ]
+    },
+    {
+      "name": "PLAMI",
+      "paper": "https://arxiv.org/abs/2612.19034",
+      "project": "https://www.di.ens.fr/willow/research/plami/",
+      "reason": "Research on PLAMI documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.19034",
+        "https://www.di.ens.fr/willow/research/plami/"
+      ]
+    },
+    {
+      "name": "starRoboEval",
+      "paper": "https://arxiv.org/abs/2612.17522",
+      "project": "https://starvla.github.io/blogs/starRoboEval/",
+      "reason": "Research on starRoboEval documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.17522",
+        "https://starvla.github.io/blogs/starRoboEval/"
+      ]
+    },
+    {
+      "name": "ReCaP",
+      "paper": "https://arxiv.org/abs/2612.17848",
+      "project": null,
+      "reason": "Research on ReCaP documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.17848"
+      ]
+    },
+    {
+      "name": "VENOM",
+      "paper": "https://arxiv.org/abs/2612.18131",
+      "project": "https://github.com/MadeAgents/VenomAgent",
+      "reason": "Research on VENOM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18131"
+      ]
+    },
+    {
+      "name": "CurrentDojo",
+      "paper": "https://arxiv.org/abs/2612.19531",
+      "project": "https://current-robotics.com/currentdojo",
+      "reason": "Research on CurrentDojo documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.19531",
+        "https://current-robotics.com/currentdojo"
+      ]
+    },
+    {
+      "name": "Nav2Manip",
+      "paper": "https://arxiv.org/abs/2612.20732",
+      "project": "https://pku-epic.github.io/Nav2Manip-Web/",
+      "reason": "Research on Nav2Manip documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.20732",
+        "https://pku-epic.github.io/Nav2Manip-Web/"
+      ]
+    },
+    {
+      "name": "CollaParte",
+      "paper": "https://arxiv.org/abs/2612.17541",
+      "project": "https://worv-ai.github.io/collaparte/",
+      "reason": "Research on CollaParte documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.17541",
+        "https://worv-ai.github.io/collaparte/"
+      ]
+    },
+    {
+      "name": "MemoryDP",
+      "paper": "https://arxiv.org/abs/2612.20459",
+      "project": "https://memorydp.github.io/",
+      "reason": "Research on MemoryDP documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.20459",
+        "https://memorydp.github.io/"
+      ]
+    },
+    {
+      "name": "WorldMemory",
+      "paper": "https://arxiv.org/abs/2612.18403",
+      "project": "https://worldmemory-anonymous.github.io/",
+      "reason": "Research on WorldMemory documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18403",
+        "https://worldmemory-anonymous.github.io/"
+      ]
+    },
+    {
+      "name": "Bri4Dge",
+      "paper": "https://arxiv.org/abs/2612.19475",
+      "project": "https://lol-png.github.io/bri4dge/",
+      "reason": "Research on Bri4Dge documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.19475",
+        "https://lol-png.github.io/bri4dge/"
+      ]
+    },
+    {
+      "name": "Visual Thought Action",
+      "paper": "https://arxiv.org/abs/2612.19032",
+      "project": "https://visual-thought-action-model.github.io/",
+      "reason": "Research on Visual Thought Action documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.19032",
+        "https://visual-thought-action-model.github.io/"
+      ]
+    },
+    {
+      "name": "GLA",
+      "paper": "https://arxiv.org/abs/2612.18079",
+      "project": null,
+      "reason": "The university and company collaboration presents a latent-action method. A formal company report release was not verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18079"
+      ]
+    },
+    {
+      "name": "DexGS",
+      "paper": "https://arxiv.org/abs/2612.18062",
+      "project": "https://github.com/wmtlab/DexGS",
+      "reason": "Research on DexGS documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18062"
+      ]
+    },
+    {
+      "name": "Sound2Place",
+      "paper": "https://arxiv.org/abs/2612.18391",
+      "project": "https://sound2place.github.io/Sound2Place",
+      "reason": "Research on Sound2Place documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18391",
+        "https://sound2place.github.io/Sound2Place"
+      ]
+    },
+    {
+      "name": "Σ-0",
+      "paper": "https://arxiv.org/abs/2612.18396",
+      "project": "https://shengyin1224.github.io/sigma0-humanoid/",
+      "reason": "Research on Σ-0 documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18396",
+        "https://shengyin1224.github.io/sigma0-humanoid/"
+      ]
+    },
+    {
+      "name": "SHADOW",
+      "paper": "https://arxiv.org/abs/2612.18505",
+      "project": null,
+      "reason": "Research on SHADOW documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-15",
+      "sources": [
+        "https://arxiv.org/html/2612.18505"
+      ]
     }
   ],
   "coverage": [
@@ -2508,6 +2917,30 @@
       "status": "no-verified-report-under-current-standard",
       "notes": "Searches for Tesla/Optimus 2026 papers, arXiv records, and technical reports returned product, earnings, and demonstration news; no qualifying 2026 embodied paper or formal report was verified.",
       "names": []
+    },
+    {
+      "company": "UBTECH",
+      "status": "verified-reports",
+      "names": [
+        "Thinker-RSI"
+      ],
+      "pending": []
+    },
+    {
+      "company": "DexForce",
+      "status": "verified-reports",
+      "names": [
+        "EmbodiChain"
+      ],
+      "pending": []
+    },
+    {
+      "company": "DeepCybo",
+      "status": "verified-reports",
+      "names": [
+        "PhysBrain 1.5"
+      ],
+      "pending": []
     }
   ],
   "inclusionStandard": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify."

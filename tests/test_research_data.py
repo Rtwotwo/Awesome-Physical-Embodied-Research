@@ -8,6 +8,29 @@ class ResearchDataTests(unittest.TestCase):
         for name in ['robodojo','robotwin']:
             data=load(f'leaderboard-sources/{name}.json')['data']
             self.assertGreater(boards.validate_snapshot(name,data),0)
+    def test_robodojo_snapshot_matches_source_metrics(self):
+        data = load('leaderboard-sources/robodojo.json')['data']
+        official = {(row['split'], row['method']): row for row in load('leaderboard.json')
+                    if row['benchmarkId'] == 'robodojo' and row['status'] == 'official-snapshot'}
+        self.assertEqual(len(official), len(data['sim']) + len(data['realworld']))
+        for split in ('sim', 'realworld'):
+            for entry in data[split]:
+                row = official[split, entry['model']]
+                self.assertEqual(row['score'], entry['score'])
+                self.assertEqual(row['successRate'], entry['successRate'])
+                expected_rank = None if 'Agent' in row['protocolGroup'] else entry.get('rank')
+                self.assertEqual(row['officialRank'], expected_rank)
+
+    def test_robodojo_single_metric_studies(self):
+        rows = {row['id']: row for row in load('leaderboard.json')}
+        for study, metric in [('self-shot', 'Task progress score'), ('thinker-both', 'Success (%)')]:
+            row = rows['robodojo:primary:' + study]
+            self.assertEqual(row['metric'], metric)
+            self.assertIsNone(row.get('successRate'))
+            self.assertIsNone(row['officialRank'])
+        for f in ['docs/model-notes.md', 'benchmark/leaderboard.md']:
+            self.assertNotIn('undefined%', (ROOT / f).read_text(encoding='utf8'))
+
     def test_empty_or_corrupt_scores_are_rejected(self):
         with self.assertRaises(ValueError):boards.validate_snapshot('robotwin',{'board':{'updated':'2026-12-07'},'entries':[]})
         bad={'board':{'updated':'2026-12-07'},'entries':[{'id':'x','name':'x','easy_mean':float('nan'),'hard_mean':12}]}

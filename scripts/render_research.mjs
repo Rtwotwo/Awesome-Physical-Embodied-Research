@@ -41,7 +41,10 @@ for(const [benchmark, title] of Object.entries(boardTitles)) {
     for(const e of rows.filter(x=>x.benchmarkId===benchmark && x.protocolGroup===group)) {
       const p=byId.get(e.paperId);
       let metrics = `${e.score}% · ${e.split}`;
-      if (benchmark === 'robodojo') metrics = `${e.score} Score / ${e.successRate}% SR`;
+      if (benchmark === 'robodojo') {
+        if (Number.isFinite(e.successRate)) metrics = `${e.score} Score / ${e.successRate}% SR`;
+        else if (e.metric === 'Task progress score') metrics = `${e.score} progress · ${e.split}`;
+      }
       if (benchmark === 'robotwin' && Number.isFinite(e.details?.clean) && Number.isFinite(e.details?.randomized)) {
         metrics = `${e.score}% avg; ${e.details.clean}% C2C / ${e.details.randomized}% C2R`;
       }
