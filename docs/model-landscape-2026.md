@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-15. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-16. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -86,6 +86,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **How much work runs remotely?** [Lento 1.0](https://arxiv.org/html/2612.18627) reduces the action interface and visual history. [APXInf-RACE](https://arxiv.org/html/2612.20788) routes decisions between local and remote models. On LIBERO-PRO it reduces cloud calls from 18.35 to 3.73 per episode while total time rises from 225 to 416 seconds.
 - **How is the future used?** [WorldMemory](https://arxiv.org/html/2612.18403) reconstructs past clips and predicts future scenes during training. [Visual Thought Action](https://arxiv.org/html/2612.19032) generates a visual plan and reuses it for multiple actions. [Bri4Dge](https://arxiv.org/html/2612.19475) lets an agent edit predicted trajectories before regeneration.
 - **Which model earned the score?** [DeepCybo](https://github.com/DeepCybo-PhysAI/PhysBrain-1.5-VLA-3B) identifies the exact default weights evaluated by RoboDojo. The original [PhysBrain 1.5 report](https://arxiv.org/html/2609.14973) describes the backbone. Preserve the distinction between that report, the board submission and the later checkpoint.
+
+## December 16 evidence update
+
+- **Which decoding mode produced the result?** [SPAR Table 3](https://arxiv.org/html/2612.22941) reports 99.55% on standard LIBERO and 89.64% on Plus in Fast mode. Think mode reaches 99.15% and 89.71% respectively. Combining the best values would describe a configuration the authors did not evaluate.
+- **What can the agent sense?** [PRIORA Table 3](https://arxiv.org/html/2612.22936) reports 89.31% success with depth and fingertip forces and 85.42% with the RGB variant across four dimensions. [Uni-MapX](https://arxiv.org/html/2612.22483) reconstructs geometry from wrist cameras and reports graded progress. Its two planners have different layout budgets.
+- **How does geometry enter the policy?** [AuxGeoWAM](https://arxiv.org/html/2612.21728) uses geometry as auxiliary training supervision. Its main RoboTwin experiment reports 92.54% on Random. Clean-only training yields 13.46% on Random. The latter tests transfer without exposure to randomized demonstrations.
+- **What did an intervention change?** [Auto-Insert](https://arxiv.org/html/2612.22108) revises executable programs. [Skill4Harness](https://arxiv.org/html/2612.22178) adapts skill policies with rollout segments. [Emerge-ICL](https://arxiv.org/html/2612.22199) changes the evidence available to a frozen agent. On its 50 RoboDojo trials, 69.9 progress corresponds to 30 completions.
 
 ## Evidence issues and follow-up
 

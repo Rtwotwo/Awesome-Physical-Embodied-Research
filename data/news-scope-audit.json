@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-15",
-  "previousEntryCount": 154,
-  "includedCount": 61,
-  "catalogOnlyCount": 93,
+  "checkedAt": "2026-12-16",
+  "previousEntryCount": 172,
+  "includedCount": 63,
+  "catalogOnlyCount": 109,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -2626,7 +2626,7 @@
       "decision": "exclude-from-news",
       "reason": "Research on WorldMemory documents a method or evaluation. No formal company technical report release verified.",
       "sources": [
-        "https://worldmemory-anonymous.github.io/",
+        "https://liujiahao2077.github.io/WorldMemory.github.io/",
         "https://arxiv.org/abs/2612.18403",
         "https://arxiv.org/html/2612.18403"
       ]
@@ -2718,6 +2718,260 @@
       "sources": [
         "https://arxiv.org/abs/2612.18505",
         "https://arxiv.org/html/2612.18505"
+      ]
+    },
+    {
+      "paperId": "2612-21930",
+      "name": "InSpatio-R2S2R",
+      "paper": "https://arxiv.org/abs/2612.21930",
+      "previousPublicationType": null,
+      "decision": "include-complete-report",
+      "reason": "The InSpatio team publishes the technical report with the system release and cites the same manuscript. It documents reconstruction, policy training and physical deployment with measured outcomes for three control approaches.",
+      "sources": [
+        "https://github.com/inspatio/InSpatio-R2S2R",
+        "https://arxiv.org/html/2612.21930",
+        "https://arxiv.org/abs/2612.21930"
+      ],
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/inspatio/InSpatio-R2S2R",
+        "documentUrl": "https://arxiv.org/html/2612.21930",
+        "sections": [
+          "3.2 Real-to-Sim",
+          "3.3 Data Collection in Simulation",
+          "3.5 Deployment",
+          "4 Experiments",
+          "Table 3"
+        ],
+        "scope": "Simulation and physical pick-and-place in a reconstructed dual-arm workcell. The evaluation separates object and environment changes.",
+        "checkedAt": "2026-12-16",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "2612-22941",
+      "name": "SPAR",
+      "paper": "https://arxiv.org/abs/2612.22941",
+      "previousPublicationType": null,
+      "decision": "include-complete-report",
+      "reason": "The Meituan Robotics project releases a named SPAR technical report with the training stack, models and deployment materials. It documents data, optimization, generalization and measured hardware latency.",
+      "sources": [
+        "https://github.com/manyuan97/spar",
+        "https://arxiv.org/html/2612.22941",
+        "https://arxiv.org/abs/2612.22941"
+      ],
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/manyuan97/spar",
+        "documentUrl": "https://arxiv.org/html/2612.22941",
+        "sections": [
+          "2 Native Control Formulation and Physical Data Engine",
+          "3 Full-Lifecycle Foundation Model Training Paradigm",
+          "4 Real-Time Edge Inference and Robot Deployment",
+          "5 Empirical Evaluation"
+        ],
+        "scope": "Native robot control with 9B and 27B models. Standard, perturbed and dual-arm results use distinct training and decoding settings.",
+        "checkedAt": "2026-12-16",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "2612-22959",
+      "name": "AtomHarness",
+      "paper": "https://arxiv.org/abs/2612.22959",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on AtomHarness documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22959",
+        "https://arxiv.org/html/2612.22959"
+      ]
+    },
+    {
+      "paperId": "2612-22936",
+      "name": "PRIORA",
+      "paper": "https://arxiv.org/abs/2612.22936",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on PRIORA documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://echo-nn.github.io/PRIORA/",
+        "https://arxiv.org/abs/2612.22936",
+        "https://arxiv.org/html/2612.22936"
+      ]
+    },
+    {
+      "paperId": "2612-22791",
+      "name": "Bayesian-RUA",
+      "paper": "https://arxiv.org/abs/2612.22791",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Bayesian-RUA documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://github.com/DataArcTech/Bayesian-RUA",
+        "https://arxiv.org/abs/2612.22791",
+        "https://arxiv.org/html/2612.22791"
+      ]
+    },
+    {
+      "paperId": "2612-22483",
+      "name": "Uni-MapX",
+      "paper": "https://arxiv.org/abs/2612.22483",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Uni-MapX documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22483",
+        "https://arxiv.org/html/2612.22483"
+      ]
+    },
+    {
+      "paperId": "2612-22199",
+      "name": "Emerge-ICL",
+      "paper": "https://arxiv.org/abs/2612.22199",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Emerge-ICL documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22199",
+        "https://arxiv.org/html/2612.22199"
+      ]
+    },
+    {
+      "paperId": "2612-22178",
+      "name": "Emerge-Harness",
+      "paper": "https://arxiv.org/abs/2612.22178",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Emerge-Harness documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22178",
+        "https://arxiv.org/html/2612.22178"
+      ]
+    },
+    {
+      "paperId": "2612-21840",
+      "name": "TurboRUA",
+      "paper": "https://arxiv.org/abs/2612.21840",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on TurboRUA documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://littleor.github.io/TurboRUA/",
+        "https://arxiv.org/abs/2612.21840",
+        "https://arxiv.org/html/2612.21840"
+      ]
+    },
+    {
+      "paperId": "2612-22108",
+      "name": "Auto-Insert",
+      "paper": "https://arxiv.org/abs/2612.22108",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Auto-Insert documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://github.com/dexmal/Auto-Insert",
+        "https://arxiv.org/abs/2612.22108",
+        "https://arxiv.org/html/2612.22108"
+      ]
+    },
+    {
+      "paperId": "2612-22771",
+      "name": "LinkAgent 1.0",
+      "paper": "https://arxiv.org/abs/2612.22771",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "AGIBOT authorship and system evaluations are documented. An organizational release explicitly identifying this manuscript as a technical report remains unverified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22771",
+        "https://arxiv.org/html/2612.22771"
+      ]
+    },
+    {
+      "paperId": "2612-20826",
+      "name": "DuplexWAM",
+      "paper": "https://arxiv.org/abs/2612.20826",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on DuplexWAM documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://duplex-wam.github.io/",
+        "https://arxiv.org/abs/2612.20826",
+        "https://arxiv.org/html/2612.20826"
+      ]
+    },
+    {
+      "paperId": "2612-21728",
+      "name": "AuxGeoWAM",
+      "paper": "https://arxiv.org/abs/2612.21728",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on AuxGeoWAM documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.21728",
+        "https://arxiv.org/html/2612.21728"
+      ]
+    },
+    {
+      "paperId": "2612-21537",
+      "name": "DexMem",
+      "paper": "https://arxiv.org/abs/2612.21537",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on DexMem documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.21537",
+        "https://arxiv.org/html/2612.21537"
+      ]
+    },
+    {
+      "paperId": "2612-23203",
+      "name": "CapabilityBench",
+      "paper": "https://arxiv.org/abs/2612.23203",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on CapabilityBench documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.23203",
+        "https://arxiv.org/html/2612.23203"
+      ]
+    },
+    {
+      "paperId": "2612-21936",
+      "name": "Embodied-SafeWorld",
+      "paper": "https://arxiv.org/abs/2612.21936",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Embodied-SafeWorld documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.21936",
+        "https://arxiv.org/html/2612.21936"
+      ]
+    },
+    {
+      "paperId": "2612-24575",
+      "name": "RoboTouch",
+      "paper": "https://arxiv.org/abs/2612.24575",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "A joint academic and industry benchmark report. A formal company release for the benchmark has not been verified.",
+      "sources": [
+        "https://yanglei18.github.io/RoboTouch-Project/",
+        "https://arxiv.org/abs/2612.24575",
+        "https://arxiv.org/html/2612.24575"
+      ]
+    },
+    {
+      "paperId": "2612-23894",
+      "name": "SIFT-VLA",
+      "paper": "https://arxiv.org/abs/2612.23894",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on SIFT-VLA documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://github.com/KU-AIVS/SIFT-VLA",
+        "https://arxiv.org/abs/2612.23894",
+        "https://arxiv.org/html/2612.23894"
       ]
     }
   ]

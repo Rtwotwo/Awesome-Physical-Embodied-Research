@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -741,10 +741,10 @@
       "resultId": "libero:primary:flashrua-local",
       "outcome": "primary-table-checked",
       "source": "https://arxiv.org/html/2612.13580",
-      "location": "Table 3",
+      "location": "Table 8",
       "score": 60.0,
       "details": {},
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-16",
       "protocol": "One action per decision using gpt-6.2-astra and RoboBrain2.0-7B for binary stopping. One outcome per task. Excludes the queue-based latency study.",
       "metric": "Success (%)"
     },
@@ -752,10 +752,10 @@
       "resultId": "libero:primary:flashrua-cloud",
       "outcome": "primary-table-checked",
       "source": "https://arxiv.org/html/2612.13580",
-      "location": "Table 3",
+      "location": "Table 8",
       "score": 50.0,
       "details": {},
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-16",
       "protocol": "One action per decision using gpt-6.2-astra and gpt-6.2-sol for binary stopping. One outcome per task. Excludes the queue-based latency study.",
       "metric": "Success (%)"
     },
@@ -1209,6 +1209,207 @@
       "details": {},
       "checkedAt": "2026-12-15",
       "protocol": "Maximum 300 steps per episode using the standard LIBERO checkpoint with no further training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:spar-9b-fast",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22941",
+      "location": "Table 3",
+      "score": 99.55,
+      "details": {
+        "spatial": 100,
+        "object": 100,
+        "goal": 99.8,
+        "long": 98.4
+      },
+      "checkedAt": "2026-12-16",
+      "protocol": "Final 9B policy with zero reasoning tokens. Separate from the RoboDojo transfer checkpoints in Table 7.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:spar-9b-fast",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22941",
+      "location": "Table 3",
+      "score": 89.64,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Final 9B policy with zero reasoning tokens. Separate from the RoboDojo transfer checkpoints in Table 7.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:spar-9b-fast",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22941",
+      "location": "Table 3",
+      "score": 80.25,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Final 9B policy with zero reasoning tokens. Separate from the RoboDojo transfer checkpoints in Table 7.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:spar-9b-think",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22941",
+      "location": "Table 3",
+      "score": 99.15,
+      "details": {
+        "spatial": 99.4,
+        "object": 100,
+        "goal": 99.6,
+        "long": 97.6
+      },
+      "checkedAt": "2026-12-16",
+      "protocol": "Final 9B policy with explicit reasoning. Separate from the RoboDojo transfer checkpoints in Table 7.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:spar-9b-think",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22941",
+      "location": "Table 3",
+      "score": 89.71,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Final 9B policy with explicit reasoning. Separate from the RoboDojo transfer checkpoints in Table 7.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:spar-9b-think",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22941",
+      "location": "Table 3",
+      "score": 78.11,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Final 9B policy with explicit reasoning. Separate from the RoboDojo transfer checkpoints in Table 7.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:atomharness",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22959",
+      "location": "Table 1",
+      "score": 92,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Ten episodes per task. The harness allows eight planner calls and 9,000 environment steps. Provider errors trigger reruns.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:emerge-icl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22199",
+      "location": "Table 2",
+      "score": 98.3,
+      "details": {
+        "spatial": 99.4,
+        "object": 99.4,
+        "goal": 98.8,
+        "long": 95.6
+      },
+      "checkedAt": "2026-12-16",
+      "protocol": "Frozen agent and policy with interaction history and trajectory previews. The paper lists Goal before Spatial.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:skill4harness-with",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22178",
+      "location": "Table 1",
+      "score": 92.5,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "The Overall column covers perturbations. Only the unadapted row includes an original-suite measurement.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:skill4harness-without",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.22178",
+      "location": "Table 1",
+      "score": 89.3,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "The Overall column covers perturbations. Only the unadapted row includes an original-suite measurement.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:turborua-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.21840",
+      "location": "Table 1",
+      "score": 74.7,
+      "details": {
+        "spatial": 86,
+        "object": 95.4,
+        "goal": 66,
+        "long": 51.2
+      },
+      "checkedAt": "2026-12-16",
+      "protocol": "Final reinforcement learning checkpoint. Privileged feedback is used during training. Evaluation uses direct action generation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:turborua-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.21840",
+      "location": "Table 2",
+      "score": 68.9,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Final reinforcement learning checkpoint. Privileged feedback is used during training. Evaluation uses direct action generation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-para:primary:turborua-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.21840",
+      "location": "Table 3",
+      "score": 63.3,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Final reinforcement learning checkpoint. Privileged feedback is used during training. Evaluation uses direct action generation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:auxgeowam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.21728",
+      "location": "Table 2",
+      "score": 99.25,
+      "details": {
+        "spatial": 99.6,
+        "object": 99.6,
+        "goal": 99.2,
+        "long": 98.6
+      },
+      "checkedAt": "2026-12-16",
+      "protocol": "No robot policy pretraining. The table lists Object and Goal before Spatial. The policy cannot read the auxiliary geometry tokens.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:auxgeowam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.21728",
+      "location": "Table 3",
+      "score": 74.72,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Unweighted mean across categories. The LIBERO checkpoint is evaluated without adaptation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:flashrua-one-kimi",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.13580",
+      "location": "Table 3",
+      "score": 65,
+      "details": {},
+      "checkedAt": "2026-12-16",
+      "protocol": "Zero-shot harness with SAM3, no scene reset and a 220 to 520 step budget. The three-attempt row allows resets and a different budget.",
       "metric": "Success (%)"
     }
   ]

@@ -1,11 +1,11 @@
 {
-  "retrievedAt": "2026-12-15T04:08:53.063624+00:00",
+  "retrievedAt": "2026-12-16T04:11:42.190776+00:00",
   "source": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
   "sourceKind": "official",
   "data": {
     "updatedAt": {
-      "iso": "2026-12-14T00:00:00.000Z",
-      "label": "2026.12.14"
+      "iso": "2026-12-15T00:00:00.000Z",
+      "label": "2026.12.15"
     },
     "sim": [
       {
@@ -553,7 +553,7 @@
         "team": "RoboDojo Team",
         "score": 27.63,
         "successRate": 20.36,
-        "rank": 1,
+        "rank": 3,
         "dimensions": {
           "average": {
             "score": 27.63,
@@ -2049,7 +2049,7 @@
         "team": "RoboDojo Team",
         "score": 2.12,
         "successRate": 0.83,
-        "rank": 2,
+        "rank": 4,
         "dimensions": {
           "average": {
             "score": 2.12,
@@ -2276,7 +2276,7 @@
         "team": "RoboDojo Team",
         "score": 0.7,
         "successRate": 0.42,
-        "rank": 3,
+        "rank": 5,
         "dimensions": {
           "average": {
             "score": 0.7,
@@ -3899,7 +3899,7 @@
         }
       },
       {
-        "model": "HarnessVLA",
+        "model": "RPent-HarnessVLA",
         "team": "RPent Team",
         "score": 76.85,
         "successRate": 71.81,
@@ -3934,6 +3934,123 @@
           "generalizationRand": {
             "score": 65.1,
             "successRate": 59.33
+          }
+        }
+      },
+      {
+        "model": "HERON-WorldRUA",
+        "team": "SCALABOT",
+        "score": 85.87,
+        "successRate": 82.81,
+        "rank": 1,
+        "dimensions": {
+          "average": {
+            "score": 85.87,
+            "successRate": 82.81
+          },
+          "generalization": {
+            "score": 77.05,
+            "successRate": 73.5
+          },
+          "precision": {
+            "score": 81.23,
+            "successRate": 79.25
+          },
+          "longHorizon": {
+            "score": 87.2,
+            "successRate": 80.5
+          },
+          "memory": {
+            "score": 98,
+            "successRate": 98
+          }
+        },
+        "genSplits": {
+          "generalizationStd": {
+            "score": 76.67,
+            "successRate": 73
+          },
+          "generalizationRand": {
+            "score": 77.43,
+            "successRate": 74
+          }
+        }
+      },
+      {
+        "model": "HyperBrain-RSI",
+        "team": "Hyperplane Robotics",
+        "score": 89.7,
+        "successRate": 86.13,
+        "rank": null,
+        "dimensions": {
+          "average": {
+            "score": 89.7,
+            "successRate": 86.13
+          },
+          "generalization": {
+            "score": 84.83,
+            "successRate": 79.5
+          },
+          "precision": {
+            "score": 85.24,
+            "successRate": 84.25
+          },
+          "longHorizon": {
+            "score": 90.56,
+            "successRate": 82.75
+          },
+          "memory": {
+            "score": 98.17,
+            "successRate": 98
+          }
+        },
+        "genSplits": {
+          "generalizationStd": {
+            "score": 85.98,
+            "successRate": 81
+          },
+          "generalizationRand": {
+            "score": 83.68,
+            "successRate": 78
+          }
+        }
+      },
+      {
+        "model": "SOLVE-Base",
+        "team": "NVIDIA",
+        "score": 74.78,
+        "successRate": 69.52,
+        "rank": 2,
+        "dimensions": {
+          "average": {
+            "score": 74.78,
+            "successRate": 69.52
+          },
+          "generalization": {
+            "score": 68.86,
+            "successRate": 63.67
+          },
+          "precision": {
+            "score": 64.67,
+            "successRate": 59
+          },
+          "longHorizon": {
+            "score": 72.58,
+            "successRate": 62.75
+          },
+          "memory": {
+            "score": 93,
+            "successRate": 92.67
+          }
+        },
+        "genSplits": {
+          "generalizationStd": {
+            "score": 69.4,
+            "successRate": 64.33
+          },
+          "generalizationRand": {
+            "score": 68.32,
+            "successRate": 63
           }
         }
       }

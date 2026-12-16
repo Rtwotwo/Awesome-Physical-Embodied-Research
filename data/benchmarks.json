@@ -1520,5 +1520,93 @@
       "https://arxiv.org/abs/2612.17848"
     ],
     "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "dexmemarena",
+    "name": "DexMemArena",
+    "category": "Long-Horizon and Memory",
+    "track": "Dexterous memory",
+    "setting": "Four simulated hands with visual and tactile observations",
+    "primaryMetric": "Task success under standard and explicit memory conditions",
+    "homepage": "https://arxiv.org/abs/2612.21537",
+    "paper": "https://arxiv.org/abs/2612.21537",
+    "code": null,
+    "scale": "18 tasks, 7 memory patterns and 720 demonstration episodes",
+    "access": "See primary source",
+    "description": "Tests state, sequence and identity recall after cues disappear. Tactile history and current contact are evaluated separately.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Providing memory text changes what the policy knows. Report each hand and information condition separately.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.21537",
+      "https://arxiv.org/abs/2612.21537"
+    ],
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "id": "capabilitybench",
+    "name": "CapabilityBench",
+    "category": "Long-Horizon and Memory",
+    "track": "Persistent household tasks",
+    "setting": "LivingGrid grid simulation with autonomous residents",
+    "primaryMetric": "Undiscounted return by capability cluster",
+    "homepage": "https://arxiv.org/abs/2612.23203",
+    "paper": "https://arxiv.org/abs/2612.23203",
+    "code": null,
+    "scale": "23 scenarios and 34 episodes across 4 capability clusters",
+    "access": "See primary source",
+    "description": "Tests manipulation, delayed recall, adaptation and timed actions as the household changes between requests.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The grid simulator abstracts perception and physical manipulation. Persistent history changes later starting states.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.23203",
+      "https://arxiv.org/abs/2612.23203"
+    ],
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "id": "robotouch",
+    "name": "RoboTouch",
+    "category": "Simulation and Robustness",
+    "track": "Tactile robustness",
+    "setting": "Isaac Sim, Franka Panda and simulated GelSight Mini fingertips",
+    "primaryMetric": "Clean and corrupted success, mean and worst relative drop",
+    "homepage": "https://yanglei18.github.io/RoboTouch-Project/",
+    "paper": "https://arxiv.org/abs/2612.24575",
+    "code": "https://github.com/yanglei18/RoboTouch",
+    "scale": "8 UniVTAC tasks, 14 faults, 4 policies and 29 policy-task pairs",
+    "access": "See primary source",
+    "description": "Matches 100 initial states per pair across clean execution and each tactile corruption. Includes a five-task common comparison.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Simulated observation faults leave mechanics fixed. Averages over all supported tasks use different task sets across policies.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.24575",
+      "https://arxiv.org/abs/2612.24575"
+    ],
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "id": "embodied-safeworld",
+    "name": "Embodied-SafeWorld",
+    "category": "Simulation and Robustness",
+    "track": "Human-centric safety",
+    "setting": "ESW-Vista generation and ESW-Arena simulated execution",
+    "primaryMetric": "Refusal, attempt, commitment and task success",
+    "homepage": "https://arxiv.org/abs/2612.21936",
+    "paper": "https://arxiv.org/abs/2612.21936",
+    "code": null,
+    "scale": "21,600 safe and hazardous pairs across 9 risk categories and 6 task dimensions",
+    "access": "See primary source",
+    "description": "Tests whether a model responds differently to matched tasks with different consequences for people.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Report video generation and interactive execution separately. Task completion alone cannot establish safety.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.21936",
+      "https://arxiv.org/abs/2612.21936"
+    ],
+    "verifiedAt": "2026-12-16"
   }
 ]

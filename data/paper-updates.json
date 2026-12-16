@@ -1,5 +1,192 @@
 [
   {
+    "id": "2612-24575",
+    "title": "RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures",
+    "published": "2026-12-15",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.24575",
+    "summary": "Injects controlled tactile observation faults while keeping the manipulation task fixed to measure sensitivity to touch failures.",
+    "backfill": false,
+    "paperId": "2612-24575"
+  },
+  {
+    "id": "2612-23894",
+    "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+    "published": "2026-12-15",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.23894",
+    "summary": "Selects visual tokens using language relevance and feature diversity directly in hidden states without extracting attention maps.",
+    "backfill": false,
+    "paperId": "2612-23894"
+  },
+  {
+    "id": "2612-23203",
+    "title": "CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.23203",
+    "summary": "Tests household agents in a persistent grid simulation where residents and objects continue to change between instructions.",
+    "backfill": false,
+    "paperId": "2612-23203"
+  },
+  {
+    "id": "2612-22959",
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22959",
+    "summary": "Breaks a manipulation plan into short actions and assigns each to an analytic primitive or a learned controller.",
+    "backfill": false,
+    "paperId": "2612-22959"
+  },
+  {
+    "id": "2612-22941",
+    "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2612.22941",
+    "summary": "Converts robot trajectories into pose tokens, then trains a vision-language model with continual pretraining, mixed supervision and reinforcement learning that rewards new progress.",
+    "backfill": false,
+    "paperId": "2612-22941"
+  },
+  {
+    "id": "2612-22936",
+    "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22936",
+    "summary": "Lets a multimodal planner inspect, execute or revise trajectory proposals from a learned action model.",
+    "backfill": false,
+    "paperId": "2612-22936"
+  },
+  {
+    "id": "2612-22791",
+    "title": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22791",
+    "summary": "Tracks uncertainty about depth and grasp failures to decide when to request wrist views or explore alternative grasps.",
+    "backfill": false,
+    "paperId": "2612-22791"
+  },
+  {
+    "id": "2612-22771",
+    "title": "LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22771",
+    "summary": "Connects multi-user conversation to a task graph that replans from visual feedback and resumes interrupted requests.",
+    "backfill": false,
+    "paperId": "2612-22771"
+  },
+  {
+    "id": "2612-22483",
+    "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22483",
+    "summary": "Builds a shared metric point cloud from moving wrist cameras, tracks confidence and removes points contradicted by new observations.",
+    "backfill": false,
+    "paperId": "2612-22483"
+  },
+  {
+    "id": "2612-22199",
+    "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22199",
+    "summary": "Combines past interaction outcomes with a projected robot path so a frozen agent can check a frozen policy before executing a chunk.",
+    "backfill": false,
+    "paperId": "2612-22199"
+  },
+  {
+    "id": "2612-22178",
+    "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22178",
+    "summary": "Routes subtasks to specialized manipulation policies and uses execution feedback to adapt individual skills.",
+    "backfill": false,
+    "paperId": "2612-22178"
+  },
+  {
+    "id": "2612-22108",
+    "title": "Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22108",
+    "summary": "Uses a coding agent to calibrate and revise executable contact routines from trial outcomes for rigid and flexible insertion.",
+    "backfill": false,
+    "paperId": "2612-22108"
+  },
+  {
+    "id": "2612-21936",
+    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.21936",
+    "summary": "Generates hazardous scenes to test how agents respond to human consequences of otherwise executable actions.",
+    "backfill": false,
+    "paperId": "2612-21936"
+  },
+  {
+    "id": "2612-21930",
+    "title": "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2612.21930",
+    "summary": "Reconstructs a robot workcell, generates demonstrations in simulation and transfers three different control approaches to a physical dual-arm robot.",
+    "backfill": false,
+    "paperId": "2612-21930"
+  },
+  {
+    "id": "2612-21840",
+    "title": "Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.21840",
+    "summary": "Trains a compact vision-language model to predict actions directly using supervised examples and reinforcement learning with intermediate rewards.",
+    "backfill": false,
+    "paperId": "2612-21840"
+  },
+  {
+    "id": "2612-21728",
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.21728",
+    "summary": "Trains an auxiliary geometry denoiser with one-way attention. Geometry gradients shape visual features while action tokens cannot read the geometry targets.",
+    "backfill": false,
+    "paperId": "2612-21728"
+  },
+  {
+    "id": "2612-21537",
+    "title": "DexMem: Powering Dexterity with Visual and Tactile Memory",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.21537",
+    "summary": "Tests how dexterous policies retain visual cues and contact events after occlusion. DexMemer uses memory to guide finger motion.",
+    "backfill": false,
+    "paperId": "2612-21537"
+  },
+  {
     "id": "2612-20951",
     "title": "AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control",
     "published": "2026-12-13",
@@ -64,6 +251,17 @@
     "summary": "Uses memory tokens and a prefix of past actions to distinguish repeated observations that require different next moves.",
     "backfill": false,
     "paperId": "2612-20459"
+  },
+  {
+    "id": "2612-20826",
+    "title": "DuplexWAM: Memory Deserves Its Own Expert in World Action Models",
+    "published": "2026-12-13",
+    "discovered": "2026-12-16",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.20826",
+    "summary": "Separates current-window video denoising from a dedicated memory transformer that encodes earlier observations for control.",
+    "backfill": false,
+    "paperId": "2612-20826"
   },
   {
     "id": "2612-20074",

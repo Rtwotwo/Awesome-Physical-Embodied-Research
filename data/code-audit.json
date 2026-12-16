@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "unverified": 274,
-    "released": 211,
+    "unverified": 284,
+    "released": 219,
     "pending": 22,
     "partial": 68,
     "project-only": 32
@@ -11140,7 +11140,7 @@
       "implementation": "https://github.com/liujiahao2077/WorldMemory",
       "repository": "https://github.com/liujiahao2077/WorldMemory",
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "note": "The author project links model, training data and benchmark modules.",
       "evidence": [
         {
@@ -11149,7 +11149,7 @@
         },
         {
           "role": "author-link",
-          "url": "https://worldmemory-anonymous.github.io/"
+          "url": "https://liujiahao2077.github.io/WorldMemory.github.io/"
         },
         {
           "role": "author-link",
@@ -11286,6 +11286,368 @@
         {
           "role": "paper",
           "url": "https://arxiv.org/abs/2612.18505"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22941",
+      "status": "released",
+      "implementation": "https://github.com/manyuan97/spar",
+      "repository": "https://github.com/manyuan97/spar",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-16",
+      "note": "Data conversion, training, reinforcement learning and edge inference modules are public.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22941"
+        },
+        {
+          "role": "author-link",
+          "url": "https://manyuan97.github.io/spar/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/manyuan97/spar"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/manyuan97/spar/tree/main/spar",
+          "detail": "Data conversion, training, reinforcement learning and edge inference modules are public."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22959",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22959"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22936",
+      "status": "released",
+      "implementation": "https://github.com/EchO-NN/PRIORA",
+      "repository": "https://github.com/EchO-NN/PRIORA",
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "The command line interface, benchmark modules and RoboDojo integration are public. Check the branch before comparing observation conditions.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22936"
+        },
+        {
+          "role": "author-link",
+          "url": "https://echo-nn.github.io/PRIORA/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/EchO-NN/PRIORA"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/EchO-NN/PRIORA/tree/main/priora",
+          "detail": "The command line interface, benchmark modules and RoboDojo integration are public. Check the branch before comparing observation conditions."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22791",
+      "status": "released",
+      "implementation": "https://github.com/DataArcTech/Bayesian-RUA",
+      "repository": "https://github.com/DataArcTech/Bayesian-RUA",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-16",
+      "note": "Includes depth views, geometry, perception client and action selection modules.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22791"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/DataArcTech/Bayesian-RUA"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/DataArcTech/Bayesian-RUA/tree/main/bayesian_rua",
+          "detail": "Includes depth views, geometry, perception client and action selection modules."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22483",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22483"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22199",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22199"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22178",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22178"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-21840",
+      "status": "released",
+      "implementation": "https://github.com/Littleor/TurboRUA",
+      "repository": "https://github.com/Littleor/TurboRUA",
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "Includes supervised training, rollout, agent loop, environment and evaluation modules.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.21840"
+        },
+        {
+          "role": "author-link",
+          "url": "https://littleor.github.io/TurboRUA/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Littleor/TurboRUA"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Littleor/TurboRUA/tree/main/turborua",
+          "detail": "Includes supervised training, rollout, agent loop, environment and evaluation modules."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22108",
+      "status": "released",
+      "implementation": "https://github.com/dexmal/Auto-Insert",
+      "repository": "https://github.com/dexmal/Auto-Insert",
+      "license": "MIT",
+      "checkedAt": "2026-12-16",
+      "note": "The release includes main.py and rollout.py for running the control programs.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22108"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/dexmal/Auto-Insert"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/dexmal/Auto-Insert/blob/main/rollout.py",
+          "detail": "The release includes main.py and rollout.py for running the control programs."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-21930",
+      "status": "released",
+      "implementation": "https://github.com/inspatio/InSpatio-R2S2R",
+      "repository": "https://github.com/inspatio/InSpatio-R2S2R",
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "Reconstruction, data collection, policy and physical deployment modules are public.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.21930"
+        },
+        {
+          "role": "author-link",
+          "url": "https://r2s2r.inspatio.com"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/inspatio/InSpatio-R2S2R"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/inspatio/InSpatio-R2S2R/tree/main/src/r2s2r",
+          "detail": "Reconstruction, data collection, policy and physical deployment modules are public."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-22771",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.22771"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-20826",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.20826"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-21728",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.21728"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-21537",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.21537"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-23203",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.23203"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-21936",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.21936"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-24575",
+      "status": "released",
+      "implementation": "https://github.com/yanglei18/RoboTouch",
+      "repository": "https://github.com/yanglei18/RoboTouch",
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "Public package and command line entry points for the tactile fault benchmark.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.24575"
+        },
+        {
+          "role": "author-link",
+          "url": "https://yanglei18.github.io/RoboTouch-Project/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/yanglei18/RoboTouch"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/yanglei18/RoboTouch/tree/main/src",
+          "detail": "Public package and command line entry points for the tactile fault benchmark."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-23894",
+      "status": "released",
+      "implementation": "https://github.com/KU-AIVS/SIFT-VLA",
+      "repository": "https://github.com/KU-AIVS/SIFT-VLA",
+      "license": null,
+      "checkedAt": "2026-12-16",
+      "note": "The OpenVLA integration includes pruning methods, configuration, cache handling and apply.py. The repository also contains an openpi integration.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.23894"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/KU-AIVS/SIFT-VLA"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/KU-AIVS/SIFT-VLA/tree/main/OpenVLA/rd_token",
+          "detail": "The OpenVLA integration includes pruning methods, configuration, cache handling and apply.py. The repository also contains an openpi integration."
         }
       ]
     }

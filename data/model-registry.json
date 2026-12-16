@@ -3392,9 +3392,9 @@
     "verifiedAt": "2026-12-12"
   },
   {
-    "id": "robodojo:HarnessVLA",
+    "id": "robodojo:RPent-HarnessVLA",
     "benchmarkId": "robodojo",
-    "model": "HarnessVLA",
+    "model": "RPent-HarnessVLA",
     "paperId": "2607-08448",
     "paper": "https://arxiv.org/abs/2607.08448",
     "paperRelation": "family_report",
@@ -3410,9 +3410,10 @@
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
       "https://github.com/RLinf/RPent",
-      "https://arxiv.org/abs/2607.08448"
+      "https://arxiv.org/abs/2607.08448",
+      "https://robodojo-benchmark.com/assets/index-BVTMFe76.js"
     ],
-    "verifiedAt": "2026-12-15"
+    "verifiedAt": "2026-12-16"
   },
   {
     "id": "robodojo:PhysBrain-1.5-VLA-3B",
@@ -3436,5 +3437,70 @@
       "https://arxiv.org/abs/2609.14973"
     ],
     "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "robodojo:HERON-WorldRUA",
+    "benchmarkId": "robodojo",
+    "model": "HERON-WorldRUA",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "The four-category score excludes Open. The exact implementation and original report remain unverified.",
+    "method": "The official chart classifies the SCALABOT submission as an Agent.",
+    "limits": "The four-category score excludes Open. The exact implementation and original report remain unverified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-BVTMFe76.js"
+    ],
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "id": "robodojo:HyperBrain-RSI",
+    "benchmarkId": "robodojo",
+    "model": "HyperBrain-RSI",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified.",
+    "method": "The official review describes dispatch to 33 task-specific tool directories.",
+    "limits": "The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-BVTMFe76.js"
+    ],
+    "verifiedAt": "2026-12-16"
+  },
+  {
+    "id": "robodojo:SOLVE-Base",
+    "benchmarkId": "robodojo",
+    "model": "SOLVE-Base",
+    "paperId": "2611-34750",
+    "paper": "https://arxiv.org/abs/2611.34750",
+    "paperRelation": "family_report",
+    "project": "https://serenos.github.io/solve-website/",
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "The SOLVE family uses sparse ordered keyposes to guide execution.",
+    "limits": "The unstarred Base submission is distinct from the starred SOLVE entry. Table 1 in the family paper does not identify this exact configuration.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-BVTMFe76.js",
+      "https://serenos.github.io/solve-website/",
+      "https://arxiv.org/abs/2611.34750"
+    ],
+    "verifiedAt": "2026-12-16"
   }
 ]

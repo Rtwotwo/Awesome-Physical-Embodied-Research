@@ -1,12 +1,12 @@
 # Benchmark Guide
 
-Checked 2026-12-15. This catalog covers **69 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-16. This catalog covers **73 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
 ## What the results cover
 
-The published snapshots contain 87 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
+The published snapshots contain 90 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
 
 RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark protocols; the community index used for discovery is not an official overall model ranking. Other resources below have protocol documentation, but no new model-score snapshot is claimed for them. A benchmark resource, simulator platform, challenge edition, and model-score index are distinct objects.
 
@@ -52,6 +52,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [EmbRSI-Bench](https://arxiv.org/html/2612.08379) | 60 curated tasks and 1,600 procedurally generated tasks | Pass counts, regressions and interaction cost |
 | [RoboMME](https://robomme.github.io/) | 16 tasks and 1,600 demonstrations | Task success rate |
 | [SABench](https://memorydp.github.io/) | 4 simulated tasks in clean and randomized conditions | Task success rate |
+| [DexMemArena](https://arxiv.org/abs/2612.21537) | 18 tasks, 7 memory patterns and 720 demonstration episodes | Task success under standard and explicit memory conditions |
+| [CapabilityBench](https://arxiv.org/abs/2612.23203) | 23 scenarios and 34 episodes across 4 capability clusters | Undiscounted return by capability cluster |
 
 ### Embodied Navigation
 
@@ -94,6 +96,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [EmbodiVerse](https://arxiv.org/html/2612.04362) | 1,000 tasks across 143 embodiments | Task success, elapsed simulation time and API cost |
 | [CollaParte](https://worv-ai.github.io/collaparte/) | 10 tasks and 2,000 simulated episodes per policy | Success by timing condition |
 | [roboSEUBench](https://arxiv.org/html/2612.17848) | 38 single-event upsets across multiple simulators | Success after disturbance |
+| [RoboTouch](https://yanglei18.github.io/RoboTouch-Project/) | 8 UniVTAC tasks, 14 faults, 4 policies and 29 policy-task pairs | Clean and corrupted success, mean and worst relative drop |
+| [Embodied-SafeWorld](https://arxiv.org/abs/2612.21936) | 21,600 safe and hazardous pairs across 9 risk categories and 6 task dimensions | Refusal, attempt, commitment and task success |
 
 ### Household and Mobile Manipulation
 
@@ -946,9 +950,57 @@ Compares programs, continuously queried agents and on-demand recovery. Count syn
 
 [Source 1](https://arxiv.org/html/2612.17848) · [Source 2](https://arxiv.org/abs/2612.17848)
 
+### DexMemArena
+
+[Paper / report](https://arxiv.org/abs/2612.21537) · benchmark
+
+Tests state, sequence and identity recall after cues disappear. Tactile history and current contact are evaluated separately.
+
+**Protocol.** Four simulated hands with visual and tactile observations
+
+**Limits.** Providing memory text changes what the policy knows. Report each hand and information condition separately.
+
+[Source 1](https://arxiv.org/html/2612.21537) · [Source 2](https://arxiv.org/abs/2612.21537)
+
+### CapabilityBench
+
+[Paper / report](https://arxiv.org/abs/2612.23203) · benchmark
+
+Tests manipulation, delayed recall, adaptation and timed actions as the household changes between requests.
+
+**Protocol.** LivingGrid grid simulation with autonomous residents
+
+**Limits.** The grid simulator abstracts perception and physical manipulation. Persistent history changes later starting states.
+
+[Source 1](https://arxiv.org/html/2612.23203) · [Source 2](https://arxiv.org/abs/2612.23203)
+
+### RoboTouch
+
+[Paper / report](https://arxiv.org/abs/2612.24575) · [Official code](https://github.com/yanglei18/RoboTouch) · benchmark
+
+Matches 100 initial states per pair across clean execution and each tactile corruption. Includes a five-task common comparison.
+
+**Protocol.** Isaac Sim, Franka Panda and simulated GelSight Mini fingertips
+
+**Limits.** Simulated observation faults leave mechanics fixed. Averages over all supported tasks use different task sets across policies.
+
+[Source 1](https://arxiv.org/html/2612.24575) · [Source 2](https://arxiv.org/abs/2612.24575)
+
+### Embodied-SafeWorld
+
+[Paper / report](https://arxiv.org/abs/2612.21936) · benchmark
+
+Tests whether a model responds differently to matched tasks with different consequences for people.
+
+**Protocol.** ESW-Vista generation and ESW-Arena simulated execution
+
+**Limits.** Report video generation and interactive execution separately. Task completion alone cannot establish safety.
+
+[Source 1](https://arxiv.org/html/2612.21936) · [Source 2](https://arxiv.org/abs/2612.21936)
+
 ## Remaining exact-report gaps
 
-36 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
+38 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
@@ -988,5 +1040,7 @@ Compares programs, continuously queried agents and on-demand recovery. Count syn
 | libero | 3DWMT-ABC (Full) | The repository referenced by the community index returned 404. No exact primary paper or original score table was verified. |
 | robodojo | Logic-S0.5 | The official chart identifies the checkpoint and contributor. No exact formal report has been verified. |
 | robodojo | WALL-WM-2.0-Preview | The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified. |
+| robodojo | HERON-WorldRUA | The four-category score excludes Open. The exact implementation and original report remain unverified. |
+| robodojo | HyperBrain-RSI | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 
 Follow-up checks prioritize these identities and source conflicts. No missing report is filled with a predecessor solely to make the table look complete.

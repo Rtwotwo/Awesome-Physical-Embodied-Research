@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-15",
-  "verifiedAt": "2026-12-15",
+  "coverageEnd": "2026-12-16",
+  "verifiedAt": "2026-12-16",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -31,6 +31,73 @@
     "XPeng Robotics"
   ],
   "entries": [
+    {
+      "paperId": "2612-22941",
+      "date": "2026-12-14",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-14",
+      "companies": [
+        "Meituan Robotics"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Converts robot trajectories into pose tokens, then trains a vision-language model with continual pretraining, mixed supervision and reinforcement learning that rewards new progress.",
+      "companyEvidence": "The Meituan Robotics project releases a named SPAR technical report with the training stack, models and deployment materials. It documents data, optimization, generalization and measured hardware latency.",
+      "sources": [
+        "https://github.com/manyuan97/spar",
+        "https://arxiv.org/html/2612.22941",
+        "https://arxiv.org/abs/2612.22941"
+      ],
+      "verifiedAt": "2026-12-16",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/manyuan97/spar",
+        "documentUrl": "https://arxiv.org/html/2612.22941",
+        "sections": [
+          "2 Native Control Formulation and Physical Data Engine",
+          "3 Full-Lifecycle Foundation Model Training Paradigm",
+          "4 Real-Time Edge Inference and Robot Deployment",
+          "5 Empirical Evaluation"
+        ],
+        "scope": "Native robot control with 9B and 27B models. Standard, perturbed and dual-arm results use distinct training and decoding settings.",
+        "checkedAt": "2026-12-16",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "2612-21930",
+      "date": "2026-12-14",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-14",
+      "companies": [
+        "InSpatio"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Reconstructs a robot workcell, generates demonstrations in simulation and transfers three different control approaches to a physical dual-arm robot.",
+      "companyEvidence": "The InSpatio team publishes the technical report with the system release and cites the same manuscript. It documents reconstruction, policy training and physical deployment with measured outcomes for three control approaches.",
+      "sources": [
+        "https://github.com/inspatio/InSpatio-R2S2R",
+        "https://arxiv.org/html/2612.21930",
+        "https://arxiv.org/abs/2612.21930"
+      ],
+      "verifiedAt": "2026-12-16",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/inspatio/InSpatio-R2S2R",
+        "documentUrl": "https://arxiv.org/html/2612.21930",
+        "sections": [
+          "3.2 Real-to-Sim",
+          "3.3 Data Collection in Simulation",
+          "3.5 Deployment",
+          "4 Experiments",
+          "Table 3"
+        ],
+        "scope": "Simulation and physical pick-and-place in a reconstructed dual-arm workcell. The evaluation separates object and environment changes.",
+        "checkedAt": "2026-12-16",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
     {
       "paperId": "2612-18668",
       "date": "2026-12-11",
@@ -2756,12 +2823,12 @@
     {
       "name": "WorldMemory",
       "paper": "https://arxiv.org/abs/2612.18403",
-      "project": "https://worldmemory-anonymous.github.io/",
+      "project": "https://liujiahao2077.github.io/WorldMemory.github.io/",
       "reason": "Research on WorldMemory documents a method or evaluation. No formal company technical report release verified.",
       "checkedAt": "2026-12-15",
       "sources": [
         "https://arxiv.org/html/2612.18403",
-        "https://worldmemory-anonymous.github.io/"
+        "https://liujiahao2077.github.io/WorldMemory.github.io/"
       ]
     },
     {
@@ -2836,6 +2903,170 @@
       "checkedAt": "2026-12-15",
       "sources": [
         "https://arxiv.org/html/2612.18505"
+      ]
+    },
+    {
+      "name": "AtomHarness",
+      "paper": "https://arxiv.org/abs/2612.22959",
+      "project": null,
+      "reason": "Research on AtomHarness documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.22959"
+      ]
+    },
+    {
+      "name": "PRIORA",
+      "paper": "https://arxiv.org/abs/2612.22936",
+      "project": "https://echo-nn.github.io/PRIORA/",
+      "reason": "Research on PRIORA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.22936",
+        "https://echo-nn.github.io/PRIORA/"
+      ]
+    },
+    {
+      "name": "Bayesian-RUA",
+      "paper": "https://arxiv.org/abs/2612.22791",
+      "project": "https://github.com/DataArcTech/Bayesian-RUA",
+      "reason": "Research on Bayesian-RUA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.22791"
+      ]
+    },
+    {
+      "name": "Uni-MapX",
+      "paper": "https://arxiv.org/abs/2612.22483",
+      "project": null,
+      "reason": "Research on Uni-MapX documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.22483"
+      ]
+    },
+    {
+      "name": "Emerge-ICL",
+      "paper": "https://arxiv.org/abs/2612.22199",
+      "project": null,
+      "reason": "Research on Emerge-ICL documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.22199"
+      ]
+    },
+    {
+      "name": "Emerge-Harness",
+      "paper": "https://arxiv.org/abs/2612.22178",
+      "project": null,
+      "reason": "Research on Emerge-Harness documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.22178"
+      ]
+    },
+    {
+      "name": "TurboRUA",
+      "paper": "https://arxiv.org/abs/2612.21840",
+      "project": "https://littleor.github.io/TurboRUA/",
+      "reason": "Research on TurboRUA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.21840",
+        "https://littleor.github.io/TurboRUA/"
+      ]
+    },
+    {
+      "name": "Auto-Insert",
+      "paper": "https://arxiv.org/abs/2612.22108",
+      "project": "https://github.com/dexmal/Auto-Insert",
+      "reason": "Research on Auto-Insert documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.22108"
+      ]
+    },
+    {
+      "name": "LinkAgent 1.0",
+      "paper": "https://arxiv.org/abs/2612.22771",
+      "project": null,
+      "reason": "AGIBOT authorship and system evaluations are documented. An organizational release explicitly identifying this manuscript as a technical report remains unverified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.22771"
+      ]
+    },
+    {
+      "name": "DuplexWAM",
+      "paper": "https://arxiv.org/abs/2612.20826",
+      "project": "https://duplex-wam.github.io/",
+      "reason": "Research on DuplexWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.20826",
+        "https://duplex-wam.github.io/"
+      ]
+    },
+    {
+      "name": "AuxGeoWAM",
+      "paper": "https://arxiv.org/abs/2612.21728",
+      "project": null,
+      "reason": "Research on AuxGeoWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.21728"
+      ]
+    },
+    {
+      "name": "DexMem",
+      "paper": "https://arxiv.org/abs/2612.21537",
+      "project": null,
+      "reason": "Research on DexMem documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.21537"
+      ]
+    },
+    {
+      "name": "CapabilityBench",
+      "paper": "https://arxiv.org/abs/2612.23203",
+      "project": null,
+      "reason": "Research on CapabilityBench documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.23203"
+      ]
+    },
+    {
+      "name": "Embodied-SafeWorld",
+      "paper": "https://arxiv.org/abs/2612.21936",
+      "project": null,
+      "reason": "Research on Embodied-SafeWorld documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.21936"
+      ]
+    },
+    {
+      "name": "RoboTouch",
+      "paper": "https://arxiv.org/abs/2612.24575",
+      "project": "https://yanglei18.github.io/RoboTouch-Project/",
+      "reason": "A joint academic and industry benchmark report. A formal company release for the benchmark has not been verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.24575",
+        "https://yanglei18.github.io/RoboTouch-Project/"
+      ]
+    },
+    {
+      "name": "SIFT-VLA",
+      "paper": "https://arxiv.org/abs/2612.23894",
+      "project": "https://github.com/KU-AIVS/SIFT-VLA",
+      "reason": "Research on SIFT-VLA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-16",
+      "sources": [
+        "https://arxiv.org/html/2612.23894"
       ]
     }
   ],
@@ -2939,6 +3170,22 @@
       "status": "verified-reports",
       "names": [
         "PhysBrain 1.5"
+      ],
+      "pending": []
+    },
+    {
+      "company": "InSpatio",
+      "status": "verified-reports",
+      "names": [
+        "InSpatio-R2S2R"
+      ],
+      "pending": []
+    },
+    {
+      "company": "Meituan Robotics",
+      "status": "verified-reports",
+      "names": [
+        "SPAR"
       ],
       "pending": []
     }

@@ -1,5 +1,41 @@
 [
   {
+    "id": "industry-2612-22941",
+    "paperId": "2612-22941",
+    "title": "SPAR",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/html/2612.22941",
+    "summary": "Converts robot trajectories into pose tokens, then trains a vision-language model with continual pretraining, mixed supervision and reinforcement learning that rewards new progress.",
+    "company": "Meituan Robotics",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://github.com/manyuan97/spar",
+      "https://arxiv.org/html/2612.22941",
+      "https://arxiv.org/abs/2612.22941"
+    ]
+  },
+  {
+    "id": "industry-2612-21930",
+    "paperId": "2612-21930",
+    "title": "InSpatio-R2S2R",
+    "published": "2026-12-14",
+    "discovered": "2026-12-16",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/html/2612.21930",
+    "summary": "Reconstructs a robot workcell, generates demonstrations in simulation and transfers three different control approaches to a physical dual-arm robot.",
+    "company": "InSpatio",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://github.com/inspatio/InSpatio-R2S2R",
+      "https://arxiv.org/html/2612.21930",
+      "https://arxiv.org/abs/2612.21930"
+    ]
+  },
+  {
     "id": "industry-2612-18668",
     "paperId": "2612-18668",
     "title": "Thinker-RSI",

@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "coverage": {
-    "robodojo-sim": 87,
+    "robodojo-sim": 90,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 85,
-    "benchmark-resources": 69,
-    "unresolved-model-reports": 36
+    "libero-primary-tables": 101,
+    "benchmark-resources": 73,
+    "unresolved-model-reports": 38
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -20,7 +20,7 @@
     {
       "leaderboard": "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "data": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
+      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-BVTMFe76.js",
       "benchmarkPaper": "https://arxiv.org/abs/2607.04434"
     },
     "https://robotwin-platform.github.io/data/robotwin_leaderboard.json"
@@ -423,7 +423,7 @@
     },
     {
       "benchmark": "robodojo",
-      "model": "HarnessVLA",
+      "model": "RPent-HarnessVLA",
       "relation": "family_report",
       "reason": "Official asterisk for task-specific time budgets. The four-category Agent average excludes Open. The RPent paper describes the method family. Its exact December configuration is unverified.",
       "sources": [
@@ -431,7 +431,8 @@
         "https://robodojo-benchmark.com/leaderboard?bench=sim",
         "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js",
         "https://github.com/RLinf/RPent",
-        "https://arxiv.org/abs/2607.08448"
+        "https://arxiv.org/abs/2607.08448",
+        "https://robodojo-benchmark.com/assets/index-BVTMFe76.js"
       ]
     },
     {
@@ -446,12 +447,47 @@
         "https://github.com/DeepCybo-PhysAI/PhysBrain-1.5-VLA-3B",
         "https://arxiv.org/abs/2609.14973"
       ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "HERON-WorldRUA",
+      "relation": "unresolved",
+      "reason": "The four-category score excludes Open. The exact implementation and original report remain unverified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-BVTMFe76.js"
+      ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "HyperBrain-RSI",
+      "relation": "unresolved",
+      "reason": "The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-BVTMFe76.js"
+      ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "SOLVE-Base",
+      "relation": "family_report",
+      "reason": "The unstarred Base submission is distinct from the starred SOLVE entry. Table 1 in the family paper does not identify this exact configuration.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-BVTMFe76.js",
+        "https://serenos.github.io/solve-website/",
+        "https://arxiv.org/abs/2611.34750"
+      ]
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-15",
-    "robodojo": "Compared 87 simulation and 14 physical entries. Added PhysBrain-1.5-VLA-3B and starred HarnessVLA. Updated ME_Brain_RSI and preserved the separate progress and success metrics.",
-    "robotwin": "All 39 entries, 50 tasks and 26 timeline items match. New observations retain paper-specific trial budgets and agent protocols.",
-    "libero": "Checked original tables for GLA, Lento 1.0, Harness VLA, APXInf-RACE and starRoboEval. Keep Plus, Para and PRO separate from standard evaluations. No community verification upgrades."
+    "checkedAt": "2026-12-16",
+    "robodojo": "Compared all 90 simulation and 14 physical entries. Added HERON-WorldRUA, HyperBrain-RSI and SOLVE-Base. RPent-HarnessVLA replaces HarnessVLA with identical measurements. The official Agent asterisk applies to HyperBrain-RSI and RPent-HarnessVLA.",
+    "robotwin": "All 39 entries, 50 tasks and 26 timeline items match. AtomHarness covers randomized scenes. The two AuxGeoWAM training protocols remain separate.",
+    "libero": "Checked SPAR, AtomHarness, Emerge-ICL, Skill4Harness, TurboRUA, FlashRUA and AuxGeoWAM. The revised FlashRUA stopping comparison moved to Table 8. Community rows remain discovery leads."
   }
 }
