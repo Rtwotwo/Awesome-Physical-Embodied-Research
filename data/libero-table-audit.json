@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-19",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -595,7 +595,7 @@
     {
       "resultId": "libero-plus:primary:hwm-0",
       "outcome": "primary-table-checked",
-      "source": "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
+      "source": "https://arxiv.org/pdf/2612.24933",
       "location": "Table 8",
       "score": 94.5,
       "details": {
@@ -608,7 +608,7 @@
         "layout": 91.3,
         "reportedAggregate": 94.2
       },
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-19",
       "protocol": "Equal-weight mean across seven perturbations. The report also records a source-reported aggregate of 94.2% with different weighting."
     },
     {
@@ -1410,6 +1410,195 @@
       "details": {},
       "checkedAt": "2026-12-16",
       "protocol": "Zero-shot harness with SAM3, no scene reset and a 220 to 520 step budget. The three-attempt row allows resets and a different budget.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:gowam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.28160",
+      "location": "Table 1",
+      "score": 78.7,
+      "details": {},
+      "checkedAt": "2026-12-19",
+      "protocol": "The student has no explicit history input at deployment. Zero-shot evaluation on perturbations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:gaf-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.28387",
+      "location": "Table 1",
+      "score": 99.15,
+      "details": {
+        "spatial": 99.6,
+        "object": 99.8,
+        "goal": 99,
+        "long": 98.2
+      },
+      "checkedAt": "2026-12-19",
+      "protocol": "Matched training data and video initialization. Current and predicted geometry directly condition the action expert.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:dawn",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.23828",
+      "location": "Table I",
+      "score": 97.2,
+      "details": {
+        "spatial": 96.2,
+        "object": 100,
+        "goal": 98.2,
+        "long": 94.2
+      },
+      "checkedAt": "2026-12-19",
+      "protocol": "Distilled policy without the world model at inference. Standard evaluation uses 50 episodes per task.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:dawn",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.23828",
+      "location": "Table II",
+      "score": 78.7,
+      "details": {},
+      "checkedAt": "2026-12-19",
+      "protocol": "Distilled policy without the world model at inference. Standard evaluation uses 50 episodes per task.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:waim",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.26898",
+      "location": "Table 1",
+      "score": 99.2,
+      "details": {
+        "spatial": 99.6,
+        "object": 100,
+        "goal": 99.8,
+        "long": 97.4
+      },
+      "checkedAt": "2026-12-19",
+      "protocol": "Shared visual planner with robot-specific action decoding. Plus scores use separate perturbations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:waim",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.26898",
+      "location": "Table 1",
+      "score": 86.86,
+      "details": {},
+      "checkedAt": "2026-12-19",
+      "protocol": "Shared visual planner with robot-specific action decoding. Plus scores use separate perturbations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:cola-wam-b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.26488",
+      "location": "Table 1",
+      "score": 98.8,
+      "details": {
+        "spatial": 99.4,
+        "object": 100,
+        "goal": 98.8,
+        "long": 97
+      },
+      "checkedAt": "2026-12-19",
+      "protocol": "The 0.5B variant uses compressed task-conditioned features. Keep the small variant separate.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:cola-wam-b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.26488",
+      "location": "Table 2",
+      "score": 87.4,
+      "details": {},
+      "checkedAt": "2026-12-19",
+      "protocol": "The 0.5B variant uses compressed task-conditioned features. Keep the small variant separate.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:streamrua",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.26902",
+      "location": "Table 5",
+      "score": 62.5,
+      "details": {
+        "spatial": 80,
+        "object": 80,
+        "goal": 70,
+        "long": 20
+      },
+      "checkedAt": "2026-12-19",
+      "protocol": "The authors use state=0 for 40 tasks, ten per suite. Reference rows with state=1 have different initial conditions.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:streamrua",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.26902",
+      "location": "Table 4",
+      "score": 63.8,
+      "details": {
+        "spatial": 80,
+        "object": 80,
+        "goal": 65,
+        "long": 30
+      },
+      "checkedAt": "2026-12-19",
+      "protocol": "51 successes in 80 tasks. The streamed policy checks current tracks before committing each command.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:captain-3",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.40799",
+      "location": "Table 1",
+      "score": 78.5,
+      "details": {},
+      "checkedAt": "2026-12-19",
+      "protocol": "Supervised and reinforcement learning checkpoint. 600 episodes. No frontier API, learned low-level policy or in-domain demonstrations at test time.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:captain-4",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.40799",
+      "location": "Table 1",
+      "score": 68.6,
+      "details": {},
+      "checkedAt": "2026-12-19",
+      "protocol": "Supervised and reinforcement learning checkpoint. 800 episodes. No frontier API, learned low-level policy or in-domain demonstrations at test time.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:effectvla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.25986",
+      "location": "Table 1",
+      "score": 97.8,
+      "details": {
+        "spatial": 98.6,
+        "object": 99.4,
+        "goal": 99,
+        "long": 94
+      },
+      "checkedAt": "2026-12-19",
+      "protocol": "The auxiliary effect predictor supervises the action representation with changes in visual features.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:effectvla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.25986",
+      "location": "Table 2",
+      "score": 88.2,
+      "details": {},
+      "checkedAt": "2026-12-19",
+      "protocol": "Perturbation evaluation after supervised fine-tuning.",
       "metric": "Success (%)"
     }
   ]

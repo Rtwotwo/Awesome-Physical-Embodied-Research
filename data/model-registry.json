@@ -1381,23 +1381,26 @@
     "id": "robodojo:HWM-0 Preview",
     "benchmarkId": "robodojo",
     "model": "HWM-0 Preview",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
+    "paperId": "hwm-0-2026",
+    "paper": "https://arxiv.org/abs/2612.24933",
+    "paperRelation": "family_report",
     "project": "https://horizonrobotics.github.io/HWM/",
     "type": "vlm-wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The official page still links a preview. Table 2 labels HWM-0 and reports 48.20 progress and 40.89% success. The exact relationship to the differently scored Preview entry remains unverified.",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Learns embodied understanding, future video and shared task-space actions from egocentric video, real robot data and simulation.",
+    "limits": "Table 2 of the complete report gives 48.20 progress and 40.89% success. The Preview submission has 32.81 and 27.17%. Its exact checkpoint remains unverified.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
       "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2",
-      "https://horizonrobotics.github.io/HWM/"
+      "https://horizonrobotics.github.io/HWM/",
+      "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
+      "https://arxiv.org/abs/2612.24933",
+      "https://arxiv.org/pdf/2612.24933"
     ],
-    "verifiedAt": "2026-12-14"
+    "verifiedAt": "2026-12-19"
   },
   {
     "id": "robodojo:Q0-Preview",
@@ -3350,27 +3353,6 @@
     "verifiedAt": "2026-12-10"
   },
   {
-    "id": "robodojo:Logic-S0.5",
-    "benchmarkId": "robodojo",
-    "model": "Logic-S0.5",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
-    "type": "wam",
-    "isAgent": false,
-    "officialStarred": false,
-    "unresolvedReason": "The official chart identifies the checkpoint and contributor. No exact formal report has been verified.",
-    "method": "The official simulation chart identifies a world action model. Exact paper unverified.",
-    "limits": "Progress and complete-task success are separate board metrics. Simulation evidence does not establish physical performance.",
-    "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "https://robodojo-benchmark.com/leaderboard?bench=sim",
-      "https://robodojo-benchmark.com/assets/index-ChR2A3T0.js"
-    ],
-    "verifiedAt": "2026-12-15"
-  },
-  {
     "id": "robodojo:WALL-WM-2.0-Preview",
     "benchmarkId": "robodojo",
     "model": "WALL-WM-2.0-Preview",
@@ -3442,22 +3424,25 @@
     "id": "robodojo:HERON-WorldRUA",
     "benchmarkId": "robodojo",
     "model": "HERON-WorldRUA",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
+    "paperId": "2612-29099",
+    "paper": "https://arxiv.org/abs/2612.29099",
+    "paperRelation": "family_report",
     "project": null,
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "The four-category score excludes Open. The exact implementation and original report remain unverified.",
-    "method": "The official chart classifies the SCALABOT submission as an Agent.",
-    "limits": "The four-category score excludes Open. The exact implementation and original report remain unverified.",
+    "unresolvedReason": null,
+    "method": "Maintains explicit scene and grasp state so an agent can preview motions and check contacts before execution.",
+    "limits": "The paper evaluates five dimensions with and without hints. The board excludes Open. The paper does not identify the exact four-category submission.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
-      "https://robodojo-benchmark.com/assets/index-BVTMFe76.js"
+      "https://robodojo-benchmark.com/assets/index-BVTMFe76.js",
+      "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
+      "https://arxiv.org/abs/2612.29099",
+      "https://arxiv.org/html/2612.29099"
     ],
-    "verifiedAt": "2026-12-16"
+    "verifiedAt": "2026-12-19"
   },
   {
     "id": "robodojo:HyperBrain-RSI",
@@ -3502,5 +3487,47 @@
       "https://arxiv.org/abs/2611.34750"
     ],
     "verifiedAt": "2026-12-16"
+  },
+  {
+    "id": "robodojo:ActBridge v1.0",
+    "benchmarkId": "robodojo",
+    "model": "ActBridge v1.0",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+    "method": "The official simulation chart classifies this submission as an Agent.",
+    "limits": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-QYZerLiL.js"
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "robodojo:KnowinAgent-Uni Lite",
+    "benchmarkId": "robodojo",
+    "model": "KnowinAgent-Uni Lite",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+    "method": "The official simulation chart classifies this submission as an Agent.",
+    "limits": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-QYZerLiL.js"
+    ],
+    "verifiedAt": "2026-12-19"
   }
 ]

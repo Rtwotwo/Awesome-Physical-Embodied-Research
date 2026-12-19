@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-16",
+  "checkedAt": "2026-12-19",
   "coverage": {
-    "robodojo-sim": 90,
+    "robodojo-sim": 91,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 101,
-    "benchmark-resources": 73,
-    "unresolved-model-reports": 38
+    "libero-primary-tables": 115,
+    "benchmark-resources": 80,
+    "unresolved-model-reports": 37
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -20,7 +20,7 @@
     {
       "leaderboard": "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "data": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-BVTMFe76.js",
+      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
       "benchmarkPaper": "https://arxiv.org/abs/2607.04434"
     },
     "https://robotwin-platform.github.io/data/robotwin_leaderboard.json"
@@ -274,13 +274,16 @@
     {
       "benchmark": "robodojo",
       "model": "HWM-0 Preview",
-      "relation": "unresolved",
-      "reason": "The official page still links a preview. Table 2 labels HWM-0 and reports 48.20 progress and 40.89% success. The exact relationship to the differently scored Preview entry remains unverified.",
+      "relation": "family_report",
+      "reason": "Table 2 of the complete report gives 48.20 progress and 40.89% success. The Preview submission has 32.81 and 27.17%. Its exact checkpoint remains unverified.",
       "sources": [
         "https://robodojo-benchmark.com/data/leaderboard.generated.json",
         "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
         "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2",
-        "https://horizonrobotics.github.io/HWM/"
+        "https://horizonrobotics.github.io/HWM/",
+        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
+        "https://arxiv.org/abs/2612.24933",
+        "https://arxiv.org/pdf/2612.24933"
       ]
     },
     {
@@ -411,12 +414,6 @@
     },
     {
       "benchmark": "robodojo",
-      "model": "Logic-S0.5",
-      "relation": "unresolved",
-      "reason": "The official chart identifies the checkpoint and contributor. No exact formal report has been verified."
-    },
-    {
-      "benchmark": "robodojo",
       "model": "WALL-WM-2.0-Preview",
       "relation": "unresolved",
       "reason": "The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified."
@@ -451,12 +448,15 @@
     {
       "benchmark": "robodojo",
       "model": "HERON-WorldRUA",
-      "relation": "unresolved",
-      "reason": "The four-category score excludes Open. The exact implementation and original report remain unverified.",
+      "relation": "family_report",
+      "reason": "The paper evaluates five dimensions with and without hints. The board excludes Open. The paper does not identify the exact four-category submission.",
       "sources": [
         "https://robodojo-benchmark.com/data/leaderboard.generated.json",
         "https://robodojo-benchmark.com/leaderboard?bench=sim",
-        "https://robodojo-benchmark.com/assets/index-BVTMFe76.js"
+        "https://robodojo-benchmark.com/assets/index-BVTMFe76.js",
+        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
+        "https://arxiv.org/abs/2612.29099",
+        "https://arxiv.org/html/2612.29099"
       ]
     },
     {
@@ -482,12 +482,34 @@
         "https://serenos.github.io/solve-website/",
         "https://arxiv.org/abs/2611.34750"
       ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "ActBridge v1.0",
+      "relation": "unresolved",
+      "reason": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js"
+      ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "KnowinAgent-Uni Lite",
+      "relation": "unresolved",
+      "reason": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js"
+      ]
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-16",
-    "robodojo": "Compared all 90 simulation and 14 physical entries. Added HERON-WorldRUA, HyperBrain-RSI and SOLVE-Base. RPent-HarnessVLA replaces HarnessVLA with identical measurements. The official Agent asterisk applies to HyperBrain-RSI and RPent-HarnessVLA.",
-    "robotwin": "All 39 entries, 50 tasks and 26 timeline items match. AtomHarness covers randomized scenes. The two AuxGeoWAM training protocols remain separate.",
-    "libero": "Checked SPAR, AtomHarness, Emerge-ICL, Skill4Harness, TurboRUA, FlashRUA and AuxGeoWAM. The revised FlashRUA stopping comparison moved to Table 8. Community rows remain discovery leads."
+    "checkedAt": "2026-12-19",
+    "robodojo": "Compared 91 simulation entries and 14 physical entries. Added two Agents. Logic-S0.5 no longer appears in the provider data. Retained its earlier record in history. HWM-0 and HERON have family references only.",
+    "robotwin": "All 39 rows, 50 tasks and 26 timeline records match. The GAF-WAM mixture differs from the clean-only WAIM and PHASE studies.",
+    "libero": "Checked DAWN, GAF-WAM, StreamRUA, CoLa-WAM, WAIM, HWM-0 and GoWAM in original tables. Kept community entries separate."
   }
 }

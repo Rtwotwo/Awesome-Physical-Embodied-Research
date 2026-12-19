@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-16. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-19. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -93,6 +93,14 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **What can the agent sense?** [PRIORA Table 3](https://arxiv.org/html/2612.22936) reports 89.31% success with depth and fingertip forces and 85.42% with the RGB variant across four dimensions. [Uni-MapX](https://arxiv.org/html/2612.22483) reconstructs geometry from wrist cameras and reports graded progress. Its two planners have different layout budgets.
 - **How does geometry enter the policy?** [AuxGeoWAM](https://arxiv.org/html/2612.21728) uses geometry as auxiliary training supervision. Its main RoboTwin experiment reports 92.54% on Random. Clean-only training yields 13.46% on Random. The latter tests transfer without exposure to randomized demonstrations.
 - **What did an intervention change?** [Auto-Insert](https://arxiv.org/html/2612.22108) revises executable programs. [Skill4Harness](https://arxiv.org/html/2612.22178) adapts skill policies with rollout segments. [Emerge-ICL](https://arxiv.org/html/2612.22199) changes the evidence available to a frozen agent. On its 50 RoboDojo trials, 69.9 progress corresponds to 30 completions.
+
+## December 19 evidence update
+
+- **How much time can the agent use?** [RUABench Table 2](https://arxiv.org/html/2612.25287) reports 9.77% offline success and 1.46% under real-time pacing for GPT-6.2 Astra. Both use the same benchmark, but the world keeps moving while the agent decides in the latter condition.
+- **Which suites are included?** [CaPtain Table 1](https://arxiv.org/html/2610.40799) reports 78.5% across Spatial, Object and Goal. Adding Long changes the aggregate to 68.6%. Both are LIBERO-PRO measurements, distinct from standard LIBERO.
+- **What does the controller need at inference?** [DAWN](https://arxiv.org/html/2612.23828) distills video predictions into an action policy. [GAF-WAM](https://arxiv.org/html/2612.28387) conditions the action expert on current and predicted geometric features. Its RoboTwin training uses randomized as well as clean demonstrations, unlike the clean-only [WAIM transfer test](https://arxiv.org/html/2612.26898).
+- **What changes with practice?** [COHERE](https://arxiv.org/html/2612.27471) revises a skill library from physical traces. [GigaBrain-R0](https://arxiv.org/html/2612.26856) updates a lightweight actor and critic while the base policy stays frozen. [RoboRSIBench](https://arxiv.org/html/2612.25122) freezes experience before evaluating transfer.
+- **Which checkpoint is documented?** The [complete HWM-0 report](https://arxiv.org/pdf/2612.24933) supersedes the preview document. The official Preview row still has distinct measurements. [WorldRUA](https://arxiv.org/html/2612.29099) likewise reports a five-category evaluation that cannot identify the four-category board configuration.
 
 ## Evidence issues and follow-up
 

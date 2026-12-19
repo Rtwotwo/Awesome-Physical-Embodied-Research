@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-16**. **63** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-19**. **64** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -8,6 +8,7 @@ Coverage: **2026-01-01—2026-12-16**. **63** complete company technical reports
 
 | Date | Company | Technical report | Technical focus |
 |---|---|---|---|
+| 2026-12-15 | Horizon Robotics | [HWM-0](https://arxiv.org/pdf/2612.24933) | Learns embodied understanding, future video and shared task-space actions from egocentric video, real robot data and simulation. |
 | 2026-12-14 | Meituan Robotics | [SPAR](https://arxiv.org/html/2612.22941) | Converts robot trajectories into pose tokens, then trains a vision-language model with continual pretraining, mixed supervision and reinforcement learning that rewards new progress. |
 | 2026-12-14 | InSpatio | [InSpatio-R2S2R](https://arxiv.org/html/2612.21930) | Reconstructs a robot workcell, generates demonstrations in simulation and transfers three different control approaches to a physical dual-arm robot. |
 | 2026-12-11 | UBTECH | [Thinker-RSI](https://arxiv.org/html/2612.18668) | Combines a reasoning agent, a skill library and a real-time controller. Harness updates retrieve past evidence and revise recovery guidance. Policy updates train on verified action segments and observed outcomes. |

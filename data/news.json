@@ -1,5 +1,23 @@
 [
   {
+    "id": "industry-hwm-0-2026",
+    "paperId": "hwm-0-2026",
+    "title": "HWM-0",
+    "published": "2026-12-15",
+    "discovered": "2026-12-19",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/pdf/2612.24933",
+    "summary": "Learns embodied understanding, future video and shared task-space actions from egocentric video, real robot data and simulation.",
+    "company": "Horizon Robotics",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://github.com/HorizonRobotics/HWM",
+      "https://arxiv.org/pdf/2612.24933",
+      "https://arxiv.org/abs/2612.24933"
+    ]
+  },
+  {
     "id": "industry-2612-22941",
     "paperId": "2612-22941",
     "title": "SPAR",

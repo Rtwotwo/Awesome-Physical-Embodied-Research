@@ -1608,5 +1608,159 @@
       "https://arxiv.org/abs/2612.21936"
     ],
     "verifiedAt": "2026-12-16"
+  },
+  {
+    "id": "roborsibench",
+    "name": "RoboRSIBench",
+    "category": "Long-Horizon and Memory",
+    "track": "Skill transfer after practice",
+    "setting": "Continuous simulated manipulation",
+    "primaryMetric": "Single-attempt performance after practice",
+    "homepage": "https://scalelab-evolve.github.io/roborsibench.github.io",
+    "paper": "https://arxiv.org/abs/2612.25122",
+    "code": null,
+    "scale": "30 tasks across 3 domains and 3 skill tiers",
+    "access": "See primary source",
+    "description": "Agents receive 6,000 control steps for practice. Evaluation freezes the acquired experience and separates direct practice from prerequisite transfer.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Practice feedback and exam performance use different protocols. Improvements on repeated tasks may not transfer.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.25122",
+      "https://arxiv.org/abs/2612.25122"
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "ruabench",
+    "name": "RUABench",
+    "category": "Manipulation and Generalization",
+    "track": "Dynamic control",
+    "setting": "Single and dual arms with grippers or dexterous hands",
+    "primaryMetric": "Task success by timing mode",
+    "homepage": "https://ruabench.github.io/",
+    "paper": "https://arxiv.org/abs/2612.25287",
+    "code": "https://github.com/RLinf/RUABench",
+    "scale": "73 configurations, 4 embodiments and 4 timing modes",
+    "access": "See primary source",
+    "description": "Connects physical simulation time to wall-clock latency as agents handle moving targets.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Offline execution gives agents more deliberation time. Keep timing modes and end effectors separate.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.25287",
+      "https://arxiv.org/abs/2612.25287"
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "libero-belt",
+    "name": "LIBERO-Belt",
+    "category": "Simulation and Robustness",
+    "track": "Motion and repetition",
+    "setting": "Conveyor simulation with measured policy delay",
+    "primaryMetric": "Success by speed and repetition depth",
+    "homepage": "https://arxiv.org/abs/2612.25945",
+    "paper": "https://arxiv.org/abs/2612.25945",
+    "code": null,
+    "scale": "Five-speed means, repetition depths 1 to 5 and a pause test",
+    "access": "See primary source",
+    "description": "Objects or goal containers move while the policy processes observations. Separate tests vary speed, count and pauses.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Latency changes the observation age. The real conveyor comparison uses a subset of policies.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.25945",
+      "https://arxiv.org/abs/2612.25945"
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mosaic",
+    "name": "MOSAIC",
+    "category": "Long-Horizon and Memory",
+    "track": "Late instructions",
+    "setting": "Simulated histories shared across instructions",
+    "primaryMetric": "Task success and evidence retrieval",
+    "homepage": "https://yty101.github.io/mosaic/",
+    "paper": "https://arxiv.org/abs/2612.27226",
+    "code": null,
+    "scale": "7 tasks with annotated historical events",
+    "access": "See primary source",
+    "description": "Tests whether a policy can recover earlier evidence after learning the instruction. Per-task checkpoints use 50 training episodes in the main comparison.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Evidence retrieval and action execution can fail independently. Oracle interventions reveal information withheld from normal policies.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.27226",
+      "https://arxiv.org/abs/2612.27226"
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "forcelab",
+    "name": "ForceLab",
+    "category": "Manipulation and Generalization",
+    "track": "Force integration",
+    "setting": "Simulated force and torque feedback",
+    "primaryMetric": "Task success and contact diagnostics",
+    "homepage": "https://github.com/Linqi-Han/ForceLab",
+    "paper": "https://arxiv.org/abs/2612.28978",
+    "code": "https://github.com/Linqi-Han/ForceLab",
+    "scale": "8 tasks and 1,000 demonstrations per task",
+    "access": "See primary source",
+    "description": "Matches demonstrations within each task and backbone to compare history length and fusion architectures.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The fusion experiment covers four tasks. The full history experiment includes eight. Pretrained and from-scratch policies have distinct initializations.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.28978",
+      "https://arxiv.org/abs/2612.28978"
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "roborookie",
+    "name": "RoboRookie",
+    "category": "Simulation and Robustness",
+    "track": "Occlusion and stopping",
+    "setting": "Simulated dual-arm tabletop search",
+    "primaryMetric": "Success and completion by track",
+    "homepage": "https://github.com/Elvin-yk/RoboRookie",
+    "paper": "https://arxiv.org/abs/2612.26252",
+    "code": "https://github.com/Elvin-yk/RoboRookie",
+    "scale": "5 tasks across RGB, RGB-D and Oracle tracks",
+    "access": "See primary source",
+    "description": "Agents decide when to stop without knowing the target count. Some episodes have no targets.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Depth, oracle state and color-only observations expose different evidence. A correct stop can require additional exploration.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.26252",
+      "https://arxiv.org/abs/2612.26252"
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "navmoments",
+    "name": "NavMoments",
+    "category": "Embodied Navigation",
+    "track": "Navigation reasoning",
+    "setting": "Recorded egocentric footage and simulation",
+    "primaryMetric": "Decision accuracy and latency",
+    "homepage": "https://navmoments.github.io",
+    "paper": "https://arxiv.org/abs/2612.25045",
+    "code": null,
+    "scale": "6 tasks, 6,245 real and 4,158 simulated questions",
+    "access": "See primary source",
+    "description": "Tests traversability, next-step selection and progress monitoring on individual decisions.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Reference questions cannot establish route completion. Keep real footage and simulator accuracy separate.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.25045",
+      "https://arxiv.org/abs/2612.25045"
+    ],
+    "verifiedAt": "2026-12-19"
   }
 ]
