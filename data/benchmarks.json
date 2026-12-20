@@ -1762,5 +1762,161 @@
       "https://arxiv.org/abs/2612.25045"
     ],
     "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "rac-navbench",
+    "name": "RAC-NavBench",
+    "category": "Embodied Navigation",
+    "track": "Social navigation",
+    "setting": "Point goals and language instructions in crowds",
+    "primaryMetric": "Safe arrival, arrival, pedestrian avoidance and rule compliance",
+    "homepage": "https://rac-nav.github.io/",
+    "paper": "https://arxiv.org/abs/2612.28726",
+    "code": "https://github.com/SII-ESILab/RAC-Nav",
+    "scale": "32 scenes, 269 routes and 1,614 episodes under three crowd loads",
+    "access": "See primary source",
+    "description": "Tests navigation through indoor, outdoor and transitional spaces with rules on where to travel.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Use the paired route subset for load comparisons. An arrival can still violate a spatial rule.",
+    "protocolSources": [
+      "https://arxiv.org/pdf/2612.28726",
+      "https://arxiv.org/abs/2612.28726"
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "id": "flint",
+    "name": "Flint",
+    "category": "Long-Horizon and Memory",
+    "track": "Embodied reasoning",
+    "setting": "First-person puzzle environments",
+    "primaryMetric": "Fraction of puzzles solved",
+    "homepage": "https://apple-aiml-research.github.io/ml-flint/",
+    "paper": "https://arxiv.org/abs/2612.29393",
+    "code": "https://github.com/apple-aiml-research/ml-flint",
+    "scale": "283 physical puzzles",
+    "access": "See primary source",
+    "description": "The agent must infer the objective from what it sees and test how mechanisms work through interaction.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Hold action and observation budgets fixed. Quiz answers measure knowledge separately from successful execution.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.29393",
+      "https://arxiv.org/abs/2612.29393"
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "id": "cook-e",
+    "name": "COOK-E",
+    "category": "Household and Mobile Manipulation",
+    "track": "Human and robot collaboration",
+    "setting": "Simulated kitchen with an adaptive partner",
+    "primaryMetric": "Completion, team efficiency, burden, delayed time, contribution and response",
+    "homepage": "https://worv-ai.github.io/COOK-E/",
+    "paper": "https://arxiv.org/abs/2612.27404",
+    "code": "https://github.com/worv-ai/COOK-E",
+    "scale": "Five recipes, five simulation rollouts per task and two communication modes",
+    "access": "See primary source",
+    "description": "Tracks who performs each step and how long the partner waits when the robot deliberates.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Compare communication modes and latency settings separately. Similar completion can require different amounts of human assistance.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.27404",
+      "https://arxiv.org/abs/2612.27404"
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "id": "arc-agi-3d",
+    "name": "ARC-AGI-3D",
+    "category": "Manipulation and Generalization",
+    "track": "Goal abstraction",
+    "setting": "Interactive three-dimensional simulation",
+    "primaryMetric": "Task completion under the specified interaction budget",
+    "homepage": "https://www.cardinal-agi.com/benchmark/arc-agi-3d",
+    "paper": "https://arxiv.org/abs/2612.28817",
+    "code": null,
+    "scale": "12 scenes, five domains and 48 tasks with 96 prompt variants",
+    "access": "See primary source",
+    "description": "Compares abstract and explicit goals from matched starts with identical predicates.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "High-level movement and pose commands give a different control problem from native joint and gripper actions.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.28817",
+      "https://arxiv.org/abs/2612.28817"
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "id": "roboquiz",
+    "name": "RoboQuiz 1.0",
+    "category": "Simulation and Robustness",
+    "track": "Physical reasoning and execution",
+    "setting": "Three simulation tracks and independent hardware trials",
+    "primaryMetric": "Probe accuracy, prediction quality, execution and recovery",
+    "homepage": "https://arxiv.org/html/2612.25717",
+    "paper": "https://arxiv.org/abs/2612.25717",
+    "code": null,
+    "scale": "24 tasks across five conditions and five starts each. Three hardware tasks with 23 cases each per policy.",
+    "access": "See primary source",
+    "description": "Links answers, predicted outcomes and observed actions through shared case identifiers across simulation tracks.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Hardware starts are independent. Keep the 200 replay decisions and 391 diagnostic cases separate from the 600 simulation cases.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.25717",
+      "https://arxiv.org/abs/2612.25717"
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "id": "toyblocks",
+    "name": "ToyBlocks",
+    "category": "Simulation and Robustness",
+    "track": "Controlled generalization",
+    "setting": "Procedural block manipulation simulator",
+    "primaryMetric": "Predicate success and partial progress",
+    "homepage": "https://allenai.github.io/ToyBlocks/",
+    "paper": "https://arxiv.org/abs/2612.27334",
+    "code": "https://github.com/allenai/ToyBlocks",
+    "scale": "38,120 training problems and about 8,400 hours of simulated robot execution",
+    "access": "See primary source",
+    "description": "Generates rollouts and tests from one task specification and lets the evaluator replace either planner or controller with an oracle.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark-platform",
+    "limitations": "Record which layouts, regions and heights were held out. Oracle substitutions isolate components and change the evaluation conditions.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.27334",
+      "https://arxiv.org/abs/2612.27334"
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "id": "robocoliseum",
+    "name": "RoboColiseum",
+    "category": "Simulation and Robustness",
+    "track": "Budget-aware manipulation",
+    "setting": "Rigid and deformable simulation with execution constraints",
+    "primaryMetric": "Progress, resource cost and completion on a 0–100 scale",
+    "homepage": "https://robocoliseum.ai/usage",
+    "paper": "https://arxiv.org/abs/2611.27042",
+    "code": null,
+    "scale": "Eight tracks and 22 paired real and simulated configurations",
+    "access": "See primary source",
+    "description": "Replays commands to check the simulator against physical interactions before testing policies and agents.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark-platform",
+    "limitations": "The paper samples 12 Season I policies. Read Season II agent and policy results separately. Correlation across paired configurations does not guarantee transfer on another task.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.27042",
+      "https://arxiv.org/abs/2611.27042",
+      "https://robocoliseum.ai/usage",
+      "https://robocoliseum.ai/leaderboard?season=season2&model_type=all&metric=overall"
+    ],
+    "verifiedAt": "2026-12-20"
   }
 ]

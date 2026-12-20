@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-19**. **64** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-20**. **65** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -19,6 +19,7 @@ Coverage: **2026-01-01—2026-12-19**. **64** complete company technical reports
 | 2026-12-03 (report release) | Tencent Robotics X / Futian Laboratory / Tencent Hy Team | [Hy-Embodied-Apexio-1.0](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) | Runs perception and action continuously while invoking higher-level reasoning in response to prediction errors, task progress, or external events. |
 | 2026-12-02 | Runway | [Praxis-1](https://arxiv.org/pdf/2612.04352) | Adapts a pretrained mixture-of-experts video model to predict robot actions and tests transfer to other robot arms through fine-tuning. |
 | 2026-12-02 (report release) | Xiaomi | [Xiaomi-Robotics-U1](https://arxiv.org/pdf/2612.01730) | Generates and edits controllable multiple views for embodied scenarios, modeling scene changes and relationships across views. |
+| 2026-12-01 | KNOWIN AI | [KnowinAgent for RoboDojo](https://arxiv.org/pdf/2612.01893) | Builds bimanual skills during practice, freezes the resulting programs and allows bounded corrections within an episode. |
 | 2026-12-01 | Kairos Team | [Kairos 3.2](https://arxiv.org/pdf/2612.00978) | Scales hierarchical instruction supervision and transfers latent motions into embodiment-specific control with single-pass visual forecasting. |
 | 2026-12-01 (report release) | Horizon Robotics | [HoloMotion-2](https://arxiv.org/html/2611.41643v1) | Distills dense demonstrations into sparse-command whole-body control and optimizes a flow policy through a differentiable dynamics model. |
 

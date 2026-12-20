@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-20",
   "coverage": {
     "robodojo-sim": 91,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 115,
-    "benchmark-resources": 80,
-    "unresolved-model-reports": 37
+    "libero-primary-tables": 131,
+    "benchmark-resources": 87,
+    "unresolved-model-reports": 36
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -497,19 +497,23 @@
     {
       "benchmark": "robodojo",
       "model": "KnowinAgent-Uni Lite",
-      "relation": "unresolved",
-      "reason": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+      "relation": "family_report",
+      "reason": "The Uni Lite release reports 85.45 progress and 83.69% success over 34 tasks and 1,700 episodes excluding Open. The available RSI report covers another harness. A dedicated Uni Lite report is pending.",
       "sources": [
         "https://robodojo-benchmark.com/data/leaderboard.generated.json",
         "https://robodojo-benchmark.com/leaderboard?bench=sim",
-        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js"
+        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
+        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
+        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/uni-lite/policy/KnowinAgent",
+        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
+        "https://arxiv.org/pdf/2612.01893"
       ]
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-19",
-    "robodojo": "Compared 91 simulation entries and 14 physical entries. Added two Agents. Logic-S0.5 no longer appears in the provider data. Retained its earlier record in history. HWM-0 and HERON have family references only.",
-    "robotwin": "All 39 rows, 50 tasks and 26 timeline records match. The GAF-WAM mixture differs from the clean-only WAIM and PHASE studies.",
-    "libero": "Checked DAWN, GAF-WAM, StreamRUA, CoLa-WAM, WAIM, HWM-0 and GoWAM in original tables. Kept community entries separate."
+    "checkedAt": "2026-12-20",
+    "robodojo": "All 91 simulation and 14 hardware entries match. The Uni Lite implementation confirms its aggregate but only a family report is available. Kept RSI and the Native-RUA evaluation subsets separate.",
+    "robotwin": "All 39 rows, 50 tasks and 26 timeline records match. Practice episodes, generated data, restricted task sets and RGB Clean-only training are separate protocols.",
+    "libero": "Checked Native-RUA, PEAR-Go, RoboEvo², Spotlight-WAM and SCALPEL tables. Community-only scores remain unverified."
   }
 }

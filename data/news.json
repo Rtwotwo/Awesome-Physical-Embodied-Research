@@ -199,6 +199,24 @@
     ]
   },
   {
+    "id": "industry-2612-01893",
+    "paperId": "2612-01893",
+    "title": "KnowinAgent for RoboDojo",
+    "published": "2026-12-01",
+    "discovered": "2026-12-20",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/pdf/2612.01893",
+    "summary": "Builds bimanual skills during practice, freezes the resulting programs and allows bounded corrections within an episode.",
+    "company": "KNOWIN AI",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
+      "https://arxiv.org/pdf/2612.01893",
+      "https://arxiv.org/abs/2612.01893"
+    ]
+  },
+  {
     "id": "industry-2612-00978",
     "paperId": "2612-00978",
     "title": "Kairos 3.2",

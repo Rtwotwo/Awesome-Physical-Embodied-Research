@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-19. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 115.
+Checked: 2026-12-20. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 131.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -12,7 +12,7 @@ Checked: 2026-12-19. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
-| KnowinAgent-Uni Lite | [85.45 Score / 83.69% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
+| KnowinAgent-Uni Lite | [85.45 Score / 83.69% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [KnowinAgent for RoboDojo](https://arxiv.org/abs/2612.01893) (family reference) | official-snapshot; The Uni Lite release reports 85.45 progress and 83.69% success over 34 tasks and 1,700 episodes excluding Open. The available RSI report covers another harness. A dedicated Uni Lite report is pending. |
 | ActBridge v1.0 | [43.48 Score / 29.21% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
 | SOLVE-Base | [74.78 Score / 69.52% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [SOLVE](https://arxiv.org/abs/2611.34750) (family reference) | official-snapshot; The unstarred Base submission is distinct from the starred SOLVE entry. Table 1 in the family paper does not identify this exact configuration. |
 | HERON-WorldRUA | [85.87 Score / 82.81% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [HERON-WorldRUA-Preview](https://arxiv.org/abs/2612.29099) (family reference) | official-snapshot; The paper evaluates five dimensions with and without hints. The board excludes Open. The paper does not identify the exact four-category submission. |
@@ -235,6 +235,45 @@ Checked: 2026-12-19. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | GoWAM | [10.64 Score / 7.25% SR](https://arxiv.org/html/2612.28160) | [GoWAM](https://arxiv.org/abs/2612.28160) | primary-table-checked; Checked Table 2. Policy trained without prior embodied robot-data pretraining. The mean includes Open. |
+
+### Primary · Paired scene changes
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| KARD · RSI edition | [87.2 Score / 83.3% SR](https://arxiv.org/html/2612.01893) | [KnowinAgent for RoboDojo](https://arxiv.org/abs/2612.01893) | primary-table-checked; Checked Table 1. Same skills on 12 paired tasks under the earlier RSI protocol. This is a subset of the self-evaluation. |
+| KARD · RSI edition | [84.3 Score / 80% SR](https://arxiv.org/html/2612.01893) | [KnowinAgent for RoboDojo](https://arxiv.org/abs/2612.01893) | primary-table-checked; Checked Table 1. Same skills on 12 paired tasks under the earlier RSI protocol. This is a subset of the self-evaluation. |
+
+### Primary · 32k context · four categories
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Native-RUA-9B | [61.7 Score / 52.9% SR](https://arxiv.org/html/2612.28879) | [Native-RUA](https://arxiv.org/abs/2612.28879) | primary-table-checked; Checked Table 2. The full experiment uses 42 tasks, three seeds and 50 episodes per task per seed. The two aggregates differ in their treatment of Open. |
+
+### Primary · 32k context · five categories
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Native-RUA-9B | [59.8 Score / 51.3% SR](https://arxiv.org/html/2612.28879) | [Native-RUA](https://arxiv.org/abs/2612.28879) | primary-table-checked; Checked Table 2. The full experiment uses 42 tasks, three seeds and 50 episodes per task per seed. The two aggregates differ in their treatment of Open. |
+
+### Primary · Action rehearsal
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| ARISE · InternW0-Δ | [58.1% · 42 tasks across five dimensions](https://arxiv.org/html/2612.24235) | [ARISE (Action Rehearsal)](https://arxiv.org/abs/2612.24235) | primary-table-checked; Checked Table I(b) and Section V-B. The frozen controller receives stage-specific rehearsal checks. This is a success rate. |
+
+### Primary · Lessons in context
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Lessons, Not Gradients | [57.82% · Five categories](https://arxiv.org/html/2612.27860) | [Lessons, Not Gradients](https://arxiv.org/abs/2612.27860) | primary-table-checked; Checked Table 1. Success averaged over all five dimensions including Open. The frozen model reads lessons from practice. |
+
+### Primary · Scoped code patches · 42 simulated tasks
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SCALPEL · HarnessPAI | [58.8% · 42 simulated tasks](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of HarnessPAI. Average time per iteration is reported separately. |
+| SCALPEL · ASPIRE | [41.8% · 42 simulated tasks](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of ASPIRE. Average time per iteration is reported separately. |
+| SCALPEL · COAP | [66.7% · 42 simulated tasks](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of COAP. Average time per iteration is reported separately. |
 
 ## RoboTwin 2.0
 
@@ -532,6 +571,42 @@ Checked: 2026-12-19. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | PHASE-X-VLA · Clean | [82.8% · Clean](https://arxiv.org/html/2612.24579) | [PHASE](https://arxiv.org/abs/2612.24579) | primary-table-checked; Checked Table 2. 50 tasks with clean training demonstrations only. Test splits are separate. |
 | PHASE-X-VLA · Randomized | [23.9% · Randomized](https://arxiv.org/html/2612.24579) | [PHASE](https://arxiv.org/abs/2612.24579) | primary-table-checked; Checked Table 2. 50 tasks with clean training demonstrations only. Test splits are separate. |
+
+### Primary · Frozen skills after practice
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| KARD · RSI edition | [95% · Ten tasks](https://arxiv.org/html/2612.01893) | [KnowinAgent for RoboDojo](https://arxiv.org/abs/2612.01893) | primary-table-checked; Checked Table 2. Two Clean practice episodes without demonstrations. The evaluation uses 30 unseen Clean and 30 unseen Randomized episodes. |
+
+### Primary · RGB · Clean training only
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Native-RUA-9B | [63.2% · 50 tasks](https://arxiv.org/html/2612.28879) | [Native-RUA](https://arxiv.org/abs/2612.28879) | primary-table-checked; Checked Table 3. RGB agent without external modules. Only Clean examples used in RoboTwin training. |
+
+### Primary · Clean and generated data · standalone
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboEvo² · standalone | [77.5% · Randomized](https://arxiv.org/html/2611.34675) | [RoboEvo²](https://arxiv.org/abs/2611.34675) | primary-table-checked; Checked Table 1. Clean-to-randomized transfer using 2,500 Clean and 5,000 automatically generated examples. The hybrid retains the harness. |
+
+### Primary · Clean and generated data · hybrid
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboEvo² · hybrid | [87.4% · Randomized](https://arxiv.org/html/2611.34675) | [RoboEvo²](https://arxiv.org/abs/2611.34675) | primary-table-checked; Checked Table 1. Clean-to-randomized transfer using 2,500 Clean and 5,000 automatically generated examples. The hybrid retains the harness. |
+
+### Primary · Action rehearsal
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| ARISE · π0.5 | [94.2% · Hard](https://arxiv.org/html/2612.24235) | [ARISE (Action Rehearsal)](https://arxiv.org/abs/2612.24235) | primary-table-checked; Checked Table I(a) and Section V-B. 50 tasks, 500 episodes with a frozen policy and rehearsal before execution. |
+
+### Primary · Teacher demonstrations
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PCAT · round 2 | [29.7% · Three randomized tasks](https://arxiv.org/html/2612.21809) | [PCAT](https://arxiv.org/abs/2612.21809) | primary-table-checked; Checked Table 1. Student alone after two rounds, each adding 15 teacher trajectories. Held-out seeds on move_can_pot, stamp_seal and rotate_qrcode. |
 
 ## LIBERO
 
@@ -952,6 +1027,38 @@ Checked: 2026-12-19. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | EffectVLA | [97.8% · Four suites](https://arxiv.org/html/2612.25986) | [EffectVLA](https://arxiv.org/abs/2612.25986) | primary-table-checked; Checked Table 1. The auxiliary effect predictor supervises the action representation with changes in visual features. |
 
+### Primary · Standard LIBERO training · 32k context
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Native-RUA-9B | [95.8% · Four suites](https://arxiv.org/html/2612.28879) | [Native-RUA](https://arxiv.org/abs/2612.28879) | primary-table-checked; Checked Table 4. 2,000 episodes after standard LIBERO training. The reported four-suite mean excludes both shifts. |
+
+### Primary · Atomic training and limited reasoning
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PEAR-Go | [76.5% · Four suites](https://arxiv.org/html/2612.29072) | [PEAR-Go](https://arxiv.org/abs/2612.29072) | primary-table-checked; Checked Table 2. 2,000 episodes. Generated tokens per episode and context per turn measure different costs. |
+
+### Primary · One demonstration per task · mask
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Spotlight-WAM · mask | [88% · Four suites](https://arxiv.org/html/2612.22905) | [Spotlight-WAM](https://arxiv.org/abs/2612.22905) | primary-table-checked; Checked Table 1. Robot pretraining, 40 demonstrations and ten rollouts per task with point maps and simulator masks. |
+
+### Primary · One demonstration per task · estimated
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Spotlight-WAM · estimated | [85.2% · Four suites](https://arxiv.org/html/2612.22905) | [Spotlight-WAM](https://arxiv.org/abs/2612.22905) | primary-table-checked; Checked Table 1. Robot pretraining, 40 demonstrations and ten rollouts per task with estimated grounding. |
+
+### Primary · Scoped code patches · Spatial, Object and Goal
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SCALPEL · HarnessPAI | [98.8% · Spatial, Object and Goal](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of HarnessPAI. Average time per iteration is reported separately. |
+| SCALPEL · ASPIRE | [98.6% · Spatial, Object and Goal](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of ASPIRE. Average time per iteration is reported separately. |
+| SCALPEL · COAP | [99.4% · Spatial, Object and Goal](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of COAP. Average time per iteration is reported separately. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -1038,6 +1145,38 @@ Checked: 2026-12-19. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | CaPtain-4B · 4 suites | [68.6% · Spatial, Object, Goal and Long](https://arxiv.org/html/2610.40799) | [CaPtain](https://arxiv.org/abs/2610.40799) | primary-table-checked; Checked Table 1. Supervised and reinforcement learning checkpoint. 800 episodes. No frontier API, learned low-level policy or in-domain demonstrations at test time. |
+
+### Primary · Standard LIBERO training · 32k context
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Native-RUA-9B | [74.2% · Held-out PRO](https://arxiv.org/html/2612.28879) | [Native-RUA](https://arxiv.org/abs/2612.28879) | primary-table-checked; Checked Table 4. 7,900 episodes after standard LIBERO training. Equal weight across four axes with 40, 40, 39 and 39 nonempty variants. |
+
+### Primary · Atomic training and limited reasoning
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PEAR-Go | [63.3% · PRO](https://arxiv.org/html/2612.29072) | [PEAR-Go](https://arxiv.org/abs/2612.29072) | primary-table-checked; Checked Table 2. 8,000 episodes. Generated tokens per episode and context per turn measure different costs. |
+
+### Primary · Eight settings · standalone
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboEvo² · standalone | [94.8% · Task and Swap](https://arxiv.org/html/2611.34675) | [RoboEvo²](https://arxiv.org/abs/2611.34675) | primary-table-checked; Checked Table 2. Policy trained with proximal policy optimization. Avg. 8 includes all four suites under both shifts. Avg. 4 covers only Goal and LIBERO-10. |
+
+### Primary · Eight settings · hybrid
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboEvo² · hybrid | [96.8% · Task and Swap](https://arxiv.org/html/2611.34675) | [RoboEvo²](https://arxiv.org/abs/2611.34675) | primary-table-checked; Checked Table 2. Policy trained with proximal policy optimization. Avg. 8 includes all four suites under both shifts. Avg. 4 covers only Goal and LIBERO-10. |
+
+### Primary · Scoped code patches · Object, Goal and Spatial under Swap and Task
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SCALPEL · HarnessPAI | [97.9% · Object, Goal and Spatial under Swap and Task](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of HarnessPAI. Average time per iteration is reported separately. |
+| SCALPEL · ASPIRE | [98.7% · Object, Goal and Spatial under Swap and Task](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of ASPIRE. Average time per iteration is reported separately. |
+| SCALPEL · COAP | [98.9% · Object, Goal and Spatial under Swap and Task](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of COAP. Average time per iteration is reported separately. |
 
 ## LIBERO-Plus
 
@@ -1155,6 +1294,18 @@ Checked: 2026-12-19. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | EffectVLA | [88.2% · Seven perturbations](https://arxiv.org/html/2612.25986) | [EffectVLA](https://arxiv.org/abs/2612.25986) | primary-table-checked; Checked Table 2. Perturbation evaluation after supervised fine-tuning. |
 
+### Primary · Standard LIBERO training · 32k context
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Native-RUA-9B | [83.3% · Held-out Plus](https://arxiv.org/html/2612.28879) | [Native-RUA](https://arxiv.org/abs/2612.28879) | primary-table-checked; Checked Table 4. 10,030 episodes after standard LIBERO training. Episode-weighted result over seven axes. |
+
+### Primary · Atomic training and limited reasoning
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PEAR-Go | [64.8% · Plus](https://arxiv.org/html/2612.29072) | [PEAR-Go](https://arxiv.org/abs/2612.29072) | primary-table-checked; Checked Table 2. 10,030 episodes. Generated tokens per episode and context per turn measure different costs. |
+
 ## RMBench
 
 ### Primary · Hierarchical visual and action memory
@@ -1175,6 +1326,12 @@ Checked: 2026-12-19. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | MemoryDP3 | [80% · Five-task subset](https://arxiv.org/html/2612.20459) | [MemoryDP](https://arxiv.org/abs/2612.20459) | primary-table-checked; Checked Table I. Point-cloud variant. The five-task RMBench subset and the four clean SABench tasks have separate averages. |
+
+### Primary · Agent-selected memory
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| AMiND | [95.8% · Nine tasks](https://arxiv.org/pdf/2612.24836) | [AMiND](https://arxiv.org/abs/2612.24836) | primary-table-checked; Checked Table 1. Five tasks require one past observation and four require multiple observations or events. |
 
 ## LIBERO-Occ
 
@@ -1494,6 +1651,6 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | HyperBrain-RSI | unresolved | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 | robodojo | SOLVE-Base | family_report | [Paper / report](https://arxiv.org/abs/2611.34750) |
 | robodojo | ActBridge v1.0 | unresolved | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
-| robodojo | KnowinAgent-Uni Lite | unresolved | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
+| robodojo | KnowinAgent-Uni Lite | family_report | [Paper / report](https://arxiv.org/abs/2612.01893) |
 
 [Structured results](../data/leaderboard.json) · [Model registry](../data/model-registry.json) · [Official snapshots](../data/leaderboard-sources/) · [Verification audit](../data/benchmark-audit.json)

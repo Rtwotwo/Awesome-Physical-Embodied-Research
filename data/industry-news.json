@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-19",
-  "verifiedAt": "2026-12-19",
+  "coverageEnd": "2026-12-20",
+  "verifiedAt": "2026-12-20",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -390,6 +390,39 @@
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
       },
       "datePrecision": "day"
+    },
+    {
+      "paperId": "2612-01893",
+      "date": "2026-12-01",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-01",
+      "companies": [
+        "KNOWIN AI"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Builds bimanual skills during practice, freezes the resulting programs and allows bounded corrections within an episode.",
+      "companyEvidence": "KNOWIN AI identifies the RSI edition on the report cover. The organization links this manuscript from its RSI release. The full report documents the harness, skill evolution, paired perturbations and cross-simulator results.",
+      "sources": [
+        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
+        "https://arxiv.org/pdf/2612.01893",
+        "https://arxiv.org/abs/2612.01893"
+      ],
+      "verifiedAt": "2026-12-20",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
+        "documentUrl": "https://arxiv.org/pdf/2612.01893",
+        "sections": [
+          "KARD: An Evolvable Harness for Bimanual Manipulation",
+          "Skill Self-Evolution Across Episodes",
+          "Simulation Evaluation Across Benchmarks and Models",
+          "Tables 1 and 2"
+        ],
+        "scope": "Agent self-evaluation under earlier rules, 12 paired tasks and ten RoboTwin tasks with frozen skills. The Uni Lite leaderboard entry has a separate implementation.",
+        "checkedAt": "2026-12-20",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
     },
     {
       "paperId": "2612-00978",
@@ -3481,6 +3514,343 @@
       "sources": [
         "https://arxiv.org/html/2612.28667"
       ]
+    },
+    {
+      "name": "Native-RUA",
+      "paper": "https://arxiv.org/abs/2612.28879",
+      "project": "https://github.com/WZDTHU/NativeRUA",
+      "reason": "Research on Native-RUA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.28879"
+      ]
+    },
+    {
+      "name": "PEAR-Go",
+      "paper": "https://arxiv.org/abs/2612.29072",
+      "project": "https://github.com/czg1225/PEAR-Go",
+      "reason": "Research on PEAR-Go documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.29072"
+      ]
+    },
+    {
+      "name": "ARISE (Action Rehearsal)",
+      "paper": "https://arxiv.org/abs/2612.24235",
+      "project": null,
+      "reason": "Research on ARISE (Action Rehearsal) documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.24235"
+      ]
+    },
+    {
+      "name": "SCALPEL",
+      "paper": "https://arxiv.org/abs/2612.23648",
+      "project": null,
+      "reason": "Research on SCALPEL documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.23648"
+      ]
+    },
+    {
+      "name": "PCAT",
+      "paper": "https://arxiv.org/abs/2612.21809",
+      "project": null,
+      "reason": "Research on PCAT documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.21809"
+      ]
+    },
+    {
+      "name": "Lessons, Not Gradients",
+      "paper": "https://arxiv.org/abs/2612.27860",
+      "project": null,
+      "reason": "Research on Lessons, Not Gradients documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.27860"
+      ]
+    },
+    {
+      "name": "SkillGEM",
+      "paper": "https://arxiv.org/abs/2612.25417",
+      "project": "https://whiteeurya.github.io/SkillGEM/",
+      "reason": "Research on SkillGEM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.25417",
+        "https://whiteeurya.github.io/SkillGEM/"
+      ]
+    },
+    {
+      "name": "Fast Monitor, Slow Agent",
+      "paper": "https://arxiv.org/abs/2612.26338",
+      "project": null,
+      "reason": "Research on Fast Monitor, Slow Agent documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.26338"
+      ]
+    },
+    {
+      "name": "TrustIntervene",
+      "paper": "https://arxiv.org/abs/2612.26920",
+      "project": null,
+      "reason": "Research on TrustIntervene documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.26920"
+      ]
+    },
+    {
+      "name": "Act, Observe, Evolve",
+      "paper": "https://arxiv.org/abs/2612.28265",
+      "project": "https://tsingqingyun.github.io/AOE-Act-Observe-Evolve/",
+      "reason": "Research on Act, Observe, Evolve documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.28265",
+        "https://tsingqingyun.github.io/AOE-Act-Observe-Evolve/"
+      ]
+    },
+    {
+      "name": "SuperServo",
+      "paper": "https://arxiv.org/abs/2612.28275",
+      "project": null,
+      "reason": "Research on SuperServo documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.28275"
+      ]
+    },
+    {
+      "name": "AMiND",
+      "paper": "https://arxiv.org/abs/2612.24836",
+      "project": "https://artificer-ai-lab.github.io/AMiND/",
+      "reason": "Research on AMiND documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/pdf/2612.24836",
+        "https://artificer-ai-lab.github.io/AMiND/"
+      ]
+    },
+    {
+      "name": "Spotlight-WAM",
+      "paper": "https://arxiv.org/abs/2612.22905",
+      "project": "https://gtk-lab-sw.github.io/SpotlightWAM/",
+      "reason": "Research on Spotlight-WAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.22905",
+        "https://gtk-lab-sw.github.io/SpotlightWAM/"
+      ]
+    },
+    {
+      "name": "I-WAM",
+      "paper": "https://arxiv.org/abs/2612.21000",
+      "project": null,
+      "reason": "Research on I-WAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.21000"
+      ]
+    },
+    {
+      "name": "R²-WAM",
+      "paper": "https://arxiv.org/abs/2612.20948",
+      "project": null,
+      "reason": "Research on R²-WAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.20948"
+      ]
+    },
+    {
+      "name": "RoboEvo²",
+      "paper": "https://arxiv.org/abs/2611.34675",
+      "project": "https://kaiknower.github.io/RoboEvo2/",
+      "reason": "Research on RoboEvo² documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2611.34675",
+        "https://kaiknower.github.io/RoboEvo2/"
+      ]
+    },
+    {
+      "name": "Gated RSI",
+      "paper": "https://arxiv.org/abs/2611.36868",
+      "project": "https://gated-rsi.pages.dev",
+      "reason": "Research on Gated RSI documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2611.36868",
+        "https://gated-rsi.pages.dev"
+      ]
+    },
+    {
+      "name": "WB-RSI",
+      "paper": "https://arxiv.org/abs/2611.41697",
+      "project": "https://ytydt-reuz.github.io/WB-RSI-Website/",
+      "reason": "Research on WB-RSI documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2611.41697",
+        "https://ytydt-reuz.github.io/WB-RSI-Website/"
+      ]
+    },
+    {
+      "name": "ATHENA",
+      "paper": "https://arxiv.org/abs/2612.27944",
+      "project": "https://miicheyang.github.io/athena-nav/",
+      "reason": "Research on ATHENA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.27944",
+        "https://miicheyang.github.io/athena-nav/"
+      ]
+    },
+    {
+      "name": "RAC-Nav",
+      "paper": "https://arxiv.org/abs/2612.28726",
+      "project": "https://rac-nav.github.io/",
+      "reason": "Research on RAC-Nav documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/pdf/2612.28726",
+        "https://rac-nav.github.io/"
+      ]
+    },
+    {
+      "name": "Flint",
+      "paper": "https://arxiv.org/abs/2612.29393",
+      "project": "https://apple-aiml-research.github.io/ml-flint/",
+      "reason": "Research on Flint documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.29393",
+        "https://apple-aiml-research.github.io/ml-flint/"
+      ]
+    },
+    {
+      "name": "COOK-E",
+      "paper": "https://arxiv.org/abs/2612.27404",
+      "project": "https://worv-ai.github.io/COOK-E/",
+      "reason": "Research on COOK-E documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.27404",
+        "https://worv-ai.github.io/COOK-E/"
+      ]
+    },
+    {
+      "name": "ARC-AGI-3D",
+      "paper": "https://arxiv.org/abs/2612.28817",
+      "project": "https://www.cardinal-agi.com/benchmark/arc-agi-3d",
+      "reason": "Research on ARC-AGI-3D documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.28817",
+        "https://www.cardinal-agi.com/benchmark/arc-agi-3d"
+      ]
+    },
+    {
+      "name": "RoboQuiz 1.0",
+      "paper": "https://arxiv.org/abs/2612.25717",
+      "project": null,
+      "reason": "Research on RoboQuiz 1.0 documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.25717"
+      ]
+    },
+    {
+      "name": "ToyBlocks",
+      "paper": "https://arxiv.org/abs/2612.27334",
+      "project": "https://allenai.github.io/ToyBlocks/",
+      "reason": "Research on ToyBlocks documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.27334",
+        "https://allenai.github.io/ToyBlocks/"
+      ]
+    },
+    {
+      "name": "EgoTrack",
+      "paper": "https://arxiv.org/abs/2612.25410",
+      "project": null,
+      "reason": "Research on EgoTrack documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.25410"
+      ]
+    },
+    {
+      "name": "WMsysID",
+      "paper": "https://arxiv.org/abs/2612.25700",
+      "project": "https://wenxichen2746.github.io/WMsysID/",
+      "reason": "Research on WMsysID documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.25700",
+        "https://wenxichen2746.github.io/WMsysID/"
+      ]
+    },
+    {
+      "name": "ExtendBFM",
+      "paper": "https://arxiv.org/abs/2612.26057",
+      "project": "https://extendbfm.github.io",
+      "reason": "Research on ExtendBFM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.26057",
+        "https://extendbfm.github.io"
+      ]
+    },
+    {
+      "name": "HOI2ROI",
+      "paper": "https://arxiv.org/abs/2612.26246",
+      "project": null,
+      "reason": "Research on HOI2ROI documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.26246"
+      ]
+    },
+    {
+      "name": "MooM",
+      "paper": "https://arxiv.org/abs/2612.26521",
+      "project": "https://bear-ty.github.io/MooM_web",
+      "reason": "Research on MooM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.26521",
+        "https://bear-ty.github.io/MooM_web"
+      ]
+    },
+    {
+      "name": "FreeStrike",
+      "paper": "https://arxiv.org/abs/2612.26546",
+      "project": null,
+      "reason": "Research on FreeStrike documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2612.26546"
+      ]
+    },
+    {
+      "name": "RoboColiseum",
+      "paper": "https://arxiv.org/abs/2611.27042",
+      "project": "https://robocoliseum.ai/usage",
+      "reason": "Research on RoboColiseum documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-20",
+      "sources": [
+        "https://arxiv.org/html/2611.27042",
+        "https://robocoliseum.ai/usage"
+      ]
     }
   ],
   "coverage": [
@@ -3607,6 +3977,14 @@
       "status": "verified-reports",
       "names": [
         "HWM-0"
+      ],
+      "pending": []
+    },
+    {
+      "company": "KNOWIN AI",
+      "status": "verified-reports",
+      "names": [
+        "KnowinAgent for RoboDojo"
       ],
       "pending": []
     }

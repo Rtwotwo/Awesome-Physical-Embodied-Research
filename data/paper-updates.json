@@ -99,6 +99,105 @@
     "paperId": "2612-28160"
   },
   {
+    "id": "2612-29393",
+    "title": "Benchmarking Embodied Fluid Intelligence",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.29393",
+    "summary": "Tests whether an agent can infer the objective of a first-person physical puzzle by investigating objects and manipulating mechanisms.",
+    "backfill": false,
+    "paperId": "2612-29393"
+  },
+  {
+    "id": "2612-29072",
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.29072",
+    "summary": "Trains an agent on atomic manipulation tasks with a reward for reasoning within a token allowance. At inference it drops reasoning and images for completed subtasks.",
+    "backfill": false,
+    "paperId": "2612-29072"
+  },
+  {
+    "id": "2612-28879",
+    "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.28879",
+    "summary": "Lifts image points into three-dimensional anchors. The agent plans guarded motions relative to objects and updates memory when scene state changes.",
+    "backfill": false,
+    "paperId": "2612-28879"
+  },
+  {
+    "id": "2612-28817",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.28817",
+    "summary": "Pairs explicit instructions with abstract goals while holding the initial scene and success conditions fixed in a physical simulation.",
+    "backfill": false,
+    "paperId": "2612-28817"
+  },
+  {
+    "id": "2612-28726",
+    "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.28726",
+    "summary": "Pairs a social navigation benchmark with a runtime controller that checks pedestrian avoidance and spatial rules as a robot moves toward its goal.",
+    "backfill": false,
+    "paperId": "2612-28726"
+  },
+  {
+    "id": "2612-28275",
+    "title": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.28275",
+    "summary": "Executes trajectories with a local 500 Hz servo loop between slower decisions from a foundation model.",
+    "backfill": false,
+    "paperId": "2612-28275"
+  },
+  {
+    "id": "2612-28265",
+    "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.28265",
+    "summary": "Reconstructs an interactive simulation from physical observations and replays actions to refine manipulation behavior with dynamics feedback.",
+    "backfill": false,
+    "paperId": "2612-28265"
+  },
+  {
+    "id": "2612-27944",
+    "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.27944",
+    "summary": "Lets a navigation agent decide whether to inspect a scene, use a movement tool or issue a primitive action directly.",
+    "backfill": false,
+    "paperId": "2612-27944"
+  },
+  {
+    "id": "2612-27860",
+    "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+    "published": "2026-12-17",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.27860",
+    "summary": "Distills experience into lessons that a frozen robot agent reads in context on later attempts.",
+    "backfill": false,
+    "paperId": "2612-27860"
+  },
+  {
     "id": "2612-27471",
     "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
     "published": "2026-12-16",
@@ -240,6 +339,116 @@
     "summary": "Filters internet videos and estimates human motion to obtain action supervision across egocentric and third-person views.",
     "backfill": false,
     "paperId": "2612-25745"
+  },
+  {
+    "id": "2612-27404",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.27404",
+    "summary": "Pairs a robot with an adaptive partner in a shared kitchen and charges inference time while the partner continues to work.",
+    "backfill": false,
+    "paperId": "2612-27404"
+  },
+  {
+    "id": "2612-27334",
+    "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.27334",
+    "summary": "Generates demonstrations, training tasks and evaluation conditions from shared symbolic descriptions of contact-rich block manipulation.",
+    "backfill": false,
+    "paperId": "2612-27334"
+  },
+  {
+    "id": "2612-26920",
+    "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.26920",
+    "summary": "Uses a world model to screen proposed interventions for progress and task-role consistency before allowing a correction during reinforcement learning.",
+    "backfill": false,
+    "paperId": "2612-26920"
+  },
+  {
+    "id": "2612-26546",
+    "title": "FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.26546",
+    "summary": "Conditions a badminton reward on valid racket contact and body state while giving the controller freedom to balance and approach the shuttle.",
+    "backfill": false,
+    "paperId": "2612-26546"
+  },
+  {
+    "id": "2612-26521",
+    "title": "MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.26521",
+    "summary": "Maps video, motion capture, text and keyframes to a shared representation and decodes joint trajectories directly for each humanoid.",
+    "backfill": false,
+    "paperId": "2612-26521"
+  },
+  {
+    "id": "2612-26338",
+    "title": "Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.26338",
+    "summary": "Trains a phase-aware monitor with group relative policy optimization to detect failures as the robot acts. A slower agent can then edit the program.",
+    "backfill": false,
+    "paperId": "2612-26338"
+  },
+  {
+    "id": "2612-26246",
+    "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.26246",
+    "summary": "Keeps human motion generation frozen, steers the tracker online and trains a separate interaction controller on corrupted motions. A gate switches controllers for walking and object handling.",
+    "backfill": false,
+    "paperId": "2612-26246"
+  },
+  {
+    "id": "2612-26057",
+    "title": "Extending Behavior Foundation Models for Interaction-Aware Humanoid Control",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.26057",
+    "summary": "Trains a humanoid behavior model on locomotion, varied terrain and object interactions so whole-body control can respond to contact with the environment.",
+    "backfill": false,
+    "paperId": "2612-26057"
+  },
+  {
+    "id": "2612-25717",
+    "title": "RoboQuiz 1.0: Towards General Physical Agents",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.25717",
+    "summary": "Tests whether an agent can translate scene judgments and predictions of future events into successful execution under changes and failures.",
+    "backfill": false,
+    "paperId": "2612-25717"
+  },
+  {
+    "id": "2612-25700",
+    "title": "World-Model-Based System Identification and Adaptive Humanoid Control",
+    "published": "2026-12-16",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.25700",
+    "summary": "Fits physical parameters by differentiating the prediction error of a learned dynamics model over recorded hardware trajectories. The estimated parameters can condition the controller online.",
+    "backfill": false,
+    "paperId": "2612-25700"
   },
   {
     "id": "2612-24575",
@@ -405,6 +614,61 @@
     "summary": "Learns visually guided whole-body control from reference motions and local terrain information, allowing the controller to compose motions on new terrain.",
     "backfill": false,
     "paperId": "2612-23596"
+  },
+  {
+    "id": "2612-25417",
+    "title": "SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation",
+    "published": "2026-12-15",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.25417",
+    "summary": "Compares intended and observed garment motion to discover reusable unfolding instructions for the agent.",
+    "backfill": false,
+    "paperId": "2612-25417"
+  },
+  {
+    "id": "2612-25410",
+    "title": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
+    "published": "2026-12-15",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.25410",
+    "summary": "Retargets human video and renders robot arms into the original view to pretrain joint video and motion prediction. Iterative tracking corrections support task adaptation.",
+    "backfill": false,
+    "paperId": "2612-25410"
+  },
+  {
+    "id": "2612-24836",
+    "title": "Mind the Cache: Agentic KV Memory Control for World Action Models",
+    "published": "2026-12-15",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.24836",
+    "summary": "A reasoning agent selects keyframes, task progress and regions, then writes that information into the action expert’s native key and value memory before each action chunk.",
+    "backfill": false,
+    "paperId": "2612-24836"
+  },
+  {
+    "id": "2612-24235",
+    "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+    "published": "2026-12-15",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.24235",
+    "summary": "Rehearses proposed actions before execution and revises a tree of stage checks that can transfer to another action source.",
+    "backfill": false,
+    "paperId": "2612-24235"
+  },
+  {
+    "id": "2612-23648",
+    "title": "SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies",
+    "published": "2026-12-15",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.23648",
+    "summary": "Traces a failed action to a small section of controller code, restricts the patch to its intended context and checks affected behavior without updating model weights.",
+    "backfill": false,
+    "paperId": "2612-23648"
   },
   {
     "id": "2612-23203",
@@ -583,6 +847,28 @@
     "paperId": "2612-23210"
   },
   {
+    "id": "2612-22905",
+    "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+    "published": "2026-12-14",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.22905",
+    "summary": "Uses signed distance to the interaction region to ground a world action model from a single demonstration per task.",
+    "backfill": false,
+    "paperId": "2612-22905"
+  },
+  {
+    "id": "2612-21809",
+    "title": "Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier",
+    "published": "2026-12-14",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.21809",
+    "summary": "Starts with a student policy rollout. A teacher repairs the trajectory and verifies replay before adding demonstrations to the next round of policy training.",
+    "backfill": false,
+    "paperId": "2612-21809"
+  },
+  {
     "id": "2612-20951",
     "title": "AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control",
     "published": "2026-12-13",
@@ -658,6 +944,28 @@
     "summary": "Separates current-window video denoising from a dedicated memory transformer that encodes earlier observations for control.",
     "backfill": false,
     "paperId": "2612-20826"
+  },
+  {
+    "id": "2612-21000",
+    "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+    "published": "2026-12-13",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.21000",
+    "summary": "Supervises interaction and progress tokens with paired human and robot examples so a video can specify an unfamiliar manipulation without test-time weight updates.",
+    "backfill": false,
+    "paperId": "2612-21000"
+  },
+  {
+    "id": "2612-20948",
+    "title": "R²-WAM: Functional Reuse and Refinement of Historical Adaptations for WAMs",
+    "published": "2026-12-13",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.20948",
+    "summary": "Adapts a world action model by selecting and refining historical adapters for the new task under a limited demonstration budget.",
+    "backfill": false,
+    "paperId": "2612-20948"
   },
   {
     "id": "2612-20074",
@@ -2134,6 +2442,17 @@
     "paperId": "2611-40769"
   },
   {
+    "id": "2611-41697",
+    "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+    "published": "2026-11-30",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.41697",
+    "summary": "Reuses verified experience to guide active observation and whole-body manipulation, with guards on when earlier solutions apply.",
+    "backfill": true,
+    "paperId": "2611-41697"
+  },
+  {
     "id": "2611-39976",
     "title": "HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours",
     "published": "2026-11-29",
@@ -2209,6 +2528,17 @@
     "summary": "Aligns self-assessments before, during and after execution with simulator state to test progress judgments and confidence under disruptions.",
     "backfill": true,
     "paperId": "2611-37053"
+  },
+  {
+    "id": "2611-36868",
+    "title": "Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation",
+    "published": "2026-11-27",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.36868",
+    "summary": "Adapts the training program from earlier attempts and keeps a new policy and its program together only after a performance check.",
+    "backfill": true,
+    "paperId": "2611-36868"
   },
   {
     "id": "2611-35609",
@@ -3366,6 +3696,17 @@
     "paperId": "2611-33710"
   },
   {
+    "id": "2611-34675",
+    "title": "RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+    "published": "2026-11-25",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.34675",
+    "summary": "Turns policy failures into searches for executable skills. Verified trajectories feed back into policy training, with a separate hybrid mode that can still call the harness.",
+    "backfill": true,
+    "paperId": "2611-34675"
+  },
+  {
     "id": "2611-31822",
     "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
     "published": "2026-11-24",
@@ -3408,6 +3749,17 @@
     "summary": "Writes a recurrent text trace of task state and subgoals. Rollout rewards update reasoning token decisions while action generation remains deterministic.",
     "backfill": true,
     "paperId": "2611-30145"
+  },
+  {
+    "id": "2611-27042",
+    "title": "RoboColiseum: Co-evolution of Simulation, Evaluation, and Models",
+    "published": "2026-11-20",
+    "discovered": "2026-12-20",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.27042",
+    "summary": "Replays recorded commands to characterize robot and object dynamics, then scores progress, resource use and completion across eight simulated tracks.",
+    "backfill": true,
+    "paperId": "2611-27042"
   },
   {
     "id": "2611-26519",
@@ -4239,9 +4591,9 @@
     "title": "KnowinAgent-for-RoboDojo Technical Report",
     "published": "2026-12-01",
     "discovered": "2026-12-08",
-    "type": "paper",
+    "type": "technical-report",
     "url": "https://arxiv.org/abs/2612.01893",
-    "summary": "Uses an agent harness for structured task reasoning, perception, and execution in the RoboDojo benchmark.",
+    "summary": "Builds bimanual skills during practice, freezes the resulting programs and allows bounded corrections within an episode.",
     "backfill": false,
     "paperId": "2612-01893"
   },

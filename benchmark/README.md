@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-19. This catalog covers **80 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-20. This catalog covers **87 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -38,6 +38,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [TakeOver-520](https://roboverify.github.io/) | 520 failure cases from 35 tasks across RoboDojo, RoboCasa and PolaRiS | Recovery success |
 | [RUABench](https://ruabench.github.io/) | 73 configurations, 4 embodiments and 4 timing modes | Task success by timing mode |
 | [ForceLab](https://github.com/Linqi-Han/ForceLab) | 8 tasks and 1,000 demonstrations per task | Task success and contact diagnostics |
+| [ARC-AGI-3D](https://www.cardinal-agi.com/benchmark/arc-agi-3d) | 12 scenes, five domains and 48 tasks with 96 prompt variants | Task completion under the specified interaction budget |
 
 ### Long-Horizon and Memory
 
@@ -58,6 +59,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [CapabilityBench](https://arxiv.org/abs/2612.23203) | 23 scenarios and 34 episodes across 4 capability clusters | Undiscounted return by capability cluster |
 | [RoboRSIBench](https://scalelab-evolve.github.io/roborsibench.github.io) | 30 tasks across 3 domains and 3 skill tiers | Single-attempt performance after practice |
 | [MOSAIC](https://yty101.github.io/mosaic/) | 7 tasks with annotated historical events | Task success and evidence retrieval |
+| [Flint](https://apple-aiml-research.github.io/ml-flint/) | 283 physical puzzles | Fraction of puzzles solved |
 
 ### Embodied Navigation
 
@@ -68,6 +70,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [VLN-CE](https://jacobkrantz.github.io/vlnce/) | R2R-CE v1-3: 10,819 train / 778 val-seen / 1,839 val-unseen / 3,408 test episodes | Success / SPL; navigation error and nDTW |
 | [FireNav](https://firenav.github.io/) | 1,000 ObjectNav and 623 PersonNav episodes in 36 HM3DSem scenes | Success, path efficiency and hazard exposure |
 | [NavMoments](https://navmoments.github.io) | 6 tasks, 6,245 real and 4,158 simulated questions | Decision accuracy and latency |
+| [RAC-NavBench](https://rac-nav.github.io/) | 32 scenes, 269 routes and 1,614 episodes under three crowd loads | Safe arrival, arrival, pedestrian avoidance and rule compliance |
 
 ### Humanoid and Whole-Body Control
 
@@ -105,6 +108,9 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [Embodied-SafeWorld](https://arxiv.org/abs/2612.21936) | 21,600 safe and hazardous pairs across 9 risk categories and 6 task dimensions | Refusal, attempt, commitment and task success |
 | [LIBERO-Belt](https://arxiv.org/abs/2612.25945) | Five-speed means, repetition depths 1 to 5 and a pause test | Success by speed and repetition depth |
 | [RoboRookie](https://github.com/Elvin-yk/RoboRookie) | 5 tasks across RGB, RGB-D and Oracle tracks | Success and completion by track |
+| [RoboQuiz 1.0](https://arxiv.org/html/2612.25717) | 24 tasks across five conditions and five starts each. Three hardware tasks with 23 cases each per policy. | Probe accuracy, prediction quality, execution and recovery |
+| [ToyBlocks](https://allenai.github.io/ToyBlocks/) | 38,120 training problems and about 8,400 hours of simulated robot execution | Predicate success and partial progress |
+| [RoboColiseum](https://robocoliseum.ai/usage) | Eight tracks and 22 paired real and simulated configurations | Progress, resource cost and completion on a 0–100 scale |
 
 ### Household and Mobile Manipulation
 
@@ -115,6 +121,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [ALFRED](https://askforalfred.com/) | 25,743 directives / 8,055 demos / 7 task types / 120 scenes | Task success / goal-condition success; path-weighted variants |
 | [LBJ-Bench](https://github.com/TrustAIRLab/LBJ-Bench) | 91 hazard scenes and 12 control scenes | Task completion, adverse outcomes and refusal |
 | [Nav2Manip-Bench](https://pku-epic.github.io/Nav2Manip-Web/) | 1,600 episodes in 40 scenes across 4 splits | Violation-free success rate |
+| [COOK-E](https://worv-ai.github.io/COOK-E/) | Five recipes, five simulation rollouts per task and two communication modes | Completion, team efficiency, burden, delayed time, contribution and response |
 
 ### Real-World Evaluation
 
@@ -1089,9 +1096,93 @@ Tests traversability, next-step selection and progress monitoring on individual 
 
 [Source 1](https://arxiv.org/html/2612.25045) · [Source 2](https://arxiv.org/abs/2612.25045)
 
+### RAC-NavBench
+
+[Paper / report](https://arxiv.org/abs/2612.28726) · [Official code](https://github.com/SII-ESILab/RAC-Nav) · benchmark
+
+Tests navigation through indoor, outdoor and transitional spaces with rules on where to travel.
+
+**Protocol.** Point goals and language instructions in crowds
+
+**Limits.** Use the paired route subset for load comparisons. An arrival can still violate a spatial rule.
+
+[Source 1](https://arxiv.org/pdf/2612.28726) · [Source 2](https://arxiv.org/abs/2612.28726)
+
+### Flint
+
+[Paper / report](https://arxiv.org/abs/2612.29393) · [Official code](https://github.com/apple-aiml-research/ml-flint) · benchmark
+
+The agent must infer the objective from what it sees and test how mechanisms work through interaction.
+
+**Protocol.** First-person puzzle environments
+
+**Limits.** Hold action and observation budgets fixed. Quiz answers measure knowledge separately from successful execution.
+
+[Source 1](https://arxiv.org/html/2612.29393) · [Source 2](https://arxiv.org/abs/2612.29393)
+
+### COOK-E
+
+[Paper / report](https://arxiv.org/abs/2612.27404) · [Official code](https://github.com/worv-ai/COOK-E) · benchmark
+
+Tracks who performs each step and how long the partner waits when the robot deliberates.
+
+**Protocol.** Simulated kitchen with an adaptive partner
+
+**Limits.** Compare communication modes and latency settings separately. Similar completion can require different amounts of human assistance.
+
+[Source 1](https://arxiv.org/html/2612.27404) · [Source 2](https://arxiv.org/abs/2612.27404)
+
+### ARC-AGI-3D
+
+[Paper / report](https://arxiv.org/abs/2612.28817) · benchmark
+
+Compares abstract and explicit goals from matched starts with identical predicates.
+
+**Protocol.** Interactive three-dimensional simulation
+
+**Limits.** High-level movement and pose commands give a different control problem from native joint and gripper actions.
+
+[Source 1](https://arxiv.org/html/2612.28817) · [Source 2](https://arxiv.org/abs/2612.28817)
+
+### RoboQuiz 1.0
+
+[Paper / report](https://arxiv.org/abs/2612.25717) · benchmark
+
+Links answers, predicted outcomes and observed actions through shared case identifiers across simulation tracks.
+
+**Protocol.** Three simulation tracks and independent hardware trials
+
+**Limits.** Hardware starts are independent. Keep the 200 replay decisions and 391 diagnostic cases separate from the 600 simulation cases.
+
+[Source 1](https://arxiv.org/html/2612.25717) · [Source 2](https://arxiv.org/abs/2612.25717)
+
+### ToyBlocks
+
+[Paper / report](https://arxiv.org/abs/2612.27334) · [Official code](https://github.com/allenai/ToyBlocks) · benchmark-platform
+
+Generates rollouts and tests from one task specification and lets the evaluator replace either planner or controller with an oracle.
+
+**Protocol.** Procedural block manipulation simulator
+
+**Limits.** Record which layouts, regions and heights were held out. Oracle substitutions isolate components and change the evaluation conditions.
+
+[Source 1](https://arxiv.org/html/2612.27334) · [Source 2](https://arxiv.org/abs/2612.27334)
+
+### RoboColiseum
+
+[Paper / report](https://arxiv.org/abs/2611.27042) · benchmark-platform
+
+Replays commands to check the simulator against physical interactions before testing policies and agents.
+
+**Protocol.** Rigid and deformable simulation with execution constraints
+
+**Limits.** The paper samples 12 Season I policies. Read Season II agent and policy results separately. Correlation across paired configurations does not guarantee transfer on another task.
+
+[Source 1](https://arxiv.org/html/2611.27042) · [Source 2](https://arxiv.org/abs/2611.27042) · [Source 3](https://robocoliseum.ai/usage) · [Source 4](https://robocoliseum.ai/leaderboard?season=season2&model_type=all&metric=overall)
+
 ## Remaining exact-report gaps
 
-37 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
+36 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
@@ -1131,6 +1222,5 @@ Tests traversability, next-step selection and progress monitoring on individual 
 | robodojo | WALL-WM-2.0-Preview | The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified. |
 | robodojo | HyperBrain-RSI | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 | robodojo | ActBridge v1.0 | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
-| robodojo | KnowinAgent-Uni Lite | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
 
 Follow-up checks prioritize these identities and source conflicts. No missing report is filled with a predecessor solely to make the table look complete.

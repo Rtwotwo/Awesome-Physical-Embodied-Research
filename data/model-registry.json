@@ -3513,21 +3513,25 @@
     "id": "robodojo:KnowinAgent-Uni Lite",
     "benchmarkId": "robodojo",
     "model": "KnowinAgent-Uni Lite",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "2612-01893",
+    "paper": "https://arxiv.org/abs/2612.01893",
+    "paperRelation": "family_report",
+    "project": "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
-    "method": "The official simulation chart classifies this submission as an Agent.",
-    "limits": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+    "unresolvedReason": null,
+    "method": "Uses a shared task-independent agent harness with optional preview videos across the four evaluated categories.",
+    "limits": "The Uni Lite release reports 85.45 progress and 83.69% success over 34 tasks and 1,700 episodes excluding Open. The available RSI report covers another harness. A dedicated Uni Lite report is pending.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
-      "https://robodojo-benchmark.com/assets/index-QYZerLiL.js"
+      "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
+      "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
+      "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/uni-lite/policy/KnowinAgent",
+      "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
+      "https://arxiv.org/pdf/2612.01893"
     ],
-    "verifiedAt": "2026-12-19"
+    "verifiedAt": "2026-12-20"
   }
 ]

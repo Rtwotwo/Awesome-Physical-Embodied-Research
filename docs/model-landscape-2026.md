@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-19. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-20. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -101,6 +101,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **What does the controller need at inference?** [DAWN](https://arxiv.org/html/2612.23828) distills video predictions into an action policy. [GAF-WAM](https://arxiv.org/html/2612.28387) conditions the action expert on current and predicted geometric features. Its RoboTwin training uses randomized as well as clean demonstrations, unlike the clean-only [WAIM transfer test](https://arxiv.org/html/2612.26898).
 - **What changes with practice?** [COHERE](https://arxiv.org/html/2612.27471) revises a skill library from physical traces. [GigaBrain-R0](https://arxiv.org/html/2612.26856) updates a lightweight actor and critic while the base policy stays frozen. [RoboRSIBench](https://arxiv.org/html/2612.25122) freezes experience before evaluating transfer.
 - **Which checkpoint is documented?** The [complete HWM-0 report](https://arxiv.org/pdf/2612.24933) supersedes the preview document. The official Preview row still has distinct measurements. [WorldRUA](https://arxiv.org/html/2612.29099) likewise reports a five-category evaluation that cannot identify the four-category board configuration.
+
+## December 20 evidence update
+
+- **Which part improves with experience?** [SCALPEL](https://arxiv.org/html/2612.23648) changes controller code and narrows verification to affected actions. [PCAT](https://arxiv.org/html/2612.21809) uses verified teacher demonstrations to train the student. [RoboEvo²](https://arxiv.org/html/2611.34675) combines both routes. On clean-to-randomized RoboTwin transfer the standalone policy reaches 77.5% and the hybrid reaches 87.4% with the same 5,000 generated examples.
+- **Which tasks enter the average?** [Native-RUA](https://arxiv.org/html/2612.28879) reports 61.7 progress and 52.9% success without Open. Including Open yields 59.8 and 51.3%. [KnowinAgent](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi) develops reusable skills in the RSI study. Its paired perturbation tests cannot identify the newer Uni Lite checkpoint.
+- **What does an efficiency claim measure?** [PEAR-Go](https://arxiv.org/html/2612.29072) cuts generated tokens per LIBERO episode from 58.8k to 13.0k while success changes from 73.4% to 76.5%. Context per turn is a separate measure. The training comparison also switches from H100 to B200 hardware.
+- **What information reaches the policy?** [Spotlight-WAM](https://arxiv.org/html/2612.22905) reports 88.0% with simulator masks and 85.2% with estimated grounding. [AMiND](https://arxiv.org/pdf/2612.24836) writes selected historical observations and region cues into memory during execution. [I-WAM](https://arxiv.org/html/2612.21000) uses interaction supervision in training and a human video as a prompt at deployment.
 
 ## Evidence issues and follow-up
 
