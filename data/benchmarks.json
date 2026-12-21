@@ -1918,5 +1918,93 @@
       "https://robocoliseum.ai/leaderboard?season=season2&model_type=all&metric=overall"
     ],
     "verifiedAt": "2026-12-20"
+  },
+  {
+    "id": "robocolosseum",
+    "name": "RoboColosseum",
+    "category": "Real-World Evaluation",
+    "track": "Distributed physical evaluation",
+    "setting": "Matched local trials across four robot embodiments",
+    "primaryMetric": "Blinded pairwise comparisons, normalized progress and complete success",
+    "homepage": "https://arxiv.org/pdf/2611.02497",
+    "paper": "https://arxiv.org/abs/2611.02497",
+    "code": null,
+    "scale": "124 sites and 5,699 Open Track comparisons. The adaptation track covers 20 tasks.",
+    "access": "See primary source",
+    "description": "Sites run paired comparisons locally. The adaptation track allocates 100 demonstrations per task and 25 trial slots per task and policy.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "After a safety stop unused slots score zero. The similarly named RoboColiseum evaluates simulated interaction.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.02497",
+      "https://arxiv.org/abs/2611.02497"
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "id": "fetchbench-plus-plus",
+    "name": "FetchBench++",
+    "category": "Manipulation and Generalization",
+    "track": "Retrieval in clutter",
+    "setting": "MuJoCo with a 35 N gripper and fixed initial scenes",
+    "primaryMetric": "Strict collision-free retrieval",
+    "homepage": "https://irmvlab.github.io/fetchbench-leaderboard/",
+    "paper": "https://arxiv.org/abs/2612.25782",
+    "code": "https://github.com/IRMVLab/fetchbench-protocol",
+    "scale": "52 fixed tasks under protocol version 2.1.0",
+    "access": "See primary source",
+    "description": "Uses mesh collision checks to test grasp planning and motion planning separately and together.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Compare partial point clouds and exact meshes separately. Oracle grasps remove one source of failure.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.25782",
+      "https://arxiv.org/abs/2612.25782"
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "id": "synreach",
+    "name": "SynREACH",
+    "category": "Manipulation and Generalization",
+    "track": "Embodiment-dependent contact",
+    "setting": "Isaac Sim and Isaac Lab",
+    "primaryMetric": "Region intersection over union and body-part accuracy",
+    "homepage": "https://github.com/ntnu-arl/synreach",
+    "paper": "https://arxiv.org/abs/2612.24500",
+    "code": "https://github.com/ntnu-arl/synreach",
+    "scale": "385 objects and four embodiments",
+    "access": "See primary source",
+    "description": "Pairs simulated contacts with the robot part capable of inducing object motion.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "A correct region prediction alone does not establish closed-loop manipulation success. The synthetic dataset supports a supervised prediction benchmark.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.24500",
+      "https://arxiv.org/abs/2612.24500"
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "id": "worldolympiad-2",
+    "name": "WorldOlympiad 2.0",
+    "category": "Simulation and Robustness",
+    "track": "World model evaluation",
+    "setting": "Compatible cases with continuous trajectory scoring",
+    "primaryMetric": "Physical faithfulness, geometric consistency and interaction fidelity",
+    "homepage": "https://alibaba-damo-academy.github.io/WorldOlympiad/#v2",
+    "paper": "https://arxiv.org/abs/2611.41757",
+    "code": "https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2",
+    "scale": "1,100 reference cases and 2,500 rollouts across five models",
+    "access": "See primary source",
+    "description": "Reconstructs continuous trajectories from video to separate spatial path errors from velocity errors.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Each model uses 400 public and 100 constructed cases. Compare like embodiments on shared cases.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.41757",
+      "https://arxiv.org/abs/2611.41757"
+    ],
+    "verifiedAt": "2026-12-21"
   }
 ]

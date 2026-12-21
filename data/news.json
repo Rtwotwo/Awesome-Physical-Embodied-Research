@@ -1,5 +1,25 @@
 [
   {
+    "id": "industry-2612-28983",
+    "paperId": "2612-28983",
+    "title": "Pelican-Sim 2.0",
+    "published": "2026-12-17",
+    "discovered": "2026-12-21",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/html/2612.28983",
+    "summary": "Encodes waypoint motion and object manipulation as composable action videos. Three diffusion streams model the scene and controls, with keyframe retrieval for longer interactions.",
+    "company": "X-Humanoid",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://zoushilong1024.github.io/Pelican-Sim2.0/",
+      "https://arxiv.org/html/2612.28983",
+      "https://arxiv.org/abs/2612.28983",
+      "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
+      "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
+    ]
+  },
+  {
     "id": "industry-hwm-0-2026",
     "paperId": "hwm-0-2026",
     "title": "HWM-0",
@@ -51,6 +71,23 @@
       "https://github.com/inspatio/InSpatio-R2S2R",
       "https://arxiv.org/html/2612.21930",
       "https://arxiv.org/abs/2612.21930"
+    ]
+  },
+  {
+    "id": "industry-xrzero-g1-2026",
+    "paperId": "xrzero-g1-2026",
+    "title": "XRZero-G1",
+    "published": "2026-12-13",
+    "discovered": "2026-12-21",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://raw.githubusercontent.com/X-Square-Robot/XRZero-G1/main/docs/XRZero-G1-Technical-Report.pdf",
+    "summary": "Uses head and gripper tracking to collect mobile manipulation demonstrations. A relative control interface transfers them to robots and lets people record corrections to deployment failures by hand.",
+    "company": "X Square Robot",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://github.com/X-Square-Robot/XRZero-G1",
+      "https://raw.githubusercontent.com/X-Square-Robot/XRZero-G1/main/docs/XRZero-G1-Technical-Report.pdf"
     ]
   },
   {
@@ -988,6 +1025,24 @@
       "https://arxiv.org/abs/2604.14141",
       "https://technology.robbyant.com/lingbot-map",
       "https://arxiv.org/pdf/2604.14141"
+    ]
+  },
+  {
+    "id": "industry-2604-13001",
+    "paperId": "2604-13001",
+    "title": "XRZero-G0",
+    "published": "2026-04-14",
+    "discovered": "2026-12-21",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/html/2604.13001",
+    "summary": "Records human demonstrations with a virtual reality interface, checks the recorded trajectories and tests how the ratio of human to robot demonstrations affects policy training.",
+    "company": "X Square Robot",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://github.com/X-Square-Robot/XRZero-G0",
+      "https://arxiv.org/html/2604.13001",
+      "https://arxiv.org/abs/2604.13001"
     ]
   },
   {

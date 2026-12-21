@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-20**. **65** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-21**. **68** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -8,9 +8,11 @@ Coverage: **2026-01-01—2026-12-20**. **65** complete company technical reports
 
 | Date | Company | Technical report | Technical focus |
 |---|---|---|---|
+| 2026-12-17 | X-Humanoid | [Pelican-Sim 2.0](https://arxiv.org/html/2612.28983) | Encodes waypoint motion and object manipulation as composable action videos. Three diffusion streams model the scene and controls, with keyframe retrieval for longer interactions. |
 | 2026-12-15 | Horizon Robotics | [HWM-0](https://arxiv.org/pdf/2612.24933) | Learns embodied understanding, future video and shared task-space actions from egocentric video, real robot data and simulation. |
 | 2026-12-14 | Meituan Robotics | [SPAR](https://arxiv.org/html/2612.22941) | Converts robot trajectories into pose tokens, then trains a vision-language model with continual pretraining, mixed supervision and reinforcement learning that rewards new progress. |
 | 2026-12-14 | InSpatio | [InSpatio-R2S2R](https://arxiv.org/html/2612.21930) | Reconstructs a robot workcell, generates demonstrations in simulation and transfers three different control approaches to a physical dual-arm robot. |
+| 2026-12-13 (report release) | X Square Robot | [XRZero-G1](https://raw.githubusercontent.com/X-Square-Robot/XRZero-G1/main/docs/XRZero-G1-Technical-Report.pdf) | Uses head and gripper tracking to collect mobile manipulation demonstrations. A relative control interface transfers them to robots and lets people record corrections to deployment failures by hand. |
 | 2026-12-11 | UBTECH | [Thinker-RSI](https://arxiv.org/html/2612.18668) | Combines a reasoning agent, a skill library and a real-time controller. Harness updates retrieve past evidence and revise recovery guidance. Policy updates train on verified action segments and observed outcomes. |
 | 2026-12-11 | DexForce | [EmbodiChain](https://arxiv.org/html/2612.18550) | Combines scene reconstruction, generative task construction, simulation and model training in one platform. The report measures scene coverage, simulation costs and transfer separately. |
 | 2026-12-08 (report release) | NVIDIA | [Robota-RSI](https://arxiv.org/pdf/2612.13193) | Consolidates agent-authored tools into reusable skills and adapts harness strategies through execution feedback while holding model weights fixed. |
@@ -103,6 +105,7 @@ Coverage: **2026-01-01—2026-12-20**. **65** complete company technical reports
 |---|---|---|---|
 | 2026-04-16 | Physical Intelligence | [π0.7](https://www.pi.website/download/pi07.pdf) | Trains a steerable generalist robot model with rich multimodal context, composing existing skills for new tasks and across embodiments. |
 | 2026-04-15 | Ant Group / Robbyant | [LingBot-Map](https://arxiv.org/pdf/2604.14141) | Uses a geometric-context Transformer to aggregate video for streaming 3D reconstruction, supporting spatial memory and embodied localization. |
+| 2026-04-14 | X Square Robot | [XRZero-G0](https://arxiv.org/html/2604.13001) | Records human demonstrations with a virtual reality interface, checks the recorded trajectories and tests how the ratio of human to robot demonstrations affects policy training. |
 | 2026-04-08 | Tencent | [HY-Embodied 0.5](https://arxiv.org/pdf/2604.07430) | Trains multimodal foundation models for spatial, temporal, and embodied reasoning as cognitive components of physical-world agents. |
 
 ## 2026-03

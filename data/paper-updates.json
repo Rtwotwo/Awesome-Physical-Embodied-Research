@@ -198,6 +198,50 @@
     "paperId": "2612-27860"
   },
   {
+    "id": "2612-29342",
+    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "published": "2026-12-17",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.29342",
+    "summary": "Rolls near-term and distant latent predictions forward with a single denoising update on compact frozen visual features. An asynchronous variant overlaps planning and control.",
+    "backfill": false,
+    "paperId": "2612-29342"
+  },
+  {
+    "id": "2612-29141",
+    "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+    "published": "2026-12-17",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.29141",
+    "summary": "Uses spare time during execution to draft future video and action states. The same pretrained model verifies the draft against the arriving observation.",
+    "backfill": false,
+    "paperId": "2612-29141"
+  },
+  {
+    "id": "2612-29037",
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "published": "2026-12-17",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.29037",
+    "summary": "Zeros the projected action content embeddings and directly supervises the full action chunk, removing repeated sampling and integration from the action expert.",
+    "backfill": false,
+    "paperId": "2612-29037"
+  },
+  {
+    "id": "2612-28983",
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "published": "2026-12-17",
+    "discovered": "2026-12-21",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2612.28983",
+    "summary": "Encodes waypoint motion and object manipulation as composable action videos. Three diffusion streams model the scene and controls, with keyframe retrieval for longer interactions.",
+    "backfill": false,
+    "paperId": "2612-28983"
+  },
+  {
     "id": "2612-27471",
     "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
     "published": "2026-12-16",
@@ -451,6 +495,61 @@
     "paperId": "2612-25700"
   },
   {
+    "id": "2612-27229",
+    "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+    "published": "2026-12-16",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.27229",
+    "summary": "Learns a gate from task success that regulates how strongly action prediction attends to imagined future states at each decision.",
+    "backfill": false,
+    "paperId": "2612-27229"
+  },
+  {
+    "id": "2612-27170",
+    "title": "You Only Denoise Once: L1 Fine-Tuning for One-Step Action Prediction in World Action Models",
+    "published": "2026-12-16",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.27170",
+    "summary": "Fine-tunes a pretrained action denoiser to recover the demonstrated chunk in one step with absolute error supervision while retaining the other training objectives.",
+    "backfill": false,
+    "paperId": "2612-27170"
+  },
+  {
+    "id": "2612-26639",
+    "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments",
+    "published": "2026-12-16",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.26639",
+    "summary": "Compiles reusable robot skills into explicit statecharts that can react to observations during execution without requesting a new plan for each step.",
+    "backfill": false,
+    "paperId": "2612-26639"
+  },
+  {
+    "id": "2612-26114",
+    "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+    "published": "2026-12-16",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.26114",
+    "summary": "Builds a digital twin from video, rehearses control programs and feeds physical execution logs back into the simulator to capture hardware behavior.",
+    "backfill": false,
+    "paperId": "2612-26114"
+  },
+  {
+    "id": "2612-25782",
+    "title": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+    "published": "2026-12-16",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.25782",
+    "summary": "Separates grasp generation from motion planning and checks whether a robot can retrieve an object without collisions in clutter.",
+    "backfill": false,
+    "paperId": "2612-25782"
+  },
+  {
     "id": "2612-24575",
     "title": "RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures",
     "published": "2026-12-15",
@@ -669,6 +768,28 @@
     "summary": "Traces a failed action to a small section of controller code, restricts the patch to its intended context and checks affected behavior without updating model weights.",
     "backfill": false,
     "paperId": "2612-23648"
+  },
+  {
+    "id": "2612-24500",
+    "title": "SynREACH: A Synthetic Dataset and Benchmark for Embodiment-Conditioned Motion-Inducing Contactability",
+    "published": "2026-12-15",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.24500",
+    "summary": "Simulates contact to predict which regions of an object a specific robot can move and which body part can make that contact.",
+    "backfill": false,
+    "paperId": "2612-24500"
+  },
+  {
+    "id": "2612-24268",
+    "title": "When to Observe Again: Adaptive Execution Horizons for World Action Models",
+    "published": "2026-12-15",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.24268",
+    "summary": "Uses relative attention to observed and imagined visual tokens to decide when a frozen controller should stop executing its current chunk and request a fresh observation.",
+    "backfill": false,
+    "paperId": "2612-24268"
   },
   {
     "id": "2612-23203",
@@ -968,6 +1089,17 @@
     "paperId": "2612-20948"
   },
   {
+    "id": "xrzero-g1-2026",
+    "title": "XRZero-G1: Cross-Embodiment Whole-Body Loco-Manipulation from Robot-Free Data",
+    "published": "2026-12-13",
+    "discovered": "2026-12-21",
+    "type": "technical-report",
+    "url": "https://raw.githubusercontent.com/X-Square-Robot/XRZero-G1/main/docs/XRZero-G1-Technical-Report.pdf",
+    "summary": "Uses head and gripper tracking to collect mobile manipulation demonstrations. A relative control interface transfers them to robots and lets people record corrections to deployment failures by hand.",
+    "backfill": false,
+    "paperId": "xrzero-g1-2026"
+  },
+  {
     "id": "2612-20074",
     "title": "Self-Shot In-Context Learning for Robot-Use Agents",
     "published": "2026-12-12",
@@ -1219,6 +1351,28 @@
     "summary": "Uses logged training and deployment rollouts to guide a language model that edits controller parameters to compensate for deployment shifts.",
     "backfill": false,
     "paperId": "2612-17806"
+  },
+  {
+    "id": "2612-18240",
+    "title": "One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again",
+    "published": "2026-12-11",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.18240",
+    "summary": "Enumerates continuations from saved simulator states to detect the first irreversible action and uses a gate to screen the initial command.",
+    "backfill": false,
+    "paperId": "2612-18240"
+  },
+  {
+    "id": "2612-18100",
+    "title": "EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation",
+    "published": "2026-12-11",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.18100",
+    "summary": "Reconstructs hand-object interactions from first-person recordings and simulates variations to generate force supervision for new manipulation examples.",
+    "backfill": false,
+    "paperId": "2612-18100"
   },
   {
     "id": "hwm-0-2026",
@@ -2288,6 +2442,39 @@
     "paperId": "2612-04960"
   },
   {
+    "id": "2612-05268",
+    "title": "CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation",
+    "published": "2026-12-03",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.05268",
+    "summary": "Uses predicted object motion and contact to guide a new robot and refines execution under simultaneous changes of camera pose and embodiment.",
+    "backfill": true,
+    "paperId": "2612-05268"
+  },
+  {
+    "id": "2612-05210",
+    "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+    "published": "2026-12-03",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.05210",
+    "summary": "Trains a compact action draft model and checks its proposal with the original action expert. Batched verification reduces sequential denoising work.",
+    "backfill": true,
+    "paperId": "2612-05210"
+  },
+  {
+    "id": "2612-05117",
+    "title": "FWC-WAM: Learning Action-Relevant Perception from Future World Changes",
+    "published": "2026-12-03",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.05117",
+    "summary": "Converts visual changes in future frames into training targets for current perception. The resulting controller needs no new future-frame input during inference.",
+    "backfill": true,
+    "paperId": "2612-05117"
+  },
+  {
     "id": "2612-04362",
     "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
     "published": "2026-12-02",
@@ -2341,6 +2528,61 @@
     "summary": "Compares planning structure, feedback, grounding, persistent memory and coordination across 21 robot agent frameworks.",
     "backfill": true,
     "paperId": "2612-01746"
+  },
+  {
+    "id": "2612-02077",
+    "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+    "published": "2026-12-01",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.02077",
+    "summary": "Updates future tokens at a sparse set of backbone layers while observation features continue to evolve throughout the network.",
+    "backfill": true,
+    "paperId": "2612-02077"
+  },
+  {
+    "id": "2612-02072",
+    "title": "CliffStop: How many steps do WAMs need?",
+    "published": "2026-12-01",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.02072",
+    "summary": "Replays recorded action chunks offline under shorter denoising schedules to identify when changes exceed the variability of the original controller.",
+    "backfill": true,
+    "paperId": "2612-02072"
+  },
+  {
+    "id": "2612-01719",
+    "title": "DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation",
+    "published": "2026-12-01",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.01719",
+    "summary": "Learns routers that allocate computation to individual denoising steps, branches and world tokens according to the scene.",
+    "backfill": true,
+    "paperId": "2612-01719"
+  },
+  {
+    "id": "2612-01440",
+    "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
+    "published": "2026-12-01",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.01440",
+    "summary": "Aligns event residuals with changes in image features during training. The controller jointly denoises event and action latents at deployment without rendering future images.",
+    "backfill": true,
+    "paperId": "2612-01440"
+  },
+  {
+    "id": "2612-01138",
+    "title": "BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling",
+    "published": "2026-12-01",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.01138",
+    "summary": "Learns distinct visual states for each arm and predicts their causal interaction under joint actions with supervision at intermediate steps.",
+    "backfill": true,
+    "paperId": "2612-01138"
   },
   {
     "id": "2611-41643",
@@ -2451,6 +2693,50 @@
     "summary": "Reuses verified experience to guide active observation and whole-body manipulation, with guards on when earlier solutions apply.",
     "backfill": true,
     "paperId": "2611-41697"
+  },
+  {
+    "id": "2611-41797",
+    "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+    "published": "2026-11-30",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.41797",
+    "summary": "Generates executable environments with success checks and uses them to train a multimodal model to issue primitive robot actions from camera and robot inputs.",
+    "backfill": true,
+    "paperId": "2611-41797"
+  },
+  {
+    "id": "2611-41757",
+    "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+    "published": "2026-11-30",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.41757",
+    "summary": "Generates checked reference scenes and adapts evaluation to each simulator interface. Continuous trajectories reveal timing and path errors that a frame rating can miss.",
+    "backfill": true,
+    "paperId": "2611-41757"
+  },
+  {
+    "id": "2611-41502",
+    "title": "SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning",
+    "published": "2026-11-30",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.41502",
+    "summary": "Adapts one simulated demonstration per task to many generated object geometries and initial poses, producing training trajectories for image-based policies.",
+    "backfill": true,
+    "paperId": "2611-41502"
+  },
+  {
+    "id": "2611-40749",
+    "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+    "published": "2026-11-30",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.40749",
+    "summary": "Executes generated simulation programs and uses task feedback to repair individual scenes and revise reusable routines for future scenes.",
+    "backfill": true,
+    "paperId": "2611-40749"
   },
   {
     "id": "2611-39976",
@@ -3751,6 +4037,17 @@
     "paperId": "2611-30145"
   },
   {
+    "id": "2611-29897",
+    "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+    "published": "2026-11-23",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.29897",
+    "summary": "Combines local attention with recurrent states and persistent motion memory so new commands can guide long sequences without replaying the entire history.",
+    "backfill": true,
+    "paperId": "2611-29897"
+  },
+  {
     "id": "2611-27042",
     "title": "RoboColiseum: Co-evolution of Simulation, Evaluation, and Models",
     "published": "2026-11-20",
@@ -3793,6 +4090,17 @@
     "summary": "Organizes deployment feedback into an embodied self-improvement loop for reasoning and reactive robot policies.",
     "backfill": true,
     "paperId": "2611-18176"
+  },
+  {
+    "id": "2611-02497",
+    "title": "RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild",
+    "published": "2026-11-02",
+    "discovered": "2026-12-21",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.02497",
+    "summary": "Distributes policy evaluation across physical robot sites with blinded local comparisons and a separate demonstration-based adaptation track.",
+    "backfill": true,
+    "paperId": "2611-02497"
   },
   {
     "id": "2611-01112",
@@ -5036,6 +5344,17 @@
     "summary": "Reuses denoising residuals from earlier action chunks without retraining. The cache schedule controls how often the model recomputes features as a rollout progresses.",
     "backfill": true,
     "paperId": "2606-08962"
+  },
+  {
+    "id": "2604-13001",
+    "title": "XRZero-G0: Pushing the Frontier of Dexterous Robotic Manipulation with Interfaces, Quality and Ratios",
+    "published": "2026-04-14",
+    "discovered": "2026-12-21",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2604.13001",
+    "summary": "Records human demonstrations with a virtual reality interface, checks the recorded trajectories and tests how the ratio of human to robot demonstrations affects policy training.",
+    "backfill": true,
+    "paperId": "2604-13001"
   },
   {
     "id": "2603-28301",

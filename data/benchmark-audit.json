@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-21",
   "coverage": {
     "robodojo-sim": 91,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 131,
-    "benchmark-resources": 87,
+    "libero-primary-tables": 155,
+    "benchmark-resources": 91,
     "unresolved-model-reports": 36
   },
   "knownIssues": [
@@ -416,7 +416,14 @@
       "benchmark": "robodojo",
       "model": "WALL-WM-2.0-Preview",
       "relation": "unresolved",
-      "reason": "The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified."
+      "reason": "X Square Robot publishes three WALL-WM 2.0 variants and starting weights for RoboDojo. Neither release identifies the evaluated Preview checkpoint or an exact report.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://huggingface.co/x-square-robot/wall-wm-2.0-robodojo",
+        "https://github.com/X-Square-Robot/wall-wm-2.0",
+        "https://huggingface.co/x-square-robot/wall-wm-2.0"
+      ]
     },
     {
       "benchmark": "robodojo",
@@ -511,9 +518,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-20",
-    "robodojo": "All 91 simulation and 14 hardware entries match. The Uni Lite implementation confirms its aggregate but only a family report is available. Kept RSI and the Native-RUA evaluation subsets separate.",
-    "robotwin": "All 39 rows, 50 tasks and 26 timeline records match. Practice episodes, generated data, restricted task sets and RGB Clean-only training are separate protocols.",
-    "libero": "Checked Native-RUA, PEAR-Go, RoboEvo², Spotlight-WAM and SCALPEL tables. Community-only scores remain unverified."
+    "checkedAt": "2026-12-21",
+    "robodojo": "All 91 simulated and 14 physical entries match the saved snapshot. The WALL-WM family release leaves the Preview checkpoint unresolved. BiWAM reports five capabilities separately from the board.",
+    "robotwin": "All 39 rows, 50 tasks and 26 timeline records match. CrossWAM uses nine different robot and camera combinations per condition. SwiftWAM varies training augmentation.",
+    "libero": "Verified original tables for RoMA, DirectAct, LeanWAM, SpecWAM, Spec-WAM, SwiftWAM, FWC-WAM, DyWAM and L1FT. Retained community conflicts and unresolved entries. Checked DreamPulse in the PDF because the HTML table lacks values."
   }
 }

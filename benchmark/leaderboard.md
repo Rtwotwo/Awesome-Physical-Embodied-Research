@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-20. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 131.
+Checked: 2026-12-21. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 155.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -274,6 +274,12 @@ Checked: 2026-12-20. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 | SCALPEL · HarnessPAI | [58.8% · 42 simulated tasks](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of HarnessPAI. Average time per iteration is reported separately. |
 | SCALPEL · ASPIRE | [41.8% · 42 simulated tasks](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of ASPIRE. Average time per iteration is reported separately. |
 | SCALPEL · COAP | [66.7% · 42 simulated tasks](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of COAP. Average time per iteration is reported separately. |
+
+### Primary · Bimanual policy
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| BiWAM | [7.93 Score / 4.38% SR](https://arxiv.org/html/2612.01138) | [BiWAM](https://arxiv.org/abs/2612.01138) | primary-table-checked; Checked Table 2. The 0.44 billion parameter policy uses no pretraining. Five-capability aggregate including Open. |
 
 ## RoboTwin 2.0
 
@@ -607,6 +613,171 @@ Checked: 2026-12-20. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | PCAT · round 2 | [29.7% · Three randomized tasks](https://arxiv.org/html/2612.21809) | [PCAT](https://arxiv.org/abs/2612.21809) | primary-table-checked; Checked Table 1. Student alone after two rounds, each adding 15 teacher trajectories. Held-out seeds on move_can_pot, stamp_seal and rotate_qrcode. |
+
+### Primary · Clean training only
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| BiWAM | [60.24% · Clean and Randomized](https://arxiv.org/html/2612.01138) | [BiWAM](https://arxiv.org/abs/2612.01138) | primary-table-checked; Checked Table 1. 50 tasks with no pretraining. Training uses only Clean demonstrations. |
+| BiWAM-L | [69.05% · Clean and Randomized](https://arxiv.org/html/2612.01138) | [BiWAM](https://arxiv.org/abs/2612.01138) | primary-table-checked; Checked Table 1. 50 tasks with no pretraining. Training uses only Clean demonstrations. |
+
+### Primary · Single denoising step · FastWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| L1FT · FastWAM | [91.3% · Clean and Randomized](https://arxiv.org/html/2612.27170) | [L1FT](https://arxiv.org/abs/2612.27170) | primary-table-checked; Checked Table 2. 50 tasks and 100 fixed cases per task in each condition. The table reports median latency separately. |
+
+### Primary · Single denoising step · ImageWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| L1FT · ImageWAM | [93.54% · Clean and Randomized](https://arxiv.org/html/2612.27170) | [L1FT](https://arxiv.org/abs/2612.27170) | primary-table-checked; Checked Table 2. 50 tasks and 100 fixed cases per task in each condition. The table reports median latency separately. |
+
+### Primary · Single denoising step · FasterWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| L1FT · FasterWAM | [92.5% · Clean and Randomized](https://arxiv.org/html/2612.27170) | [L1FT](https://arxiv.org/abs/2612.27170) | primary-table-checked; Checked Table 2. 50 tasks and 100 fixed cases per task in each condition. The table reports median latency separately. |
+
+### Primary · Sparse future layers · Fast-WAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LeanWAM · Fast-WAM | [93.3% · Clean and Randomized](https://arxiv.org/html/2612.02077) | [LeanWAM](https://arxiv.org/abs/2612.02077) | primary-table-checked; Checked Table 1. Without embodied pretraining. The authors report a rounded average over 50 tasks and 100 trials per task per setting. |
+
+### Primary · Sparse future layers · Joint-WAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LeanWAM · Joint-WAM | [92.2% · Clean and Randomized](https://arxiv.org/html/2612.02077) | [LeanWAM](https://arxiv.org/abs/2612.02077) | primary-table-checked; Checked Table 1. Without embodied pretraining. The authors report a rounded average over 50 tasks and 100 trials per task per setting. |
+
+### Primary · Sparse future layers · IDM-WAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LeanWAM · IDM-WAM | [92% · Clean and Randomized](https://arxiv.org/html/2612.02077) | [LeanWAM](https://arxiv.org/abs/2612.02077) | primary-table-checked; Checked Table 1. Without embodied pretraining. The authors report a rounded average over 50 tasks and 100 trials per task per setting. |
+
+### Primary · Self-verification · LingBot-VA
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Spec-WAM · LingBot-VA | [90.56% · Clean and Randomized](https://arxiv.org/html/2612.29141) | [Spec-WAM](https://arxiv.org/abs/2612.29141) | primary-table-checked; Checked Table 2. The pretrained model drafts and checks video and action states. The comparison uses matched seeds over 50 tasks. Mean latency is 176.14 ms. |
+
+### Primary · Self-verification · Next Forcing
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Spec-WAM · Next Forcing | [93.23% · Clean and Randomized](https://arxiv.org/html/2612.29141) | [Spec-WAM](https://arxiv.org/abs/2612.29141) | primary-table-checked; Checked Table 2. The pretrained model drafts and checks video and action states. The comparison uses matched seeds over 50 tasks. Mean latency is 146.68 ms. |
+
+### Primary · Self-verification · OpenWAM-α
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Spec-WAM · OpenWAM-α | [94.01% · Clean and Randomized](https://arxiv.org/html/2612.29141) | [Spec-WAM](https://arxiv.org/abs/2612.29141) | primary-table-checked; Checked Table 2. The pretrained model drafts and checks video and action states. The comparison uses matched seeds over 50 tasks. Mean latency is 224 ms. |
+
+### Primary · Separate draft student · FastWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SpecWAM · FastWAM | [91.24% · Clean and Randomized](https://arxiv.org/html/2612.05210) | [SpecWAM](https://arxiv.org/abs/2612.05210) | primary-table-checked; Checked Table 1. The 3.3 million parameter draft student uses the frozen teacher cache. Each of 50 tasks has 100 episodes per condition. |
+
+### Primary · Separate draft student · FasterWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SpecWAM · FasterWAM | [93.18% · Clean and Randomized](https://arxiv.org/html/2612.05210) | [SpecWAM](https://arxiv.org/abs/2612.05210) | primary-table-checked; Checked Table 1. The 3.3 million parameter draft student uses the frozen teacher cache. Each of 50 tasks has 100 episodes per condition. |
+
+### Primary · Clean and Randomized training
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| FWC-WAM | [92.8% · Clean and Randomized](https://arxiv.org/html/2612.05117) | [FWC-WAM](https://arxiv.org/abs/2612.05117) | primary-table-checked; Checked Table 2. All 50 tasks. Training includes both Clean and Randomized demonstrations. |
+| DirectAct · Fast-WAM | [91.03% · Clean and Randomized](https://arxiv.org/html/2612.29037) | [DirectAct](https://arxiv.org/abs/2612.29037) | primary-table-checked; Checked Table 1. One action expert call per chunk. Training uses 2,477 Clean and 24,748 Randomized trajectories after validation holdout. |
+
+### Primary · Dynamic computation
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DyWAM · OpenWAM | [93.65% · Reported aggregate](https://arxiv.org/html/2612.01719) | [DyWAM](https://arxiv.org/abs/2612.01719) | primary-table-checked; Checked Table 1. The authors report the aggregate separately from operations per episode. No per-condition values inferred. |
+
+### Primary · Adaptive observation timing
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| WMH · Motus | [89.22% · 15 tasks](https://arxiv.org/html/2612.24268) | [WMH](https://arxiv.org/abs/2612.24268) | primary-table-checked; Checked Table 1. Frozen policy with a 16-action horizon. The authors report a sample standard deviation of 0.69. |
+
+### Primary · Clean only · All 50 tasks
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Cardea | [81.5% · All 50 tasks](https://arxiv.org/html/2612.27229) | [Cardea](https://arxiv.org/abs/2612.27229) | primary-table-checked; Checked Table 2. Clean-to-clean evaluation on 100 held-out scenes per task with separate gate policies. Checkpoints use smoothed validation success. |
+
+### Primary · Clean only · Seven hard tasks
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Cardea | [63.8% · Seven hard tasks](https://arxiv.org/html/2612.27229) | [Cardea](https://arxiv.org/abs/2612.27229) | primary-table-checked; Checked Table 2. Clean-to-clean evaluation on 100 held-out scenes per task with separate gate policies. Checkpoints use smoothed validation success. |
+
+### Primary · Offline schedule selection
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CliffStop | [90.1% · Clean and Randomized](https://arxiv.org/html/2612.02072) | [CliffStop](https://arxiv.org/abs/2612.02072) | primary-table-checked; Checked Table 1. LingBot-VA on 50 tasks. Two calls per branch without additional training. |
+
+### Primary · Schedule and adapter repair
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CliffStop+R | [90.4% · Clean and Randomized](https://arxiv.org/html/2612.02072) | [CliffStop](https://arxiv.org/abs/2612.02072) | primary-table-checked; Checked Table 1. LingBot-VA on 50 tasks. The repair step uses 1.5 GPU-hours. |
+
+### Primary · From scratch · Clean
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · Clean | [47.94% · Clean and Randomized](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 1. 50 tasks and 100 episodes per task for each setting. 50 Clean examples per task. |
+| SwiftWAM-Async · Clean | [48.52% · Clean and Randomized](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 1. 50 tasks and 100 episodes per task for each setting. 50 Clean examples per task. |
+
+### Primary · From scratch · 2D
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · 2D | [60.95% · Clean and Randomized](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 1. 50 tasks and 100 episodes per task for each setting. Clean trajectories with pixel augmentation. |
+| SwiftWAM-Async · 2D | [59.89% · Clean and Randomized](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 1. 50 tasks and 100 episodes per task for each setting. Clean trajectories with pixel augmentation. |
+
+### Primary · From scratch · 3D
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · 3D | [78.73% · Clean and Randomized](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 1. 50 tasks and 100 episodes per task for each setting. Clean trajectories rerendered in three dimensions. Excludes the separate parameter alignment experiment. |
+| SwiftWAM-Async · 3D | [78.4% · Clean and Randomized](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 1. 50 tasks and 100 episodes per task for each setting. Clean trajectories rerendered in three dimensions. Excludes the separate parameter alignment experiment. |
+
+### Primary · Cross-embodiment · Clean
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CrossWAM · Aloha-AgileX · Default | [92% · Clean · Default view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Aloha-AgileX · Raised | [81.4% · Clean · Raised view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Aloha-AgileX · Lowered | [68.3% · Clean · Lowered view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · ARX · Default | [73.4% · Clean · Default view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · ARX · Raised | [62.2% · Clean · Raised view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · ARX · Lowered | [53.7% · Clean · Lowered view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Franka · Default | [32.5% · Clean · Default view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Franka · Raised | [26.9% · Clean · Raised view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Franka · Lowered | [28.1% · Clean · Lowered view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 4. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+
+### Primary · Cross-embodiment · Randomized
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CrossWAM · Aloha-AgileX · Default | [91.5% · Randomized · Default view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Aloha-AgileX · Raised | [81.1% · Randomized · Raised view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Aloha-AgileX · Lowered | [72% · Randomized · Lowered view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · ARX · Default | [71.2% · Randomized · Default view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · ARX · Raised | [60.7% · Randomized · Raised view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · ARX · Lowered | [56.7% · Randomized · Lowered view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Franka · Default | [33% · Randomized · Default view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Franka · Raised | [26.4% · Randomized · Raised view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
+| CrossWAM · Franka · Lowered | [28.5% · Randomized · Lowered view](https://arxiv.org/html/2612.05268) | [CrossWAM](https://arxiv.org/abs/2612.05268) | primary-table-checked; Checked Table 1. Trained on Aloha-AgileX with the default camera. ARX and Franka are unseen. The reported rate applies to this camera and arm only. Each robot and view combination covers 50 tasks with 100 episodes per task. |
 
 ## LIBERO
 
@@ -1059,6 +1230,91 @@ Checked: 2026-12-20. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 | SCALPEL · ASPIRE | [98.6% · Spatial, Object and Goal](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of ASPIRE. Average time per iteration is reported separately. |
 | SCALPEL · COAP | [99.4% · Spatial, Object and Goal](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of COAP. Average time per iteration is reported separately. |
 
+### Primary · Single denoising step · FastWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| L1FT · FastWAM | [97.3% · Four suites](https://arxiv.org/html/2612.27170) | [L1FT](https://arxiv.org/abs/2612.27170) | primary-table-checked; Checked Table 3. 40 tasks and 50 fixed starts per task. The authors fine-tune the pretrained action denoiser. |
+
+### Primary · Single denoising step · ImageWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| L1FT · ImageWAM | [98.5% · Four suites](https://arxiv.org/html/2612.27170) | [L1FT](https://arxiv.org/abs/2612.27170) | primary-table-checked; Checked Table 3. 40 tasks and 50 fixed starts per task. The authors fine-tune the pretrained action denoiser. |
+
+### Primary · Single denoising step · FasterWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| L1FT · FasterWAM | [98.9% · Four suites](https://arxiv.org/html/2612.27170) | [L1FT](https://arxiv.org/abs/2612.27170) | primary-table-checked; Checked Table 3. 40 tasks and 50 fixed starts per task. The authors fine-tune the pretrained action denoiser. |
+
+### Primary · Sparse future layers · Fast-WAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LeanWAM · Fast-WAM | [97.8% · Four suites](https://arxiv.org/html/2612.02077) | [LeanWAM](https://arxiv.org/abs/2612.02077) | primary-table-checked; Checked Table 2. 2,000 trials without embodied pretraining. Success and training cost are distinct measures. |
+
+### Primary · Sparse future layers · Joint-WAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LeanWAM · Joint-WAM | [98.5% · Four suites](https://arxiv.org/html/2612.02077) | [LeanWAM](https://arxiv.org/abs/2612.02077) | primary-table-checked; Checked Table 2. 2,000 trials without embodied pretraining. Success and training cost are distinct measures. |
+
+### Primary · Sparse future layers · IDM-WAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LeanWAM · IDM-WAM | [98.7% · Four suites](https://arxiv.org/html/2612.02077) | [LeanWAM](https://arxiv.org/abs/2612.02077) | primary-table-checked; Checked Table 2. 2,000 trials without embodied pretraining. Success and training cost are distinct measures. |
+
+### Primary · Separate draft student · FastWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SpecWAM · FastWAM | [97.1% · Four suites](https://arxiv.org/html/2612.05210) | [SpecWAM](https://arxiv.org/abs/2612.05210) | primary-table-checked; Checked Table 1. The student trains for one GPU-hour. The reported speedup includes a separate execution engine. |
+
+### Primary · Separate draft student · FasterWAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SpecWAM · FasterWAM | [98.6% · Four suites](https://arxiv.org/html/2612.05210) | [SpecWAM](https://arxiv.org/abs/2612.05210) | primary-table-checked; Checked Table 1. The student trains for one GPU-hour. The reported speedup includes a separate execution engine. |
+
+### Primary · Training-time future change targets
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| FWC-WAM | [98.6% · Four suites](https://arxiv.org/html/2612.05117) | [FWC-WAM](https://arxiv.org/abs/2612.05117) | primary-table-checked; Checked Table 1. Future changes supervise perception during training. The inference graph is unchanged. |
+
+### Primary · Direct action supervision
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DirectAct · π-style | [94.15% · Four suites](https://arxiv.org/html/2612.29037) | [DirectAct](https://arxiv.org/abs/2612.29037) | primary-table-checked; Checked Table 2. One action expert call per chunk. The RoboTwin experiment uses a different backbone. |
+
+### Primary · Dynamic computation
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DyWAM · OpenWAM | [98.85% · Four suites](https://arxiv.org/html/2612.01719) | [DyWAM](https://arxiv.org/abs/2612.01719) | primary-table-checked; Checked Table S3. The routing configuration uses lambda 3. Operations per episode are separate from measured chunk latency. |
+
+### Primary · From scratch · Std
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · Std | [94.6% · Four suites](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 2(a). Standard training on 2,000 demonstrations. |
+
+### Primary · From scratch · 2D
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · 2D | [96.5% · Four suites](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 2(a). Standard demonstrations with pixel augmentation. |
+
+### Primary · From scratch · Synth
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · Synth | [96.2% · Four suites](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 2(a). Training adds about 31,000 rendered demonstrations and text paraphrases. Training perturbations overlap with LIBERO-Plus. |
+| SwiftWAM-Async · Synth | [95.5% · Four suites](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 2(a). Training adds about 31,000 rendered demonstrations and text paraphrases. Training perturbations overlap with LIBERO-Plus. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -1177,6 +1433,12 @@ Checked: 2026-12-20. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 | SCALPEL · HarnessPAI | [97.9% · Object, Goal and Spatial under Swap and Task](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of HarnessPAI. Average time per iteration is reported separately. |
 | SCALPEL · ASPIRE | [98.7% · Object, Goal and Spatial under Swap and Task](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of ASPIRE. Average time per iteration is reported separately. |
 | SCALPEL · COAP | [98.9% · Object, Goal and Spatial under Swap and Task](https://arxiv.org/html/2612.23648) | [SCALPEL](https://arxiv.org/abs/2612.23648) | primary-table-checked; Checked Table 1. Complete-task success after scoped refinement of COAP. Average time per iteration is reported separately. |
+
+### Primary · Zero-shot transfer · three suites
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoMA-27B | [56.1% · Object, Goal and Spatial](https://arxiv.org/pdf/2611.41797) | [RoMA](https://arxiv.org/abs/2611.41797) | primary-table-checked; Checked Table 3. 3,000 rollouts across position and task perturbations, with 500 trials per suite and perturbation. No LIBERO or MuJoCo training. |
 
 ## LIBERO-Plus
 
@@ -1306,6 +1568,49 @@ Checked: 2026-12-20. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | PEAR-Go | [64.8% · Plus](https://arxiv.org/html/2612.29072) | [PEAR-Go](https://arxiv.org/abs/2612.29072) | primary-table-checked; Checked Table 2. 10,030 episodes. Generated tokens per episode and context per turn measure different costs. |
 
+### Primary · Self-verification
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Spec-WAM · OpenWAM-α | [70.8% · Seven shifts](https://arxiv.org/html/2612.29141) | [Spec-WAM](https://arxiv.org/abs/2612.29141) | primary-table-checked; Checked Table 3. Seven distribution shifts with the OpenWAM-α model. The reported mean latency is 220.40 ms. |
+
+### Primary · Separate draft student
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SpecWAM · FastWAM | [51.42% · Seven shifts](https://arxiv.org/html/2612.05210) | [SpecWAM](https://arxiv.org/abs/2612.05210) | primary-table-checked; Checked Table 4. Zero-shot distribution shift test with the FastWAM teacher. |
+
+### Primary · Training-time future change targets
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| FWC-WAM | [79.1% · Seven shifts](https://arxiv.org/html/2612.05117) | [FWC-WAM](https://arxiv.org/abs/2612.05117) | primary-table-checked; Checked Table 1. Zero-shot perturbations after standard training. The paper reports the aggregate over seven shifts. |
+
+### Primary · From scratch · Std
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · Std | [52.3% · Seven shifts](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 2(a). Standard training on 2,000 demonstrations. |
+
+### Primary · From scratch · 2D
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · 2D | [67.4% · Seven shifts](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 2(a). Standard demonstrations with pixel augmentation. |
+
+### Primary · From scratch · Synth
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SwiftWAM · Synth | [81.1% · Seven shifts](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 2(a). Training adds about 31,000 rendered demonstrations and text paraphrases. Training perturbations overlap with LIBERO-Plus. |
+| SwiftWAM-Async · Synth | [80.4% · Seven shifts](https://arxiv.org/html/2612.29342) | [SwiftWAM](https://arxiv.org/abs/2612.29342) | primary-table-checked; Checked Table 2(a). Training adds about 31,000 rendered demonstrations and text paraphrases. Training perturbations overlap with LIBERO-Plus. |
+
+### Primary · RGB-only deployment with event prediction
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DreamPulse | [79.6% · Seven shifts](https://arxiv.org/pdf/2612.01440) | [DreamPulse](https://arxiv.org/abs/2612.01440) | primary-table-checked; Checked Table 3, page 6. The deployed model consumes RGB observations. The lighting condition reaches 84.6%. Table 3 includes baseline scores from both diagnostic and released protocols. |
+
 ## RMBench
 
 ### Primary · Hierarchical visual and action memory
@@ -1332,6 +1637,14 @@ Checked: 2026-12-20. RoboDojo: 91 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | AMiND | [95.8% · Nine tasks](https://arxiv.org/pdf/2612.24836) | [AMiND](https://arxiv.org/abs/2612.24836) | primary-table-checked; Checked Table 1. Five tasks require one past observation and four require multiple observations or events. |
+
+## RoboLab-120
+
+### Primary · Zero-shot transfer
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoMA-27B | [39.3% · 120 tasks](https://arxiv.org/pdf/2611.41797) | [RoMA](https://arxiv.org/abs/2611.41797) | primary-table-checked; Checked Table 4. 1,200 episodes with ten attempts per task. The graded subtask score of 53.0 is a different metric. |
 
 ## LIBERO-Occ
 
@@ -1644,7 +1957,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robotwin | StateWAM · Clean | model_paper | [Paper / report](https://arxiv.org/abs/2612.11841) |
 | robotwin | StateWAM · Random | model_paper | [Paper / report](https://arxiv.org/abs/2612.11841) |
 | libero | DuoWAM · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/abs/2612.12636) |
-| robodojo | WALL-WM-2.0-Preview | unresolved | The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified. |
+| robodojo | WALL-WM-2.0-Preview | unresolved | X Square Robot publishes three WALL-WM 2.0 variants and starting weights for RoboDojo. Neither release identifies the evaluated Preview checkpoint or an exact report. |
 | robodojo | RPent-HarnessVLA | family_report | [Paper / report](https://arxiv.org/abs/2607.08448) |
 | robodojo | PhysBrain-1.5-VLA-3B | family_report | [Paper / report](https://arxiv.org/abs/2609.14973) |
 | robodojo | HERON-WorldRUA | family_report | [Paper / report](https://arxiv.org/abs/2612.29099) |

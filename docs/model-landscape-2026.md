@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-20. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-21. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -108,6 +108,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **Which tasks enter the average?** [Native-RUA](https://arxiv.org/html/2612.28879) reports 61.7 progress and 52.9% success without Open. Including Open yields 59.8 and 51.3%. [KnowinAgent](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi) develops reusable skills in the RSI study. Its paired perturbation tests cannot identify the newer Uni Lite checkpoint.
 - **What does an efficiency claim measure?** [PEAR-Go](https://arxiv.org/html/2612.29072) cuts generated tokens per LIBERO episode from 58.8k to 13.0k while success changes from 73.4% to 76.5%. Context per turn is a separate measure. The training comparison also switches from H100 to B200 hardware.
 - **What information reaches the policy?** [Spotlight-WAM](https://arxiv.org/html/2612.22905) reports 88.0% with simulator masks and 85.2% with estimated grounding. [AMiND](https://arxiv.org/pdf/2612.24836) writes selected historical observations and region cues into memory during execution. [I-WAM](https://arxiv.org/html/2612.21000) uses interaction supervision in training and a human video as a prompt at deployment.
+
+## December 21 evidence update
+
+- **Where does the correction enter?** [XRZero-G1](https://github.com/X-Square-Robot/XRZero-G1) replaces 5% of the nominal training data with handheld recovery demonstrations. The eight-task mean rises from 53.75% to 63.75% with the same budget. [Code2RSI](https://arxiv.org/html/2611.40749) revises executable world programs and reusable routines. These experiments change different parts of the system.
+- **Who checks the proposed action?** [Spec-WAM](https://arxiv.org/html/2612.29141) uses the same pretrained model to draft and check future video and action states. [SpecWAM](https://arxiv.org/html/2612.05210) trains a small draft network that reads cached teacher features. Their timing comparisons use different baselines.
+- **Does training expose the test variation?** [SwiftWAM](https://arxiv.org/html/2612.29342) reports 52.3% on LIBERO-Plus with standard demonstrations and 81.1% after synthetic augmentation that overlaps with test perturbations. [FWC-WAM](https://arxiv.org/html/2612.05117) uses future change as a training target for current perception and evaluates perturbations without further adaptation.
+- **Which robot and camera are tested?** [CrossWAM](https://arxiv.org/html/2612.05268) trains on Aloha-AgileX with the default camera. On randomized scenes with that view, success reaches 91.5% on the source robot, 71.2% on ARX and 33.0% on Franka. Raising the view changes the Franka result to 26.4%. A pooled average would hide both sources of change.
 
 ## Evidence issues and follow-up
 

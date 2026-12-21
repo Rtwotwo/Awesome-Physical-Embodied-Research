@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-20. This catalog covers **87 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-21. This catalog covers **91 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -39,6 +39,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RUABench](https://ruabench.github.io/) | 73 configurations, 4 embodiments and 4 timing modes | Task success by timing mode |
 | [ForceLab](https://github.com/Linqi-Han/ForceLab) | 8 tasks and 1,000 demonstrations per task | Task success and contact diagnostics |
 | [ARC-AGI-3D](https://www.cardinal-agi.com/benchmark/arc-agi-3d) | 12 scenes, five domains and 48 tasks with 96 prompt variants | Task completion under the specified interaction budget |
+| [FetchBench++](https://irmvlab.github.io/fetchbench-leaderboard/) | 52 fixed tasks under protocol version 2.1.0 | Strict collision-free retrieval |
+| [SynREACH](https://github.com/ntnu-arl/synreach) | 385 objects and four embodiments | Region intersection over union and body-part accuracy |
 
 ### Long-Horizon and Memory
 
@@ -111,6 +113,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboQuiz 1.0](https://arxiv.org/html/2612.25717) | 24 tasks across five conditions and five starts each. Three hardware tasks with 23 cases each per policy. | Probe accuracy, prediction quality, execution and recovery |
 | [ToyBlocks](https://allenai.github.io/ToyBlocks/) | 38,120 training problems and about 8,400 hours of simulated robot execution | Predicate success and partial progress |
 | [RoboColiseum](https://robocoliseum.ai/usage) | Eight tracks and 22 paired real and simulated configurations | Progress, resource cost and completion on a 0–100 scale |
+| [WorldOlympiad 2.0](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2) | 1,100 reference cases and 2,500 rollouts across five models | Physical faithfulness, geometric consistency and interaction fidelity |
 
 ### Household and Mobile Manipulation
 
@@ -133,6 +136,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [PhAIL](https://phail.ai/) | 289 eligible DROID instructions, 266 represented in the reported physical study | Calibrated completion rate with 95% confidence intervals |
 | [FoosBench](https://arxiv.org/html/2612.15836) | 2 complementary protocols on a physical foosball table | Open Play Elo and Simon Says corrected success |
 | [CurrentDojo](https://current-robotics.com/currentdojo) | 18 tasks on 4 physical platforms across 6 capabilities | Mean task progress and full completion |
+| [RoboColosseum](https://arxiv.org/pdf/2611.02497) | 124 sites and 5,699 Open Track comparisons. The adaptation track covers 20 tasks. | Blinded pairwise comparisons, normalized progress and complete success |
 
 ## Evaluation details
 
@@ -1180,6 +1184,54 @@ Replays commands to check the simulator against physical interactions before tes
 
 [Source 1](https://arxiv.org/html/2611.27042) · [Source 2](https://arxiv.org/abs/2611.27042) · [Source 3](https://robocoliseum.ai/usage) · [Source 4](https://robocoliseum.ai/leaderboard?season=season2&model_type=all&metric=overall)
 
+### RoboColosseum
+
+[Paper / report](https://arxiv.org/abs/2611.02497) · benchmark
+
+Sites run paired comparisons locally. The adaptation track allocates 100 demonstrations per task and 25 trial slots per task and policy.
+
+**Protocol.** Matched local trials across four robot embodiments
+
+**Limits.** After a safety stop unused slots score zero. The similarly named RoboColiseum evaluates simulated interaction.
+
+[Source 1](https://arxiv.org/html/2611.02497) · [Source 2](https://arxiv.org/abs/2611.02497)
+
+### FetchBench++
+
+[Paper / report](https://arxiv.org/abs/2612.25782) · [Official code](https://github.com/IRMVLab/fetchbench-protocol) · benchmark
+
+Uses mesh collision checks to test grasp planning and motion planning separately and together.
+
+**Protocol.** MuJoCo with a 35 N gripper and fixed initial scenes
+
+**Limits.** Compare partial point clouds and exact meshes separately. Oracle grasps remove one source of failure.
+
+[Source 1](https://arxiv.org/html/2612.25782) · [Source 2](https://arxiv.org/abs/2612.25782)
+
+### SynREACH
+
+[Paper / report](https://arxiv.org/abs/2612.24500) · [Official code](https://github.com/ntnu-arl/synreach) · benchmark
+
+Pairs simulated contacts with the robot part capable of inducing object motion.
+
+**Protocol.** Isaac Sim and Isaac Lab
+
+**Limits.** A correct region prediction alone does not establish closed-loop manipulation success. The synthetic dataset supports a supervised prediction benchmark.
+
+[Source 1](https://arxiv.org/html/2612.24500) · [Source 2](https://arxiv.org/abs/2612.24500)
+
+### WorldOlympiad 2.0
+
+[Paper / report](https://arxiv.org/abs/2611.41757) · [Official code](https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2) · benchmark
+
+Reconstructs continuous trajectories from video to separate spatial path errors from velocity errors.
+
+**Protocol.** Compatible cases with continuous trajectory scoring
+
+**Limits.** Each model uses 400 public and 100 constructed cases. Compare like embodiments on shared cases.
+
+[Source 1](https://arxiv.org/html/2611.41757) · [Source 2](https://arxiv.org/abs/2611.41757)
+
 ## Remaining exact-report gaps
 
 36 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
@@ -1219,7 +1271,7 @@ Replays commands to check the simulator against physical interactions before tes
 | robotwin | Noe-0-Preview | No formal PDF or arXiv paper was located, and the blog does not establish an exact match to the December leaderboard version. Treat this as a research preview awaiting a paper, not formal paper News. |
 | libero | GR00TN1.6 | No exact formal paper verified; do not infer company affiliation from community metadata |
 | libero | 3DWMT-ABC (Full) | The repository referenced by the community index returned 404. No exact primary paper or original score table was verified. |
-| robodojo | WALL-WM-2.0-Preview | The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified. |
+| robodojo | WALL-WM-2.0-Preview | X Square Robot publishes three WALL-WM 2.0 variants and starting weights for RoboDojo. Neither release identifies the evaluated Preview checkpoint or an exact report. |
 | robodojo | HyperBrain-RSI | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 | robodojo | ActBridge v1.0 | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
 

@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-20",
-  "verifiedAt": "2026-12-20",
+  "coverageEnd": "2026-12-21",
+  "verifiedAt": "2026-12-21",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -31,6 +31,41 @@
     "XPeng Robotics"
   ],
   "entries": [
+    {
+      "paperId": "2612-28983",
+      "date": "2026-12-17",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-17",
+      "companies": [
+        "X-Humanoid"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Encodes waypoint motion and object manipulation as composable action videos. Three diffusion streams model the scene and controls, with keyframe retrieval for longer interactions.",
+      "companyEvidence": "The X-Humanoid WFM System Group identifies this document as its December technical report on the project site. The organizational repository publishes the same simulator and results. The full text documents controls, training, memory retrieval and four evaluation protocols.",
+      "sources": [
+        "https://zoushilong1024.github.io/Pelican-Sim2.0/",
+        "https://arxiv.org/html/2612.28983",
+        "https://arxiv.org/abs/2612.28983",
+        "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
+        "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
+      ],
+      "verifiedAt": "2026-12-21",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://zoushilong1024.github.io/Pelican-Sim2.0/",
+        "documentUrl": "https://arxiv.org/html/2612.28983",
+        "sections": [
+          "3.1 Unified and Composable Visual Action Representation",
+          "3.2 Tri-stream Diffusion Transformer",
+          "3.5 Agentic Keyframe Memory",
+          "Section 4 and Tables 3 to 6"
+        ],
+        "scope": "The authors compare simulated action consequences across WorldOracle, HTEWorld, WorldSimProbe and TriWorldBench. Each benchmark defines its own score.",
+        "checkedAt": "2026-12-21",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
     {
       "paperId": "hwm-0-2026",
       "date": "2026-12-15",
@@ -129,6 +164,38 @@
         ],
         "scope": "Simulation and physical pick-and-place in a reconstructed dual-arm workcell. The evaluation separates object and environment changes.",
         "checkedAt": "2026-12-16",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "xrzero-g1-2026",
+      "date": "2026-12-13",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "firstSubmission": "2026-12-13",
+      "companies": [
+        "X Square Robot"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Uses head and gripper tracking to collect mobile manipulation demonstrations. A relative control interface transfers them to robots and lets people record corrections to deployment failures by hand.",
+      "companyEvidence": "X Square Robot explicitly dates the complete 27-page technical report to December 13. The report documents calibration, data curation, tactile transfer and measured whole-body control. The November repository creation and December 14 dataset preview have separate dates.",
+      "sources": [
+        "https://github.com/X-Square-Robot/XRZero-G1",
+        "https://raw.githubusercontent.com/X-Square-Robot/XRZero-G1/main/docs/XRZero-G1-Technical-Report.pdf"
+      ],
+      "verifiedAt": "2026-12-21",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/X-Square-Robot/XRZero-G1",
+        "documentUrl": "https://raw.githubusercontent.com/X-Square-Robot/XRZero-G1/main/docs/XRZero-G1-Technical-Report.pdf",
+        "sections": [
+          "Capture error sensitivity and automated curation",
+          "Section 6.4 Whole-body mobile manipulation and robot-free UMI DAgger",
+          "Figure 11, page 20",
+          "Contributors, page 22"
+        ],
+        "scope": "Eighteen physical tasks and 740 held-out trials across three embodiments. Figure 11 holds the training budget fixed and tests eight mobile tasks.",
+        "checkedAt": "2026-12-21",
         "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
       }
     },
@@ -1822,6 +1889,40 @@
         "scope": "Streaming geometry model and training/inference pipeline.",
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2604-13001",
+      "date": "2026-04-14",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-04-14",
+      "companies": [
+        "X Square Robot"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Records human demonstrations with a virtual reality interface, checks the recorded trajectories and tests how the ratio of human to robot demonstrations affects policy training.",
+      "companyEvidence": "The X Square Robot release log explicitly identifies the April 14 technical report. The paper describes virtual reality capture, trajectory verification, data mixing and controlled physical tests. The later public subset is a separate release.",
+      "sources": [
+        "https://github.com/X-Square-Robot/XRZero-G0",
+        "https://arxiv.org/html/2604.13001",
+        "https://arxiv.org/abs/2604.13001"
+      ],
+      "verifiedAt": "2026-12-21",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/X-Square-Robot/XRZero-G0",
+        "documentUrl": "https://arxiv.org/html/2604.13001",
+        "sections": [
+          "3.1 Interfaces",
+          "3.2 Quality",
+          "3.3 Ratios",
+          "4.1 Dataset Statistics and Distribution",
+          "5.4 Data Mixing Laws and Cost-Efficiency Paradigms"
+        ],
+        "scope": "Section 5.4 compares data mixtures including 500 handheld episodes with 50 robot episodes. Collection cost estimates depend on the mix.",
+        "checkedAt": "2026-12-21",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
       }
     },
     {
@@ -3851,6 +3952,279 @@
         "https://arxiv.org/html/2611.27042",
         "https://robocoliseum.ai/usage"
       ]
+    },
+    {
+      "name": "Motion Mamba 2.0",
+      "paper": "https://arxiv.org/abs/2611.29897",
+      "project": "https://aigeeksgroup.github.io/MotionMamba2.0",
+      "reason": "Research on Motion Mamba 2.0 documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2611.29897",
+        "https://aigeeksgroup.github.io/MotionMamba2.0"
+      ]
+    },
+    {
+      "name": "Code2RSI",
+      "paper": "https://arxiv.org/abs/2611.40749",
+      "project": "https://aigeeksgroup.github.io/Code2RSI",
+      "reason": "Research on Code2RSI documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2611.40749",
+        "https://aigeeksgroup.github.io/Code2RSI"
+      ]
+    },
+    {
+      "name": "RoMA",
+      "paper": "https://arxiv.org/abs/2611.41797",
+      "project": "https://vlm-as-policy.github.io/RoMA",
+      "reason": "Research on RoMA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/pdf/2611.41797",
+        "https://vlm-as-policy.github.io/RoMA"
+      ]
+    },
+    {
+      "name": "SimScale",
+      "paper": "https://arxiv.org/abs/2611.41502",
+      "project": "https://simscale-agentic.github.io/",
+      "reason": "Research on SimScale documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2611.41502",
+        "https://simscale-agentic.github.io/"
+      ]
+    },
+    {
+      "name": "iKUN",
+      "paper": "https://arxiv.org/abs/2612.18240",
+      "project": "https://github.com/mikamikasuki/One-More-Look-and-It-ll-Explode",
+      "reason": "Research on iKUN documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.18240"
+      ]
+    },
+    {
+      "name": "Narcissus",
+      "paper": "https://arxiv.org/abs/2612.26114",
+      "project": "https://jin-cao-tma.github.io/narcissus/",
+      "reason": "Research on Narcissus documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.26114",
+        "https://jin-cao-tma.github.io/narcissus/"
+      ]
+    },
+    {
+      "name": "Explicit Intelligence",
+      "paper": "https://arxiv.org/abs/2612.26639",
+      "project": null,
+      "reason": "Research on Explicit Intelligence documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.26639"
+      ]
+    },
+    {
+      "name": "RoboColosseum",
+      "paper": "https://arxiv.org/abs/2611.02497",
+      "project": "https://robocolosseum.ai/",
+      "reason": "Research on RoboColosseum documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2611.02497",
+        "https://robocolosseum.ai/"
+      ]
+    },
+    {
+      "name": "FetchBench++",
+      "paper": "https://arxiv.org/abs/2612.25782",
+      "project": "https://irmvlab.github.io/fetchbench-leaderboard/",
+      "reason": "Research on FetchBench++ documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.25782",
+        "https://irmvlab.github.io/fetchbench-leaderboard/"
+      ]
+    },
+    {
+      "name": "SynREACH",
+      "paper": "https://arxiv.org/abs/2612.24500",
+      "project": "https://github.com/ntnu-arl/synreach",
+      "reason": "Research on SynREACH documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.24500"
+      ]
+    },
+    {
+      "name": "SwiftWAM",
+      "paper": "https://arxiv.org/abs/2612.29342",
+      "project": "https://dagroup-pku.github.io/SwiftWAM/",
+      "reason": "Research on SwiftWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.29342",
+        "https://dagroup-pku.github.io/SwiftWAM/"
+      ]
+    },
+    {
+      "name": "Spec-WAM",
+      "paper": "https://arxiv.org/abs/2612.29141",
+      "project": null,
+      "reason": "Research on Spec-WAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.29141"
+      ]
+    },
+    {
+      "name": "DirectAct",
+      "paper": "https://arxiv.org/abs/2612.29037",
+      "project": "https://github.com/iPPLab/DirectAct",
+      "reason": "Research on DirectAct documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.29037"
+      ]
+    },
+    {
+      "name": "Cardea",
+      "paper": "https://arxiv.org/abs/2612.27229",
+      "project": "https://orangesodahub.github.io/Cardea/",
+      "reason": "Research on Cardea documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.27229",
+        "https://orangesodahub.github.io/Cardea/"
+      ]
+    },
+    {
+      "name": "L1FT",
+      "paper": "https://arxiv.org/abs/2612.27170",
+      "project": "https://haodong2000.github.io/L1FT",
+      "reason": "Research on L1FT documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.27170",
+        "https://haodong2000.github.io/L1FT"
+      ]
+    },
+    {
+      "name": "WMH",
+      "paper": "https://arxiv.org/abs/2612.24268",
+      "project": null,
+      "reason": "Research on WMH documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.24268"
+      ]
+    },
+    {
+      "name": "SpecWAM",
+      "paper": "https://arxiv.org/abs/2612.05210",
+      "project": null,
+      "reason": "Research on SpecWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.05210"
+      ]
+    },
+    {
+      "name": "LeanWAM",
+      "paper": "https://arxiv.org/abs/2612.02077",
+      "project": "https://github.com/Lexie-YU/LeanWAM",
+      "reason": "Research on LeanWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.02077"
+      ]
+    },
+    {
+      "name": "FWC-WAM",
+      "paper": "https://arxiv.org/abs/2612.05117",
+      "project": null,
+      "reason": "Research on FWC-WAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.05117"
+      ]
+    },
+    {
+      "name": "DyWAM",
+      "paper": "https://arxiv.org/abs/2612.01719",
+      "project": null,
+      "reason": "Research on DyWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.01719"
+      ]
+    },
+    {
+      "name": "BiWAM",
+      "paper": "https://arxiv.org/abs/2612.01138",
+      "project": null,
+      "reason": "Research on BiWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.01138"
+      ]
+    },
+    {
+      "name": "DreamPulse",
+      "paper": "https://arxiv.org/abs/2612.01440",
+      "project": null,
+      "reason": "Research on DreamPulse documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.01440"
+      ]
+    },
+    {
+      "name": "WorldOlympiad 2.0",
+      "paper": "https://arxiv.org/abs/2611.41757",
+      "project": "https://alibaba-damo-academy.github.io/WorldOlympiad/#v2",
+      "reason": "Research on WorldOlympiad 2.0 documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2611.41757",
+        "https://alibaba-damo-academy.github.io/WorldOlympiad/#v2"
+      ]
+    },
+    {
+      "name": "CliffStop",
+      "paper": "https://arxiv.org/abs/2612.02072",
+      "project": "https://happen-fan.github.io/cliffstop/",
+      "reason": "Research on CliffStop documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.02072",
+        "https://happen-fan.github.io/cliffstop/"
+      ]
+    },
+    {
+      "name": "CrossWAM",
+      "paper": "https://arxiv.org/abs/2612.05268",
+      "project": "https://qiweili00.github.io/CrossWAM-Page/",
+      "reason": "Research on CrossWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.05268",
+        "https://qiweili00.github.io/CrossWAM-Page/"
+      ]
+    },
+    {
+      "name": "EgoReal2Sim",
+      "paper": "https://arxiv.org/abs/2612.18100",
+      "project": null,
+      "reason": "Research on EgoReal2Sim documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/html/2612.18100"
+      ]
     }
   ],
   "coverage": [
@@ -3985,6 +4359,23 @@
       "status": "verified-reports",
       "names": [
         "KnowinAgent for RoboDojo"
+      ],
+      "pending": []
+    },
+    {
+      "company": "X Square Robot",
+      "status": "verified-reports",
+      "names": [
+        "XRZero-G0",
+        "XRZero-G1"
+      ],
+      "pending": []
+    },
+    {
+      "company": "X-Humanoid",
+      "status": "verified-reports",
+      "names": [
+        "Pelican-Sim 2.0"
       ],
       "pending": []
     }

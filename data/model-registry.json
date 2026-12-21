@@ -3363,15 +3363,17 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified.",
-    "method": "The developer publishes pretrained weights, configuration and normalization statistics for further RoboDojo training.",
-    "limits": "The starting weights do not identify the trained simulation policy. Progress and complete success belong to the official preview row.",
+    "unresolvedReason": "X Square Robot publishes three WALL-WM 2.0 variants and starting weights for RoboDojo. Neither release identifies the evaluated Preview checkpoint or an exact report.",
+    "method": "The family includes joint video and action prediction, observation-conditioned updates and reusable video plans. The Preview variant is unspecified.",
+    "limits": "The checkpoint card describes further fine-tuning. Do not assign the family architecture or earlier paper to this score.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
-      "https://huggingface.co/x-square-robot/wall-wm-2.0-robodojo"
+      "https://huggingface.co/x-square-robot/wall-wm-2.0-robodojo",
+      "https://github.com/X-Square-Robot/wall-wm-2.0",
+      "https://huggingface.co/x-square-robot/wall-wm-2.0"
     ],
-    "verifiedAt": "2026-12-12"
+    "verifiedAt": "2026-12-21"
   },
   {
     "id": "robodojo:RPent-HarnessVLA",

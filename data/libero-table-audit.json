@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-21",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -1805,6 +1805,321 @@
       "details": {},
       "checkedAt": "2026-12-20",
       "protocol": "Complete-task success after scoped refinement of COAP. Average time per iteration is reported separately.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:l1ft-fast",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.27170",
+      "location": "Table 3",
+      "score": 97.3,
+      "details": {
+        "spatial": 96.8,
+        "object": 99.2,
+        "goal": 98.2,
+        "long": 95
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "40 tasks and 50 fixed starts per task. The authors fine-tune the pretrained action denoiser.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:l1ft-image",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.27170",
+      "location": "Table 3",
+      "score": 98.5,
+      "details": {
+        "spatial": 98.6,
+        "object": 99.6,
+        "goal": 98,
+        "long": 97.8
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "40 tasks and 50 fixed starts per task. The authors fine-tune the pretrained action denoiser.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:l1ft-faster",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.27170",
+      "location": "Table 3",
+      "score": 98.9,
+      "details": {
+        "spatial": 99,
+        "object": 99.6,
+        "goal": 98.8,
+        "long": 98.2
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "40 tasks and 50 fixed starts per task. The authors fine-tune the pretrained action denoiser.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:leanwam-fast",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.02077",
+      "location": "Table 2",
+      "score": 97.8,
+      "details": {
+        "spatial": 97.6,
+        "object": 100,
+        "goal": 97.8,
+        "long": 95.6
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "2,000 trials without embodied pretraining. Success and training cost are distinct measures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:leanwam-joint",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.02077",
+      "location": "Table 2",
+      "score": 98.5,
+      "details": {
+        "spatial": 99,
+        "object": 99.6,
+        "goal": 98.4,
+        "long": 96.8
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "2,000 trials without embodied pretraining. Success and training cost are distinct measures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:leanwam-idm",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.02077",
+      "location": "Table 2",
+      "score": 98.7,
+      "details": {
+        "spatial": 99,
+        "object": 100,
+        "goal": 97.8,
+        "long": 97.8
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "2,000 trials without embodied pretraining. Success and training cost are distinct measures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:spec-wam-open",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29141",
+      "location": "Table 3",
+      "score": 70.8,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Seven distribution shifts with the OpenWAM-α model. The reported mean latency is 220.40 ms.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:specwam-fastwam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.05210",
+      "location": "Table 1",
+      "score": 97.1,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "The student trains for one GPU-hour. The reported speedup includes a separate execution engine.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:specwam-fasterwam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.05210",
+      "location": "Table 1",
+      "score": 98.6,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "The student trains for one GPU-hour. The reported speedup includes a separate execution engine.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:specwam-fast",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.05210",
+      "location": "Table 4",
+      "score": 51.42,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Zero-shot distribution shift test with the FastWAM teacher.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:fwc-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.05117",
+      "location": "Table 1",
+      "score": 98.6,
+      "details": {
+        "spatial": 99.2,
+        "object": 99.8,
+        "goal": 98.2,
+        "long": 97
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "Future changes supervise perception during training. The inference graph is unchanged.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:fwc-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.05117",
+      "location": "Table 1",
+      "score": 79.1,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Zero-shot perturbations after standard training. The paper reports the aggregate over seven shifts.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:directact",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29037",
+      "location": "Table 2",
+      "score": 94.15,
+      "details": {
+        "spatial": 97.1,
+        "object": 95,
+        "goal": 95.8,
+        "long": 88.7
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "One action expert call per chunk. The RoboTwin experiment uses a different backbone.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:dywam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.01719",
+      "location": "Table S3",
+      "score": 98.85,
+      "details": {
+        "spatial": 99.4,
+        "object": 99.8,
+        "goal": 98.6,
+        "long": 97.6
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "The routing configuration uses lambda 3. Operations per episode are separate from measured chunk latency.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:swiftwam-std",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29342",
+      "location": "Table 2(a)",
+      "score": 94.6,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Standard training on 2,000 demonstrations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:swiftwam-std",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29342",
+      "location": "Table 2(a)",
+      "score": 52.3,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Standard training on 2,000 demonstrations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:swiftwam-2d",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29342",
+      "location": "Table 2(a)",
+      "score": 96.5,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Standard demonstrations with pixel augmentation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:swiftwam-2d",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29342",
+      "location": "Table 2(a)",
+      "score": 67.4,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Standard demonstrations with pixel augmentation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:swiftwam-synth",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29342",
+      "location": "Table 2(a)",
+      "score": 96.2,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Training adds about 31,000 rendered demonstrations and text paraphrases. Training perturbations overlap with LIBERO-Plus.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:swiftwam-synth",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29342",
+      "location": "Table 2(a)",
+      "score": 81.1,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Training adds about 31,000 rendered demonstrations and text paraphrases. Training perturbations overlap with LIBERO-Plus.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:swiftwam-async-synth",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29342",
+      "location": "Table 2(a)",
+      "score": 95.5,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Training adds about 31,000 rendered demonstrations and text paraphrases. Training perturbations overlap with LIBERO-Plus.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:swiftwam-async-synth",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29342",
+      "location": "Table 2(a)",
+      "score": 80.4,
+      "details": {},
+      "checkedAt": "2026-12-21",
+      "protocol": "Training adds about 31,000 rendered demonstrations and text paraphrases. Training perturbations overlap with LIBERO-Plus.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roma-27b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/pdf/2611.41797",
+      "location": "Table 3",
+      "score": 56.1,
+      "details": {
+        "object": 53.4,
+        "goal": 44,
+        "spatial": 70.8
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "3,000 rollouts across position and task perturbations, with 500 trials per suite and perturbation. No LIBERO or MuJoCo training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:dream-pulse",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/pdf/2612.01440",
+      "location": "Table 3, page 6",
+      "score": 79.6,
+      "details": {
+        "light": 84.6
+      },
+      "checkedAt": "2026-12-21",
+      "protocol": "The deployed model consumes RGB observations. The lighting condition reaches 84.6%. Table 3 includes baseline scores from both diagnostic and released protocols.",
       "metric": "Success (%)"
     }
   ]

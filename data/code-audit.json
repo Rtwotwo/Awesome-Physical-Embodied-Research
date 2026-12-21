@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-21",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "unverified": 325,
-    "released": 240,
+    "unverified": 340,
+    "released": 251,
     "pending": 25,
-    "partial": 69,
-    "project-only": 35
+    "partial": 71,
+    "project-only": 36
   },
   "entries": [
     {
@@ -12993,6 +12993,594 @@
         {
           "role": "paper",
           "url": "https://arxiv.org/abs/2611.27042"
+        }
+      ]
+    },
+    {
+      "paperId": "2604-13001",
+      "status": "partial",
+      "implementation": "https://github.com/X-Square-Robot/XRZero-G0",
+      "repository": "https://github.com/X-Square-Robot/XRZero-G0",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "The viewer and conversion tools include app.js, convert.py and serve.py. These tools cover data replay and conversion.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2604.13001"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/X-Square-Robot/XRZero-G0"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/X-Square-Robot/XRZero-G0/tree/main/tools/replay",
+          "detail": "The viewer and conversion tools include app.js, convert.py and serve.py. These tools cover data replay and conversion."
+        }
+      ]
+    },
+    {
+      "paperId": "xrzero-g1-2026",
+      "status": "partial",
+      "implementation": "https://github.com/X-Square-Robot/XRZero-G1",
+      "repository": "https://github.com/X-Square-Robot/XRZero-G1",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "The viewer and conversion tools include app.js, convert.py and serve.py. These tools cover data replay and conversion.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://raw.githubusercontent.com/X-Square-Robot/XRZero-G1/main/docs/XRZero-G1-Technical-Report.pdf"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/X-Square-Robot/XRZero-G1"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/X-Square-Robot/XRZero-G1/tree/main/tools/replay",
+          "detail": "The viewer and conversion tools include app.js, convert.py and serve.py. These tools cover data replay and conversion."
+        }
+      ]
+    },
+    {
+      "paperId": "2611-29897",
+      "status": "released",
+      "implementation": "https://github.com/AIGeeksGroup/MotionMamba2.0",
+      "repository": "https://github.com/AIGeeksGroup/MotionMamba2.0",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "The model package, benchmark scripts and visualization code are public.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.29897"
+        },
+        {
+          "role": "author-link",
+          "url": "https://aigeeksgroup.github.io/MotionMamba2.0"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/AIGeeksGroup/MotionMamba2.0"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/AIGeeksGroup/MotionMamba2.0/tree/main/motion_mamba2",
+          "detail": "The model package, benchmark scripts and visualization code are public."
+        }
+      ]
+    },
+    {
+      "paperId": "2611-40749",
+      "status": "released",
+      "implementation": "https://github.com/AIGeeksGroup/Code2RSI",
+      "repository": "https://github.com/AIGeeksGroup/Code2RSI",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-21",
+      "note": "The release provides the evolution framework, domain modules and experiment scripts.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.40749"
+        },
+        {
+          "role": "author-link",
+          "url": "https://aigeeksgroup.github.io/Code2RSI"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/AIGeeksGroup/Code2RSI"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/AIGeeksGroup/Code2RSI/tree/main/codebase/framework",
+          "detail": "The release provides the evolution framework, domain modules and experiment scripts."
+        }
+      ]
+    },
+    {
+      "paperId": "2611-41797",
+      "status": "released",
+      "implementation": "https://github.com/vlm-as-policy/RoMA",
+      "repository": "https://github.com/vlm-as-policy/RoMA",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "Training and simulation modules are accompanied by scripts and examples.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.41797"
+        },
+        {
+          "role": "author-link",
+          "url": "https://vlm-as-policy.github.io/RoMA"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/vlm-as-policy/RoMA"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/vlm-as-policy/RoMA/tree/main/roma",
+          "detail": "Training and simulation modules are accompanied by scripts and examples."
+        }
+      ]
+    },
+    {
+      "paperId": "2611-41502",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.41502"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18240",
+      "status": "released",
+      "implementation": "https://github.com/mikamikasuki/One-More-Look-and-It-ll-Explode",
+      "repository": "https://github.com/mikamikasuki/One-More-Look-and-It-ll-Explode",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "The public project includes the experiment scripts and physics models.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18240"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/mikamikasuki/One-More-Look-and-It-ll-Explode"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/mikamikasuki/One-More-Look-and-It-ll-Explode/tree/main/paper_rua/experiments/multiworld_cover",
+          "detail": "The public project includes the experiment scripts and physics models."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-26114",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.26114"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-26639",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.26639"
+        }
+      ]
+    },
+    {
+      "paperId": "2611-02497",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.02497"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-25782",
+      "status": "released",
+      "implementation": "https://github.com/IRMVLab/fetchbench-protocol",
+      "repository": "https://github.com/IRMVLab/fetchbench-protocol",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "The evaluation package includes protocol code, planner examples and tests.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.25782"
+        },
+        {
+          "role": "author-link",
+          "url": "https://irmvlab.github.io/fetchbench-leaderboard/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/IRMVLab/fetchbench-protocol"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/IRMVLab/fetchbench-protocol/tree/main/src/fetchbench_protocol",
+          "detail": "The evaluation package includes protocol code, planner examples and tests."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-24500",
+      "status": "released",
+      "implementation": "https://github.com/ntnu-arl/synreach",
+      "repository": "https://github.com/ntnu-arl/synreach",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "Public modules include the generation pipeline, contact sampler and simulation configuration.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.24500"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/ntnu-arl/synreach"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/ntnu-arl/synreach/tree/main/pipeline",
+          "detail": "Public modules include the generation pipeline, contact sampler and simulation configuration."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29342",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29342"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29141",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29141"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29037",
+      "status": "released",
+      "implementation": "https://github.com/iPPLab/DirectAct",
+      "repository": "https://github.com/iPPLab/DirectAct",
+      "license": "MIT",
+      "checkedAt": "2026-12-21",
+      "note": "The implementation includes multiple action generation routes, configurations and evaluation scripts.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29037"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/iPPLab/DirectAct"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/iPPLab/DirectAct/tree/main/multiroute",
+          "detail": "The implementation includes multiple action generation routes, configurations and evaluation scripts."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-28983",
+      "status": "project-only",
+      "implementation": null,
+      "repository": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "The official repository lists results and assets. No executable simulator or training implementation was verified there.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.28983"
+        },
+        {
+          "role": "author-link",
+          "url": "https://zoushilong1024.github.io/Pelican-Sim2.0/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-27229",
+      "status": "released",
+      "implementation": "https://github.com/UMass-Embodied-AGI/Cardea",
+      "repository": "https://github.com/UMass-Embodied-AGI/Cardea",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "Includes gate modules, policy configuration and experiment scripts.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.27229"
+        },
+        {
+          "role": "author-link",
+          "url": "https://orangesodahub.github.io/Cardea/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/UMass-Embodied-AGI/Cardea"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/UMass-Embodied-AGI/Cardea/tree/main/cardea",
+          "detail": "Includes gate modules, policy configuration and experiment scripts."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-27170",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.27170"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-24268",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.24268"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-05210",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.05210"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-02077",
+      "status": "released",
+      "implementation": "https://github.com/Lexie-YU/LeanWAM",
+      "repository": "https://github.com/Lexie-YU/LeanWAM",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "Public modules include backbone code, experiment scripts and configurations.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.02077"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Lexie-YU/LeanWAM"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Lexie-YU/LeanWAM/tree/main/src/fastwam",
+          "detail": "Public modules include backbone code, experiment scripts and configurations."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-05117",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.05117"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-01719",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.01719"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-01138",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.01138"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-01440",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.01440"
+        }
+      ]
+    },
+    {
+      "paperId": "2611-41757",
+      "status": "released",
+      "implementation": "https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2",
+      "repository": "https://github.com/alibaba-damo-academy/WorldOlympiad",
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "The version 2 branch contains evaluation code, configurations and tests.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.41757"
+        },
+        {
+          "role": "author-link",
+          "url": "https://alibaba-damo-academy.github.io/WorldOlympiad/#v2"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/alibaba-damo-academy/WorldOlympiad"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/alibaba-damo-academy/WorldOlympiad/tree/v2/code",
+          "detail": "The version 2 branch contains evaluation code, configurations and tests."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-02072",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.02072"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-05268",
+      "status": "released",
+      "implementation": "https://github.com/qiweili00/CrossWAM",
+      "repository": "https://github.com/qiweili00/CrossWAM",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-21",
+      "note": "The implementation includes model modules, refinement weights and RoboTwin experiments.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.05268"
+        },
+        {
+          "role": "author-link",
+          "url": "https://qiweili00.github.io/CrossWAM-Page/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/qiweili00/CrossWAM"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/qiweili00/CrossWAM/tree/main/src/crosswam",
+          "detail": "The implementation includes model modules, refinement weights and RoboTwin experiments."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-18100",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-21",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.18100"
         }
       ]
     }

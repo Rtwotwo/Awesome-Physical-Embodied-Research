@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-21",
+  "coverageComplete": false,
+  "newCandidates": 69,
+  "duplicateCandidates": 0,
+  "sources": [
+    {
+      "source": "arXiv Robotics",
+      "windowStart": "2026-12-09",
+      "windowEnd": "2026-12-21",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "HTTPError: HTTP Error 429: Unknown Error"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-12-09",
+      "id": "arxiv-robotics"
+    },
+    {
+      "source": "arXiv Embodied Models",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-12-21",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "HTTPError: HTTP Error 429: Too Many Requests"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-11-23",
+      "id": "arxiv-embodied"
+    },
+    {
+      "source": "ADFeed",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-12-21",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "ValueError: No relevant article links; archive may be blocked, moved or require login"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-11-23",
+      "id": "adfeed"
+    },
+    {
+      "source": "Heart of Embodied Intelligence",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-21",
+      "pages": [
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=1",
+          "records": 21,
+          "sha256": "071ad05f2b3a39048c4ac252af04c580a4acb219e08a6f16dc999d9cdb2f9a19"
+        },
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=2",
+          "records": 18,
+          "sha256": "45794ff629ec00ddda927671022e1043f9960f7368f050c2ae3a7bf44c652b84"
+        },
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=3",
+          "records": 24,
+          "sha256": "ffcec47cfcb34cc2b90344fc45bf01fdfecc1c173b7748c78e1f7b0650deb7d8"
+        }
+      ],
+      "status": "partial",
+      "errors": [],
+      "candidates": 63,
+      "retryFrom": "2026-11-24",
+      "id": "embodied-heart"
+    },
+    {
+      "source": "Heart of Physical AI",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-21",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "ValueError: No relevant article links; archive may be blocked, moved or require login"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-11-24",
+      "id": "physical-ai-heart"
+    },
+    {
+      "source": "QbitAI",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-21",
+      "pages": [
+        {
+          "url": "https://www.qbitai.com/",
+          "records": 7,
+          "sha256": "04d3cdccd69f54333e86ef94920f03e233cd501b6b35ae2b6749fb04238aec1d"
+        }
+      ],
+      "status": "partial",
+      "errors": [],
+      "candidates": 6,
+      "retryFrom": "2026-11-24",
+      "id": "qbitai"
+    }
+  ],
+  "note": "Candidates only. Public media archives cannot establish complete WeChat coverage."
+}
