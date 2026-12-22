@@ -40,7 +40,8 @@ for(const [benchmark, title] of Object.entries(boardTitles)) {
     board+=`### ${group}\n\n| Model | Reported result | Paper / report | Status / conditions |\n|---|---|---|---|\n`;
     for(const e of rows.filter(x=>x.benchmarkId===benchmark && x.protocolGroup===group)) {
       const p=byId.get(e.paperId);
-      let metrics = `${e.score}% · ${e.split}`;
+      const unit = e.metric.includes('%') ? '%' : ` ${e.metric}`;
+      let metrics = `${e.score}${unit} · ${e.split}`;
       if (benchmark === 'robodojo') {
         if (Number.isFinite(e.successRate)) metrics = `${e.score} Score / ${e.successRate}% SR`;
         else if (e.metric === 'Task progress score') metrics = `${e.score} progress · ${e.split}`;

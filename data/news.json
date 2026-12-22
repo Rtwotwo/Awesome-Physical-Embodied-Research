@@ -290,6 +290,23 @@
     ]
   },
   {
+    "id": "industry-holoagent-1-2026",
+    "paperId": "holoagent-1-2026",
+    "title": "HoloAgent-1",
+    "published": "2026-12",
+    "discovered": "2026-12-22",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf",
+    "summary": "A planner uses live observations, tool feedback and task memory to delegate manipulation, navigate and coordinate multiple robots. Offline review revises tools and control logic.",
+    "company": "Horizon Robotics",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://github.com/HorizonRobotics/HoloAgent",
+      "https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf"
+    ]
+  },
+  {
     "id": "industry-2611-39976",
     "paperId": "2611-39976",
     "title": "HoloMotion-1.5",

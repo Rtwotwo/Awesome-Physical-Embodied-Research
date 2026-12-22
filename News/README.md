@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-21**. **68** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-22**. **69** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -24,6 +24,7 @@ Coverage: **2026-01-01—2026-12-21**. **68** complete company technical reports
 | 2026-12-01 | KNOWIN AI | [KnowinAgent for RoboDojo](https://arxiv.org/pdf/2612.01893) | Builds bimanual skills during practice, freezes the resulting programs and allows bounded corrections within an episode. |
 | 2026-12-01 | Kairos Team | [Kairos 3.2](https://arxiv.org/pdf/2612.00978) | Scales hierarchical instruction supervision and transfers latent motions into embodiment-specific control with single-pass visual forecasting. |
 | 2026-12-01 (report release) | Horizon Robotics | [HoloMotion-2](https://arxiv.org/html/2611.41643v1) | Distills dense demonstrations into sparse-command whole-body control and optimizes a flow policy through a differentiable dynamics model. |
+| 2026-12 (report release) | Horizon Robotics | [HoloAgent-1](https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf) | A planner uses live observations, tool feedback and task memory to delegate manipulation, navigate and coordinate multiple robots. Offline review revises tools and control logic. |
 
 ## 2026-11
 

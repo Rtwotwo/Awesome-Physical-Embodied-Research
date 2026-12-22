@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "coverage": {
-    "robodojo-sim": 91,
+    "robodojo-sim": 94,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 155,
-    "benchmark-resources": 91,
-    "unresolved-model-reports": 36
+    "libero-primary-tables": 179,
+    "benchmark-resources": 99,
+    "unresolved-model-reports": 38
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -20,7 +20,7 @@
     {
       "leaderboard": "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "data": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
+      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
       "benchmarkPaper": "https://arxiv.org/abs/2607.04434"
     },
     "https://robotwin-platform.github.io/data/robotwin_leaderboard.json"
@@ -515,12 +515,51 @@
         "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
         "https://arxiv.org/pdf/2612.01893"
       ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Riemann-RUA",
+      "relation": "unresolved",
+      "reason": "No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
+        "https://github.com/bl-wang1/Riemann-RUA",
+        "https://huggingface.co/bolwang/Riemann-RUA-27B"
+      ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Ghost Bot",
+      "relation": "unresolved",
+      "reason": "Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
+        "https://agent.lmms-lab.com/",
+        "https://github.com/XPolicyLab/XPolicyLab/pull/266"
+      ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "UniWAVE",
+      "relation": "family_report",
+      "reason": "Table 1 reports 27.29 progress and 21.11% success. The board values differ and no exact checkpoint link was verified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
+        "https://joshmiao.github.io/UniWAVE/",
+        "https://arxiv.org/html/2612.11656"
+      ]
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-21",
-    "robodojo": "All 91 simulated and 14 physical entries match the saved snapshot. The WALL-WM family release leaves the Preview checkpoint unresolved. BiWAM reports five capabilities separately from the board.",
-    "robotwin": "All 39 rows, 50 tasks and 26 timeline records match. CrossWAM uses nine different robot and camera combinations per condition. SwiftWAM varies training augmentation.",
-    "libero": "Verified original tables for RoMA, DirectAct, LeanWAM, SpecWAM, Spec-WAM, SwiftWAM, FWC-WAM, DyWAM and L1FT. Retained community conflicts and unresolved entries. Checked DreamPulse in the PDF because the HTML table lacks values."
+    "checkedAt": "2026-12-22",
+    "robodojo": "94 simulation and 14 real submissions checked. Ghost Bot has a protocol exception. The Riemann-RUA success rate follows the public JSON. UniWAVE remains a family match.",
+    "robotwin": "All 39 submissions, 50 tasks and 26 timeline entries match the saved source.",
+    "libero": "Checked the original benchmark and new primary results. Standard, delayed, subset and robustness evaluations remain separate. Community rows still require direct verification."
   }
 }

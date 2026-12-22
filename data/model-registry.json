@@ -3535,5 +3535,74 @@
       "https://arxiv.org/pdf/2612.01893"
     ],
     "verifiedAt": "2026-12-20"
+  },
+  {
+    "id": "robodojo:Riemann-RUA",
+    "benchmarkId": "robodojo",
+    "model": "Riemann-RUA",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/bl-wang1/Riemann-RUA",
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open.",
+    "method": "The evaluation adapter uses a frozen 27B agent with RGB observations.",
+    "limits": "No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
+      "https://github.com/bl-wang1/Riemann-RUA",
+      "https://huggingface.co/bolwang/Riemann-RUA-27B"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "robodojo:Ghost Bot",
+    "benchmarkId": "robodojo",
+    "model": "Ghost Bot",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://agent.lmms-lab.com/",
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified.",
+    "method": "The official note describes 42 keyword rules that select among 54 prewritten scripts with access to the episode budget.",
+    "limits": "Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
+      "https://agent.lmms-lab.com/",
+      "https://github.com/XPolicyLab/XPolicyLab/pull/266"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "robodojo:UniWAVE",
+    "benchmarkId": "robodojo",
+    "model": "UniWAVE",
+    "paperId": "2612-11656",
+    "paper": "https://arxiv.org/abs/2612.11656",
+    "paperRelation": "family_report",
+    "project": "https://joshmiao.github.io/UniWAVE/",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "Represents embodied inputs and outputs as video and shares one model across policy prediction, dynamics and inverse dynamics.",
+    "limits": "Table 1 reports 27.29 progress and 21.11% success. The board values differ and no exact checkpoint link was verified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
+      "https://joshmiao.github.io/UniWAVE/",
+      "https://arxiv.org/html/2612.11656"
+    ],
+    "verifiedAt": "2026-12-22"
   }
 ]

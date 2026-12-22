@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "unverified": 340,
-    "released": 251,
+    "unverified": 369,
+    "released": 257,
     "pending": 25,
-    "partial": 71,
-    "project-only": 36
+    "partial": 73,
+    "project-only": 40
   },
   "entries": [
     {
@@ -13581,6 +13581,733 @@
         {
           "role": "paper",
           "url": "https://arxiv.org/abs/2612.18100"
+        }
+      ]
+    },
+    {
+      "paperId": "holoagent-1-2026",
+      "status": "project-only",
+      "implementation": null,
+      "repository": "https://github.com/HorizonRobotics/HoloAgent",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "The repository distinguishes the HoloAgent-1 report from the older HoloAgent-0 implementation.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/HorizonRobotics/HoloAgent"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-32974",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.32974"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-32891",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.32891"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-32725",
+      "status": "project-only",
+      "implementation": null,
+      "repository": "https://github.com/sihengz02/WBC-Agent",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "The public project includes documentation and assets. An executable implementation remains unverified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.32725"
+        },
+        {
+          "role": "author-link",
+          "url": "https://wbc-agent.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/sihengz02/WBC-Agent"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-32395",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.32395"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-32134",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.32134"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-31889",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.31889"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-31854",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.31854"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-31345",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.31345"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-31068",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.31068"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-31059",
+      "status": "project-only",
+      "implementation": null,
+      "repository": "https://github.com/ExecWorld/execworld",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "The public project includes documentation and assets. An executable implementation remains unverified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.31059"
+        },
+        {
+          "role": "author-link",
+          "url": "https://execworld.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/ExecWorld/execworld"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30834",
+      "status": "released",
+      "implementation": "https://github.com/ManiCycle/manicycle",
+      "repository": "https://github.com/ManiCycle/manicycle",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "The repository includes policy editing code and hardware and simulation experiments.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30834"
+        },
+        {
+          "role": "author-link",
+          "url": "https://manicycle.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/ManiCycle/manicycle"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/ManiCycle/manicycle/tree/main/manicycle",
+          "detail": "The repository includes policy editing code and hardware and simulation experiments."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30665",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30665"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30655",
+      "status": "released",
+      "implementation": "https://github.com/Admire-ljb/AeroDive",
+      "repository": "https://github.com/Admire-ljb/AeroDive",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "Flight agent modules, scripts and tests are public.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30655"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Admire-ljb/AeroDive"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Admire-ljb/AeroDive/tree/main/aerodive",
+          "detail": "Flight agent modules, scripts and tests are public."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30328",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30328"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30320",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30320"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30279",
+      "status": "released",
+      "implementation": "https://github.com/Keviny2007/nearmiss",
+      "repository": "https://github.com/Keviny2007/nearmiss",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "Evaluation modules, labeling tools and test scripts are public.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30279"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Keviny2007/nearmiss"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Keviny2007/nearmiss/tree/main/src/nearmiss",
+          "detail": "Evaluation modules, labeling tools and test scripts are public."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30271",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30271"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30218",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30218"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30215",
+      "status": "released",
+      "implementation": "https://github.com/ZYT-AIM/WorldWalker",
+      "repository": "https://github.com/ZYT-AIM/WorldWalker",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "The repository includes navigation tools, serving and evaluation scripts.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30215"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/ZYT-AIM/WorldWalker"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/ZYT-AIM/WorldWalker/tree/main/src/worldwalker_harness",
+          "detail": "The repository includes navigation tools, serving and evaluation scripts."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30173",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30173"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30140",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30140"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30130",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30130"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30012",
+      "status": "released",
+      "implementation": "https://github.com/liuli350/AgentRel3D",
+      "repository": "https://github.com/liuli350/AgentRel3D",
+      "license": "MIT",
+      "checkedAt": "2026-12-22",
+      "note": "Model, pretraining and dataset generation directories are public.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30012"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/liuli350/AgentRel3D"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/liuli350/AgentRel3D/tree/main/model",
+          "detail": "Model, pretraining and dataset generation directories are public."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29980",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29980"
+        }
+      ]
+    },
+    {
+      "paperId": "2611-04226",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.04226"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29867",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29867"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29886",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29886"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30630",
+      "status": "partial",
+      "implementation": "https://github.com/solis-robotics/Solis",
+      "repository": "https://github.com/solis-robotics/Solis",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "Public model modules cover diffusion and video. End-to-end replication remains unverified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30630"
+        },
+        {
+          "role": "author-link",
+          "url": "https://solis-robotics.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/solis-robotics/Solis"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/solis-robotics/Solis/tree/main/model",
+          "detail": "Public model modules cover diffusion and video. End-to-end replication remains unverified."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30283",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30283"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30683",
+      "status": "partial",
+      "implementation": "https://github.com/ZYT-AIM/PSF",
+      "repository": "https://github.com/ZYT-AIM/PSF",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "Manipulation code is public. The driving implementation remains unverified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30683"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/ZYT-AIM/PSF"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/ZYT-AIM/PSF/tree/main/manipulation",
+          "detail": "Manipulation code is public. The driving implementation remains unverified."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30686",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30686"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29539",
+      "status": "released",
+      "implementation": "https://github.com/Youssef-Ghallab/STAGE-WAM",
+      "repository": "https://github.com/Youssef-Ghallab/STAGE-WAM",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "The public source includes the continual learning implementation.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29539"
+        },
+        {
+          "role": "author-link",
+          "url": "https://youssef-ghallab.github.io/STAGE-WAM"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Youssef-Ghallab/STAGE-WAM"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Youssef-Ghallab/STAGE-WAM/tree/main/src/star",
+          "detail": "The public source includes the continual learning implementation."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29910",
+      "status": "project-only",
+      "implementation": null,
+      "repository": "https://github.com/AugWrite/EventVLA",
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "The public project includes documentation and assets. An executable implementation remains unverified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29910"
+        },
+        {
+          "role": "author-link",
+          "url": "https://augwrite.github.io/EventVLA/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/AugWrite/EventVLA"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-31359",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.31359"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29497",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29497"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29333",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29333"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-32909",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.32909"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30622",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30622"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-29869",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.29869"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-30565",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-22",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.30565"
         }
       ]
     }

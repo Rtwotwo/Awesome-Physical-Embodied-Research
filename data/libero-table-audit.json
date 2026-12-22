@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -2120,6 +2120,315 @@
       },
       "checkedAt": "2026-12-21",
       "protocol": "The deployed model consumes RGB observations. The lighting condition reaches 84.6%. Table 3 includes baseline scores from both diagnostic and released protocols.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:phi-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.06836v2",
+      "location": "Table 1",
+      "score": 98.5,
+      "details": {
+        "spatial": 99.2,
+        "object": 99,
+        "goal": 98.8,
+        "long": 97
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "Four standard suites with latent future prediction.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:phi-wam-long",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.06836v2",
+      "location": "Table 2",
+      "score": 55,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Seven shifts on Long only with matched third-person observations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:faster-wam-v3",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2608.02365v3",
+      "location": "Table 1",
+      "score": 98.3,
+      "details": {
+        "spatial": 99.1,
+        "object": 99.5,
+        "goal": 98.4,
+        "long": 96.2
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "Version 3, lightweight action expert with video backbone.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:faster-wam-v3",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2608.02365v3",
+      "location": "Table 3",
+      "score": 78.3,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Version 3, average over three evaluation runs.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:leapbot-ce-d0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.13438v2",
+      "location": "Table 1",
+      "score": 91,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Observation delay · 0 frames. Local frames update while remote tokens age.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:leapbot-ce-d10",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.13438v2",
+      "location": "Table 1",
+      "score": 83.7,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Observation delay · 10 frames. Local frames update while remote tokens age.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:leapbot-ce-d20",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.13438v2",
+      "location": "Table 1",
+      "score": 79.7,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Observation delay · 20 frames. Local frames update while remote tokens age.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:leapbot-ce-d40",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.13438v2",
+      "location": "Table 1",
+      "score": 70.7,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Observation delay · 40 frames. Local frames update while remote tokens age.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:aurorua-27b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.31345",
+      "location": "Table I",
+      "score": 80.9,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Task average 78.8%, position average 83.0%. No experience from the evaluation tasks.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:manicycle-r3",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.30834",
+      "location": "Table II",
+      "score": 84.68,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Held-out starts across 17 selected LIBERO-90 and Spatial tasks.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:free-rua",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.32974",
+      "location": "Table I",
+      "score": 56.7,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "34 successes in 60 episodes with a 300-second limit. Goal excluded.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:free-rua-qwen3-8-27b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.32974",
+      "location": "Table II",
+      "score": 67,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Four perturbations, ten tasks and two starts per task. Raw count over 80 attempts.",
+      "metric": "Successes (out of 80)"
+    },
+    {
+      "resultId": "libero-pro:primary:free-rua-internvl3-5-14b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.32974",
+      "location": "Table II",
+      "score": 64,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Four perturbations, ten tasks and two starts per task. Raw count over 80 attempts.",
+      "metric": "Successes (out of 80)"
+    },
+    {
+      "resultId": "libero:primary:infinirua",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.32891",
+      "location": "Table 1",
+      "score": 70,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "56 of 80 matched instances. The full ten-hour session has 74 successes in 106 attempts with unmatched coverage.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:drift-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29867",
+      "location": "Table 2",
+      "score": 98.9,
+      "details": {
+        "spatial": 99,
+        "object": 99.4,
+        "goal": 98.6,
+        "long": 98.4
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "No embodied pretraining, one-step prediction.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:drift-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29867",
+      "location": "Table 2",
+      "score": 73.2,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Shifted evaluation with no embodied pretraining.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:gc-wam-scratch",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29886",
+      "location": "Table 1",
+      "score": 98.5,
+      "details": {
+        "spatial": 99.4,
+        "object": 99.4,
+        "goal": 98.2,
+        "long": 97
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "No embodied pretraining. Depth supervision is applied during training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:gc-wam-scratch",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29886",
+      "location": "Table 1",
+      "score": 79.7,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "No embodied pretraining. Separate shifted evaluation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:gc-wam-pt",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29886",
+      "location": "Table 1",
+      "score": 98.4,
+      "details": {
+        "spatial": 98.2,
+        "object": 99.6,
+        "goal": 97.8,
+        "long": 98
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "Embodied pretraining. Depth supervision is applied during training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:gc-wam-pt",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.29886",
+      "location": "Table 1",
+      "score": 82.3,
+      "details": {},
+      "checkedAt": "2026-12-22",
+      "protocol": "Embodied pretraining. Separate shifted evaluation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:solis-10",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.30630",
+      "location": "Table 1",
+      "score": 98.4,
+      "details": {
+        "spatial": 98.2,
+        "object": 99.2,
+        "goal": 98.6,
+        "long": 97.6
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "Streaming policy evaluated with 10 forward passes per update.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:solis-1",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.30630",
+      "location": "Table 1",
+      "score": 98.3,
+      "details": {
+        "spatial": 98.4,
+        "object": 99,
+        "goal": 97.8,
+        "long": 98
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "Streaming policy evaluated with 1 forward pass per update.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:fastwam-psf",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.30683",
+      "location": "Table 1",
+      "score": 97.3,
+      "details": {
+        "spatial": 96.9,
+        "object": 99.7,
+        "goal": 97.8,
+        "long": 95
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "Mean over three training runs.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:flow-gro",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.30686",
+      "location": "Table 3",
+      "score": 99.2,
+      "details": {
+        "spatial": 99.6,
+        "object": 100,
+        "goal": 99.2,
+        "long": 98
+      },
+      "checkedAt": "2026-12-22",
+      "protocol": "Conditioned-source flow head with the 0.5B model.",
       "metric": "Success (%)"
     }
   ]

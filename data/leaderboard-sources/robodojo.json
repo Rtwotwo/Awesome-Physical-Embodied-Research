@@ -1,11 +1,11 @@
 {
-  "retrievedAt": "2026-12-19T04:14:52.132283+00:00",
+  "retrievedAt": "2026-12-22T04:08:11.164944+00:00",
   "source": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
   "sourceKind": "official",
   "data": {
     "updatedAt": {
-      "iso": "2026-12-17T00:00:00.000Z",
-      "label": "2026.12.17"
+      "iso": "2026-12-21T00:00:00.000Z",
+      "label": "2026.12.21"
     },
     "sim": [
       {
@@ -21,7 +21,7 @@
           },
           "generalization": {
             "score": 36.45,
-            "successRate": 33.66
+            "successRate": 33.67
           },
           "precision": {
             "score": 78.65,
@@ -149,7 +149,7 @@
             "successRate": 39.31
           },
           "generalization": {
-            "score": 36.38,
+            "score": 36.39,
             "successRate": 29.5
           },
           "precision": {
@@ -192,7 +192,7 @@
             "successRate": 33
           },
           "generalization": {
-            "score": 21.3,
+            "score": 21.31,
             "successRate": 15.62
           },
           "precision": {
@@ -330,7 +330,7 @@
           },
           "generalization": {
             "score": 34.05,
-            "successRate": 26.05
+            "successRate": 26.06
           },
           "precision": {
             "score": 32.82,
@@ -506,7 +506,7 @@
         "team": "LiberAI",
         "score": 29.24,
         "successRate": 24.23,
-        "rank": 19,
+        "rank": 20,
         "dimensions": {
           "average": {
             "score": 29.24,
@@ -553,7 +553,7 @@
         "team": "RoboDojo Team",
         "score": 27.63,
         "successRate": 20.36,
-        "rank": 5,
+        "rank": 6,
         "dimensions": {
           "average": {
             "score": 27.63,
@@ -592,7 +592,7 @@
         "team": "Dexmal",
         "score": 24.9,
         "successRate": 19.34,
-        "rank": 20,
+        "rank": 21,
         "dimensions": {
           "average": {
             "score": 24.9,
@@ -603,7 +603,7 @@
             "successRate": 23.66
           },
           "generalization": {
-            "score": 15.77,
+            "score": 15.78,
             "successRate": 10.95
           },
           "precision": {
@@ -639,7 +639,7 @@
         "team": "Li Auto Inc.",
         "score": 21.67,
         "successRate": 15.99,
-        "rank": 22,
+        "rank": 23,
         "dimensions": {
           "average": {
             "score": 21.67,
@@ -686,7 +686,7 @@
         "team": "Galaxea AI",
         "score": 20.23,
         "successRate": 14.88,
-        "rank": 23,
+        "rank": 24,
         "dimensions": {
           "average": {
             "score": 20.23,
@@ -733,7 +733,7 @@
         "team": "Xiaomi Robotics",
         "score": 20.07,
         "successRate": 13.93,
-        "rank": 24,
+        "rank": 25,
         "dimensions": {
           "average": {
             "score": 20.07,
@@ -744,7 +744,7 @@
             "successRate": 16.52
           },
           "generalization": {
-            "score": 23.54,
+            "score": 23.55,
             "successRate": 17
           },
           "precision": {
@@ -780,7 +780,7 @@
         "team": "Li Auto Inc.",
         "score": 17.78,
         "successRate": 11.51,
-        "rank": 25,
+        "rank": 26,
         "dimensions": {
           "average": {
             "score": 17.78,
@@ -791,7 +791,7 @@
             "successRate": 13.59
           },
           "generalization": {
-            "score": 16.07,
+            "score": 16.08,
             "successRate": 8.78
           },
           "precision": {
@@ -827,7 +827,7 @@
         "team": "OpenWAM Team",
         "score": 17.18,
         "successRate": 11.92,
-        "rank": 26,
+        "rank": 27,
         "dimensions": {
           "average": {
             "score": 17.18,
@@ -839,7 +839,7 @@
           },
           "generalization": {
             "score": 20.71,
-            "successRate": 14.83
+            "successRate": 14.84
           },
           "precision": {
             "score": 18.45,
@@ -874,7 +874,7 @@
         "team": "Meituan Robotics",
         "score": 21.68,
         "successRate": 15.73,
-        "rank": 21,
+        "rank": 22,
         "dimensions": {
           "average": {
             "score": 21.68,
@@ -885,7 +885,7 @@
             "successRate": 18.7
           },
           "generalization": {
-            "score": 16.3,
+            "score": 16.31,
             "successRate": 10.5
           },
           "precision": {
@@ -921,7 +921,7 @@
         "team": "Horizon Robotics",
         "score": 14.34,
         "successRate": 10.34,
-        "rank": 28,
+        "rank": 29,
         "dimensions": {
           "average": {
             "score": 14.34,
@@ -968,7 +968,7 @@
         "team": "Tencent Robotics X",
         "score": 13.07,
         "successRate": 8.8,
-        "rank": 29,
+        "rank": 30,
         "dimensions": {
           "average": {
             "score": 13.07,
@@ -1015,7 +1015,7 @@
         "team": "IIGroup",
         "score": 13.02,
         "successRate": 8.8,
-        "rank": 30,
+        "rank": 31,
         "dimensions": {
           "average": {
             "score": 13.02,
@@ -1062,7 +1062,7 @@
         "team": "SimpleMemVLA Team",
         "score": 12.58,
         "successRate": 9.27,
-        "rank": 32,
+        "rank": 33,
         "dimensions": {
           "average": {
             "score": 12.58,
@@ -1109,7 +1109,7 @@
         "team": "OpenHelix Robotics",
         "score": 12.38,
         "successRate": 8.04,
-        "rank": 33,
+        "rank": 34,
         "dimensions": {
           "average": {
             "score": 12.38,
@@ -1156,7 +1156,7 @@
         "team": "RoboDojo Team",
         "score": 11.44,
         "successRate": 6.93,
-        "rank": 34,
+        "rank": 35,
         "dimensions": {
           "average": {
             "score": 11.44,
@@ -1203,7 +1203,7 @@
         "team": "InternVLA Team",
         "score": 11.15,
         "successRate": 7.14,
-        "rank": 35,
+        "rank": 36,
         "dimensions": {
           "average": {
             "score": 11.15,
@@ -1214,8 +1214,8 @@
             "successRate": 8.58
           },
           "generalization": {
-            "score": 10.35,
-            "successRate": 6.83
+            "score": 10.36,
+            "successRate": 6.84
           },
           "precision": {
             "score": 15.23,
@@ -1250,7 +1250,7 @@
         "team": "StarVLA Team",
         "score": 10.81,
         "successRate": 7.51,
-        "rank": 36,
+        "rank": 37,
         "dimensions": {
           "average": {
             "score": 10.81,
@@ -1262,7 +1262,7 @@
           },
           "generalization": {
             "score": 11.22,
-            "successRate": 8.05
+            "successRate": 8.06
           },
           "precision": {
             "score": 17.77,
@@ -1297,7 +1297,7 @@
         "team": "StarVLA Team",
         "score": 10.65,
         "successRate": 7.58,
-        "rank": 37,
+        "rank": 38,
         "dimensions": {
           "average": {
             "score": 10.65,
@@ -1344,7 +1344,7 @@
         "team": "RoboDojo Team",
         "score": 10.13,
         "successRate": 6.52,
-        "rank": 38,
+        "rank": 39,
         "dimensions": {
           "average": {
             "score": 10.13,
@@ -1391,14 +1391,14 @@
         "team": "MolmoAct2 Team",
         "score": 8.99,
         "successRate": 5.03,
-        "rank": 39,
+        "rank": 40,
         "dimensions": {
           "average": {
             "score": 8.99,
             "successRate": 5.03
           },
           "sft": {
-            "score": 10.04,
+            "score": 10.05,
             "successRate": 5.18
           },
           "generalization": {
@@ -1438,7 +1438,7 @@
         "team": "StarVLA Team",
         "score": 8.25,
         "successRate": 4.67,
-        "rank": 40,
+        "rank": 41,
         "dimensions": {
           "average": {
             "score": 8.25,
@@ -1485,7 +1485,7 @@
         "team": "StarVLA Team",
         "score": 8.18,
         "successRate": 4.82,
-        "rank": 41,
+        "rank": 42,
         "dimensions": {
           "average": {
             "score": 8.18,
@@ -1532,14 +1532,14 @@
         "team": "X-WAM Team",
         "score": 7.69,
         "successRate": 3.83,
-        "rank": 42,
+        "rank": 43,
         "dimensions": {
           "average": {
             "score": 7.69,
             "successRate": 3.83
           },
           "sft": {
-            "score": 9.47,
+            "score": 9.48,
             "successRate": 4.73
           },
           "generalization": {
@@ -1579,7 +1579,7 @@
         "team": "RoboDojo Team",
         "score": 6.93,
         "successRate": 4.18,
-        "rank": 43,
+        "rank": 44,
         "dimensions": {
           "average": {
             "score": 6.93,
@@ -1591,7 +1591,7 @@
           },
           "generalization": {
             "score": 7.43,
-            "successRate": 5.55
+            "successRate": 5.56
           },
           "precision": {
             "score": 8.42,
@@ -1626,7 +1626,7 @@
         "team": "RoboDojo Team",
         "score": 6.4,
         "successRate": 3.24,
-        "rank": 44,
+        "rank": 45,
         "dimensions": {
           "average": {
             "score": 6.4,
@@ -1638,7 +1638,7 @@
           },
           "generalization": {
             "score": 3.94,
-            "successRate": 2.33
+            "successRate": 2.34
           },
           "precision": {
             "score": 9.9,
@@ -1673,7 +1673,7 @@
         "team": "RoboDojo Team",
         "score": 6.2,
         "successRate": 3.27,
-        "rank": 45,
+        "rank": 46,
         "dimensions": {
           "average": {
             "score": 6.2,
@@ -1684,7 +1684,7 @@
             "successRate": 3.97
           },
           "generalization": {
-            "score": 5.34,
+            "score": 5.35,
             "successRate": 2.89
           },
           "precision": {
@@ -1720,7 +1720,7 @@
         "team": "RoboDojo Team",
         "score": 5.82,
         "successRate": 2.96,
-        "rank": 46,
+        "rank": 47,
         "dimensions": {
           "average": {
             "score": 5.82,
@@ -1732,7 +1732,7 @@
           },
           "generalization": {
             "score": 4.54,
-            "successRate": 2.83
+            "successRate": 2.84
           },
           "precision": {
             "score": 8.1,
@@ -1767,7 +1767,7 @@
         "team": "RoboDojo Team",
         "score": 5.5,
         "successRate": 2.96,
-        "rank": 47,
+        "rank": 48,
         "dimensions": {
           "average": {
             "score": 5.5,
@@ -1775,10 +1775,10 @@
           },
           "sft": {
             "score": 6.69,
-            "successRate": 3.53
+            "successRate": 3.54
           },
           "generalization": {
-            "score": 6.71,
+            "score": 6.72,
             "successRate": 4.28
           },
           "precision": {
@@ -1814,7 +1814,7 @@
         "team": "SJTU ScaleLab",
         "score": 4.97,
         "successRate": 2.81,
-        "rank": 48,
+        "rank": 49,
         "dimensions": {
           "average": {
             "score": 4.97,
@@ -1861,7 +1861,7 @@
         "team": "SJTU ScaleLab",
         "score": 4.82,
         "successRate": 2.39,
-        "rank": 49,
+        "rank": 50,
         "dimensions": {
           "average": {
             "score": 4.82,
@@ -1873,7 +1873,7 @@
           },
           "generalization": {
             "score": 5.79,
-            "successRate": 3.27
+            "successRate": 3.28
           },
           "precision": {
             "score": 5.86,
@@ -1908,7 +1908,7 @@
         "team": "RoboDojo Team",
         "score": 3.67,
         "successRate": 1.73,
-        "rank": 50,
+        "rank": 51,
         "dimensions": {
           "average": {
             "score": 3.67,
@@ -1955,7 +1955,7 @@
         "team": "RoboDojo Team",
         "score": 3.48,
         "successRate": 2.03,
-        "rank": 51,
+        "rank": 52,
         "dimensions": {
           "average": {
             "score": 3.48,
@@ -1966,7 +1966,7 @@
             "successRate": 2.43
           },
           "generalization": {
-            "score": 2.33,
+            "score": 2.34,
             "successRate": 1.11
           },
           "precision": {
@@ -2002,7 +2002,7 @@
         "team": "RoboDojo Team",
         "score": 3.48,
         "successRate": 1.53,
-        "rank": 52,
+        "rank": 53,
         "dimensions": {
           "average": {
             "score": 3.48,
@@ -2013,8 +2013,8 @@
             "successRate": 1.85
           },
           "generalization": {
-            "score": 3.94,
-            "successRate": 2.55
+            "score": 3.95,
+            "successRate": 2.56
           },
           "precision": {
             "score": 3.56,
@@ -2048,12 +2048,12 @@
         "model": "DeepSeek-Flash",
         "team": "RoboDojo Team",
         "score": 2.12,
-        "successRate": 0.83,
-        "rank": 6,
+        "successRate": 0.84,
+        "rank": 7,
         "dimensions": {
           "average": {
             "score": 2.12,
-            "successRate": 0.83
+            "successRate": 0.84
           },
           "generalization": {
             "score": 2.42,
@@ -2088,7 +2088,7 @@
         "team": "RoboDojo Team",
         "score": 2.85,
         "successRate": 1.31,
-        "rank": 53,
+        "rank": 54,
         "dimensions": {
           "average": {
             "score": 2.85,
@@ -2135,7 +2135,7 @@
         "team": "RoboDojo Team",
         "score": 2.48,
         "successRate": 1.08,
-        "rank": 54,
+        "rank": 55,
         "dimensions": {
           "average": {
             "score": 2.48,
@@ -2146,8 +2146,8 @@
             "successRate": 1.31
           },
           "generalization": {
-            "score": 2.86,
-            "successRate": 1.83
+            "score": 2.87,
+            "successRate": 1.84
           },
           "precision": {
             "score": 3,
@@ -2182,7 +2182,7 @@
         "team": "RoboDojo Team",
         "score": 1.82,
         "successRate": 0.85,
-        "rank": 55,
+        "rank": 56,
         "dimensions": {
           "average": {
             "score": 1.82,
@@ -2193,7 +2193,7 @@
             "successRate": 1.06
           },
           "generalization": {
-            "score": 1.68,
+            "score": 1.69,
             "successRate": 1.22
           },
           "precision": {
@@ -2229,7 +2229,7 @@
         "team": "RoboDojo Team",
         "score": 1.66,
         "successRate": 0.54,
-        "rank": 56,
+        "rank": 57,
         "dimensions": {
           "average": {
             "score": 1.66,
@@ -2276,7 +2276,7 @@
         "team": "RoboDojo Team",
         "score": 0.7,
         "successRate": 0.42,
-        "rank": 7,
+        "rank": 8,
         "dimensions": {
           "average": {
             "score": 0.7,
@@ -2315,7 +2315,7 @@
         "team": "RoboDojo Team",
         "score": 1.08,
         "successRate": 0.47,
-        "rank": 57,
+        "rank": 58,
         "dimensions": {
           "average": {
             "score": 1.08,
@@ -2362,7 +2362,7 @@
         "team": "RoboDojo Team",
         "score": 0.99,
         "successRate": 0.53,
-        "rank": 58,
+        "rank": 59,
         "dimensions": {
           "average": {
             "score": 0.99,
@@ -2373,7 +2373,7 @@
             "successRate": 0.64
           },
           "generalization": {
-            "score": 1.58,
+            "score": 1.59,
             "successRate": 1.22
           },
           "precision": {
@@ -2409,7 +2409,7 @@
         "team": "RoboDojo Team",
         "score": 0.67,
         "successRate": 0.12,
-        "rank": 59,
+        "rank": 60,
         "dimensions": {
           "average": {
             "score": 0.67,
@@ -2456,7 +2456,7 @@
         "team": "RoboDojo Team",
         "score": 0.51,
         "successRate": 0.13,
-        "rank": 60,
+        "rank": 61,
         "dimensions": {
           "average": {
             "score": 0.51,
@@ -2467,7 +2467,7 @@
             "successRate": 0.17
           },
           "generalization": {
-            "score": 0.55,
+            "score": 0.56,
             "successRate": 0.33
           },
           "precision": {
@@ -2503,7 +2503,7 @@
         "team": "RoboDojo Team",
         "score": 0.45,
         "successRate": 0.05,
-        "rank": 61,
+        "rank": 62,
         "dimensions": {
           "average": {
             "score": 0.45,
@@ -2550,7 +2550,7 @@
         "team": "RoboDojo Team",
         "score": 0.38,
         "successRate": 0.02,
-        "rank": 62,
+        "rank": 63,
         "dimensions": {
           "average": {
             "score": 0.38,
@@ -2597,7 +2597,7 @@
         "team": "RoboDojo Team",
         "score": 0.28,
         "successRate": 0.02,
-        "rank": 63,
+        "rank": 64,
         "dimensions": {
           "average": {
             "score": 0.28,
@@ -2644,7 +2644,7 @@
         "team": "RoboDojo Team",
         "score": 0.23,
         "successRate": 0.14,
-        "rank": 64,
+        "rank": 65,
         "dimensions": {
           "average": {
             "score": 0.23,
@@ -2691,7 +2691,7 @@
         "team": "RoboDojo Team",
         "score": 0.22,
         "successRate": 0.07,
-        "rank": 65,
+        "rank": 66,
         "dimensions": {
           "average": {
             "score": 0.22,
@@ -2702,7 +2702,7 @@
             "successRate": 0.03
           },
           "generalization": {
-            "score": 0.03,
+            "score": 0.04,
             "successRate": 0
           },
           "precision": {
@@ -2738,7 +2738,7 @@
         "team": "RoboDojo Team",
         "score": 0.21,
         "successRate": 0.02,
-        "rank": 66,
+        "rank": 67,
         "dimensions": {
           "average": {
             "score": 0.21,
@@ -2749,7 +2749,7 @@
             "successRate": 0
           },
           "generalization": {
-            "score": 0.04,
+            "score": 0.05,
             "successRate": 0
           },
           "precision": {
@@ -2863,7 +2863,7 @@
         "team": "EWAM Team",
         "score": 15.2,
         "successRate": 9.37,
-        "rank": 27,
+        "rank": 28,
         "dimensions": {
           "average": {
             "score": 15.2,
@@ -2908,12 +2908,12 @@
       {
         "model": "PyRUA-Lean",
         "team": "PKU DAGroup",
-        "score": 53.93,
+        "score": 53.94,
         "successRate": 48.37,
         "rank": null,
         "dimensions": {
           "average": {
-            "score": 53.93,
+            "score": 53.94,
             "successRate": 48.37
           },
           "generalization": {
@@ -2960,7 +2960,7 @@
             "successRate": 32.45
           },
           "generalization": {
-            "score": 26.99,
+            "score": 27,
             "successRate": 21.11
           },
           "precision": {
@@ -3125,7 +3125,7 @@
           },
           "generalization": {
             "score": 42.55,
-            "successRate": 36.05
+            "successRate": 36.06
           },
           "precision": {
             "score": 38.23,
@@ -3167,7 +3167,7 @@
             "successRate": 49.17
           },
           "generalization": {
-            "score": 54.86,
+            "score": 54.87,
             "successRate": 48.84
           },
           "precision": {
@@ -3250,7 +3250,7 @@
           },
           "generalization": {
             "score": 35.52,
-            "successRate": 28.55
+            "successRate": 28.56
           },
           "precision": {
             "score": 42.65,
@@ -3377,12 +3377,12 @@
       {
         "model": "Mibot-RUA",
         "team": "Xiaomi Robotics",
-        "score": 83.94,
+        "score": 83.95,
         "successRate": 79.33,
         "rank": null,
         "dimensions": {
           "average": {
-            "score": 83.94,
+            "score": 83.95,
             "successRate": 79.33
           },
           "generalization": {
@@ -3425,7 +3425,7 @@
             "successRate": 36.05
           },
           "sft": {
-            "score": 48.55,
+            "score": 48.56,
             "successRate": 40.62
           },
           "generalization": {
@@ -3629,14 +3629,14 @@
         "team": "OPTML",
         "score": 12.67,
         "successRate": 8.87,
-        "rank": 31,
+        "rank": 32,
         "dimensions": {
           "average": {
             "score": 12.67,
             "successRate": 8.87
           },
           "sft": {
-            "score": 15.46,
+            "score": 15.47,
             "successRate": 10.76
           },
           "generalization": {
@@ -3674,12 +3674,12 @@
       {
         "model": "PyRUA-REAL",
         "team": "PKU DAGroup & Engine AI",
-        "score": 81.41,
+        "score": 81.42,
         "successRate": 76.75,
         "rank": null,
         "dimensions": {
           "average": {
-            "score": 81.41,
+            "score": 81.42,
             "successRate": 76.75
           },
           "generalization": {
@@ -4012,7 +4012,7 @@
         "team": "Yaowu Tech",
         "score": 43.48,
         "successRate": 29.21,
-        "rank": 4,
+        "rank": 5,
         "dimensions": {
           "average": {
             "score": 43.48,
@@ -4082,6 +4082,131 @@
           "generalizationRand": {
             "score": 82.08,
             "successRate": 79.67
+          }
+        }
+      },
+      {
+        "model": "Riemann-RUA",
+        "team": "Riemann Dynamics",
+        "score": 62.16,
+        "successRate": 54.34,
+        "rank": 4,
+        "dimensions": {
+          "average": {
+            "score": 62.16,
+            "successRate": 54.34
+          },
+          "generalization": {
+            "score": 47.62,
+            "successRate": 40.67
+          },
+          "precision": {
+            "score": 71.6,
+            "successRate": 67.5
+          },
+          "longHorizon": {
+            "score": 63.97,
+            "successRate": 44.5
+          },
+          "memory": {
+            "score": 65.43,
+            "successRate": 64.67
+          }
+        },
+        "genSplits": {
+          "generalizationStd": {
+            "score": 55.83,
+            "successRate": 47
+          },
+          "generalizationRand": {
+            "score": 39.42,
+            "successRate": 34.33
+          }
+        }
+      },
+      {
+        "model": "Ghost Bot",
+        "team": "LMMs-Lab",
+        "score": 72.12,
+        "successRate": 64.58,
+        "rank": null,
+        "dimensions": {
+          "average": {
+            "score": 72.12,
+            "successRate": 64.58
+          },
+          "generalization": {
+            "score": 67.57,
+            "successRate": 62.33
+          },
+          "precision": {
+            "score": 72.22,
+            "successRate": 69.25
+          },
+          "longHorizon": {
+            "score": 74.12,
+            "successRate": 52.75
+          },
+          "memory": {
+            "score": 74.55,
+            "successRate": 74
+          }
+        },
+        "genSplits": {
+          "generalizationStd": {
+            "score": 75.25,
+            "successRate": 70
+          },
+          "generalizationRand": {
+            "score": 59.9,
+            "successRate": 54.67
+          }
+        }
+      },
+      {
+        "model": "UniWAVE",
+        "team": "HKUST",
+        "score": 30.13,
+        "successRate": 24.71,
+        "rank": 19,
+        "dimensions": {
+          "average": {
+            "score": 30.13,
+            "successRate": 24.71
+          },
+          "sft": {
+            "score": 37.2,
+            "successRate": 30.6
+          },
+          "generalization": {
+            "score": 24.85,
+            "successRate": 19.61
+          },
+          "precision": {
+            "score": 35.12,
+            "successRate": 26.33
+          },
+          "longHorizon": {
+            "score": 46.78,
+            "successRate": 34.67
+          },
+          "memory": {
+            "score": 42.05,
+            "successRate": 41.78
+          },
+          "open": {
+            "score": 1.84,
+            "successRate": 1.17
+          }
+        },
+        "genSplits": {
+          "generalizationStd": {
+            "score": 42.17,
+            "successRate": 34.89
+          },
+          "generalizationRand": {
+            "score": 7.54,
+            "successRate": 4.33
           }
         }
       }

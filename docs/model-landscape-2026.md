@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-21. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-22. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -115,6 +115,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **Who checks the proposed action?** [Spec-WAM](https://arxiv.org/html/2612.29141) uses the same pretrained model to draft and check future video and action states. [SpecWAM](https://arxiv.org/html/2612.05210) trains a small draft network that reads cached teacher features. Their timing comparisons use different baselines.
 - **Does training expose the test variation?** [SwiftWAM](https://arxiv.org/html/2612.29342) reports 52.3% on LIBERO-Plus with standard demonstrations and 81.1% after synthetic augmentation that overlaps with test perturbations. [FWC-WAM](https://arxiv.org/html/2612.05117) uses future change as a training target for current perception and evaluates perturbations without further adaptation.
 - **Which robot and camera are tested?** [CrossWAM](https://arxiv.org/html/2612.05268) trains on Aloha-AgileX with the default camera. On randomized scenes with that view, success reaches 91.5% on the source robot, 71.2% on ARX and 33.0% on Franka. Raising the view changes the Franka result to 26.4%. A pooled average would hide both sources of change.
+
+## December 22 evidence update
+
+- **What changes after a failure?** [R²SI](https://arxiv.org/html/2612.11024v2) lets a reviewer revise shared instructions and tools while keeping weights fixed. [WISP](https://arxiv.org/abs/2612.29333) uses sensor traces to edit policy weights directly. [ManiCycle](https://arxiv.org/abs/2612.30834) tests edited controllers in closed loop. A useful comparison records which changes survive a reset and how many physical attempts each change costs.
+- **How much of the task distribution was tested?** [HoloAgent-1](https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf) raises progress from 47.98 to 60.18 on five episodes per task across 42 tasks including Open. [MXI-RoboICL](https://arxiv.org/abs/2612.31854) reports 75.93 with four categories and 75.37 when zero-shot Open tasks enter the average. A shared benchmark name alone cannot align episode budgets or demonstration access.
+- **What information reaches the controller?** [GeoFirst](https://arxiv.org/abs/2612.29886) uses normalized depth during training. [DexPrism](https://arxiv.org/abs/2612.29869) distills a branch with recorded future visual latents. [Solis](https://arxiv.org/abs/2612.30630) updates predictions as observations arrive. For deployment, distinguish training targets from live inputs and report feedback frequency alongside success.
+- **Does extra time change the evaluation set?** [InfiniRUA](https://arxiv.org/abs/2612.32891) solves 56 of 80 matched instances and 74 of 106 during a ten-hour session. The first comparison fixes the attempts. The second also depends on throughput. [LeapBot-CE](https://arxiv.org/html/2612.13438v2) instead varies observation delay at a matched control interval.
 
 ## Evidence issues and follow-up
 

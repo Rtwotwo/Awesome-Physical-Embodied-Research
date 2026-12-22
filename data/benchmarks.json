@@ -2006,5 +2006,181 @@
       "https://arxiv.org/abs/2611.41757"
     ],
     "verifiedAt": "2026-12-21"
+  },
+  {
+    "id": "libero-disturb",
+    "name": "LIBERO-Disturb",
+    "category": "Manipulation and Generalization",
+    "track": "Recovery",
+    "setting": "Simulated manipulation",
+    "primaryMetric": "Success, alarm delay and recovery cost",
+    "homepage": "https://akonluse.github.io/diagnosis-guided-adaptive-recovery-website/",
+    "paper": "https://arxiv.org/abs/2611.04226",
+    "code": null,
+    "scale": "297 tasks with ten disturbance types",
+    "access": "See primary source",
+    "description": "Injects mid-execution disturbances and measures detection and repair.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Intervention timing affects recovery. The ARX X5 experiment uses a separate protocol.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.04226",
+      "https://arxiv.org/abs/2611.04226"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "wbc-bench",
+    "name": "WBC-Bench",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Whole-body skills",
+    "setting": "Simulation",
+    "primaryMetric": "Success, language model time, cost and steps",
+    "homepage": "https://wbc-agent.github.io/",
+    "paper": "https://arxiv.org/abs/2612.32725",
+    "code": null,
+    "scale": "240 trials across five task groups in Table I",
+    "access": "See primary source",
+    "description": "Tests skill development across locomotion, manipulation and combined tasks.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Separate direct grounding and policy distillation. Hardware examples do not cover all simulated trials.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.32725",
+      "https://arxiv.org/abs/2612.32725"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "rdua-bench",
+    "name": "RDUA-Bench",
+    "category": "Manipulation and Generalization",
+    "track": "Robot design",
+    "setting": "Simulated modular robots",
+    "primaryMetric": "Feasibility, task success, torque effort and module cost",
+    "homepage": "https://rdu-agent.github.io",
+    "paper": "https://arxiv.org/abs/2612.30328",
+    "code": null,
+    "scale": "100 tasks across 30 environments",
+    "access": "See primary source",
+    "description": "Evaluates a robot design together with its controller under feasibility constraints.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Comparisons depend on the available modules and whether morphology is fixed.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.30328",
+      "https://arxiv.org/abs/2612.30328"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "repeat",
+    "name": "REPEAT",
+    "category": "Real-World Evaluation",
+    "track": "Automatic resets",
+    "setting": "Physical manipulation",
+    "primaryMetric": "Task success over repeated trials",
+    "homepage": "https://arxiv.org/html/2612.30665",
+    "paper": "https://arxiv.org/abs/2612.30665",
+    "code": null,
+    "scale": "Five physical tasks with automatic resets",
+    "access": "See primary source",
+    "description": "Fixtures reset insertion, cloth, stacking, rubber band and USB tasks for repeated trials.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark-platform",
+    "limitations": "Rollout counts vary. USB plugging is unscored in this release.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.30665",
+      "https://arxiv.org/abs/2612.30665"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "mmi-nav",
+    "name": "MMI-Nav",
+    "category": "Embodied Navigation",
+    "track": "Instance navigation",
+    "setting": "Multi-request indoor navigation",
+    "primaryMetric": "Instance navigation success",
+    "homepage": "https://arxiv.org/html/2612.30218",
+    "paper": "https://arxiv.org/abs/2612.30218",
+    "code": null,
+    "scale": "2,545 tasks, 465 target instances and 31 scenes",
+    "access": "See primary source",
+    "description": "Tests recall and localization of specific targets across requests.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Category-level search and question answering use different endpoints.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.30218",
+      "https://arxiv.org/abs/2612.30218"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "charm",
+    "name": "CHARM",
+    "category": "Simulation and Robustness",
+    "track": "Physical safety",
+    "setting": "OmniGibson",
+    "primaryMetric": "Task completion and physical hazard",
+    "homepage": "https://arxiv.org/html/2612.30271",
+    "paper": "https://arxiv.org/abs/2612.30271",
+    "code": null,
+    "scale": "50 scenarios and 17 evaluated policies",
+    "access": "See primary source",
+    "description": "Matches benign and hazardous manipulation requests with similar skill requirements.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Hazard labels depend on simulated state and the selected scenario pairs.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.30271",
+      "https://arxiv.org/abs/2612.30271"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "esqa",
+    "name": "ESQA",
+    "category": "Simulation and Robustness",
+    "track": "Situated reasoning",
+    "setting": "ScanNet scenes",
+    "primaryMetric": "Question answering by reasoning task",
+    "homepage": "https://github.com/liuli350/AgentRel3D",
+    "paper": "https://arxiv.org/abs/2612.30012",
+    "code": "https://github.com/liuli350/AgentRel3D",
+    "scale": "170,251 questions across eleven tasks",
+    "access": "See primary source",
+    "description": "Provides numerical poses for agent-relative perception, distance and action feasibility judgments.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Geometric feasibility answers cannot establish execution success on hardware.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.30012",
+      "https://arxiv.org/abs/2612.30012"
+    ],
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "edt-bench",
+    "name": "EDT-Bench",
+    "category": "Embodied Navigation",
+    "track": "Drone tracking",
+    "setting": "UnrealZoo",
+    "primaryMetric": "Success, tracking, collision and relative position error",
+    "homepage": "https://arxiv.org/html/2612.31889",
+    "paper": "https://arxiv.org/abs/2612.31889",
+    "code": null,
+    "scale": "4,496 expert and perturbed pairs plus 1,024 test flights",
+    "access": "See primary source",
+    "description": "Compares drone tracking with different prompts across seen and unseen scenes.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 3 holds initial boxes fixed. Cross-dataset daytime transfer uses separate conditions.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.31889",
+      "https://arxiv.org/abs/2612.31889"
+    ],
+    "verifiedAt": "2026-12-22"
   }
 ]

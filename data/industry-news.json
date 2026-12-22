@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-21",
-  "verifiedAt": "2026-12-21",
+  "coverageEnd": "2026-12-22",
+  "verifiedAt": "2026-12-22",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -552,6 +552,38 @@
         ],
         "scope": "Unified sparse-command whole-body control, including dense and sparse tracking, control response and physical demonstrations.",
         "checkedAt": "2026-12-11",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "holoagent-1-2026",
+      "date": "2026-12",
+      "datePrecision": "month",
+      "dateType": "official-report-release",
+      "companies": [
+        "Horizon Robotics"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "A planner uses live observations, tool feedback and task memory to delegate manipulation, navigate and coordinate multiple robots. Offline review revises tools and control logic.",
+      "companyEvidence": "Horizon Robotics dates its standalone report to December 2026. It describes the planner, task memory, tool revision and robot coordination, with measured navigation and manipulation results.",
+      "sources": [
+        "https://github.com/HorizonRobotics/HoloAgent",
+        "https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf"
+      ],
+      "verifiedAt": "2026-12-22",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/HorizonRobotics/HoloAgent",
+        "documentUrl": "https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf",
+        "sections": [
+          "3 System Architecture",
+          "3.5 Offline Recursive Self-Improvement for the Harness",
+          "Tables 2 and 3",
+          "Section 6.3 and Table 4",
+          "6.4 Real-World Multi-Robot Coordination"
+        ],
+        "scope": "Navigation results and 210 simulated manipulation episodes accompany a separate five-robot deployment. Full RoboDojo evaluation is pending.",
+        "checkedAt": "2026-12-22",
         "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
       }
     },
@@ -4225,6 +4257,419 @@
       "sources": [
         "https://arxiv.org/html/2612.18100"
       ]
+    },
+    {
+      "name": "Free-RUA",
+      "paper": "https://arxiv.org/abs/2612.32974",
+      "project": null,
+      "reason": "Research on Free-RUA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.32974"
+      ]
+    },
+    {
+      "name": "InfiniRUA",
+      "paper": "https://arxiv.org/abs/2612.32891",
+      "project": null,
+      "reason": "Research on InfiniRUA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.32891"
+      ]
+    },
+    {
+      "name": "WBC-Agent",
+      "paper": "https://arxiv.org/abs/2612.32725",
+      "project": "https://wbc-agent.github.io/",
+      "reason": "Research on WBC-Agent documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.32725",
+        "https://wbc-agent.github.io/"
+      ]
+    },
+    {
+      "name": "EvoDex",
+      "paper": "https://arxiv.org/abs/2612.32395",
+      "project": "https://matrix0721.github.io/Evodex_page/",
+      "reason": "Research on EvoDex documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.32395",
+        "https://matrix0721.github.io/Evodex_page/"
+      ]
+    },
+    {
+      "name": "CodeMotion",
+      "paper": "https://arxiv.org/abs/2612.32134",
+      "project": null,
+      "reason": "Research on CodeMotion documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.32134"
+      ]
+    },
+    {
+      "name": "EDT-Bench",
+      "paper": "https://arxiv.org/abs/2612.31889",
+      "project": null,
+      "reason": "Research on EDT-Bench documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.31889"
+      ]
+    },
+    {
+      "name": "MXI-RoboICL",
+      "paper": "https://arxiv.org/abs/2612.31854",
+      "project": null,
+      "reason": "Research on MXI-RoboICL documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.31854"
+      ]
+    },
+    {
+      "name": "AuroRUA",
+      "paper": "https://arxiv.org/abs/2612.31345",
+      "project": "https://auro-rua.github.io/",
+      "reason": "Research on AuroRUA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.31345",
+        "https://auro-rua.github.io/"
+      ]
+    },
+    {
+      "name": "Continual Robot-Use Agents",
+      "paper": "https://arxiv.org/abs/2612.31068",
+      "project": null,
+      "reason": "Research on Continual Robot-Use Agents documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.31068"
+      ]
+    },
+    {
+      "name": "ExecWorld",
+      "paper": "https://arxiv.org/abs/2612.31059",
+      "project": "https://execworld.github.io/",
+      "reason": "Research on ExecWorld documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.31059",
+        "https://execworld.github.io/"
+      ]
+    },
+    {
+      "name": "ManiCycle",
+      "paper": "https://arxiv.org/abs/2612.30834",
+      "project": "https://manicycle.github.io/",
+      "reason": "Research on ManiCycle documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30834",
+        "https://manicycle.github.io/"
+      ]
+    },
+    {
+      "name": "REPEAT",
+      "paper": "https://arxiv.org/abs/2612.30665",
+      "project": null,
+      "reason": "Research on REPEAT documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30665"
+      ]
+    },
+    {
+      "name": "AeroDive",
+      "paper": "https://arxiv.org/abs/2612.30655",
+      "project": "https://github.com/Admire-ljb/AeroDive",
+      "reason": "Research on AeroDive documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30655"
+      ]
+    },
+    {
+      "name": "Robot Design-and-Use Agent",
+      "paper": "https://arxiv.org/abs/2612.30328",
+      "project": "https://rdu-agent.github.io",
+      "reason": "Research on Robot Design-and-Use Agent documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30328",
+        "https://rdu-agent.github.io"
+      ]
+    },
+    {
+      "name": "The Evaluator Within",
+      "paper": "https://arxiv.org/abs/2612.30320",
+      "project": null,
+      "reason": "Research on The Evaluator Within documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30320"
+      ]
+    },
+    {
+      "name": "Near-Miss Evaluation",
+      "paper": "https://arxiv.org/abs/2612.30279",
+      "project": "https://github.com/Keviny2007/nearmiss",
+      "reason": "Research on Near-Miss Evaluation documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30279"
+      ]
+    },
+    {
+      "name": "CHARM",
+      "paper": "https://arxiv.org/abs/2612.30271",
+      "project": null,
+      "reason": "Research on CHARM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30271"
+      ]
+    },
+    {
+      "name": "Etak",
+      "paper": "https://arxiv.org/abs/2612.30218",
+      "project": null,
+      "reason": "Research on Etak documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30218"
+      ]
+    },
+    {
+      "name": "WorldWalker",
+      "paper": "https://arxiv.org/abs/2612.30215",
+      "project": "https://github.com/ZYT-AIM/WorldWalker",
+      "reason": "Research on WorldWalker documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30215"
+      ]
+    },
+    {
+      "name": "AstraBrain-Agent",
+      "paper": "https://arxiv.org/abs/2612.30173",
+      "project": null,
+      "reason": "Research on AstraBrain-Agent documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30173"
+      ]
+    },
+    {
+      "name": "RelVerify",
+      "paper": "https://arxiv.org/abs/2612.30140",
+      "project": null,
+      "reason": "Research on RelVerify documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30140"
+      ]
+    },
+    {
+      "name": "DexSkydive",
+      "paper": "https://arxiv.org/abs/2612.30130",
+      "project": "https://gulucaptain.github.io/DexSkydive/",
+      "reason": "Research on DexSkydive documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30130",
+        "https://gulucaptain.github.io/DexSkydive/"
+      ]
+    },
+    {
+      "name": "AgentRel3D",
+      "paper": "https://arxiv.org/abs/2612.30012",
+      "project": "https://github.com/liuli350/AgentRel3D",
+      "reason": "Research on AgentRel3D documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30012"
+      ]
+    },
+    {
+      "name": "InterHarness",
+      "paper": "https://arxiv.org/abs/2612.29980",
+      "project": null,
+      "reason": "Research on InterHarness documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.29980"
+      ]
+    },
+    {
+      "name": "Diagnosis-Guided Adaptive Recovery",
+      "paper": "https://arxiv.org/abs/2611.04226",
+      "project": "https://akonluse.github.io/diagnosis-guided-adaptive-recovery-website/",
+      "reason": "Research on Diagnosis-Guided Adaptive Recovery documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2611.04226",
+        "https://akonluse.github.io/diagnosis-guided-adaptive-recovery-website/"
+      ]
+    },
+    {
+      "name": "Drift-WAM",
+      "paper": "https://arxiv.org/abs/2612.29867",
+      "project": "https://63days.github.io/drift-wam",
+      "reason": "Research on Drift-WAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.29867",
+        "https://63days.github.io/drift-wam"
+      ]
+    },
+    {
+      "name": "GeoFirst",
+      "paper": "https://arxiv.org/abs/2612.29886",
+      "project": null,
+      "reason": "Research on GeoFirst documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.29886"
+      ]
+    },
+    {
+      "name": "Solis",
+      "paper": "https://arxiv.org/abs/2612.30630",
+      "project": "https://solis-robotics.github.io/",
+      "reason": "Research on Solis documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30630",
+        "https://solis-robotics.github.io/"
+      ]
+    },
+    {
+      "name": "CrossMemVLA",
+      "paper": "https://arxiv.org/abs/2612.30283",
+      "project": null,
+      "reason": "Research on CrossMemVLA documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30283"
+      ]
+    },
+    {
+      "name": "Progressive Sparse Forcing",
+      "paper": "https://arxiv.org/abs/2612.30683",
+      "project": "https://github.com/ZYT-AIM/PSF",
+      "reason": "Research on Progressive Sparse Forcing documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30683"
+      ]
+    },
+    {
+      "name": "Flow-GRO",
+      "paper": "https://arxiv.org/abs/2612.30686",
+      "project": null,
+      "reason": "Research on Flow-GRO documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30686"
+      ]
+    },
+    {
+      "name": "STAGE-WAM",
+      "paper": "https://arxiv.org/abs/2612.29539",
+      "project": "https://youssef-ghallab.github.io/STAGE-WAM",
+      "reason": "Research on STAGE-WAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.29539",
+        "https://youssef-ghallab.github.io/STAGE-WAM"
+      ]
+    },
+    {
+      "name": "EventVLA (Action Events)",
+      "paper": "https://arxiv.org/abs/2612.29910",
+      "project": "https://augwrite.github.io/EventVLA/",
+      "reason": "Research on EventVLA (Action Events) documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.29910",
+        "https://augwrite.github.io/EventVLA/"
+      ]
+    },
+    {
+      "name": "Agentic Reset Synthesis",
+      "paper": "https://arxiv.org/abs/2612.31359",
+      "project": null,
+      "reason": "Research on Agentic Reset Synthesis documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.31359"
+      ]
+    },
+    {
+      "name": "EdgeRunner",
+      "paper": "https://arxiv.org/abs/2612.29497",
+      "project": null,
+      "reason": "Research on EdgeRunner documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.29497"
+      ]
+    },
+    {
+      "name": "WISP",
+      "paper": "https://arxiv.org/abs/2612.29333",
+      "project": null,
+      "reason": "Research on WISP documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.29333"
+      ]
+    },
+    {
+      "name": "Think Slow, Act Fast",
+      "paper": "https://arxiv.org/abs/2612.32909",
+      "project": "https://think-slow-act-fast.github.io/",
+      "reason": "Research on Think Slow, Act Fast documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.32909",
+        "https://think-slow-act-fast.github.io/"
+      ]
+    },
+    {
+      "name": "TacMimic",
+      "paper": "https://arxiv.org/abs/2612.30622",
+      "project": null,
+      "reason": "Research on TacMimic documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30622"
+      ]
+    },
+    {
+      "name": "DexPrism",
+      "paper": "https://arxiv.org/abs/2612.29869",
+      "project": null,
+      "reason": "Research on DexPrism documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.29869"
+      ]
+    },
+    {
+      "name": "NaviWAM",
+      "paper": "https://arxiv.org/abs/2612.30565",
+      "project": null,
+      "reason": "Research on NaviWAM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-22",
+      "sources": [
+        "https://arxiv.org/html/2612.30565"
+      ]
     }
   ],
   "coverage": [
@@ -4350,7 +4795,8 @@
       "company": "Horizon Robotics",
       "status": "verified-reports",
       "names": [
-        "HWM-0"
+        "HWM-0",
+        "HoloAgent-1"
       ],
       "pending": []
     },
