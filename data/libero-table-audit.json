@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-23",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -2429,6 +2429,480 @@
       },
       "checkedAt": "2026-12-22",
       "protocol": "Conditioned-source flow head with the 0.5B model.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:flashrobo-64k",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36461",
+      "location": "Table 2",
+      "score": 73.1,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "40 training tasks across four suites. Generation budget of 64k tokens. Success rate only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:flashrobo-64k",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36461",
+      "location": "Table 2",
+      "score": 62.8,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Four perturbations of the 40 tasks. Generation budget of 64k tokens. Success rate only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:flashrobo-128k",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36461",
+      "location": "Table 2",
+      "score": 74.3,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "40 training tasks across four suites. Generation budget of 128k tokens. Success rate only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:flashrobo-128k",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36461",
+      "location": "Table 2",
+      "score": 63.6,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Four perturbations of the 40 tasks. Generation budget of 128k tokens. Success rate only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:prime-base",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.33800",
+      "location": "Table 2",
+      "score": 56.5,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Extended control budget. No training on this benchmark. Original tool set.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:prime-tools",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.33800",
+      "location": "Table 2",
+      "score": 61.5,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Extended control budget. No training on this benchmark. Additional tools supplied at test time.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:datum-sft",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35146",
+      "location": "Tables 2 and 10",
+      "score": 74.3,
+      "details": {
+        "spatial": 84,
+        "object": 97,
+        "goal": 73.6,
+        "long": 42.4
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "Ten tasks per suite and fifty initial states per task. Supervised training only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:datum-sft-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35146",
+      "location": "Tables 2 and 10",
+      "score": 80.6,
+      "details": {
+        "spatial": 89,
+        "object": 99.4,
+        "goal": 78.6,
+        "long": 55.4
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "Ten tasks per suite and fifty initial states per task. Forty more reinforcement learning updates.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-live:primary:liverua-9b-sft-static",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34811",
+      "location": "Table 3",
+      "score": 77.5,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Forty tasks per seed with the decoupled monitor. No monitor retraining for the 27B planner. Success differs from event recall.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-live:primary:liverua-9b-sft-target-shift",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34811",
+      "location": "Table 3",
+      "score": 45,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Forty tasks per seed with the decoupled monitor. No monitor retraining for the 27B planner. Success differs from event recall.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-live:primary:liverua-9b-sft-goal-switch",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34811",
+      "location": "Table 3",
+      "score": 17.5,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Forty tasks per seed with the decoupled monitor. No monitor retraining for the 27B planner. Success differs from event recall.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-live:primary:liverua-27b-rl-static",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34811",
+      "location": "Table 3",
+      "score": 88.3,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Forty tasks per seed with the decoupled monitor. No monitor retraining for the 27B planner. Success differs from event recall.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-live:primary:liverua-27b-rl-target-shift",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34811",
+      "location": "Table 3",
+      "score": 54.2,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Forty tasks per seed with the decoupled monitor. No monitor retraining for the 27B planner. Success differs from event recall.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-live:primary:liverua-27b-rl-goal-switch",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34811",
+      "location": "Table 3",
+      "score": 55.8,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Forty tasks per seed with the decoupled monitor. No monitor retraining for the 27B planner. Success differs from event recall.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-mem:primary:notevla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.33253",
+      "location": "Table II",
+      "score": 93,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Mean success across the ten memory tasks using structured language memory.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:democritus",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.33364",
+      "location": "Tables 1 and 3",
+      "score": 99.6,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "40 tasks with 50 trials each. Same demonstrations as OpenWAM.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:datum-sft",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35146",
+      "location": "Figure 4 and Table 11",
+      "score": 63.6,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "784 trials over seven perturbations. The training scripts cover all 40 base tasks.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:datum-sft",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35146",
+      "location": "Figure 4 and Table 11",
+      "score": 63.4,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "112 trials for each of four conditions. The training scripts cover all 40 base tasks.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:datum-sft-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35146",
+      "location": "Figure 4 and Table 11",
+      "score": 73.2,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "784 trials over seven perturbations. The training scripts cover all 40 base tasks.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:datum-sft-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35146",
+      "location": "Figure 4 and Table 11",
+      "score": 68.3,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "112 trials for each of four conditions. The training scripts cover all 40 base tasks.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:dr-jepa-closed",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35193",
+      "location": "Table 1",
+      "score": 85.6,
+      "details": {
+        "spatial": 73.8,
+        "object": 97.3,
+        "goal": 95.7,
+        "long": 75.7
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "Single camera. One image per chunk.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:dr-jepa-every-25-steps",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35193",
+      "location": "Table 1",
+      "score": 80.8,
+      "details": {
+        "spatial": 70.7,
+        "object": 94.5,
+        "goal": 92,
+        "long": 66
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "Single camera. Images sampled at fixed step intervals between latent updates.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:dr-jepa-every-50-steps",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35193",
+      "location": "Table 1",
+      "score": 75.7,
+      "details": {
+        "spatial": 64.8,
+        "object": 93.8,
+        "goal": 83.3,
+        "long": 60.7
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "Single camera. Images sampled at fixed step intervals between latent updates.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:dr-jepa",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35193",
+      "location": "Table 1",
+      "score": 43.4,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Single-camera policy with perturbed scenes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:plato-supervision-only",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34276",
+      "location": "Table 2",
+      "score": 88.82,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Supervision only. Same seven perturbation categories.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:plato-continuous-context",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34276",
+      "location": "Table 2",
+      "score": 89.88,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Continuous context. Same seven perturbation categories.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:weavepace-1",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.33332",
+      "location": "Table II",
+      "score": 97.7,
+      "details": {
+        "spatial": 99,
+        "object": 99.2,
+        "goal": 98.2,
+        "long": 94.4
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "Adaptive pacing with coefficient 1.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:weavepace-2-5",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.33332",
+      "location": "Table II",
+      "score": 98.2,
+      "details": {
+        "spatial": 99.4,
+        "object": 99.6,
+        "goal": 97.8,
+        "long": 96.2
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "Adaptive pacing with coefficient 2.5.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:jepa-eight",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.33834",
+      "location": "Table 4",
+      "score": 97.65,
+      "details": {
+        "spatial": 99,
+        "object": 98.4,
+        "goal": 97.6,
+        "long": 95.6
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "50 episodes per task, mean of four suites.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:srewam-one",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.36798",
+      "location": "Table 1",
+      "score": 86,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "One denoising steps with the same memory variant.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:srewam-four",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.36798",
+      "location": "Table 1",
+      "score": 86.3,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Four denoising steps with the same memory variant.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:cora-0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34384",
+      "location": "Table 3",
+      "score": 26.32,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Pooled over 10,030 cases after LIBERO fine-tuning.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:cora-0-5",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.34384",
+      "location": "Table 3",
+      "score": 77.21,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Pooled over 10,030 cases after LIBERO fine-tuning.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:ha-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36753",
+      "location": "Table 1",
+      "score": 81.9,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "All 10,030 cases, with auxiliary teachers removed during evaluation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:wrp",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36783",
+      "location": "Table 2",
+      "score": 84.2,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Full method with semantic, temporal and geometric targets.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:acrosswam2-residual",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.31402",
+      "location": "Table 1",
+      "score": 85.7,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Three training seeds with 100 matched LIBERO-10 episodes per seed.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:action-panel",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.32223",
+      "location": "Table 1",
+      "score": 88.1,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Standard task instructions. This shard is a subset of the full benchmark.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:core-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36925",
+      "location": "Table 2",
+      "score": 97.75,
+      "details": {
+        "spatial": 97.4,
+        "object": 98.8,
+        "goal": 98,
+        "long": 96.8
+      },
+      "checkedAt": "2026-12-23",
+      "protocol": "One video evaluation and one action evaluation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:core-wam-long",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36925",
+      "location": "Table 3",
+      "score": 74.35,
+      "details": {},
+      "checkedAt": "2026-12-23",
+      "protocol": "Pooled success across Long under seven perturbations.",
       "metric": "Success (%)"
     }
   ]

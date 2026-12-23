@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-23",
+  "coverageComplete": false,
+  "newCandidates": 84,
+  "duplicateCandidates": 111,
+  "sources": [
+    {
+      "source": "arXiv Robotics",
+      "windowStart": "2026-12-15",
+      "windowEnd": "2026-12-23",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "HTTPError: HTTP Error 429: Unknown Error"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-12-15",
+      "id": "arxiv-robotics"
+    },
+    {
+      "source": "arXiv Embodied Models",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-12-23",
+      "pages": [
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "f4ac30d8f30a3e2074d18714c83d5394aa382cccb25789c70760baeb59dc1d42"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=100&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "4d3e35cfd035cc588823499aebf2cd2541c083bc2a635a1a5e5f04ccdedc6dc2"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=200&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "d97b98e126ce08951a4612c5182593e1290ca0cd522b72e40de6f9191bbc7f0e"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=300&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "4c32c93d414dd1438b7c8bfdc54b25aac46f67be704355f4fe779fb8987c2512"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=400&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "899998706b46d0eb2f2b9307d28817dbaab2256569be4a041cabfc35e2ee7262"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=500&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "6b765fdf376a41a18d9b83d68f0d05ccc4ec015e1b6d82ed94da506992a47980"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=600&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "f91229def7a4c003525a09e26ac18654da0da99a1cdb5e0630c659d1db5c9f4c"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=700&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "6396eb972b71aa5280cf0c789c0e7b49bf2abc19c1feb170378213eea812f4ff"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=800&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "f0791ebc6f6f95fe2f42b7fb088a37efc430d4861215920ccbf801346d1e266f"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612232359%5D&start=900&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "4fe2db6bee43b70d50c73518aac3b7138787016ad7c76edc724c0575df5d22a5"
+        }
+      ],
+      "status": "partial",
+      "errors": [],
+      "candidates": 121,
+      "retryFrom": "2026-11-23",
+      "id": "arxiv-embodied"
+    },
+    {
+      "source": "ADFeed",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-12-23",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "ValueError: No relevant article links; archive may be blocked, moved or require login"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-11-23",
+      "id": "adfeed"
+    },
+    {
+      "source": "Heart of Embodied Intelligence",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-23",
+      "pages": [
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=1",
+          "records": 21,
+          "sha256": "ac65798f703a2089662d54a6620db8388cb4ef3b725289f2ff6e1ea786b6893f"
+        },
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=2",
+          "records": 18,
+          "sha256": "b8a6380fd900117103ffe06b8944619fc51381d3fcc02c0e322f8e4fce887cbb"
+        },
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=3",
+          "records": 24,
+          "sha256": "0c9af4dd6e14649525e45bb472cf12d8827c4b1cb4df7ca6719071127522bb1e"
+        }
+      ],
+      "status": "partial",
+      "errors": [],
+      "candidates": 63,
+      "retryFrom": "2026-11-24",
+      "id": "embodied-heart"
+    },
+    {
+      "source": "Heart of Physical AI",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-23",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "ValueError: No relevant article links; archive may be blocked, moved or require login"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-11-24",
+      "id": "physical-ai-heart"
+    },
+    {
+      "source": "QbitAI",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-23",
+      "pages": [
+        {
+          "url": "https://www.qbitai.com/",
+          "records": 11,
+          "sha256": "3384c05a2956e2bf7f0790bcda7242f0c01436b711f3d33ba8b05bd2e14454eb"
+        }
+      ],
+      "status": "partial",
+      "errors": [],
+      "candidates": 11,
+      "retryFrom": "2026-11-24",
+      "id": "qbitai"
+    }
+  ],
+  "note": "Candidates only. Public media archives cannot establish complete WeChat coverage."
+}

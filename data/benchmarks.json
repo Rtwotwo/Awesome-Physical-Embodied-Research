@@ -2182,5 +2182,159 @@
       "https://arxiv.org/abs/2612.31889"
     ],
     "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "libero-live",
+    "name": "LIBERO-Live",
+    "category": "Simulation and Robustness",
+    "track": "Interactive control",
+    "setting": "Simulation",
+    "primaryMetric": "Task success, interruption recall, false positives and latency",
+    "homepage": "https://github.com/boss-server-ops/LiveRUA",
+    "paper": "https://arxiv.org/abs/2612.34811",
+    "code": "https://github.com/boss-server-ops/LiveRUA",
+    "scale": "40 tasks with five interaction conditions in Table 3",
+    "access": "See primary source",
+    "description": "Injects target shifts, stop commands, conversation and goal changes alongside a static reference.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Seed counts vary by planner and event. An interrupt can succeed even if the new goal fails.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.34811",
+      "https://arxiv.org/abs/2612.34811"
+    ],
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "robocha-40",
+    "name": "RoboCha-40",
+    "category": "Manipulation and Generalization",
+    "track": "Robot-use agents",
+    "setting": "Embodied Studio",
+    "primaryMetric": "Task success and mean task score",
+    "homepage": "https://ys-imtech.github.io/projects/EmbodiedStudio/",
+    "paper": "https://arxiv.org/abs/2612.33569",
+    "code": "https://github.com/YS-IMTech/EmbodiedStudio",
+    "scale": "40 tasks across three difficulty levels",
+    "access": "See primary source",
+    "description": "Tests reasoning, dynamic manipulation, precision and heterogeneous cooperation on generated tasks.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The direct policy comparison covers only 29 tasks. Compare within the same task set.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.33569",
+      "https://arxiv.org/abs/2612.33569"
+    ],
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "dribench",
+    "name": "DRIBench",
+    "category": "Manipulation and Generalization",
+    "track": "Distributed interaction",
+    "setting": "Two robots with a fixed expert partner",
+    "primaryMetric": "Task success by difficulty",
+    "homepage": "https://zgca-hmi-lab.github.io/DRIBench/",
+    "paper": "https://arxiv.org/abs/2612.34176",
+    "code": "https://github.com/ZGCA-HMI-Lab/DRIBench",
+    "scale": "30 tasks with Easy and Hard versions",
+    "access": "See primary source",
+    "description": "Tests independent, sequential and collaborative interactions. Easy-to-Hard uses 1,500 Easy demonstrations.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "A fixed expert partner reduces variation in partner behavior.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.34176",
+      "https://arxiv.org/abs/2612.34176"
+    ],
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "embodigrade",
+    "name": "EmbodiGrade",
+    "category": "Manipulation and Generalization",
+    "track": "Generalization",
+    "setting": "Lab and work scenarios",
+    "primaryMetric": "Success and progress",
+    "homepage": "https://arxiv.org/html/2612.34004",
+    "paper": "https://arxiv.org/abs/2612.34004",
+    "code": null,
+    "scale": "568 laboratory tasks and a separate work track",
+    "access": "See primary source",
+    "description": "Evaluates zero-shot, few-shot and in-context transfer. Table 2 weights Lab at 30% and Real at 70%.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The abstract states 50 work tasks while the text also lists 100. The precise work count requires clarification.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.34004",
+      "https://arxiv.org/abs/2612.34004"
+    ],
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "hide",
+    "name": "HIDE",
+    "category": "Long-Horizon and Memory",
+    "track": "Skill memory",
+    "setting": "Partially observable manipulation",
+    "primaryMetric": "Task and category success",
+    "homepage": "https://nanamma.github.io/HIDE-SEEK/",
+    "paper": "https://arxiv.org/abs/2609.38886",
+    "code": null,
+    "scale": "15 tasks in three groups",
+    "access": "See primary source",
+    "description": "Tests repetition counting, historical state recall and execution progress when current observations are ambiguous.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Separate the four physical transfer tasks from the controlled memory study.",
+    "protocolSources": [
+      "https://arxiv.org/html/2609.38886",
+      "https://arxiv.org/abs/2609.38886"
+    ],
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "robovif",
+    "name": "RoboVIF",
+    "category": "Manipulation and Generalization",
+    "track": "Visual instruction following",
+    "setting": "Manipulation with visual demonstrations",
+    "primaryMetric": "Task success and progress",
+    "homepage": "https://robovif.github.io",
+    "paper": "https://arxiv.org/abs/2612.35352",
+    "code": "https://github.com/robovif/robovif",
+    "scale": "22 task families grouped into twelve reporting groups",
+    "access": "See primary source",
+    "description": "Changes the mission or the environment to test which details of a demonstration the policy follows.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The model agent receives ten cases per family. Other methods can use up to fifty cases per family and split.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.35352",
+      "https://arxiv.org/abs/2612.35352"
+    ],
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "comebench",
+    "name": "CoMeBench",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Memory-dependent control",
+    "setting": "Physical G1-Dex1",
+    "primaryMetric": "Task success, initial decision accuracy and progress",
+    "homepage": "https://ltjcherry.github.io/comebench/",
+    "paper": "https://arxiv.org/abs/2612.36576",
+    "code": null,
+    "scale": "20 tasks and about 2,800 trajectories over 40 hours",
+    "access": "See primary source",
+    "description": "Covers twelve general tasks, four memory tasks and four long-horizon tasks with multiview observations.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 3 uses ten physical trials per memory task. A correct decision can still lead to failed execution.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.36576",
+      "https://arxiv.org/abs/2612.36576"
+    ],
+    "verifiedAt": "2026-12-23"
   }
 ]

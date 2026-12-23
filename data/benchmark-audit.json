@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-23",
   "coverage": {
     "robodojo-sim": 94,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 179,
-    "benchmark-resources": 99,
+    "libero-primary-tables": 218,
+    "benchmark-resources": 106,
     "unresolved-model-reports": 38
   },
   "knownIssues": [
@@ -264,11 +264,12 @@
       "benchmark": "robodojo",
       "model": "Spirit v1.5",
       "relation": "unresolved",
-      "reason": "The official adapter names a Spirit v1.5 report but still lists its arXiv identifier as TBD. The later Spirit v1.8 release cannot establish this checkpoint.",
+      "reason": "The implementation identifies the model family but no exact RoboDojo report is linked. Spirit v1.8 remains separate.",
       "sources": [
         "https://robodojo-benchmark.com/data/leaderboard.generated.json",
         "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spirit_v15/README.md",
-        "https://www.spirit-ai.com/en/research/spirit-v1-8"
+        "https://www.spirit-ai.com/en/research/spirit-v1-8",
+        "https://github.com/Spirit-AI-Team/spirit-v1.5"
       ]
     },
     {
@@ -302,7 +303,14 @@
       "benchmark": "robodojo",
       "model": "SenseNova-RoboRSI",
       "relation": "unresolved",
-      "reason": "The developer describes distinct Preview, 9B and 27B checkpoints. The exact board label cannot be assigned the 27B evaluation or earlier empirical study."
+      "reason": "The earlier technical report uses a different protocol. The board label does not identify the later 9B or 27B variant. Preserve the official exception.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
+        "https://github.com/OpenSenseNova/SenseNova-RoboRSI/blob/main/docs/sensenova-roborsi-27b.md",
+        "https://sensenova.ai/gpt-6/index.html",
+        "https://sensenova.ai/gpt-6/assets/docs/has_gpt-6_achieved_embodied_intelligence.pdf?v=20261127"
+      ]
     },
     {
       "benchmark": "robodojo",
@@ -557,9 +565,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-22",
-    "robodojo": "94 simulation and 14 real submissions checked. Ghost Bot has a protocol exception. The Riemann-RUA success rate follows the public JSON. UniWAVE remains a family match.",
-    "robotwin": "All 39 submissions, 50 tasks and 26 timeline entries match the saved source.",
-    "libero": "Checked the original benchmark and new primary results. Standard, delayed, subset and robustness evaluations remain separate. Community rows still require direct verification."
+    "checkedAt": "2026-12-23",
+    "robodojo": "All 94 simulation and 14 real rows match. The November 16 project entry confirms SenseNova scores without identifying the checkpoint. LongRua-Mech remains a paper-only comparison.",
+    "robotwin": "All 39 rows, tasks and timeline data match. Preserve clean-only transfer separately from full training.",
+    "libero": "Checked primary tables and original protocols. Separate live interruptions, memory, timing and selected perturbation subsets from standard evaluation."
   }
 }

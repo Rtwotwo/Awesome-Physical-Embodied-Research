@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-22. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-23. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -122,6 +122,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **How much of the task distribution was tested?** [HoloAgent-1](https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf) raises progress from 47.98 to 60.18 on five episodes per task across 42 tasks including Open. [MXI-RoboICL](https://arxiv.org/abs/2612.31854) reports 75.93 with four categories and 75.37 when zero-shot Open tasks enter the average. A shared benchmark name alone cannot align episode budgets or demonstration access.
 - **What information reaches the controller?** [GeoFirst](https://arxiv.org/abs/2612.29886) uses normalized depth during training. [DexPrism](https://arxiv.org/abs/2612.29869) distills a branch with recorded future visual latents. [Solis](https://arxiv.org/abs/2612.30630) updates predictions as observations arrive. For deployment, distinguish training targets from live inputs and report feedback frequency alongside success.
 - **Does extra time change the evaluation set?** [InfiniRUA](https://arxiv.org/abs/2612.32891) solves 56 of 80 matched instances and 74 of 106 during a ten-hour session. The first comparison fixes the attempts. The second also depends on throughput. [LeapBot-CE](https://arxiv.org/html/2612.13438v2) instead varies observation delay at a matched control interval.
+
+## December 23 evidence update
+
+- **Do the same tasks contribute to the mean?** [HoloAgent-1](https://arxiv.org/html/2612.35204v1) reports 51.18% success over five dimensions and 53.98% without Open. These means weight dimensions equally. Its earlier 210-episode subset uses five starts per task. [LongRua-Mech](https://arxiv.org/html/2612.36158) shows how changing aggregation alone moves success from 88.27% to 87.18% on the same 1,700 trials.
+- **What does the agent learn?** [Datum](https://arxiv.org/abs/2612.35146) starts with scripted reasoning and action examples. Forty additional reinforcement learning updates improve Long from 42.4% to 55.4%. [SIMON](https://arxiv.org/abs/2612.35514) instead transfers language context, tools and verified motion edits between tasks. [TreeHarness](https://arxiv.org/abs/2612.34417) changes search and retrieval around a frozen controller. State restoration must be reported separately.
+- **Which signals are available during execution?** [REARVIEW](https://arxiv.org/abs/2612.35153) selects a predicted latent frame without decoding pixels. [CoRe-WAM](https://arxiv.org/abs/2612.36925) generates future video before refining actions. [PLATO](https://arxiv.org/abs/2612.34276) separates geometric supervision from continuous context supplied to the policy at inference.
+- **What counts as successful interruption?** [LiveRUA](https://arxiv.org/abs/2612.34811) reports 100% goal-switch recall for its 27B planner and 55.8% success after the switch. [ForceDuplex](https://arxiv.org/abs/2612.36391) also monitors contact and revises motion on stalls. Detecting an event, bringing the robot to a stop and completing the revised instruction are separate tests.
 
 ## Evidence issues and follow-up
 

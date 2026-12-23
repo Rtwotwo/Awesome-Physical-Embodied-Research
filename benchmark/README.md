@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-22. This catalog covers **99 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-23. This catalog covers **106 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -43,6 +43,10 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [SynREACH](https://github.com/ntnu-arl/synreach) | 385 objects and four embodiments | Region intersection over union and body-part accuracy |
 | [LIBERO-Disturb](https://akonluse.github.io/diagnosis-guided-adaptive-recovery-website/) | 297 tasks with ten disturbance types | Success, alarm delay and recovery cost |
 | [RDUA-Bench](https://rdu-agent.github.io) | 100 tasks across 30 environments | Feasibility, task success, torque effort and module cost |
+| [RoboCha-40](https://ys-imtech.github.io/projects/EmbodiedStudio/) | 40 tasks across three difficulty levels | Task success and mean task score |
+| [DRIBench](https://zgca-hmi-lab.github.io/DRIBench/) | 30 tasks with Easy and Hard versions | Task success by difficulty |
+| [EmbodiGrade](https://arxiv.org/html/2612.34004) | 568 laboratory tasks and a separate work track | Success and progress |
+| [RoboVIF](https://robovif.github.io) | 22 task families grouped into twelve reporting groups | Task success and progress |
 
 ### Long-Horizon and Memory
 
@@ -64,6 +68,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboRSIBench](https://scalelab-evolve.github.io/roborsibench.github.io) | 30 tasks across 3 domains and 3 skill tiers | Single-attempt performance after practice |
 | [MOSAIC](https://yty101.github.io/mosaic/) | 7 tasks with annotated historical events | Task success and evidence retrieval |
 | [Flint](https://apple-aiml-research.github.io/ml-flint/) | 283 physical puzzles | Fraction of puzzles solved |
+| [HIDE](https://nanamma.github.io/HIDE-SEEK/) | 15 tasks in three groups | Task and category success |
 
 ### Embodied Navigation
 
@@ -88,6 +93,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [HumanoidDojo](https://humanoiddojo.github.io/) | 40 Main tasks, 4 Dex tasks, 8 Tac tasks, 4 Real tasks, and 2,800 demonstrations | Success and stage progress |
 | [LocoMan](https://zhutengjie.github.io/LocoMan_page/) | 121 tasks across 6 categories with 14,510 demonstrations | Task success or fraction of subgoals completed by category |
 | [WBC-Bench](https://wbc-agent.github.io/) | 240 trials across five task groups in Table I | Success, language model time, cost and steps |
+| [CoMeBench](https://ltjcherry.github.io/comebench/) | 20 tasks and about 2,800 trajectories over 40 hours | Task success, initial decision accuracy and progress |
 
 ### Simulation and Robustness
 
@@ -121,6 +127,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [WorldOlympiad 2.0](https://alibaba-damo-academy.github.io/WorldOlympiad/#v2) | 1,100 reference cases and 2,500 rollouts across five models | Physical faithfulness, geometric consistency and interaction fidelity |
 | [CHARM](https://arxiv.org/html/2612.30271) | 50 scenarios and 17 evaluated policies | Task completion and physical hazard |
 | [ESQA](https://github.com/liuli350/AgentRel3D) | 170,251 questions across eleven tasks | Question answering by reasoning task |
+| [LIBERO-Live](https://github.com/boss-server-ops/LiveRUA) | 40 tasks with five interaction conditions in Table 3 | Task success, interruption recall, false positives and latency |
 
 ### Household and Mobile Manipulation
 
@@ -1336,6 +1343,90 @@ Compares drone tracking with different prompts across seen and unseen scenes.
 
 [Source 1](https://arxiv.org/html/2612.31889) · [Source 2](https://arxiv.org/abs/2612.31889)
 
+### LIBERO-Live
+
+[Paper / report](https://arxiv.org/abs/2612.34811) · [Official code](https://github.com/boss-server-ops/LiveRUA) · benchmark
+
+Injects target shifts, stop commands, conversation and goal changes alongside a static reference.
+
+**Protocol.** Simulation
+
+**Limits.** Seed counts vary by planner and event. An interrupt can succeed even if the new goal fails.
+
+[Source 1](https://arxiv.org/html/2612.34811) · [Source 2](https://arxiv.org/abs/2612.34811)
+
+### RoboCha-40
+
+[Paper / report](https://arxiv.org/abs/2612.33569) · [Official code](https://github.com/YS-IMTech/EmbodiedStudio) · benchmark
+
+Tests reasoning, dynamic manipulation, precision and heterogeneous cooperation on generated tasks.
+
+**Protocol.** Embodied Studio
+
+**Limits.** The direct policy comparison covers only 29 tasks. Compare within the same task set.
+
+[Source 1](https://arxiv.org/html/2612.33569) · [Source 2](https://arxiv.org/abs/2612.33569)
+
+### DRIBench
+
+[Paper / report](https://arxiv.org/abs/2612.34176) · [Official code](https://github.com/ZGCA-HMI-Lab/DRIBench) · benchmark
+
+Tests independent, sequential and collaborative interactions. Easy-to-Hard uses 1,500 Easy demonstrations.
+
+**Protocol.** Two robots with a fixed expert partner
+
+**Limits.** A fixed expert partner reduces variation in partner behavior.
+
+[Source 1](https://arxiv.org/html/2612.34176) · [Source 2](https://arxiv.org/abs/2612.34176)
+
+### EmbodiGrade
+
+[Paper / report](https://arxiv.org/abs/2612.34004) · benchmark
+
+Evaluates zero-shot, few-shot and in-context transfer. Table 2 weights Lab at 30% and Real at 70%.
+
+**Protocol.** Lab and work scenarios
+
+**Limits.** The abstract states 50 work tasks while the text also lists 100. The precise work count requires clarification.
+
+[Source 1](https://arxiv.org/html/2612.34004) · [Source 2](https://arxiv.org/abs/2612.34004)
+
+### HIDE
+
+[Paper / report](https://arxiv.org/abs/2609.38886) · benchmark
+
+Tests repetition counting, historical state recall and execution progress when current observations are ambiguous.
+
+**Protocol.** Partially observable manipulation
+
+**Limits.** Separate the four physical transfer tasks from the controlled memory study.
+
+[Source 1](https://arxiv.org/html/2609.38886) · [Source 2](https://arxiv.org/abs/2609.38886)
+
+### RoboVIF
+
+[Paper / report](https://arxiv.org/abs/2612.35352) · [Official code](https://github.com/robovif/robovif) · benchmark
+
+Changes the mission or the environment to test which details of a demonstration the policy follows.
+
+**Protocol.** Manipulation with visual demonstrations
+
+**Limits.** The model agent receives ten cases per family. Other methods can use up to fifty cases per family and split.
+
+[Source 1](https://arxiv.org/html/2612.35352) · [Source 2](https://arxiv.org/abs/2612.35352)
+
+### CoMeBench
+
+[Paper / report](https://arxiv.org/abs/2612.36576) · benchmark
+
+Covers twelve general tasks, four memory tasks and four long-horizon tasks with multiview observations.
+
+**Protocol.** Physical G1-Dex1
+
+**Limits.** Table 3 uses ten physical trials per memory task. A correct decision can still lead to failed execution.
+
+[Source 1](https://arxiv.org/html/2612.36576) · [Source 2](https://arxiv.org/abs/2612.36576)
+
 ## Remaining exact-report gaps
 
 38 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
@@ -1356,10 +1447,10 @@ Compares drone tracking with different prompts across seen and unseen scenes.
 | robodojo | DeepSeek-Flash | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | GROOT-N1.7 | The current official README's Paper link points to GR00T N1 (2503.14734), not a dedicated N1.7 report. |
 | robodojo | GPT-5.5 | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
-| robodojo | Spirit v1.5 | The official adapter names a Spirit v1.5 report but still lists its arXiv identifier as TBD. The later Spirit v1.8 release cannot establish this checkpoint. |
+| robodojo | Spirit v1.5 | The implementation identifies the model family but no exact RoboDojo report is linked. Spirit v1.8 remains separate. |
 | robodojo | Q0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Era0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
-| robodojo | SenseNova-RoboRSI | The developer describes distinct Preview, 9B and 27B checkpoints. The exact board label cannot be assigned the 27B evaluation or earlier empirical study. |
+| robodojo | SenseNova-RoboRSI | The earlier technical report uses a different protocol. The board label does not identify the later 9B or 27B variant. Preserve the official exception. |
 | robodojo | JoyAI-VL | The official adapter README provides no paper. A RoboDojo implementation based on HexaShell is not an independent report. |
 | robodojo | Bagel-Robotics-1 | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Mibot-RUA | The preview repository matches 83.94 progress and 79.33% success across 34 tasks excluding Open. Its software citation does not establish an exact technical report. |

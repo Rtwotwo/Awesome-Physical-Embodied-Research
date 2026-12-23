@@ -1235,19 +1235,20 @@
     "paperId": null,
     "paper": null,
     "paperRelation": "unresolved",
-    "project": null,
+    "project": "https://github.com/Spirit-AI-Team/spirit-v1.5",
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The official adapter names a Spirit v1.5 report but still lists its arXiv identifier as TBD. The later Spirit v1.8 release cannot establish this checkpoint.",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": "The implementation identifies the model family but no exact RoboDojo report is linked. Spirit v1.8 remains separate.",
+    "method": "The developer distributes training code, model modules and a RoboChallenge runtime.",
+    "limits": "The implementation identifies the model family but no exact RoboDojo report is linked. Spirit v1.8 remains separate.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spirit_v15/README.md",
-      "https://www.spirit-ai.com/en/research/spirit-v1-8"
+      "https://www.spirit-ai.com/en/research/spirit-v1-8",
+      "https://github.com/Spirit-AI-Team/spirit-v1.5"
     ],
-    "verifiedAt": "2026-12-14"
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "robodojo:TinyVLA",
@@ -1493,15 +1494,17 @@
     "type": "agent-vla",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "The developer describes distinct Preview, 9B and 27B checkpoints. The exact board label cannot be assigned the 27B evaluation or earlier empirical study.",
-    "method": "Combines learned action proposals with agent-generated control programs.",
-    "limits": "Preserve the leaderboard label without inferring a parameter count or substituting a release-guide score.",
+    "unresolvedReason": "The earlier technical report uses a different protocol. The board label does not identify the later 9B or 27B variant. Preserve the official exception.",
+    "method": "The official November 16 release confirms 57.10 progress and 49.17% success on the Agent track excluding Open.",
+    "limits": "The earlier technical report uses a different protocol. The board label does not identify the later 9B or 27B variant. Preserve the official exception.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
-      "https://github.com/OpenSenseNova/SenseNova-RoboRSI/blob/main/docs/sensenova-roborsi-27b.md"
+      "https://github.com/OpenSenseNova/SenseNova-RoboRSI/blob/main/docs/sensenova-roborsi-27b.md",
+      "https://sensenova.ai/gpt-6/index.html",
+      "https://sensenova.ai/gpt-6/assets/docs/has_gpt-6_achieved_embodied_intelligence.pdf?v=20261127"
     ],
-    "verifiedAt": "2026-12-13"
+    "verifiedAt": "2026-12-23"
   },
   {
     "id": "robodojo:JoyAI-VL",

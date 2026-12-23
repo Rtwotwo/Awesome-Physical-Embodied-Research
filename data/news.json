@@ -294,7 +294,7 @@
     "paperId": "holoagent-1-2026",
     "title": "HoloAgent-1",
     "published": "2026-12",
-    "discovered": "2026-12-22",
+    "discovered": "2026-12-23",
     "type": "technical-report",
     "reportKind": "system-report",
     "url": "https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf",
@@ -303,7 +303,8 @@
     "dateType": "official-report-release",
     "sources": [
       "https://github.com/HorizonRobotics/HoloAgent",
-      "https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf"
+      "https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf",
+      "https://arxiv.org/html/2612.35204v1"
     ]
   },
   {
@@ -628,6 +629,24 @@
       "https://arxiv.org/abs/2610.27040",
       "https://github.com/DAXIAORobotics/ACE-Brain-0.6",
       "https://arxiv.org/pdf/2610.27040"
+    ]
+  },
+  {
+    "id": "industry-sensenova-astra-study-2026",
+    "paperId": "sensenova-astra-study-2026",
+    "title": "SenseNova embodied agent study",
+    "published": "2026-10",
+    "discovered": "2026-12-23",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://sensenova.ai/gpt-6/assets/docs/has_gpt-6_achieved_embodied_intelligence.pdf?v=20261127",
+    "summary": "Studies GPT-6-Astra as a planner across twelve benchmarks. The system combines frozen task guidance, action review and adaptive execution chunks.",
+    "company": "SenseTime / SenseNova",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://sensenova.ai/gpt-6/index.html",
+      "https://sensenova.ai/gpt-6/assets/docs/has_gpt-6_achieved_embodied_intelligence.pdf?v=20261127",
+      "https://github.com/OpenSenseNova/SenseNova-RoboRSI"
     ]
   },
   {
