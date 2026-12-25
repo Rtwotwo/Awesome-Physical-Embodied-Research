@@ -1,5 +1,24 @@
 [
   {
+    "id": "industry-2612-38163",
+    "paperId": "2612-38163",
+    "title": "Litchi",
+    "published": "2026-12-23",
+    "discovered": "2026-12-25",
+    "type": "technical-report",
+    "reportKind": "platform-report",
+    "url": "https://arxiv.org/pdf/2612.38163",
+    "summary": "Combines reusable physics solvers, task construction and policy evaluation in a multiscale simulator. Agents expand the simulator as they encounter new interactions.",
+    "company": "Litchi AI",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://litchibot.com/world",
+      "https://arxiv.org/pdf/2612.38163",
+      "https://arxiv.org/abs/2612.38163",
+      "https://litchibot.com/blogs/litchiworld.pdf"
+    ]
+  },
+  {
     "id": "industry-2612-28983",
     "paperId": "2612-28983",
     "title": "Pelican-Sim 2.0",
@@ -240,7 +259,7 @@
     "paperId": "2612-01893",
     "title": "KnowinAgent for RoboDojo",
     "published": "2026-12-01",
-    "discovered": "2026-12-20",
+    "discovered": "2026-12-25",
     "type": "technical-report",
     "reportKind": "system-report",
     "url": "https://arxiv.org/pdf/2612.01893",
@@ -250,7 +269,9 @@
     "sources": [
       "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
       "https://arxiv.org/pdf/2612.01893",
-      "https://arxiv.org/abs/2612.01893"
+      "https://arxiv.org/abs/2612.01893",
+      "https://arxiv.org/html/2612.01893v2",
+      "https://arxiv.org/pdf/2612.01893v1"
     ]
   },
   {

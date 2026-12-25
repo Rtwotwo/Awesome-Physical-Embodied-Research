@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-25",
   "coverage": {
     "robodojo-sim": 94,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 218,
-    "benchmark-resources": 106,
+    "libero-primary-tables": 244,
+    "benchmark-resources": 116,
     "unresolved-model-reports": 38
   },
   "knownIssues": [
@@ -146,6 +146,22 @@
         "https://r2si.worldscape.io/"
       ],
       "scope": "The October report names the exact system and includes Open in Table 4 (46.58 progress, 39.35% full success). The December Agent board excludes Open (45.93 progress, 37.31% full success)."
+    },
+    {
+      "model": "KnowinAgent-Uni Lite",
+      "paperId": "2612-01893",
+      "paper": "https://arxiv.org/abs/2612.01893",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
+        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
+        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/uni-lite/policy/KnowinAgent",
+        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
+        "https://arxiv.org/pdf/2612.01893",
+        "https://arxiv.org/html/2612.01893v2"
+      ],
+      "scope": "Version 2 names KARD-Uni Lite as KnowinAgent-Uni Lite. Table 2 confirms 85.45 progress and 83.69% success in Separate mode excluding Open. Tables 4 and 5 cover RSI only."
     }
   ],
   "remainingMappings": [
@@ -328,7 +344,13 @@
       "benchmark": "robodojo",
       "model": "Mibot-RUA",
       "relation": "unresolved",
-      "reason": "The preview repository matches 83.94 progress and 79.33% success across 34 tasks excluding Open. Its software citation does not establish an exact technical report."
+      "reason": "The board records 83.95 progress and 79.33% success excluding Open. The preview repository reports 83.94 and 79.33%. It does not identify an exact report. Preserve the official protocol exception.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Mibot_RUA/README.md",
+        "https://github.com/ffanyt/Mibot-RUA-Preview",
+        "https://github.com/ffanyt/Mibot-RUA-Preview/blob/main/CITATION.cff"
+      ]
     },
     {
       "benchmark": "robodojo",
@@ -511,21 +533,6 @@
     },
     {
       "benchmark": "robodojo",
-      "model": "KnowinAgent-Uni Lite",
-      "relation": "family_report",
-      "reason": "The Uni Lite release reports 85.45 progress and 83.69% success over 34 tasks and 1,700 episodes excluding Open. The available RSI report covers another harness. A dedicated Uni Lite report is pending.",
-      "sources": [
-        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-        "https://robodojo-benchmark.com/leaderboard?bench=sim",
-        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js",
-        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
-        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/uni-lite/policy/KnowinAgent",
-        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
-        "https://arxiv.org/pdf/2612.01893"
-      ]
-    },
-    {
-      "benchmark": "robodojo",
       "model": "Riemann-RUA",
       "relation": "unresolved",
       "reason": "No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open.",
@@ -565,9 +572,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-23",
-    "robodojo": "All 94 simulation and 14 real rows match. The November 16 project entry confirms SenseNova scores without identifying the checkpoint. LongRua-Mech remains a paper-only comparison.",
-    "robotwin": "All 39 rows, tasks and timeline data match. Preserve clean-only transfer separately from full training.",
-    "libero": "Checked primary tables and original protocols. Separate live interruptions, memory, timing and selected perturbation subsets from standard evaluation."
+    "checkedAt": "2026-12-25",
+    "robodojo": "All 94 simulation and 14 real rows match. KARD v2 identifies Uni Lite directly. The Mibot preview and official progress scores differ by 0.01.",
+    "robotwin": "All 39 rows, per-task scores and timeline data match. Separate clean-only training from mixed training, subsets and agent runs.",
+    "libero": "Checked primary tables. Separate full suites, Long, selected perturbations, non-reset switches and high-delay experiments."
   }
 }

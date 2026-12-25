@@ -1601,16 +1601,16 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "The preview repository matches 83.94 progress and 79.33% success across 34 tasks excluding Open. Its software citation does not establish an exact technical report.",
+    "unresolvedReason": "The board records 83.95 progress and 79.33% success excluding Open. The preview repository reports 83.94 and 79.33%. It does not identify an exact report. Preserve the official protocol exception.",
     "method": "Uses a coding agent with frozen task knowledge at evaluation time, color views and robot state.",
-    "limits": "The four-category simulation result excludes Open. The linked repository describes the Preview implementation and does not supply a version-specific report.",
+    "limits": "The board records 83.95 progress and 79.33% success excluding Open. The preview repository reports 83.94 and 79.33%. It does not identify an exact report. Preserve the official protocol exception.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Mibot_RUA/README.md",
       "https://github.com/ffanyt/Mibot-RUA-Preview",
       "https://github.com/ffanyt/Mibot-RUA-Preview/blob/main/CITATION.cff"
     ],
-    "verifiedAt": "2026-12-13"
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "robodojo:WorldScape Policy 2.5-Preview",
@@ -3520,14 +3520,14 @@
     "model": "KnowinAgent-Uni Lite",
     "paperId": "2612-01893",
     "paper": "https://arxiv.org/abs/2612.01893",
-    "paperRelation": "family_report",
+    "paperRelation": "exact_model_report",
     "project": "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
     "unresolvedReason": null,
     "method": "Uses a shared task-independent agent harness with optional preview videos across the four evaluated categories.",
-    "limits": "The Uni Lite release reports 85.45 progress and 83.69% success over 34 tasks and 1,700 episodes excluding Open. The available RSI report covers another harness. A dedicated Uni Lite report is pending.",
+    "limits": "Version 2 names KARD-Uni Lite as KnowinAgent-Uni Lite. Table 2 confirms 85.45 progress and 83.69% success in Separate mode excluding Open. Tables 4 and 5 cover RSI only.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
@@ -3535,9 +3535,10 @@
       "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo",
       "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/uni-lite/policy/KnowinAgent",
       "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi",
-      "https://arxiv.org/pdf/2612.01893"
+      "https://arxiv.org/pdf/2612.01893",
+      "https://arxiv.org/html/2612.01893v2"
     ],
-    "verifiedAt": "2026-12-20"
+    "verifiedAt": "2026-12-25"
   },
   {
     "id": "robodojo:Riemann-RUA",

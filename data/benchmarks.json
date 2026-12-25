@@ -2336,5 +2336,225 @@
       "https://arxiv.org/abs/2612.36576"
     ],
     "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "rua-arena",
+    "name": "RUA-Arena",
+    "category": "Manipulation and Generalization",
+    "track": "Robot-use agents",
+    "setting": "Four robots in eight simulated scenes",
+    "primaryMetric": "Success and time-aware transfer",
+    "homepage": "https://xwzhang221.github.io/RUA-Arena/",
+    "paper": "https://arxiv.org/abs/2612.37516",
+    "code": "https://github.com/xwzhang221/RUA-Arena",
+    "scale": "30 task families, 539 verified instances and 4,410 episodes",
+    "access": "See primary source",
+    "description": "Agents practice on development cases and freeze their accumulated skills before transfer to single and combined shifts.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 2 allocates 210 episodes to each pairing of seven harnesses and three models. Compare transfer within a base model and inference budget.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.37516",
+      "https://arxiv.org/abs/2612.37516"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "botbench",
+    "name": "BoTBench",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Whole-body programming",
+    "setting": "MuJoCo",
+    "primaryMetric": "Task completion under physical constraints",
+    "homepage": "https://jaraxxus-me.github.io/BoTBench/",
+    "paper": "https://arxiv.org/abs/2612.37604",
+    "code": null,
+    "scale": "20 task domains",
+    "access": "See primary source",
+    "description": "Agents compose movements for coupled geometric and dynamic constraints, tool use and non-prehensile interaction.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "BoTSys can revise programs after real executions. Distinguish repeated deployment from the simulation tests.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.37604",
+      "https://arxiv.org/abs/2612.37604"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "libero-goal-switch",
+    "name": "LIBERO-Goal-Switch",
+    "category": "Long-Horizon and Memory",
+    "track": "Revised instructions",
+    "setting": "Continuous simulation without resets",
+    "primaryMetric": "Target and instruction success rates",
+    "homepage": "https://geyi-fan.github.io/Talk2Switch/",
+    "paper": "https://arxiv.org/abs/2612.37610",
+    "code": null,
+    "scale": "308 switching configurations and 1,540 episodes",
+    "access": "See primary source",
+    "description": "A revised instruction arrives after a prescribed action prefix. An evaluator checks the new goal and constraints on earlier changes.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Goal completion alone can miss an instruction violation. Table 1 distinguishes executor training from changes to the agent.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.37610",
+      "https://arxiv.org/abs/2612.37610"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "audio-switch",
+    "name": "Audio-Switch",
+    "category": "Long-Horizon and Memory",
+    "track": "Spoken interaction",
+    "setting": "Spoken requests during manipulation",
+    "primaryMetric": "Interaction success rate",
+    "homepage": "https://geyi-fan.github.io/Talk2Switch/",
+    "paper": "https://arxiv.org/abs/2612.37610",
+    "code": null,
+    "scale": "370 cases across eight interaction types",
+    "access": "See primary source",
+    "description": "Tests task changes, answers about ongoing activity and other speech-driven interactions.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 2 compares systems sharing a controller separately from external systems. Correct answers need not entail manipulation success.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.37610",
+      "https://arxiv.org/abs/2612.37610"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "dexgauge",
+    "name": "DexGauge",
+    "category": "Manipulation and Generalization",
+    "track": "Tactile manipulation",
+    "setting": "Simulated LinkerHand L20",
+    "primaryMetric": "Task success and paired differences with and without touch",
+    "homepage": "https://github.com/linkerbot-org/DexGauge-Arena",
+    "paper": "https://arxiv.org/abs/2612.38303",
+    "code": "https://github.com/linkerbot-org/DexGauge",
+    "scale": "Seven tasks and 110 trial pairs in the sensor study",
+    "access": "See primary source",
+    "description": "Compares single-hand, two-hand and deformable object strategies using contact and visual evidence.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Removing touch from an existing controller and training a new controller without touch answer different questions.",
+    "protocolSources": [
+      "https://arxiv.org/pdf/2612.38303",
+      "https://arxiv.org/abs/2612.38303"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "ifroboeval",
+    "name": "IFRoboEval",
+    "category": "Manipulation and Generalization",
+    "track": "Instruction following",
+    "setting": "LIBERO simulation",
+    "primaryMetric": "Full instruction compliance and underlying task success",
+    "homepage": "https://arxiv.org/html/2612.38776",
+    "paper": "https://arxiv.org/abs/2612.38776",
+    "code": null,
+    "scale": "416 unique cases from 1,692 generated cases across 40 tasks",
+    "access": "See primary source",
+    "description": "Adds compositional and conditional requirements to distinguish reaching a goal from following all constraints.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Generated variants share base tasks. Treat them as related cases rather than independent skills.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.38776",
+      "https://arxiv.org/abs/2612.38776"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "cohub",
+    "name": "CoHuB",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Collaborative control",
+    "setting": "Egocentric simulation",
+    "primaryMetric": "Joint task success",
+    "homepage": "https://meat124.github.io/CoHuB/",
+    "paper": "https://arxiv.org/abs/2609.34782",
+    "code": null,
+    "scale": "Eight two-robot and two three-robot tasks",
+    "access": "See primary source",
+    "description": "Evaluates visuomotor coordination among multiple humanoids with individual views.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Team size and task identity change together. Success cannot be attributed to one controller in isolation.",
+    "protocolSources": [
+      "https://arxiv.org/html/2609.34782",
+      "https://arxiv.org/abs/2609.34782"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "wedex",
+    "name": "WEDex",
+    "category": "Real-World Evaluation",
+    "track": "Two-hand robot agents",
+    "setting": "Physical bimanual robot with five fingers per hand",
+    "primaryMetric": "Full success and human-judged step completion",
+    "homepage": "https://worldengine.ai/wedex/",
+    "paper": "https://arxiv.org/abs/2612.40532",
+    "code": "https://github.com/worldEngineDev/WEDex-Harness",
+    "scale": "33 tasks, seven models and 4,305 trials including ablations",
+    "access": "See primary source",
+    "description": "Agents operate the same hardware from three views and a state report. Human reviewers score each run against task rubrics.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The overall ranking uses 2,310 full-harness trials. The ablations cover a smaller core set. Wall-clock budgets include model response time.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.40532",
+      "https://arxiv.org/abs/2612.40532"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "awkn-mark",
+    "name": "AWKN-Mark",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Loco-manipulation",
+    "setting": "Simulated and physical EngineAI T800 Pro",
+    "primaryMetric": "Stage completion and whole-task performance",
+    "homepage": "https://engineai-robotics.github.io/Awaken",
+    "paper": "https://arxiv.org/abs/2612.41209",
+    "code": null,
+    "scale": "18 tasks, 62 scored stages and 1,800 teleoperated demonstrations",
+    "access": "See primary source",
+    "description": "Physical predicates advance instructions in long-horizon mobile manipulation and reveal which stage failed.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Hardware agreement is measured for the corresponding scenarios and robot. Partial stage credit differs from full completion.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.41209",
+      "https://arxiv.org/abs/2612.41209"
+    ],
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "bodyshift",
+    "name": "BodyShift",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Humanoid tracking under perturbations",
+    "setting": "Simulated hardware variations and external disturbances",
+    "primaryMetric": "Tracking success and joint jerk",
+    "homepage": "https://sorenshi.github.io/retone-project-page/",
+    "paper": "https://arxiv.org/abs/2612.38709",
+    "code": null,
+    "scale": "15,238 paired scenarios per tracker across five trackers",
+    "access": "See primary source",
+    "description": "Changes the body and external conditions to test a frozen motion tracker with and without impedance adaptation.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Section IV pairs the same perturbations across controllers. The five-tracker average does not estimate hardware reliability.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.38709",
+      "https://arxiv.org/abs/2612.38709"
+    ],
+    "verifiedAt": "2026-12-25"
   }
 ]

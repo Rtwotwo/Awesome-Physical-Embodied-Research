@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-25",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -2903,6 +2903,337 @@
       "details": {},
       "checkedAt": "2026-12-23",
       "protocol": "Pooled success across Long under seven perturbations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:worldrua-deepseek",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.38306",
+      "location": "Table 1",
+      "score": 71.4,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "Position perturbation on LIBERO-10 with rehearsal and active observations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:worldrua-opus",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.38306",
+      "location": "Table 1",
+      "score": 82.0,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "Position perturbation on LIBERO-10 with rehearsal and active observations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboharness-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.32016",
+      "location": "Table 2",
+      "score": 73.3,
+      "details": {
+        "spatial": 88,
+        "object": 86,
+        "goal": 77,
+        "long": 42
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "800 episodes across Task and Swap. Separate benchmark training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:regharness",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.33739",
+      "location": "Table 1",
+      "score": 87.8,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "158 of 180 paired trials over Object, Goal and Spatial. Position and Task shifts only. Includes camera extrinsics and depth.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:4dtac",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36281",
+      "location": "Table 1",
+      "score": 98.7,
+      "details": {
+        "spatial": 99,
+        "object": 99.8,
+        "goal": 99.2,
+        "long": 96.8
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "Contact inferred from visual geometry.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:4dtac",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36281",
+      "location": "Table 2",
+      "score": 92.3,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "The reported Total excludes original LIBERO.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:pipekv",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.37657",
+      "location": "Table 1",
+      "score": 96.45,
+      "details": {
+        "spatial": 95.6,
+        "object": 97.4,
+        "goal": 97.2,
+        "long": 95.6
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "Action generation with pipelined cache preparation.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:infogain",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.37219",
+      "location": "Table I",
+      "score": 97,
+      "details": {
+        "spatial": 98.9,
+        "object": 97.9,
+        "goal": 97.6,
+        "long": 93.7
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "128 visual tokens retained from 512.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:nudge-plus",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.38437",
+      "location": "Table I",
+      "score": 82.5,
+      "details": {
+        "spatial": 86.5,
+        "object": 91,
+        "goal": 89,
+        "long": 63.5
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "Pooled high-delay setting at 12 and 16 steps. 800 total episodes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:cf-vla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2604.24622",
+      "location": "Table 1",
+      "score": 96.5,
+      "details": {
+        "spatial": 98,
+        "object": 99.2,
+        "goal": 96.6,
+        "long": 92
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "Three billion parameters with two action generation stages.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:voxwam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.40194",
+      "location": "Table 1",
+      "score": 98.65,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "Aggregate from calibrated color inputs with estimated geometry.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:voxwam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.40194",
+      "location": "Table 1",
+      "score": 82.51,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "Full shifted suite. Table 4 uses a smaller ablation subset.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:origin-0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.40796",
+      "location": "Table 8",
+      "score": 78.1,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "Overall across seven perturbation types.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:intuit-spatial",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39582",
+      "location": "Table 5",
+      "score": 86.7,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "30 tasks per shift dimension. The compact model in Table 3 uses a different budget.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:eta0-all",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.40976",
+      "location": "Table 3",
+      "score": 88.5,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "The ten long tasks are included in the overall rate. The Pro evaluation spans five shifts.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:eta0-long",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.40976",
+      "location": "Table 3",
+      "score": 69,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "The ten long tasks are included in the overall rate. The Pro evaluation spans five shifts.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:eta0-all",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.40976",
+      "location": "Table 3",
+      "score": 82,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "The ten long tasks are included in the overall rate. The Pro evaluation spans five shifts.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:eta0-long",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.40976",
+      "location": "Table 3",
+      "score": 51.6,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "The ten long tasks are included in the overall rate. The Pro evaluation spans five shifts.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:at-rope-pi",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.37738",
+      "location": "Table 1",
+      "score": 97.4,
+      "details": {
+        "spatial": 98.8,
+        "object": 99.4,
+        "goal": 97.2,
+        "long": 94.2
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "Backbone-specific ordered action composition.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:at-rope-fast",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.37738",
+      "location": "Table 1",
+      "score": 98.6,
+      "details": {
+        "spatial": 98.2,
+        "object": 100,
+        "goal": 99,
+        "long": 97.2
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "Backbone-specific ordered action composition.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:at-rope-open",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.37738",
+      "location": "Table 1",
+      "score": 99.4,
+      "details": {
+        "spatial": 99.6,
+        "object": 99.4,
+        "goal": 99.8,
+        "long": 98.6
+      },
+      "checkedAt": "2026-12-25",
+      "protocol": "Backbone-specific ordered action composition.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-goal-switch:primary:shine",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.37610",
+      "location": "Table 1",
+      "score": 77.34,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "Instruction success requires all constraints. Target success alone is 85.06%.",
+      "metric": "Instruction success (%)"
+    },
+    {
+      "resultId": "libero:primary:marple-joint",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39169",
+      "location": "Table 1",
+      "score": 91,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "One policy across embodiments. Original suites only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:marple-joint",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39169",
+      "location": "Table 1",
+      "score": 79.4,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "One policy across embodiments. Shifted evaluation only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:marple-extra",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39169",
+      "location": "Table 1",
+      "score": 92.5,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "One policy across embodiments. Original suites only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:marple-extra",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39169",
+      "location": "Table 1",
+      "score": 80.3,
+      "details": {},
+      "checkedAt": "2026-12-25",
+      "protocol": "One policy across embodiments. Shifted evaluation only.",
       "metric": "Success (%)"
     }
   ]

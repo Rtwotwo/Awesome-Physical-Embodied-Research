@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-23. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-25. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -105,7 +105,7 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 ## December 20 evidence update
 
 - **Which part improves with experience?** [SCALPEL](https://arxiv.org/html/2612.23648) changes controller code and narrows verification to affected actions. [PCAT](https://arxiv.org/html/2612.21809) uses verified teacher demonstrations to train the student. [RoboEvo²](https://arxiv.org/html/2611.34675) combines both routes. On clean-to-randomized RoboTwin transfer the standalone policy reaches 77.5% and the hybrid reaches 87.4% with the same 5,000 generated examples.
-- **Which tasks enter the average?** [Native-RUA](https://arxiv.org/html/2612.28879) reports 61.7 progress and 52.9% success without Open. Including Open yields 59.8 and 51.3%. [KnowinAgent](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi) develops reusable skills in the RSI study. Its paired perturbation tests cannot identify the newer Uni Lite checkpoint.
+- **Which tasks enter the average?** [Native-RUA](https://arxiv.org/html/2612.28879) reports 61.7 progress and 52.9% success without Open. Including Open yields 59.8 and 51.3%. [KnowinAgent](https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/tree/rsi) develops reusable skills in the RSI study. [Version 2, Table 2](https://arxiv.org/html/2612.01893v2) identifies Uni Lite separately from those RSI tests.
 - **What does an efficiency claim measure?** [PEAR-Go](https://arxiv.org/html/2612.29072) cuts generated tokens per LIBERO episode from 58.8k to 13.0k while success changes from 73.4% to 76.5%. Context per turn is a separate measure. The training comparison also switches from H100 to B200 hardware.
 - **What information reaches the policy?** [Spotlight-WAM](https://arxiv.org/html/2612.22905) reports 88.0% with simulator masks and 85.2% with estimated grounding. [AMiND](https://arxiv.org/pdf/2612.24836) writes selected historical observations and region cues into memory during execution. [I-WAM](https://arxiv.org/html/2612.21000) uses interaction supervision in training and a human video as a prompt at deployment.
 
@@ -129,6 +129,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **What does the agent learn?** [Datum](https://arxiv.org/abs/2612.35146) starts with scripted reasoning and action examples. Forty additional reinforcement learning updates improve Long from 42.4% to 55.4%. [SIMON](https://arxiv.org/abs/2612.35514) instead transfers language context, tools and verified motion edits between tasks. [TreeHarness](https://arxiv.org/abs/2612.34417) changes search and retrieval around a frozen controller. State restoration must be reported separately.
 - **Which signals are available during execution?** [REARVIEW](https://arxiv.org/abs/2612.35153) selects a predicted latent frame without decoding pixels. [CoRe-WAM](https://arxiv.org/abs/2612.36925) generates future video before refining actions. [PLATO](https://arxiv.org/abs/2612.34276) separates geometric supervision from continuous context supplied to the policy at inference.
 - **What counts as successful interruption?** [LiveRUA](https://arxiv.org/abs/2612.34811) reports 100% goal-switch recall for its 27B planner and 55.8% success after the switch. [ForceDuplex](https://arxiv.org/abs/2612.36391) also monitors contact and revises motion on stalls. Detecting an event, bringing the robot to a stop and completing the revised instruction are separate tests.
+
+## December 25 evidence update
+
+- **What changes during practice?** [LoopRUA](https://arxiv.org/abs/2612.40549) revises programs, tools and memory with a fixed coding model. [RoboHarness-RL](https://arxiv.org/abs/2611.32016) updates the model with task rewards. [RUA-Arena](https://arxiv.org/abs/2612.37516) freezes acquired skills before testing transfer. Report the practice budget and what survives the freeze.
+- **How much time does the agent spend looking ahead?** [WorldRUA](https://arxiv.org/abs/2612.38306) rehearses programs and can request new views. With Opus 5.5 it reports 90.6% on RoboTwin at eight minutes per episode. Its 82% on LIBERO-PRO covers position shifts on Long alone. [GroundedRUA](https://arxiv.org/abs/2612.41331) instead diagnoses local execution failures. Its second-attempt result uses an additional trial.
+- **Which inputs reach the controller?** [VoxWAM](https://arxiv.org/abs/2612.40194) estimates geometry from calibrated color views and acts without decoding future frames. [4DTac](https://arxiv.org/abs/2612.36281) infers contact from visual geometry. [DexGauge](https://arxiv.org/abs/2612.38303) tests a different question by masking tactile signals or retraining without them.
+- **Did the agent follow the revised request?** [SHINE](https://arxiv.org/abs/2612.37610) with a fine-tuned π0.5 reaches the new target in 85.06% of trials and satisfies the full instruction in 77.34%. The 7.72 percentage point difference measures missed constraints under the same switching protocol.
 
 ## Evidence issues and follow-up
 
