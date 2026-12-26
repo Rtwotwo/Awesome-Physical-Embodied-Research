@@ -231,6 +231,171 @@
     "paperId": "2612-40194"
   },
   {
+    "id": "2612-41454",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41454",
+    "summary": "Pairs video and vision-language backbones with action experts of identical design. Standard W-WAM predicts future frames during training and acts directly on current observations at deployment.",
+    "backfill": false,
+    "paperId": "2612-41454"
+  },
+  {
+    "id": "2612-41448",
+    "title": "Motion World Models for Robot Control",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41448",
+    "summary": "Predicts appearance, geometry and motion together across tiled camera views. An action expert reads the internal features to generate a chunk in one pass.",
+    "backfill": false,
+    "paperId": "2612-41448"
+  },
+  {
+    "id": "2612-41439",
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41439",
+    "summary": "Links recurring observations of objects with activity events to evaluate reasoning about how a familiar place changes over time.",
+    "backfill": false,
+    "paperId": "2612-41439"
+  },
+  {
+    "id": "2612-41437",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41437",
+    "summary": "Trains a 27B robot-use agent with online rewards across seven simulators. Shared coordinates and action chunks support asynchronous exploration across ten embodiments.",
+    "backfill": false,
+    "paperId": "2612-41437"
+  },
+  {
+    "id": "2612-41434",
+    "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41434",
+    "summary": "Builds perception and grasping programs before seeing a task. During execution the agent replans one second of motion for 57 joints from camera images and joint measurements.",
+    "backfill": false,
+    "paperId": "2612-41434"
+  },
+  {
+    "id": "2612-41247",
+    "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41247",
+    "summary": "Includes a locomotion tracking policy inside whole-body trajectory optimization to generate interaction data that can be tracked.",
+    "backfill": false,
+    "paperId": "2612-41247"
+  },
+  {
+    "id": "2612-41243",
+    "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41243",
+    "summary": "Searches for feasible contact sequences and refines whole-body trajectories before accepting motor demonstrations through independent replay.",
+    "backfill": false,
+    "paperId": "2612-41243"
+  },
+  {
+    "id": "2612-41040",
+    "title": "Manicraft: Agentic Manipulation of Articulated Objects",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41040",
+    "summary": "Converts articulated assets and instructions into hand-object trajectories by selecting contacts and refining motion through simulation.",
+    "backfill": false,
+    "paperId": "2612-41040"
+  },
+  {
+    "id": "2612-41035",
+    "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.41035",
+    "summary": "Edits policy weights using paired clean and perturbed views, then tests transfer of either the editing rule or the resulting update to new tasks.",
+    "backfill": false,
+    "paperId": "2612-41035"
+  },
+  {
+    "id": "2612-40954",
+    "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.40954",
+    "summary": "Measures energy and delay from individual inference calls through task execution on server and edge hardware.",
+    "backfill": false,
+    "paperId": "2612-40954"
+  },
+  {
+    "id": "2612-40948",
+    "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.40948",
+    "summary": "Separates recorded robot behavior from visual context using Gaussian splatting to generate additional environments for policy training.",
+    "backfill": false,
+    "paperId": "2612-40948"
+  },
+  {
+    "id": "2612-40758",
+    "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.40758",
+    "summary": "Aligns first-person video with human whole-body and hand motion for an intermediate training phase before physical robot adaptation.",
+    "backfill": false,
+    "paperId": "2612-40758"
+  },
+  {
+    "id": "2612-40603",
+    "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.40603",
+    "summary": "Builds geometric relations between objects to propose actions and reduce reliance on visual shortcuts.",
+    "backfill": false,
+    "paperId": "2612-40603"
+  },
+  {
+    "id": "2612-40577",
+    "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.40577",
+    "summary": "Compiles a task family into a reusable specialist with separate interfaces for perception, retained state and control.",
+    "backfill": false,
+    "paperId": "2612-40577"
+  },
+  {
+    "id": "2612-40558",
+    "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+    "published": "2026-12-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.40558",
+    "summary": "Uses a frozen tactile encoder and small residual modules to adapt action features to contact. A surrogate objective guides training.",
+    "backfill": false,
+    "paperId": "2612-40558"
+  },
+  {
     "id": "2612-40345",
     "title": "Fast Touch Processing via Tactile Token Pruning",
     "published": "2026-12-23",
@@ -559,6 +724,28 @@
     "summary": "Prepares a replacement key and value cache before a navigation agent reaches its context limit so execution can continue through resets.",
     "backfill": false,
     "paperId": "2612-38133"
+  },
+  {
+    "id": "2612-39846",
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "published": "2026-12-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.39846",
+    "summary": "Evaluates whether a model can express measured scene geometry as executable three-dimensional programs from images.",
+    "backfill": false,
+    "paperId": "2612-39846"
+  },
+  {
+    "id": "2612-39739",
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "published": "2026-12-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.39739",
+    "summary": "Routes control through executable programs, learned policies and language reasoning. The Max configuration compiles skills and uses segmentation for joint control without runtime model calls.",
+    "backfill": false,
+    "paperId": "2612-39739"
   },
   {
     "id": "2612-37035",
@@ -935,6 +1122,17 @@
     "paperId": "2612-36153"
   },
   {
+    "id": "2612-38003",
+    "title": "Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds",
+    "published": "2026-12-22",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.38003",
+    "summary": "Simulates spatial audio and aligns it with visual observations and pose for sound-source and speaker reasoning.",
+    "backfill": false,
+    "paperId": "2612-38003"
+  },
+  {
     "id": "2612-35894",
     "title": "Pace Your Tokens: Efficient Embodied Search in Open-world Indoor Scenes",
     "published": "2026-12-21",
@@ -1309,6 +1507,28 @@
     "paperId": "2612-35884"
   },
   {
+    "id": "2612-35237",
+    "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+    "published": "2026-12-21",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.35237",
+    "summary": "Starts prediction from a noisy version of the present state and progressively refines proposed actions with future dynamics.",
+    "backfill": false,
+    "paperId": "2612-35237"
+  },
+  {
+    "id": "2612-35234",
+    "title": "Keep Moving, Robot",
+    "published": "2026-12-21",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.35234",
+    "summary": "Overlaps planning with motion by forecasting handoff states and correcting commands as new observations arrive. Motion blending reduces stops between targets.",
+    "backfill": false,
+    "paperId": "2612-35234"
+  },
+  {
     "id": "2612-32974",
     "title": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
     "published": "2026-12-20",
@@ -1494,6 +1714,17 @@
     "summary": "Tests direct and residual predictive adapters against a parameter-matched action head on paired robot policy executions.",
     "backfill": false,
     "paperId": "2612-31402"
+  },
+  {
+    "id": "2612-32277",
+    "title": "Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO",
+    "published": "2026-12-19",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.32277",
+    "summary": "Perturbs language and visual scenes separately to test what drives behavior in a fine-tuned manipulation policy.",
+    "backfill": false,
+    "paperId": "2612-32277"
   },
   {
     "id": "2612-31359",
@@ -2077,6 +2308,28 @@
     "summary": "An agent inspects images and sensor traces and directly revises policy weights after physical attempts without gradient updates.",
     "backfill": false,
     "paperId": "2612-29333"
+  },
+  {
+    "id": "2612-28589",
+    "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+    "published": "2026-12-17",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.28589",
+    "summary": "Combines human review with repeated offline-to-online learning to improve a humanoid kicking policy without motion-capture supervision.",
+    "backfill": false,
+    "paperId": "2612-28589"
+  },
+  {
+    "id": "2612-28251",
+    "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra",
+    "published": "2026-12-17",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.28251",
+    "summary": "Extracts contact constraints, support surfaces and intended outcomes from first-person video to generate object-centric simulation replays.",
+    "backfill": false,
+    "paperId": "2612-28251"
   },
   {
     "id": "2612-27471",
@@ -4433,6 +4686,17 @@
     "paperId": "2612-01138"
   },
   {
+    "id": "2612-02100",
+    "title": "UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing",
+    "published": "2026-12-01",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2612.02100",
+    "summary": "Evaluates complete unloading jobs through a simulation ledger that checks delivery, damage and disturbance using privileged state withheld from the controller.",
+    "backfill": true,
+    "paperId": "2612-02100"
+  },
+  {
     "id": "holoagent-1-2026",
     "title": "HoloAgent-1 Technical Report",
     "published": "2026-12",
@@ -4442,6 +4706,17 @@
     "summary": "A planner uses live observations, tool feedback and task memory to delegate manipulation, navigate and coordinate multiple robots. Offline review revises tools and control logic.",
     "backfill": false,
     "paperId": "holoagent-1-2026"
+  },
+  {
+    "id": "versal-2026",
+    "title": "Versal: Generalizable, Language-Steerable Control Across Every Robot",
+    "published": "2026-12",
+    "discovered": "2026-12-26",
+    "type": "technical-report",
+    "url": "https://latentversetech.com/assets/docs/versal_technical_report.pdf",
+    "summary": "Trains a dual-camera controller on public demonstrations with detailed language supervision. A shared tool-center-point action space supports different arms. A separate agent can plan and monitor subtasks asynchronously.",
+    "backfill": false,
+    "paperId": "versal-2026"
   },
   {
     "id": "2611-41643",
@@ -4598,6 +4873,17 @@
     "paperId": "2611-40749"
   },
   {
+    "id": "2611-40331",
+    "title": "Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations",
+    "published": "2026-11-30",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.40331",
+    "summary": "Uses demonstrations to search for executable visuomotor programs that run directly from visual observations.",
+    "backfill": true,
+    "paperId": "2611-40331"
+  },
+  {
     "id": "2611-39976",
     "title": "HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours",
     "published": "2026-11-29",
@@ -4651,6 +4937,17 @@
     "summary": "Builds reusable physical schemas from exploration in a multiphysics simulator with access to contact reactions and solver state.",
     "backfill": true,
     "paperId": "2611-39251"
+  },
+  {
+    "id": "2611-39816",
+    "title": "Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware",
+    "published": "2026-11-29",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.39816",
+    "summary": "Uses failures to revise both robot hardware and the programs that control it. The agent evaluates each modified design before making another change.",
+    "backfill": true,
+    "paperId": "2611-39816"
   },
   {
     "id": "2611-38632",
@@ -4719,6 +5016,39 @@
     "paperId": "2611-37676"
   },
   {
+    "id": "2611-37941",
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "published": "2026-11-27",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.37941",
+    "summary": "Compiles language instructions and scene evidence into a stateful potential field that steers action selection by a dexterous policy.",
+    "backfill": true,
+    "paperId": "2611-37941"
+  },
+  {
+    "id": "2611-37041",
+    "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+    "published": "2026-11-27",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.37041",
+    "summary": "Links later manipulation tasks to facts encountered during earlier tasks. The agent must recover past actions, incidental observations, evidence and recurring preferences.",
+    "backfill": true,
+    "paperId": "2611-37041"
+  },
+  {
+    "id": "2611-36808",
+    "title": "Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents",
+    "published": "2026-11-27",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.36808",
+    "summary": "Writes an executable model of task state and expected action effects. The agent uses prediction errors to detect unexpected disturbances and recover.",
+    "backfill": true,
+    "paperId": "2611-36808"
+  },
+  {
     "id": "2611-35609",
     "title": "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
     "published": "2026-11-26",
@@ -4728,6 +5058,17 @@
     "summary": "Predicts future semantics, depth and actions together. Appearance prediction supplies training supervision. Deployment retains color observations for semantic features and drops the color generation stream.",
     "backfill": true,
     "paperId": "2611-35609"
+  },
+  {
+    "id": "2611-36564",
+    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+    "published": "2026-11-26",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.36564",
+    "summary": "Expresses feasible actions in Lean and samples joint commands from verified action families. A new plan can incorporate feedback from execution.",
+    "backfill": true,
+    "paperId": "2611-36564"
   },
   {
     "id": "2611-34449",
@@ -5896,6 +6237,72 @@
     "paperId": "2611-33739"
   },
   {
+    "id": "2611-34671",
+    "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
+    "published": "2026-11-25",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.34671",
+    "summary": "Combines programmatic scene construction and generative rendering to produce robot demonstrations from aligned proxy and reference videos.",
+    "backfill": true,
+    "paperId": "2611-34671"
+  },
+  {
+    "id": "2611-34538",
+    "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
+    "published": "2026-11-25",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.34538",
+    "summary": "Changes instructions at different execution stages and tracks whether policies continue the prior goal after a revision.",
+    "backfill": true,
+    "paperId": "2611-34538"
+  },
+  {
+    "id": "2611-34328",
+    "title": "LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions",
+    "published": "2026-11-25",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.34328",
+    "summary": "Tests social judgment through both dialogue and robot behavior across simulated weeks of household interaction.",
+    "backfill": true,
+    "paperId": "2611-34328"
+  },
+  {
+    "id": "2611-34130",
+    "title": "WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics",
+    "published": "2026-11-25",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.34130",
+    "summary": "Uses human judgments to train an evaluator for six aspects of physical plausibility and instruction following in generated robot scenes.",
+    "backfill": true,
+    "paperId": "2611-34130"
+  },
+  {
+    "id": "2611-33915",
+    "title": "SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents",
+    "published": "2026-11-25",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.33915",
+    "summary": "Retains measured effects from earlier attempts and revises reusable procedures to adapt to new scene conditions.",
+    "backfill": true,
+    "paperId": "2611-33915"
+  },
+  {
+    "id": "2611-33560",
+    "title": "Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery",
+    "published": "2026-11-25",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.33560",
+    "summary": "Checks proposed explanations of physical failures before incorporating lessons into a shared skill library.",
+    "backfill": true,
+    "paperId": "2611-33560"
+  },
+  {
     "id": "2611-31822",
     "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
     "published": "2026-11-24",
@@ -5940,6 +6347,127 @@
     "paperId": "2611-32016"
   },
   {
+    "id": "2611-32813",
+    "title": "Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32813",
+    "summary": "Estimates a symbolic state and goal, plans a sequence of learned skills and corrects execution through observed feedback.",
+    "backfill": true,
+    "paperId": "2611-32813"
+  },
+  {
+    "id": "2611-32803",
+    "title": "MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32803",
+    "summary": "Changes the resources and reach available to a robot team while preserving the goal to test which members are necessary.",
+    "backfill": true,
+    "paperId": "2611-32803"
+  },
+  {
+    "id": "2611-32683",
+    "title": "DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32683",
+    "summary": "Tests whether cooperating mobile manipulators leave the world in a state the next robot can use, including physical handoffs.",
+    "backfill": true,
+    "paperId": "2611-32683"
+  },
+  {
+    "id": "2611-32579",
+    "title": "Follow-Bench 2.0: An End-to-End 3D Benchmark for Socially-Aware Robot Person Following",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32579",
+    "summary": "Evaluates person following under crowds, occlusion and distractors while coupling visual tracking to movement planning.",
+    "backfill": true,
+    "paperId": "2611-32579"
+  },
+  {
+    "id": "2611-32533",
+    "title": "Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32533",
+    "summary": "Allocates control between a reasoning agent and a learned policy as the task progresses. The agent can take over when execution stalls.",
+    "backfill": true,
+    "paperId": "2611-32533"
+  },
+  {
+    "id": "2611-32476",
+    "title": "ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32476",
+    "summary": "Derives tactile images and sparse and dense contact forces from a physics solver. A pose-aware policy integrates different numbers of tactile inputs.",
+    "backfill": true,
+    "paperId": "2611-32476"
+  },
+  {
+    "id": "2611-32238",
+    "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32238",
+    "summary": "Trains motor skills to make handoff states easier for a planning agent to reach and recognize. Exploration memory is frozen for evaluation.",
+    "backfill": true,
+    "paperId": "2611-32238"
+  },
+  {
+    "id": "2611-32233",
+    "title": "Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32233",
+    "summary": "Measures whether manipulation stays within time windows, responds before deadlines and meets throughput targets when inference delay counts.",
+    "backfill": true,
+    "paperId": "2611-32233"
+  },
+  {
+    "id": "2611-32152",
+    "title": "RoboProbe: Benchmarking Physical Plausibility of Robot World Models",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32152",
+    "summary": "Combines tracking, segmentation and geometric checks with targeted visual reasoning to detect physical violations in robot videos.",
+    "backfill": true,
+    "paperId": "2611-32152"
+  },
+  {
+    "id": "2611-32093",
+    "title": "MARGIN: A Risk-Aware Agent for Robot Program Refinement",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.32093",
+    "summary": "Uses the time remaining in the slowest successful rollout to identify brittle programs and prioritize repairs under a fixed execution budget.",
+    "backfill": true,
+    "paperId": "2611-32093"
+  },
+  {
+    "id": "2611-31894",
+    "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+    "published": "2026-11-24",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.31894",
+    "summary": "Builds a contact-rich simulator and a fixed evaluation criterion from one demonstration. Programs improve against that reference across embodiments.",
+    "backfill": true,
+    "paperId": "2611-31894"
+  },
+  {
     "id": "2611-31117",
     "title": "Self-Upgrading Embodied Agents",
     "published": "2026-11-23",
@@ -5971,6 +6499,83 @@
     "summary": "Combines local attention with recurrent states and persistent motion memory so new commands can guide long sequences without replaying the entire history.",
     "backfill": true,
     "paperId": "2611-29897"
+  },
+  {
+    "id": "2611-31205",
+    "title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
+    "published": "2026-11-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.31205",
+    "summary": "Schedules coding agents for robot components asynchronously while coordinating actions that depend on several components moving together.",
+    "backfill": true,
+    "paperId": "2611-31205"
+  },
+  {
+    "id": "2611-31201",
+    "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+    "published": "2026-11-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.31201",
+    "summary": "Varies prompts, planning, action representation and tool interfaces to test which choices improve a frontier model acting as a policy.",
+    "backfill": true,
+    "paperId": "2611-31201"
+  },
+  {
+    "id": "2611-31098",
+    "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+    "published": "2026-11-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.31098",
+    "summary": "Builds simulation scenes from limited views and revisits geometry and physics using execution feedback. The agent then generates training data and develops policies.",
+    "backfill": true,
+    "paperId": "2611-31098"
+  },
+  {
+    "id": "2611-31053",
+    "title": "ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation",
+    "published": "2026-11-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.31053",
+    "summary": "Uses interaction to organize related tasks and revise a shared agent harness without policy weight updates.",
+    "backfill": true,
+    "paperId": "2611-31053"
+  },
+  {
+    "id": "2611-30997",
+    "title": "Generalizing Robot-Use Agents via Multi-Teacher On-Policy Distillation",
+    "published": "2026-11-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.30997",
+    "summary": "Consolidates specialist robot-use agents through multi-teacher on-policy distillation across domains.",
+    "backfill": true,
+    "paperId": "2611-30997"
+  },
+  {
+    "id": "2611-30550",
+    "title": "Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero",
+    "published": "2026-11-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.30550",
+    "summary": "Delegates target selection and progress tracking to a reasoning model while keeping contact-rich execution in a frozen robot policy.",
+    "backfill": true,
+    "paperId": "2611-30550"
+  },
+  {
+    "id": "2611-30188",
+    "title": "Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution",
+    "published": "2026-11-23",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.30188",
+    "summary": "Learns a confidence estimate from internal action and video features. Low confidence triggers a slower reasoning system whose feedback can later be distilled.",
+    "backfill": true,
+    "paperId": "2611-30188"
   },
   {
     "id": "2611-27042",
@@ -6026,6 +6631,17 @@
     "summary": "Converts planner and policy navigation traces into action targets while retaining detours in context and masking their training loss.",
     "backfill": true,
     "paperId": "2611-16246"
+  },
+  {
+    "id": "2611-08946",
+    "title": "Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents",
+    "published": "2026-11-06",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.08946",
+    "summary": "Separates changes to a task solution from changes to the agent that proposes it. Each round retains candidates based on held-out validation.",
+    "backfill": true,
+    "paperId": "2611-08946"
   },
   {
     "id": "2611-04226",
@@ -6160,6 +6776,17 @@
     "paperId": "2609-38886"
   },
   {
+    "id": "2609-37181",
+    "title": "EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation",
+    "published": "2026-09-29",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2609.37181",
+    "summary": "Aligns human demonstrations to whole-body robot actions through kinematic correction and dynamics-aware refinement.",
+    "backfill": true,
+    "paperId": "2609-37181"
+  },
+  {
     "id": "2609-34782",
     "title": "CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration",
     "published": "2026-09-28",
@@ -6169,6 +6796,17 @@
     "summary": "Evaluates coordination among humanoids acting from individual egocentric views in a shared environment.",
     "backfill": true,
     "paperId": "2609-34782"
+  },
+  {
+    "id": "2609-22332",
+    "title": "AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation",
+    "published": "2026-09-16",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2609.22332",
+    "summary": "Predicts where interaction is possible using a scalar and a spatial heatmap associated with generated future observations.",
+    "backfill": true,
+    "paperId": "2609-22332"
   },
   {
     "id": "2609-15726",
@@ -6204,6 +6842,17 @@
     "paperId": "2608-27033"
   },
   {
+    "id": "2608-12860",
+    "title": "HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments",
+    "published": "2026-08-13",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2608.12860",
+    "summary": "Couples navigation decisions to physical locomotion through interchangeable path trackers across four humanoid embodiments.",
+    "backfill": true,
+    "paperId": "2608-12860"
+  },
+  {
     "id": "2608-12416",
     "title": "RoboSynChallenge: Mastering Real-World Dexterity via Generalizing Synthesized Manipulation Skills",
     "published": "2026-08-12",
@@ -6224,6 +6873,17 @@
     "summary": "A coding agent decomposes instructions into manipulation primitives, uses execution memory and selectively calls a frozen vision-language-action controller for local motion.",
     "backfill": true,
     "paperId": "2607-08448"
+  },
+  {
+    "id": "2606-17598",
+    "title": "MuseVLA: Adaptive Multimodal Sensing for Robotic Manipulation",
+    "published": "2026-06-16",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2606.17598",
+    "summary": "Selects a sensing modality and target from language and visual context before calling additional sensors on demand.",
+    "backfill": true,
+    "paperId": "2606-17598"
   },
   {
     "id": "2606-16533",
@@ -7337,6 +7997,17 @@
     "paperId": "2606-08962"
   },
   {
+    "id": "2606-00828",
+    "title": "RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes",
+    "published": "2026-05-30",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2606.00828",
+    "summary": "Separates changes in material, viewpoint, lighting and geometry to test visual robustness in physical robot scenes.",
+    "backfill": true,
+    "paperId": "2606-00828"
+  },
+  {
     "id": "2604-24622",
     "title": "CF-VLA: Efficient Coarse-to-Fine Action Generation for Vision-Language-Action Policies",
     "published": "2026-04-27",
@@ -7368,6 +8039,17 @@
     "summary": "Varies action phrasing and object descriptions independently while preserving the underlying manipulation goal. PRIDE weights paraphrases by linguistic difficulty.",
     "backfill": true,
     "paperId": "2603-28301"
+  },
+  {
+    "id": "2603-26320",
+    "title": "DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching",
+    "published": "2026-03-27",
+    "discovered": "2026-12-26",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2603.26320",
+    "summary": "Uses discrete flow matching to refine action tokens iteratively so earlier predictions can change as the trajectory develops.",
+    "backfill": true,
+    "paperId": "2603-26320"
   },
   {
     "id": "2603-11558",

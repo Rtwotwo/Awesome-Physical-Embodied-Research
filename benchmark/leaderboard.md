@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 244.
+Checked: 2026-12-26. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 270.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -82,7 +82,7 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
-| Ghost Bot | [72.12 Score / 64.58% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified. |
+| Ghost Bot | [72.12 Score / 64.58% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [The Harness](https://arxiv.org/abs/2612.39739) (family reference) | official-snapshot; Table 5 matches all four progress and success pairs for The Harness Max, seed 3. The authors link Ghost Bot to the framework but do not specify this exact submitted adapter. Keep the official exception for scripted dispatch and budget access. Open is excluded. |
 | HyperBrain-RSI | [89.7 Score / 86.13% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 | RPent-HarnessVLA | [76.85 Score / 71.81% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [Harness VLA](https://arxiv.org/abs/2607.08448) (family reference) | official-snapshot; Official asterisk for task-specific time budgets. The four-category Agent average excludes Open. The RPent paper describes the method family. Its exact December configuration is unverified. Previously listed as HarnessVLA. |
 | GO-3 Nano Preview | [61.95 Score / 56.71% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
@@ -105,7 +105,7 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
-| Riemann-RUA | [62.16 Score / 54.34% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open. |
+| Riemann-RUA | [62.16 Score / 54.34% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open. |
 | KnowinAgent-Uni Lite | [85.45 Score / 83.69% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [KnowinAgent for RoboDojo](https://arxiv.org/abs/2612.01893) | official-snapshot; Version 2 names KARD-Uni Lite as KnowinAgent-Uni Lite. Table 2 confirms 85.45 progress and 83.69% success in Separate mode excluding Open. Tables 4 and 5 cover RSI only. |
 | ActBridge v1.0 | [43.48 Score / 29.21% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
 | SOLVE-Base | [74.78 Score / 69.52% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [SOLVE](https://arxiv.org/abs/2611.34750) (family reference) | official-snapshot; The unstarred Base submission is distinct from the starred SOLVE entry. Table 1 in the family paper does not identify this exact configuration. |
@@ -373,6 +373,38 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | ORIGIN-0 | [27.07 Score / 21.75% SR](https://arxiv.org/html/2612.40796) | [ORIGIN-0](https://arxiv.org/abs/2612.40796) | primary-table-checked; Checked Table 10. Five dimensions including Open. Table 10 places success before progress. No official submission inferred. |
+
+### Primary · Five dimensions
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RUA-R1 · Stage 2 | [16 Score / 13.7% SR](https://arxiv.org/html/2612.41437) | [RUA-R1](https://arxiv.org/abs/2612.41437) | primary-table-checked; Checked Table 14. 270 episodes with seed 0 and held-out layouts 20 to 24. Macro average includes Open. Uses calibrated depth. |
+
+### Primary · Task-weighted subset
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Boundary-Aware Policy Learning | [69.2% · 26 tasks](https://arxiv.org/html/2611.32238) | [Boundary-Aware Policy Learning](https://arxiv.org/abs/2611.32238) | primary-table-checked; Checked Table 1 and Table S1. Generalization, Memory and Open only. Uses randomized layouts on generalization tasks. |
+| Next-Manip | [67.88 Score / 59.58% SR](https://arxiv.org/html/2611.32533) | [Next-Manip](https://arxiv.org/abs/2611.32533) | primary-table-checked; Checked Tables 1 and 2. 20 trials per task. The policy and planner share control. |
+
+### Primary · Five attempts
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SEEK · execution knowledge | [80.8 Score / 76.2% SR](https://arxiv.org/html/2611.33915) | [SEEK · execution knowledge](https://arxiv.org/abs/2611.33915) | primary-table-checked; Checked Table 2. Includes Open with five attempts and no demonstrations. Distinct from the official Agent protocol. |
+
+### Primary · Non-Open tasks
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| The Harness · Fast | [45.35 Score / 37.95% SR](https://arxiv.org/html/2612.39739) | [The Harness](https://arxiv.org/abs/2612.39739) | primary-table-checked; Checked Table 5. Four dimensions excluding Open. Lower-cost configuration evaluated on the same task set. |
+| The Harness · Max | [72.12 Score / 64.58% SR](https://arxiv.org/html/2612.39739) | [The Harness](https://arxiv.org/abs/2612.39739) | primary-table-checked; Checked Table 5. Four dimensions excluding Open. Compiled skill programs with SAM 3 and joint control, seed 3. |
+
+### Primary · Frozen controller
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| ReWeave | [63.43 Score / 58.25% SR](https://arxiv.org/html/2611.31053) | [ReWeave](https://arxiv.org/abs/2611.31053) | primary-table-checked; Checked Table 2. 42 tasks with Open included. The agent uses a frozen controller, three calibrated RGB-D cameras and a revised harness. Separate from the four-dimension official Agent protocol. |
 
 ## RoboTwin 2.0
 
@@ -1014,6 +1046,11 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | ORIGIN-0 | [73.69% · Clean and Randomized](https://arxiv.org/html/2612.40796) | [ORIGIN-0](https://arxiv.org/abs/2612.40796) | primary-table-checked; Checked Table 9. 1.3B policy trained jointly on clean demonstrations across 50 tasks. |
 | RoboHarness-RL · 9B | [38% · Randomized only](https://arxiv.org/html/2611.32016) | [RoboHarness-RL](https://arxiv.org/abs/2611.32016) | primary-table-checked; Checked Table 3. LiteHarness trained on clean scenes only. Each split has 250 episodes. |
+| Pixel Code Policy | [78.24% · Clean only](https://arxiv.org/html/2611.40331) | [Pixel Code Policy](https://arxiv.org/abs/2611.40331) | primary-table-checked; Checked Table III. 100 expert-feasible scenes per task for all 50 tasks. No randomized evaluation in this table. |
+| JiL · Fast-WAM | [74.5% · Clean and Randomized](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. 50 tasks. Conditional agent assistance, 30% agent setting. |
+| JiL · LingBot-VA | [84.1% · Clean and Randomized](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. 50 tasks. Conditional agent assistance, 30% agent setting. |
+| JiL · Fast-WAM · standalone | [63.4% · Clean and Randomized](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. 50 tasks. Consolidated controller, no agent calls. |
+| JiL · LingBot-VA · standalone | [75.5% · Clean and Randomized](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. 50 tasks. Consolidated controller, no agent calls. |
 
 ### Primary · Calibrated views
 
@@ -1035,6 +1072,26 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | AT-RoPE · π0.5 | [59.5% · Clean and Randomized](https://arxiv.org/html/2612.37738) | [AT-RoPE](https://arxiv.org/abs/2612.37738) | primary-table-checked; Checked Table 3. Clean training with randomized transfer. Keep separate from mixed training. |
 | AT-RoPE · Fast-WAM | [41.7% · Clean and Randomized](https://arxiv.org/html/2612.37738) | [AT-RoPE](https://arxiv.org/abs/2612.37738) | primary-table-checked; Checked Table 3. Clean training with randomized transfer. Keep separate from mixed training. |
 | AT-RoPE · OpenWAM-α | [69.9% · Clean and Randomized](https://arxiv.org/html/2612.37738) | [AT-RoPE](https://arxiv.org/abs/2612.37738) | primary-table-checked; Checked Table 3. Clean training with randomized transfer. Keep separate from mixed training. |
+
+### Primary · Cross-simulator agent
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RUA-R1 · Stage 2 | [75.9% · Randomized only](https://arxiv.org/html/2612.41437) | [RUA-R1](https://arxiv.org/abs/2612.41437) | primary-table-checked; Checked Table 2. 50 tasks, 249 valid episodes out of 250. One simulator timeout excluded. Horizon of 100 turns. |
+
+### Primary · Matched backbones study
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| W-WAM | [91.91% · Clean and Randomized](https://arxiv.org/html/2612.41454) | [W-WAM and Q-VLA](https://arxiv.org/abs/2612.41454) | primary-table-checked; Checked Table 2. Matched demonstrations, training schedule and action expert design. Future supervision at training only. 50 tasks with 100 episodes per task under each condition. Joint training on 50 clean and 500 randomized demonstrations per task. |
+| Q-VLA | [89.06% · Clean and Randomized](https://arxiv.org/html/2612.41454) | [W-WAM and Q-VLA](https://arxiv.org/abs/2612.41454) | primary-table-checked; Checked Table 2. Matched demonstrations, training schedule and action expert design. Qwen3-VL-8B backbone. 50 tasks with 100 episodes per task under each condition. Joint training on 50 clean and 500 randomized demonstrations per task. |
+
+### Primary · Clean-only exploration
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Boundary-Aware Policy Learning | [95.6% · Clean](https://arxiv.org/html/2611.32238) | [Boundary-Aware Policy Learning](https://arxiv.org/abs/2611.32238) | primary-table-checked; Checked Table 1. Data collection and exploration use clean scenes. Memory remains frozen at evaluation. |
+| Boundary-Aware Policy Learning | [98.4% · Randomized](https://arxiv.org/html/2611.32238) | [Boundary-Aware Policy Learning](https://arxiv.org/abs/2611.32238) | primary-table-checked; Checked Table 1. Data collection and exploration use clean scenes. Memory remains frozen at evaluation. |
 
 ## LIBERO
 
@@ -1801,6 +1858,31 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | MARPLE · 9B Joint | [91% · Four suites](https://arxiv.org/html/2612.39169) | [MARPLE](https://arxiv.org/abs/2612.39169) | primary-table-checked; Checked Table 1. One policy across embodiments. Original suites only. |
 | MARPLE · 9B Joint + More Data | [92.5% · Four suites](https://arxiv.org/html/2612.39169) | [MARPLE](https://arxiv.org/abs/2612.39169) | primary-table-checked; Checked Table 1. One policy across embodiments. Original suites only. |
 
+### Primary · Seven simulators
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RUA-R1 · Stage 2 | [89% · Four suites](https://arxiv.org/html/2612.41437) | [RUA-R1](https://arxiv.org/abs/2612.41437) | primary-table-checked; Checked Table 2. 200 episodes across four suites. Five starts per task at indices 40 to 44. Calibrated RGB-D with segmentation. |
+
+### Primary · Matched backbones study
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| W-WAM | [97.3% · Four suites](https://arxiv.org/html/2612.41454) | [W-WAM and Q-VLA](https://arxiv.org/abs/2612.41454) | primary-table-checked; Checked Table 1. Matched demonstrations, training schedule and action expert design. Future supervision at training only. |
+| Q-VLA | [96.25% · Four suites](https://arxiv.org/html/2612.41454) | [W-WAM and Q-VLA](https://arxiv.org/abs/2612.41454) | primary-table-checked; Checked Table 1. Matched demonstrations, training schedule and action expert design. Qwen3-VL-8B backbone. |
+
+### Primary · Current-state initialization
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CPAR | [98.1% · Four suites](https://arxiv.org/html/2612.35237) | [CPAR](https://arxiv.org/abs/2612.35237) | primary-table-checked; Checked Table 1. The paper reports a four-suite average with no large-scale embodied pretraining. |
+
+### Primary · Discrete flow
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DFM-VLA | [98% · Four suites](https://arxiv.org/html/2603.26320) | [DFM-VLA](https://arxiv.org/abs/2603.26320) | primary-table-checked; Checked Table 2. Full model with iterative token refinement. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -1970,6 +2052,7 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | RoboHarness-RL · 9B | [73.3% · Four suites](https://arxiv.org/html/2611.32016) | [RoboHarness-RL](https://arxiv.org/abs/2611.32016) | primary-table-checked; Checked Table 2. 800 episodes across Task and Swap. Separate benchmark training. |
+| Robo-MOPD | [72.9% · Four suites](https://arxiv.org/html/2611.30997) | [Robo-MOPD](https://arxiv.org/abs/2611.30997) | primary-table-checked; Checked Table S4. Round 8 consolidation across two domains. 800 manipulation episodes, separate from the kitchen evaluation. |
 
 ### Primary · Verifier and auditor
 
@@ -1983,6 +2066,48 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | ETA0 | [82% · All evaluated tasks](https://arxiv.org/html/2612.40976) | [ETA0](https://arxiv.org/abs/2612.40976) | primary-table-checked; Checked Table 3. The ten long tasks are included in the overall rate. The Pro evaluation spans five shifts. |
 | ETA0 | [51.6% · Long only](https://arxiv.org/html/2612.40976) | [ETA0](https://arxiv.org/abs/2612.40976) | primary-table-checked; Checked Table 3. The ten long tasks are included in the overall rate. The Pro evaluation spans five shifts. |
+
+### Primary · Seven simulators
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RUA-R1 · Stage 2 | [88.3% · Four axes](https://arxiv.org/html/2612.41437) | [RUA-R1](https://arxiv.org/abs/2612.41437) | primary-table-checked; Checked Tables 2 and 6. 780 episodes on 156 valid tasks. Four empty initial-state arrays excluded. Appearance, spatial swap, language and task shifts. Up to four actions per call and 100 turns. |
+
+### Primary · Matched backbones study
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| W-WAM | [43.55% · Five categories](https://arxiv.org/html/2612.41454) | [W-WAM and Q-VLA](https://arxiv.org/abs/2612.41454) | primary-table-checked; Checked Table 5. Matched demonstrations, training schedule and action expert design. Future supervision at training only. Object, Swap, Language, Task and Environment. |
+| Q-VLA | [34.47% · Five categories](https://arxiv.org/html/2612.41454) | [W-WAM and Q-VLA](https://arxiv.org/abs/2612.41454) | primary-table-checked; Checked Table 5. Matched demonstrations, training schedule and action expert design. Qwen3-VL-8B backbone. Object, Swap, Language, Task and Environment. |
+
+### Primary · Current-state initialization
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CPAR | [50.3% · Four categories](https://arxiv.org/html/2612.35237) | [CPAR](https://arxiv.org/abs/2612.35237) | primary-table-checked; Checked Table 2. Object, position, semantic and task perturbations. Position alone is 0.6%. |
+
+### Primary · Lean action families
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LEAP · Open loop | [61.5% · Four suites](https://arxiv.org/html/2611.36564) | [LEAP](https://arxiv.org/abs/2611.36564) | primary-table-checked; Checked Table 2. Claude Opus 5.5, 50 instances per suite. Open loop execution. |
+| LEAP · One replan | [95% · Four suites](https://arxiv.org/html/2611.36564) | [LEAP](https://arxiv.org/abs/2611.36564) | primary-table-checked; Checked Table 2. Claude Opus 5.5, 50 instances per suite. One replan execution. |
+
+### Primary · Position and task
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| MARGIN · 6 categories | [99.1% · Three suites](https://arxiv.org/html/2611.32093) | [MARGIN](https://arxiv.org/abs/2611.32093) | primary-table-checked; Checked Table 1. Position and task changes. Excludes Long.Risk-based program selection with a fixed budget. |
+| MARGIN · 8 categories | [98.2% · Four suites](https://arxiv.org/html/2611.32093) | [MARGIN](https://arxiv.org/abs/2611.32093) | primary-table-checked; Checked Table 1. Position and task changes. Includes Long.Risk-based program selection with a fixed budget. |
+| ReWeave · 6 categories | [99.5% · Three suites](https://arxiv.org/html/2611.31053) | [ReWeave](https://arxiv.org/abs/2611.31053) | primary-table-checked; Checked Table 1. Position and task changes. Excludes Long. Frozen policy with calibrated depth and revised task programs. |
+| ReWeave · 8 categories | [98.75% · Four suites](https://arxiv.org/html/2611.31053) | [ReWeave](https://arxiv.org/abs/2611.31053) | primary-table-checked; Checked Table 1. Position and task changes. Includes Long. Frozen policy with calibrated depth and revised task programs. |
+| Skeptic · Qwen3.8-27B | [78.3% · Eight categories](https://arxiv.org/html/2611.33560) | [Skeptic](https://arxiv.org/abs/2611.33560) | primary-table-checked; Checked Table 1. 80 tasks with 50 held-out seeds per task. Mean over eight columns. |
+
+### Primary · Undisturbed evaluation
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Predictive Code Worlds | [89.4% · 80 tasks](https://arxiv.org/html/2611.36808) | [Predictive Code Worlds](https://arxiv.org/abs/2611.36808) | primary-table-checked; Checked Table 1. Qwen3.8-Flash with self-improvement. Held-out seeds without additional disturbance. |
 
 ## LIBERO-Plus
 
@@ -2274,6 +2399,34 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | MARPLE · 9B Joint | [79.4% · Seven shifts](https://arxiv.org/html/2612.39169) | [MARPLE](https://arxiv.org/abs/2612.39169) | primary-table-checked; Checked Table 1. One policy across embodiments. Shifted evaluation only. |
 | MARPLE · 9B Joint + More Data | [80.3% · Seven shifts](https://arxiv.org/html/2612.39169) | [MARPLE](https://arxiv.org/abs/2612.39169) | primary-table-checked; Checked Table 1. One policy across embodiments. Shifted evaluation only. |
 
+### Primary · Matched backbones study
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| W-WAM | [71.05% · Seven shifts](https://arxiv.org/html/2612.41454) | [W-WAM and Q-VLA](https://arxiv.org/abs/2612.41454) | primary-table-checked; Checked Table 4. Matched demonstrations, training schedule and action expert design. Future supervision at training only. Seven perturbation categories. |
+| Q-VLA | [64.62% · Seven shifts](https://arxiv.org/html/2612.41454) | [W-WAM and Q-VLA](https://arxiv.org/abs/2612.41454) | primary-table-checked; Checked Table 4. Matched demonstrations, training schedule and action expert design. Qwen3-VL-8B backbone. Seven perturbation categories. |
+
+### Primary · Current-state initialization
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CPAR | [78.2% · Seven shifts](https://arxiv.org/html/2612.35237) | [CPAR](https://arxiv.org/abs/2612.35237) | primary-table-checked; Checked Table 1. Seven perturbation categories. |
+
+### Primary · Discrete flow
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DFM-VLA | [77.8% · Seven shifts](https://arxiv.org/html/2603.26320) | [DFM-VLA](https://arxiv.org/abs/2603.26320) | primary-table-checked; Checked Table 2. The total uses the full model, distinct from the ablation without MAAT. |
+
+### Primary · Confidence calibration
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| JiL · Fast-WAM | [81.4% · Seven shifts](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. All suites under seven perturbation families. Conditional agent assistance, 30% agent setting. |
+| JiL · LingBot-VA | [88.3% · Seven shifts](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. All suites under seven perturbation families. Conditional agent assistance, 30% agent setting. |
+| JiL · Fast-WAM · standalone | [71.6% · Seven shifts](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. All suites under seven perturbation families. Consolidated controller, no agent calls. |
+| JiL · LingBot-VA · standalone | [82.6% · Seven shifts](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. All suites under seven perturbation families. Consolidated controller, no agent calls. |
+
 ## RMBench
 
 ### Primary · Hierarchical visual and action memory
@@ -2349,6 +2502,12 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | PRIME | [46.4% · Default protocol](https://arxiv.org/html/2612.33800) | [PRIME](https://arxiv.org/abs/2612.33800) | primary-table-checked; Checked Table 2. Default protocol. No training on this benchmark. Original tool set. |
 | PRIME + tools | [51.7% · Default protocol](https://arxiv.org/html/2612.33800) | [PRIME](https://arxiv.org/abs/2612.33800) | primary-table-checked; Checked Table 2. Default protocol. No training on this benchmark. Additional tools supplied at test time. |
+
+### Primary · Seven simulators
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RUA-R1 · Stage 2 | [66.7% · All tiers](https://arxiv.org/html/2612.41437) | [RUA-R1](https://arxiv.org/abs/2612.41437) | primary-table-checked; Checked Table 14. Task success across difficulty tiers. Native subgoal score is 78.7. |
 
 ## LIBERO-Occ
 
@@ -2536,6 +2695,32 @@ Checked: 2026-12-25. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | Neon | [15.5% · 33 tasks](https://arxiv.org/html/2612.40532) | [WEDex](https://arxiv.org/abs/2612.40532) (benchmark study) | primary-table-checked; Checked Table 2. 51 of 330 physical trials succeeded. Human-rated step completion was 33.5%. |
 | Opus 5.5 | [9.1% · 33 tasks](https://arxiv.org/html/2612.40532) | [WEDex](https://arxiv.org/abs/2612.40532) (benchmark study) | primary-table-checked; Checked Table 2. 30 of 330 physical trials succeeded. Human-rated step completion was 20.6%. |
 | Carbon | [4.8% · 33 tasks](https://arxiv.org/html/2612.40532) | [WEDex](https://arxiv.org/abs/2612.40532) (benchmark study) | primary-table-checked; Checked Table 2. 16 of 330 physical trials succeeded. Human-rated step completion was 14%. |
+
+## VersalScope
+
+### Primary · Pretrained · success
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Versal · ARX X5 | [16.1% · ARX X5 · all instructions](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | primary-table-checked; Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 1080 trials. Instruction following scores the trajectory. Success checks task completion. |
+| Versal · Franka 2F-85 | [8.9% · Franka 2F-85 · all instructions](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | primary-table-checked; Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 360 trials. Instruction following scores the trajectory. Success checks task completion. |
+| Versal · Tianji Marvin | [7.5% · Tianji Marvin · all instructions](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | primary-table-checked; Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 360 trials. Instruction following scores the trajectory. Success checks task completion. |
+
+### Primary · Pretrained · instruction
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Versal · ARX X5 | [23 Instruction following (0–100) · ARX X5 · all instructions](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | primary-table-checked; Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 1080 trials. Instruction following scores the trajectory. Success checks task completion. |
+| Versal · Franka 2F-85 | [16.9 Instruction following (0–100) · Franka 2F-85 · all instructions](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | primary-table-checked; Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 360 trials. Instruction following scores the trajectory. Success checks task completion. |
+| Versal · Tianji Marvin | [17.1 Instruction following (0–100) · Tianji Marvin · all instructions](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) | primary-table-checked; Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 360 trials. Instruction following scores the trajectory. Success checks task completion. |
+
+## RoboLab-Dex
+
+### Primary · Default instructions
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| ProDigi | [91.7% · 120 tasks](https://arxiv.org/html/2612.41434) | [ProDigi](https://arxiv.org/abs/2612.41434) | primary-table-checked; Checked Table 1. 110 of 120 tasks with Proception 1. The authors separately report 113 after scoring corrections. The standard single-arm setup is different. |
 
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
@@ -2726,8 +2911,8 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | SOLVE-Base | family_report | [Paper / report](https://arxiv.org/abs/2611.34750) |
 | robodojo | ActBridge v1.0 | unresolved | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
 | robodojo | KnowinAgent-Uni Lite | exact_model_report | [Paper / report](https://arxiv.org/abs/2612.01893) |
-| robodojo | Riemann-RUA | unresolved | No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open. |
-| robodojo | Ghost Bot | unresolved | Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified. |
+| robodojo | Riemann-RUA | unresolved | The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open. |
+| robodojo | Ghost Bot | family_report | [Paper / report](https://arxiv.org/abs/2612.39739) |
 | robodojo | UniWAVE | family_report | [Paper / report](https://arxiv.org/abs/2612.11656) |
 
 [Structured results](../data/leaderboard.json) · [Model registry](../data/model-registry.json) · [Official snapshots](../data/leaderboard-sources/) · [Verification audit](../data/benchmark-audit.json)

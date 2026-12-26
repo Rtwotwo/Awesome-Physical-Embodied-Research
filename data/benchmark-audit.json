@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "coverage": {
     "robodojo-sim": 94,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 244,
-    "benchmark-resources": 116,
-    "unresolved-model-reports": 38
+    "libero-primary-tables": 270,
+    "benchmark-resources": 135,
+    "unresolved-model-reports": 37
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -535,7 +535,7 @@
       "benchmark": "robodojo",
       "model": "Riemann-RUA",
       "relation": "unresolved",
-      "reason": "No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open.",
+      "reason": "The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open.",
       "sources": [
         "https://robodojo-benchmark.com/data/leaderboard.generated.json",
         "https://robodojo-benchmark.com/leaderboard?bench=sim",
@@ -547,14 +547,17 @@
     {
       "benchmark": "robodojo",
       "model": "Ghost Bot",
-      "relation": "unresolved",
-      "reason": "Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified.",
+      "relation": "family_report",
+      "reason": "Table 5 matches all four progress and success pairs for The Harness Max, seed 3. The authors link Ghost Bot to the framework but do not specify this exact submitted adapter. Keep the official exception for scripted dispatch and budget access. Open is excluded.",
       "sources": [
         "https://robodojo-benchmark.com/data/leaderboard.generated.json",
         "https://robodojo-benchmark.com/leaderboard?bench=sim",
         "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
         "https://agent.lmms-lab.com/",
-        "https://github.com/XPolicyLab/XPolicyLab/pull/266"
+        "https://github.com/XPolicyLab/XPolicyLab/pull/266",
+        "https://arxiv.org/html/2612.39739",
+        "https://arxiv.org/abs/2612.39739",
+        "https://github.com/EvolvingLMMs-Lab/the-harness"
       ]
     },
     {
@@ -572,9 +575,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-25",
-    "robodojo": "All 94 simulation and 14 real rows match. KARD v2 identifies Uni Lite directly. The Mibot preview and official progress scores differ by 0.01.",
-    "robotwin": "All 39 rows, per-task scores and timeline data match. Separate clean-only training from mixed training, subsets and agent runs.",
-    "libero": "Checked primary tables. Separate full suites, Long, selected perturbations, non-reset switches and high-delay experiments."
+    "checkedAt": "2026-12-26",
+    "robodojo": "94 simulation and 14 real entries unchanged. The Harness Max matches the four Ghost Bot category pairs. The exact starred adapter remains unverified. RUA-R1 includes Open.",
+    "robotwin": "39 entries, task data and timeline unchanged. RUA-R1 excludes a simulator timeout. Clean-only exploration and randomized testing are distinct.",
+    "libero": "Checked original tables for matched controllers, agent budgets, and three-suite versus four-suite perturbations. The four-axis and five-category tests are separate."
   }
 }

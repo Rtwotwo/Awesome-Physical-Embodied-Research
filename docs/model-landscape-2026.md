@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-25. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-26. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -136,6 +136,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **How much time does the agent spend looking ahead?** [WorldRUA](https://arxiv.org/abs/2612.38306) rehearses programs and can request new views. With Opus 5.5 it reports 90.6% on RoboTwin at eight minutes per episode. Its 82% on LIBERO-PRO covers position shifts on Long alone. [GroundedRUA](https://arxiv.org/abs/2612.41331) instead diagnoses local execution failures. Its second-attempt result uses an additional trial.
 - **Which inputs reach the controller?** [VoxWAM](https://arxiv.org/abs/2612.40194) estimates geometry from calibrated color views and acts without decoding future frames. [4DTac](https://arxiv.org/abs/2612.36281) infers contact from visual geometry. [DexGauge](https://arxiv.org/abs/2612.38303) tests a different question by masking tactile signals or retraining without them.
 - **Did the agent follow the revised request?** [SHINE](https://arxiv.org/abs/2612.37610) with a fine-tuned π0.5 reaches the new target in 85.06% of trials and satisfies the full instruction in 77.34%. The 7.72 percentage point difference measures missed constraints under the same switching protocol.
+
+## December 26 evidence update
+
+- **Which scores measure transfer?** [RUA-R1](https://arxiv.org/html/2612.41437) updates a 27B model with rewards across seven simulators. Stage 2 reaches 89.0% on 200 LIBERO episodes and 88.3% on 780 LIBERO-PRO episodes across four shifts. [ReWeave](https://arxiv.org/html/2611.31053) keeps its controller frozen and revises programs. Its 98.75% covers position and task shifts across four suites. The two perturbation sets differ.
+- **When does the model use a predicted future?** [W-WAM](https://arxiv.org/html/2612.41454) predicts future video for supervision during training. At deployment its standard controller acts on current observations. Against Q-VLA with a matched action expert and data schedule, its advantage grows from 1.05 percentage points on LIBERO to 6.43 on Plus. The variant that attends to future video at inference uses a different computation budget.
+- **Can the controller follow a precise request?** [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) scores 23.0 out of 100 for trajectory-level instruction following and succeeds on 16.1% of 1,080 ARX X5 trials. On unseen instructions the same metrics fall to 14.4 and 9.3%. These are atomic trials. The integrated planner tackles longer sequences in a separate experiment.
+- **Which budget changed?** [LEAP](https://arxiv.org/html/2611.36564) reports 61.5% with open-loop commands and 95.0% with one replan. [JiL](https://arxiv.org/html/2611.30188) uses a 30% agent budget during assisted execution. After distillation its standalone policy makes no agent calls. Compare each variant within its own execution budget.
 
 ## Evidence issues and follow-up
 

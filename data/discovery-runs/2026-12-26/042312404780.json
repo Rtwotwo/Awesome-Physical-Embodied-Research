@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "coverageComplete": true,
+  "newCandidates": 0,
+  "duplicateCandidates": 444,
+  "sources": [
+    {
+      "source": "arXiv Robotics",
+      "windowStart": "2026-12-18",
+      "windowEnd": "2026-12-26",
+      "pages": [
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "49297f5027886047c3c71beba33457601fcf8f236366aa8bb4fcee0683ea5b3d"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=100&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "08f01193b4105c14eca81034dbc852e9e785acedc2f727e5b90fd3c8a41b958e"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=200&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "ef11f632443336f4af83dd97377c3f9108dfc53fdecfd0420f60e629571ebc31"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=300&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "9f12d3b7883def6346294b5a1fd1017f795aa2a80ab7dd85364ba166761f8688"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=400&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "0e238c0b5a136fd3b0c05ae927a20ff2dc2be30bab9507878ffb17b3efb974cb"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=500&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 59,
+          "sha256": "a569e1ecb98d7614c1839991c29e5f430a3d6f7f6ccd89dd9e12ad3553f27387"
+        }
+      ],
+      "status": "complete",
+      "errors": [],
+      "candidates": 444,
+      "id": "arxiv-robotics"
+    }
+  ],
+  "note": "Candidates only. Public media archives cannot establish complete WeChat coverage."
+}

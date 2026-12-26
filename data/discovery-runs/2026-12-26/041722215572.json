@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-26",
+  "coverageComplete": false,
+  "newCandidates": 73,
+  "duplicateCandidates": 225,
+  "sources": [
+    {
+      "source": "arXiv Robotics",
+      "windowStart": "2026-12-18",
+      "windowEnd": "2026-12-26",
+      "pages": [
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "49297f5027886047c3c71beba33457601fcf8f236366aa8bb4fcee0683ea5b3d"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=100&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "08f01193b4105c14eca81034dbc852e9e785acedc2f727e5b90fd3c8a41b958e"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+submittedDate%3A%5B202612180000+TO+202612262359%5D&start=200&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "ef11f632443336f4af83dd97377c3f9108dfc53fdecfd0420f60e629571ebc31"
+        }
+      ],
+      "status": "partial",
+      "errors": [
+        "HTTPError: HTTP Error 429: Too Many Requests"
+      ],
+      "candidates": 230,
+      "retryFrom": "2026-12-18",
+      "id": "arxiv-robotics"
+    },
+    {
+      "source": "arXiv Embodied Models",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-12-26",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "RemoteDisconnected: Remote end closed connection without response"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-11-23",
+      "id": "arxiv-embodied"
+    },
+    {
+      "source": "ADFeed",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-12-26",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "ValueError: No relevant article links; archive may be blocked, moved or require login"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-11-23",
+      "id": "adfeed"
+    },
+    {
+      "source": "Heart of Embodied Intelligence",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-26",
+      "pages": [
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=1",
+          "records": 21,
+          "sha256": "272759fc2fe88c8ee4ff1cc40ea7c0b457476faa71302c1358971ec51b8c7056"
+        },
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=2",
+          "records": 18,
+          "sha256": "411700ae31743fd611d60aa06967fe710f93bb840a5233071a812fadfa67424a"
+        },
+        {
+          "url": "https://www.x-techcon.com/author/189.html?page=3",
+          "records": 24,
+          "sha256": "dc91ea5ea102d4793d7c4d608f3818e952fa7c8562ea62235f129b370bf25465"
+        }
+      ],
+      "status": "partial",
+      "errors": [],
+      "candidates": 63,
+      "retryFrom": "2026-11-24",
+      "id": "embodied-heart"
+    },
+    {
+      "source": "Heart of Physical AI",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-26",
+      "pages": [],
+      "status": "failed",
+      "errors": [
+        "ValueError: No relevant article links; archive may be blocked, moved or require login"
+      ],
+      "candidates": 0,
+      "retryFrom": "2026-11-24",
+      "id": "physical-ai-heart"
+    },
+    {
+      "source": "QbitAI",
+      "windowStart": "2026-11-24",
+      "windowEnd": "2026-12-26",
+      "pages": [
+        {
+          "url": "https://www.qbitai.com/",
+          "records": 5,
+          "sha256": "155aaef13ce9bfc28a044d341059ffe37d2b7d07fb22786eb416bc6240fb9dd1"
+        }
+      ],
+      "status": "partial",
+      "errors": [],
+      "candidates": 5,
+      "retryFrom": "2026-11-24",
+      "id": "qbitai"
+    }
+  ],
+  "note": "Candidates only. Public media archives cannot establish complete WeChat coverage."
+}

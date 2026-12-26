@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-25. This catalog covers **116 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-26. This catalog covers **135 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -50,6 +50,11 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RUA-Arena](https://xwzhang221.github.io/RUA-Arena/) | 30 task families, 539 verified instances and 4,410 episodes | Success and time-aware transfer |
 | [DexGauge](https://github.com/linkerbot-org/DexGauge-Arena) | Seven tasks and 110 trial pairs in the sensor study | Task success and paired differences with and without touch |
 | [IFRoboEval](https://arxiv.org/html/2612.38776) | 416 unique cases from 1,692 generated cases across 40 tasks | Full instruction compliance and underlying task success |
+| [VersalScope](https://github.com/LatentVerseTech/VersalScope) | 360 atomic cases derived from 42 scenes, 1,800 trials per model | Trajectory instruction score and binary task success |
+| [RoboLab-Dex](https://github.com/Proception-AI/pro-digi) | 120 tasks adapted from RoboLab-120 | Task success |
+| [RoboClock](https://arxiv.org/html/2611.32233) | 60 tasks across five domains | Task success with deadlines, time windows and throughput requirements |
+| [ViTacBench](https://arxiv.org/html/2611.32476) | Six representative tasks in Table II | Task success by sensing condition |
+| [MRBench](https://showlab.github.io/MRBench/) | Eight tasks with five resource configurations each | Team selection accuracy and execution success |
 
 ### Long-Horizon and Memory
 
@@ -74,6 +79,9 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [HIDE](https://nanamma.github.io/HIDE-SEEK/) | 15 tasks in three groups | Task and category success |
 | [LIBERO-Goal-Switch](https://geyi-fan.github.io/Talk2Switch/) | 308 switching configurations and 1,540 episodes | Target and instruction success rates |
 | [Audio-Switch](https://geyi-fan.github.io/Talk2Switch/) | 370 cases across eight interaction types | Interaction success rate |
+| [Seasoned Place](https://arxiv.org/html/2612.41439) | Two real rooms, 180 sessions and 362 object instances | Mapping, prediction and event inference metrics |
+| [DTU-Bench](https://dtu-bench.github.io/) | 40 revisions, seven update types and three execution stages | Original task and updated goal success |
+| [RoboMite](https://arxiv.org/html/2611.37041) | 17 suites and 1,700 demonstration trajectories | Sequence success and offline dependency accuracy |
 
 ### Embodied Navigation
 
@@ -87,6 +95,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RAC-NavBench](https://rac-nav.github.io/) | 32 scenes, 269 routes and 1,614 episodes under three crowd loads | Safe arrival, arrival, pedestrian avoidance and rule compliance |
 | [MMI-Nav](https://arxiv.org/html/2612.30218) | 2,545 tasks, 465 target instances and 31 scenes | Instance navigation success |
 | [EDT-Bench](https://arxiv.org/html/2612.31889) | 4,496 expert and perturbed pairs plus 1,024 test flights | Success, tracking, collision and relative position error |
+| [Follow-Bench 2.0](https://medlartea.github.io/follow-bench-v2/) | Four scenarios and four difficulty presets, 50 trials per cell in Table 2 | Following success, time in personal zones, jerk and latency |
+| [HumanoidVLN](https://humanoid-vln.github.io/) | Four robots, four demonstrated navigation models and two path tracker types | Navigation success and normalized dynamic time warping |
 
 ### Humanoid and Whole-Body Control
 
@@ -137,6 +147,12 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [CHARM](https://arxiv.org/html/2612.30271) | 50 scenarios and 17 evaluated policies | Task completion and physical hazard |
 | [ESQA](https://github.com/liuli350/AgentRel3D) | 170,251 questions across eleven tasks | Question answering by reasoning task |
 | [LIBERO-Live](https://github.com/boss-server-ops/LiveRUA) | 40 tasks with five interaction conditions in Table 3 | Task success, interruption recall, false positives and latency |
+| [WorldPhy](https://github.com/chuziyuan139/WorldPhy) | 300 initial frames with prompts and over 12,000 human annotations | Six physical dimensions and instruction following |
+| [RP-Bench](https://harvard-ai-and-robotics-lab.github.io/roboprobe/) | 239 manipulation tasks sourced from 12 datasets | Area under the receiver operating characteristic curve by violation |
+| [Flex-RSI](https://flex-rsi.github.io) | 24 tasks spanning six areas | Held-out task score and paired improvement |
+| [EmbodiedPerf](https://wan-research-group.github.io/EmbodiedPerf/) | 13 policies across four suites in H100 profiling | Task outcome, energy, latency and deadline misses |
+| [RoboStressBench](https://arxiv.org/html/2606.00828) | Four stress factors and a 670-question option-shuffling diagnostic | Question accuracy by stress type |
+| [PhysHear-Bench](https://physhear.github.io) | Two tracks covering multiple sources and multiple speakers | Perception and reasoning accuracy by track |
 
 ### Household and Mobile Manipulation
 
@@ -148,6 +164,9 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LBJ-Bench](https://github.com/TrustAIRLab/LBJ-Bench) | 91 hazard scenes and 12 control scenes | Task completion, adverse outcomes and refusal |
 | [Nav2Manip-Bench](https://pku-epic.github.io/Nav2Manip-Web/) | 1,600 episodes in 40 scenes across 4 splits | Violation-free success rate |
 | [COOK-E](https://worv-ai.github.io/COOK-E/) | Five recipes, five simulation rollouts per task and two communication modes | Completion, team efficiency, burden, delayed time, contribution and response |
+| [DeCoNav-Act](https://arxiv.org/html/2611.32683) | 350 homogeneous and 150 heterogeneous tasks | End-to-end success and successful handoff |
+| [UnloadBench](https://arxiv.org/html/2612.02100) | 1,000 scenes and four difficulty tiers | Unloading score, effective cartons per hour and validity |
+| [LUDIUS](https://github.com/ludo-robotics-ai/ludius-bench) | 15 social skills across six editions | Contextual judgment and observed behavior |
 
 ### Real-World Evaluation
 
@@ -1557,9 +1576,237 @@ Changes the body and external conditions to test a frozen motion tracker with an
 
 [Source 1](https://arxiv.org/html/2612.38709) · [Source 2](https://arxiv.org/abs/2612.38709)
 
+### VersalScope
+
+[Paper / report](https://latentversetech.com/assets/docs/versal_technical_report.pdf) · [Official code](https://github.com/LatentVerseTech/VersalScope) · benchmark
+
+Reuses scenes with contrasting prompts to separate the action requested from completion of the task.
+
+**Protocol.** Simulated ARX X5, Franka 2F-85 and Tianji Marvin
+
+**Limits.** Table 2 reports 1,080 ARX, 360 Franka and 360 Tianji trials. Joint-only baselines lack cross-robot entries. This protocol differs from full RoboDojo episodes.
+
+[Source 1](https://latentversetech.com/assets/docs/versal_technical_report.pdf)
+
+### RoboLab-Dex
+
+[Paper / report](https://arxiv.org/abs/2612.41434) · benchmark
+
+Replaces a single parallel-jaw arm with a bimanual robot that controls 57 joints.
+
+**Protocol.** Simulated Proception 1
+
+**Limits.** Preparation cost, waist mobility and reasoning budget affect the result. Five hardware tasks are evaluated separately.
+
+[Source 1](https://arxiv.org/html/2612.41434) · [Source 2](https://arxiv.org/abs/2612.41434)
+
+### Seasoned Place
+
+[Paper / report](https://arxiv.org/abs/2612.41439) · benchmark
+
+Links object state histories to events so a model can anticipate changes over repeated visits.
+
+**Protocol.** Recorded RGB-D, LiDAR and inertial observations
+
+**Limits.** A timestamp can predict routine behavior without explaining the event. Evaluate disrupted routines separately.
+
+[Source 1](https://arxiv.org/html/2612.41439) · [Source 2](https://arxiv.org/abs/2612.41439)
+
+### RoboClock
+
+[Paper / report](https://arxiv.org/abs/2611.32233) · benchmark
+
+Includes inference time in execution and records whether a task misses a temporal requirement.
+
+**Protocol.** End-to-end controllers and robot agents
+
+**Limits.** Table 3 distinguishes 45 seen tasks and 15 held-out tasks. A physically correct action can arrive too late.
+
+[Source 1](https://arxiv.org/html/2611.32233) · [Source 2](https://arxiv.org/abs/2611.32233)
+
+### ViTacBench
+
+[Paper / report](https://arxiv.org/abs/2611.32476) · benchmark
+
+Varies dependence on sight and contact. Simulated sensors expose sparse force, dense force and tactile image representations.
+
+**Protocol.** ViTacSim with grippers, dexterous hands and dual arms
+
+**Limits.** Compare under matched demonstration counts. The separate tactile pretraining and real gripper experiments change the protocol.
+
+[Source 1](https://arxiv.org/html/2611.32476) · [Source 2](https://arxiv.org/abs/2611.32476)
+
+### Follow-Bench 2.0
+
+[Paper / report](https://arxiv.org/abs/2611.32579) · [Official code](https://github.com/MedlarTea/follow-bench-2.0) · benchmark
+
+Combines target recognition with navigation through crowds, occlusion and bottlenecks.
+
+**Protocol.** Unreal Engine crowded scenes
+
+**Limits.** Operator episodes are a reference study. Matching target visibility alone cannot guarantee socially appropriate motion.
+
+[Source 1](https://arxiv.org/html/2611.32579) · [Source 2](https://arxiv.org/abs/2611.32579)
+
+### DeCoNav-Act
+
+[Paper / report](https://arxiv.org/abs/2611.32683) · benchmark
+
+Uses joint reference executions to verify that robots can coordinate transitions between manipulation stages.
+
+**Protocol.** Shared physics simulation
+
+**Limits.** The 98 handoff trials per method isolate coordination from the rest of a task. They use controlled starting conditions.
+
+[Source 1](https://arxiv.org/html/2611.32683) · [Source 2](https://arxiv.org/abs/2611.32683)
+
+### MRBench
+
+[Paper / report](https://arxiv.org/abs/2611.32803) · [Official code](https://github.com/showlab/MRBench) · benchmark
+
+Varies reach, concurrency and passive supports while preserving the task goal.
+
+**Protocol.** Heterogeneous robot teams
+
+**Limits.** Success with a supplied team bypasses the need to choose resources. Compare team selection separately.
+
+[Source 1](https://arxiv.org/html/2611.32803) · [Source 2](https://arxiv.org/abs/2611.32803)
+
+### WorldPhy
+
+[Paper / report](https://arxiv.org/abs/2611.34130) · [Official code](https://github.com/chuziyuan139/WorldPhy) · benchmark
+
+Tests whether predicted interactions satisfy physical constraints and teaches an evaluator to explain its judgments.
+
+**Protocol.** Generated manipulation video
+
+**Limits.** The 13-model comparison assesses generated videos. Physical transfer and closed-loop success require separate tests.
+
+[Source 1](https://arxiv.org/html/2611.34130) · [Source 2](https://arxiv.org/abs/2611.34130)
+
+### DTU-Bench
+
+[Paper / report](https://arxiv.org/abs/2611.34538) · benchmark
+
+Compares revised instructions before execution and during ongoing manipulation.
+
+**Protocol.** LIBERO simulation
+
+**Limits.** Completing the earlier task before the new one can mask failure to interrupt execution.
+
+[Source 1](https://arxiv.org/html/2611.34538) · [Source 2](https://arxiv.org/abs/2611.34538)
+
+### RoboMite
+
+[Paper / report](https://arxiv.org/abs/2611.37041) · benchmark
+
+Carries information between tasks through interaction history, incidental details, evidence and preferences.
+
+**Protocol.** Multi-round manipulation
+
+**Limits.** Oracle atomic instructions remove part of the reasoning burden. Full-sequence performance also depends on grounding.
+
+[Source 1](https://arxiv.org/html/2611.37041) · [Source 2](https://arxiv.org/abs/2611.37041)
+
+### UnloadBench
+
+[Paper / report](https://arxiv.org/abs/2612.02100) · benchmark
+
+Tracks deliveries, damage and disturbance across full truck unloading and depalletizing jobs.
+
+**Protocol.** Closed-loop simulation
+
+**Limits.** Controllers receive sensor data and manifests. A privileged evaluator checks physical violations. Single-pick results cannot substitute for full-job scores.
+
+[Source 1](https://arxiv.org/html/2612.02100) · [Source 2](https://arxiv.org/abs/2612.02100)
+
+### RP-Bench
+
+[Paper / report](https://arxiv.org/abs/2611.32152) · benchmark
+
+Tests whether physical violations can be found using geometry, contact evidence and temporal tracking.
+
+**Protocol.** Generated and reference videos
+
+**Limits.** Some checks exclude identity mismatches. The number of eligible clips depends on the violation being scored.
+
+[Source 1](https://arxiv.org/html/2611.32152) · [Source 2](https://arxiv.org/abs/2611.32152)
+
+### Flex-RSI
+
+[Paper / report](https://arxiv.org/abs/2611.08946) · [Official code](https://github.com/flex-rsi/rsi-bench) · benchmark
+
+Separates revising a proposed solution from editing the agent that proposes solutions.
+
+**Protocol.** Budgeted agent development
+
+**Limits.** Only a subset involves robot action. Compare under equal feedback, validation and execution budgets.
+
+[Source 1](https://arxiv.org/html/2611.08946) · [Source 2](https://arxiv.org/abs/2611.08946)
+
+### HumanoidVLN
+
+[Paper / report](https://arxiv.org/abs/2608.12860) · benchmark-platform
+
+Couples navigation commands to locomotion policies and interchangeable path trackers.
+
+**Protocol.** Isaac Sim with four humanoid embodiments
+
+**Limits.** Report robot and tracker alongside navigation scores. Physical tracking limits can affect the route even with unchanged instructions.
+
+[Source 1](https://arxiv.org/html/2608.12860) · [Source 2](https://arxiv.org/abs/2608.12860)
+
+### EmbodiedPerf
+
+[Paper / report](https://arxiv.org/abs/2612.40954) · benchmark
+
+Measures application performance across different hardware and concurrent task workloads.
+
+**Protocol.** H100, Jetson AGX Thor and Orin
+
+**Limits.** Keep control timing separate from server latency. The Thor controller runs follow their own runtime settings.
+
+[Source 1](https://arxiv.org/html/2612.40954) · [Source 2](https://arxiv.org/abs/2612.40954)
+
+### RoboStressBench
+
+[Paper / report](https://arxiv.org/abs/2606.00828) · benchmark
+
+Separates changes in materials, viewpoint, geometry and lighting.
+
+**Protocol.** Robot scenes with physical visual stress
+
+**Limits.** The diagnostic includes only questions where changing option order preserves meaning. Visual accuracy does not measure robot control.
+
+[Source 1](https://arxiv.org/html/2606.00828) · [Source 2](https://arxiv.org/abs/2606.00828)
+
+### PhysHear-Bench
+
+[Paper / report](https://arxiv.org/abs/2612.38003) · benchmark
+
+Tests whether a model can distinguish speakers and locate sound events with spatial context.
+
+**Protocol.** Spatial audio and panoramic visual input
+
+**Limits.** Input combinations vary by track. Report audio-only and audiovisual results separately.
+
+[Source 1](https://arxiv.org/html/2612.38003) · [Source 2](https://arxiv.org/abs/2612.38003)
+
+### LUDIUS
+
+[Paper / report](https://arxiv.org/abs/2611.34328) · [Official code](https://github.com/ludo-robotics-ai/ludius-bench) · benchmark
+
+Evaluates household interaction over time through words and actions.
+
+**Protocol.** Simulated household weeks
+
+**Limits.** The editions differ in context and coverage. Verbal responses do not guarantee matching physical behavior.
+
+[Source 1](https://arxiv.org/html/2611.34328) · [Source 2](https://arxiv.org/abs/2611.34328)
+
 ## Remaining exact-report gaps
 
-38 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
+37 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
@@ -1599,7 +1846,6 @@ Changes the body and external conditions to test a frozen motion tracker with an
 | robodojo | WALL-WM-2.0-Preview | X Square Robot publishes three WALL-WM 2.0 variants and starting weights for RoboDojo. Neither release identifies the evaluated Preview checkpoint or an exact report. |
 | robodojo | HyperBrain-RSI | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 | robodojo | ActBridge v1.0 | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
-| robodojo | Riemann-RUA | No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open. |
-| robodojo | Ghost Bot | Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified. |
+| robodojo | Riemann-RUA | The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open. |
 
 Follow-up checks prioritize these identities and source conflicts. No missing report is filled with a predecessor solely to make the table look complete.

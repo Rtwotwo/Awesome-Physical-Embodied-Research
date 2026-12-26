@@ -3551,9 +3551,9 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open.",
+    "unresolvedReason": "The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open.",
     "method": "The evaluation adapter uses a frozen 27B agent with RGB observations.",
-    "limits": "No exact paper verified. The public data gives 54.34% success and the embedded site data gives 54.33%. Four categories exclude Open.",
+    "limits": "The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
@@ -3561,30 +3561,33 @@
       "https://github.com/bl-wang1/Riemann-RUA",
       "https://huggingface.co/bolwang/Riemann-RUA-27B"
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "robodojo:Ghost Bot",
     "benchmarkId": "robodojo",
     "model": "Ghost Bot",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
+    "paperId": "2612-39739",
+    "paper": "https://arxiv.org/abs/2612.39739",
+    "paperRelation": "family_report",
     "project": "https://agent.lmms-lab.com/",
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified.",
+    "unresolvedReason": null,
     "method": "The official note describes 42 keyword rules that select among 54 prewritten scripts with access to the episode budget.",
-    "limits": "Official exception for scripted dispatch and budget access. Four categories exclude Open. An exact report remains unverified.",
+    "limits": "Table 5 matches all four progress and success pairs for The Harness Max, seed 3. The authors link Ghost Bot to the framework but do not specify this exact submitted adapter. Keep the official exception for scripted dispatch and budget access. Open is excluded.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
       "https://agent.lmms-lab.com/",
-      "https://github.com/XPolicyLab/XPolicyLab/pull/266"
+      "https://github.com/XPolicyLab/XPolicyLab/pull/266",
+      "https://arxiv.org/html/2612.39739",
+      "https://arxiv.org/abs/2612.39739",
+      "https://github.com/EvolvingLMMs-Lab/the-harness"
     ],
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "robodojo:UniWAVE",

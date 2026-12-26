@@ -258,6 +258,185 @@ Learns action-conditioned semantic occupancy from calibrated color views. A poli
 
 [Source 1](https://arxiv.org/html/2612.40194) · [Source 2](https://arxiv.org/abs/2612.40194)
 
+## W-WAM and Q-VLA
+
+[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) · 2026-12-24 · Tables 1 to 5 on LIBERO, LIBERO-Plus, LIBERO-Pro, RoboTwin 2.0, RoboCasa.
+
+Pairs video and vision-language backbones with action experts of identical design. Standard W-WAM predicts future frames during training and acts directly on current observations at deployment.
+
+**Interpretation limits.** The variant that attends to future video tokens during inference has another compute budget. Four physical tasks and 114 simulated tasks have different distributions.
+
+- **libero / W-WAM**: 97.3 Success (%); Primary · Matched backbones study; primary-table-checked; paper date 2026-12-24. Checked Table 1. Matched demonstrations, training schedule and action expert design. Future supervision at training only. [Original results](https://arxiv.org/html/2612.41454)
+- **robotwin / W-WAM**: 91.91 Success (%); Primary · Matched backbones study; primary-table-checked; paper date 2026-12-24. Checked Table 2. Matched demonstrations, training schedule and action expert design. Future supervision at training only. 50 tasks with 100 episodes per task under each condition. Joint training on 50 clean and 500 randomized demonstrations per task. [Original results](https://arxiv.org/html/2612.41454)
+- **libero-plus / W-WAM**: 71.05 Success (%); Primary · Matched backbones study; primary-table-checked; paper date 2026-12-24. Checked Table 4. Matched demonstrations, training schedule and action expert design. Future supervision at training only. Seven perturbation categories. [Original results](https://arxiv.org/html/2612.41454)
+- **libero-pro / W-WAM**: 43.55 Success (%); Primary · Matched backbones study; primary-table-checked; paper date 2026-12-24. Checked Table 5. Matched demonstrations, training schedule and action expert design. Future supervision at training only. Object, Swap, Language, Task and Environment. [Original results](https://arxiv.org/html/2612.41454)
+- **libero / Q-VLA**: 96.25 Success (%); Primary · Matched backbones study; primary-table-checked; paper date 2026-12-24. Checked Table 1. Matched demonstrations, training schedule and action expert design. Qwen3-VL-8B backbone. [Original results](https://arxiv.org/html/2612.41454)
+- **robotwin / Q-VLA**: 89.06 Success (%); Primary · Matched backbones study; primary-table-checked; paper date 2026-12-24. Checked Table 2. Matched demonstrations, training schedule and action expert design. Qwen3-VL-8B backbone. 50 tasks with 100 episodes per task under each condition. Joint training on 50 clean and 500 randomized demonstrations per task. [Original results](https://arxiv.org/html/2612.41454)
+- **libero-plus / Q-VLA**: 64.62 Success (%); Primary · Matched backbones study; primary-table-checked; paper date 2026-12-24. Checked Table 4. Matched demonstrations, training schedule and action expert design. Qwen3-VL-8B backbone. Seven perturbation categories. [Original results](https://arxiv.org/html/2612.41454)
+- **libero-pro / Q-VLA**: 34.47 Success (%); Primary · Matched backbones study; primary-table-checked; paper date 2026-12-24. Checked Table 5. Matched demonstrations, training schedule and action expert design. Qwen3-VL-8B backbone. Object, Swap, Language, Task and Environment. [Original results](https://arxiv.org/html/2612.41454)
+
+[Source 1](https://arxiv.org/html/2612.41454) · [Source 2](https://arxiv.org/abs/2612.41454)
+
+## Motion World Models
+
+[Motion World Models for Robot Control](https://arxiv.org/abs/2612.41448) · 2026-12-24 · Control and video prediction experiments on CALVIN, DROID.
+
+Predicts appearance, geometry and motion together across tiled camera views. An action expert reads the internal features to generate a chunk in one pass.
+
+**Interpretation limits.** The one-pass claim applies to the action expert. The video model and the color-only baseline use different prediction targets.
+
+
+[Source 1](https://arxiv.org/html/2612.41448) · [Source 2](https://arxiv.org/abs/2612.41448) · [Source 3](https://lostxine.github.io/MWMs/)
+
+## Seasoned Place
+
+[Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](https://arxiv.org/abs/2612.41439) · 2026-12-24 · Five place-history tasks on Seasoned Place.
+
+Links recurring observations of objects with activity events to evaluate reasoning about how a familiar place changes over time.
+
+**Interpretation limits.** The 180 sessions cover two rooms. Separating time from event context tests whether predictions depend on recurring schedules.
+
+
+[Source 1](https://arxiv.org/html/2612.41439) · [Source 2](https://arxiv.org/abs/2612.41439)
+
+## RUA-R1
+
+[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) · 2026-12-24 · Tables 2 to 6 and 14 cover seven training simulators, held-out shifts and transfer to new domains.
+
+Trains a 27B robot-use agent with online rewards across seven simulators. Shared coordinates and action chunks support asynchronous exploration across ten embodiments.
+
+**Interpretation limits.** The 80.0% mean covers four benchmarks. The 89.0% LIBERO result uses 200 trials. The 88.3% perturbation result spans four axes. Physical transfer uses four robot platforms.
+
+- **libero / RUA-R1 · Stage 2**: 89 Success (%); Primary · Seven simulators; primary-table-checked; paper date 2026-12-24. Checked Table 2. 200 episodes across four suites. Five starts per task at indices 40 to 44. Calibrated RGB-D with segmentation. [Original results](https://arxiv.org/html/2612.41437)
+- **libero-pro / RUA-R1 · Stage 2**: 88.3 Success (%); Primary · Seven simulators; primary-table-checked; paper date 2026-12-24. Checked Tables 2 and 6. 780 episodes on 156 valid tasks. Four empty initial-state arrays excluded. Appearance, spatial swap, language and task shifts. Up to four actions per call and 100 turns. [Original results](https://arxiv.org/html/2612.41437)
+- **robotwin / RUA-R1 · Stage 2**: 75.9 Success (%); Primary · Cross-simulator agent; primary-table-checked; paper date 2026-12-24. Checked Table 2. 50 tasks, 249 valid episodes out of 250. One simulator timeout excluded. Horizon of 100 turns. [Original results](https://arxiv.org/html/2612.41437)
+- **robolab / RUA-R1 · Stage 2**: 66.7 Success (%); Primary · Seven simulators; primary-table-checked; paper date 2026-12-24. Checked Table 14. Task success across difficulty tiers. Native subgoal score is 78.7. [Original results](https://arxiv.org/html/2612.41437)
+- **robodojo / RUA-R1 · Stage 2**: 16 Task progress score; Primary · Five dimensions; primary-table-checked; paper date 2026-12-24. Full success rate: 13.7%. Checked Table 14. 270 episodes with seed 0 and held-out layouts 20 to 24. Macro average includes Open. Uses calibrated depth. [Original results](https://arxiv.org/html/2612.41437)
+
+[Source 1](https://arxiv.org/html/2612.41437) · [Source 2](https://arxiv.org/abs/2612.41437) · [Source 3](https://rua-r1.github.io)
+
+## ProDigi
+
+[ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](https://arxiv.org/abs/2612.41434) · 2026-12-24 · Simulation and transfer experiments on RoboLab-120, RoboLab-Dex.
+
+Builds perception and grasping programs before seeing a task. During execution the agent replans one second of motion for 57 joints from camera images and joint measurements.
+
+**Interpretation limits.** The simulated robot performs 120 tasks. The hardware comparison covers five tasks with 12 successes in 15 trials.
+
+- **robolab-dex / ProDigi**: 91.7 Success (%); Primary · Default instructions; primary-table-checked; paper date 2026-12-24. Checked Table 1. 110 of 120 tasks with Proception 1. The authors separately report 113 after scoring corrections. The standard single-arm setup is different. [Original results](https://arxiv.org/html/2612.41434)
+
+[Source 1](https://arxiv.org/html/2612.41434) · [Source 2](https://arxiv.org/abs/2612.41434) · [Source 3](https://github.com/Proception-AI/pro-digi)
+
+## PPATO
+
+[PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction](https://arxiv.org/abs/2612.41247) · 2026-12-24 · Trajectory tracking experiments on MuJoCo.
+
+Includes a locomotion tracking policy inside whole-body trajectory optimization to generate interaction data that can be tracked.
+
+**Interpretation limits.** The locomotion prior limits the solution space. Replay feasibility is distinct from end-to-end task learning.
+
+
+[Source 1](https://arxiv.org/html/2612.41247) · [Source 2](https://arxiv.org/abs/2612.41247)
+
+## YanLing
+
+[YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](https://arxiv.org/abs/2612.41243) · 2026-12-24 · Trajectory generation and hardware evaluation.
+
+Searches for feasible contact sequences and refines whole-body trajectories before accepting motor demonstrations through independent replay.
+
+**Interpretation limits.** The 325 accepted motions come from 400 layout requests. Hardware tests cover a small set of Unitree G1 tasks.
+
+
+[Source 1](https://arxiv.org/html/2612.41243) · [Source 2](https://arxiv.org/abs/2612.41243) · [Source 3](https://forgeai-robotics.github.io/YanLing/)
+
+## Manicraft
+
+[Manicraft: Agentic Manipulation of Articulated Objects](https://arxiv.org/abs/2612.41040) · 2026-12-24 · Episode synthesis and motion transfer on Manicraft-20K.
+
+Converts articulated assets and instructions into hand-object trajectories by selecting contacts and refining motion through simulation.
+
+**Interpretation limits.** Motion-generation transfer evaluates synthetic pretraining. Physical manipulation requires separate validation.
+
+
+[Source 1](https://arxiv.org/html/2612.41040) · [Source 2](https://arxiv.org/abs/2612.41040) · [Source 3](https://manicraft-agent.github.io)
+
+## WSP4VLA
+
+[WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models](https://arxiv.org/abs/2612.41035) · 2026-12-24 · Table 2 and transfer tests on LIBERO, Meta-World.
+
+Edits policy weights using paired clean and perturbed views, then tests transfer of either the editing rule or the resulting update to new tasks.
+
+**Interpretation limits.** The twelve-task rotation experiment tracks retained clean behavior separately. Task-specific calibration uses additional observations.
+
+
+[Source 1](https://arxiv.org/html/2612.41035) · [Source 2](https://arxiv.org/abs/2612.41035) · [Source 3](https://dsba-lab.github.io/WSP4VLA/)
+
+## EmbodiedPerf
+
+[From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954) · 2026-12-24 · Workload definitions and measurement protocol on LIBERO-Spatial, RoboTwin, EmbodiedPerf.
+
+Measures energy and delay from individual inference calls through task execution on server and edge hardware.
+
+**Interpretation limits.** Manipulation, whole-body and concurrent workloads have different deadlines. Compare identical runtimes and hardware configurations.
+
+
+[Source 1](https://arxiv.org/html/2612.40954) · [Source 2](https://arxiv.org/abs/2612.40954) · [Source 3](https://wan-research-group.github.io/EmbodiedPerf/)
+
+## SplatWorlds
+
+[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948) · 2026-12-24 · Cross-environment physical transfer.
+
+Separates recorded robot behavior from visual context using Gaussian splatting to generate additional environments for policy training.
+
+**Interpretation limits.** The physical study measures transfer to new visual contexts. Rendering diversity alone does not vary interaction dynamics.
+
+
+[Source 1](https://arxiv.org/html/2612.40948) · [Source 2](https://arxiv.org/abs/2612.40948)
+
+## Hi-H2H
+
+[Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758) · 2026-12-24 · Physical adaptation with GR00T and FasterWAM.
+
+Aligns first-person video with human whole-body and hand motion for an intermediate training phase before physical robot adaptation.
+
+**Interpretation limits.** Demonstration savings depend on the policy backbone. Robot collection time does not include human capture and preprocessing.
+
+
+[Source 1](https://arxiv.org/html/2612.40758) · [Source 2](https://arxiv.org/abs/2612.40758)
+
+## GRAM
+
+[GRAM: Geometric Relational Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.40603) · 2026-12-24 · Geometric generalization tests on RoboCasa GR1 Tabletop, RoboCasa-Geom.
+
+Builds geometric relations between objects to propose actions and reduce reliance on visual shortcuts.
+
+**Interpretation limits.** The relational height study isolates different kinds of spatial inference. The IRON hardware evaluation follows a separate protocol.
+
+
+[Source 1](https://arxiv.org/html/2612.40603) · [Source 2](https://arxiv.org/abs/2612.40603) · [Source 3](https://xpeng-robotics.github.io/gram/)
+
+## State-Centric Task Compilation
+
+[Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists](https://arxiv.org/abs/2612.40577) · 2026-12-24 · Reuse with external goal images and local recompilation on PushT, PushObj.
+
+Compiles a task family into a reusable specialist with separate interfaces for perception, retained state and control.
+
+**Interpretation limits.** The specialist runs independently after compilation. Runtime cost excludes the code generation and testing spent on preparation.
+
+
+[Source 1](https://arxiv.org/html/2612.40577) · [Source 2](https://arxiv.org/abs/2612.40577)
+
+## SuTaR
+
+[SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558) · 2026-12-24 · Tactile control and residual ablations.
+
+Uses a frozen tactile encoder and small residual modules to adapt action features to contact. A surrogate objective guides training.
+
+**Interpretation limits.** The controller requires tactile observations during execution. The matched comparison removes surrogate guidance while retaining residual adaptation.
+
+
+[Source 1](https://arxiv.org/html/2612.40558) · [Source 2](https://arxiv.org/abs/2612.40558)
+
 ## Tactile Token Pruning
 
 [Fast Touch Processing via Tactile Token Pruning](https://arxiv.org/abs/2612.40345) · 2026-12-23 · Table I (SITR Object, SITR Pose, FeelAnyForce, Feeling of Success).
@@ -599,6 +778,31 @@ Prepares a replacement key and value cache before a navigation agent reaches its
 
 
 [Source 1](https://arxiv.org/html/2612.38133) · [Source 2](https://arxiv.org/abs/2612.38133)
+
+## Spatial Coding First Exam
+
+[Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](https://arxiv.org/abs/2612.39846) · 2026-12-23 · Tables 1 and 2 and scene reconstruction evaluation on Spatial Coding First Exam.
+
+Evaluates whether a model can express measured scene geometry as executable three-dimensional programs from images.
+
+**Interpretation limits.** Six datasets span driving, indoor and tabletop domains. Depth-assisted reconstruction has more input information than a single uncalibrated color view.
+
+
+[Source 1](https://arxiv.org/html/2612.39846) · [Source 2](https://arxiv.org/abs/2612.39846) · [Source 3](https://ganwanshui.github.io/Spatial-Coding-First-Exam/)
+
+## The Harness
+
+[The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739) · 2026-12-23 · Tables 4 and 5 on RoboDojo.
+
+Routes control through executable programs, learned policies and language reasoning. The Max configuration compiles skills and uses segmentation for joint control without runtime model calls.
+
+**Interpretation limits.** Table 5 reports seed 3 on 34 tasks excluding Open. Its values match the starred Ghost Bot entry, but the manuscript names a configuration rather than the submitted adapter.
+
+- **robodojo / Ghost Bot**: 72.12 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-21. Full success rate: 64.58%. Family reference only; not the exact checkpoint described in this paper. Table 5 matches all four progress and success pairs for The Harness Max, seed 3. The authors link Ghost Bot to the framework but do not specify this exact submitted adapter. Keep the official exception for scripted dispatch and budget access. Open is excluded. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / The Harness · Fast**: 45.35 Task progress score; Primary · Non-Open tasks; primary-table-checked; paper date 2026-12-23. Full success rate: 37.95%. Checked Table 5. Four dimensions excluding Open. Lower-cost configuration evaluated on the same task set. [Original results](https://arxiv.org/html/2612.39739)
+- **robodojo / The Harness · Max**: 72.12 Task progress score; Primary · Non-Open tasks; primary-table-checked; paper date 2026-12-23. Full success rate: 64.58%. Checked Table 5. Four dimensions excluding Open. Compiled skill programs with SAM 3 and joint control, seed 3. [Original results](https://arxiv.org/html/2612.39739)
+
+[Source 1](https://arxiv.org/html/2612.39739) · [Source 2](https://arxiv.org/abs/2612.39739)
 
 ## TouchICL
 
@@ -1008,6 +1212,17 @@ Reuses the acting model as a visual question answering system to evaluate action
 
 [Source 1](https://arxiv.org/html/2612.36153) · [Source 2](https://arxiv.org/abs/2612.36153)
 
+## PhysHear
+
+[Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds](https://arxiv.org/abs/2612.38003) · 2026-12-22 · Audio and visual perception experiments on PhysHear-Bench, PhysHear-Sim.
+
+Simulates spatial audio and aligns it with visual observations and pose for sound-source and speaker reasoning.
+
+**Interpretation limits.** The two tracks provide different evidence. Multi-source questions use panoramic views and spatial audio.
+
+
+[Source 1](https://arxiv.org/html/2612.38003) · [Source 2](https://arxiv.org/abs/2612.38003) · [Source 3](https://physhear.github.io)
+
 ## Pace Your Tokens
 
 [Pace Your Tokens: Efficient Embodied Search in Open-world Indoor Scenes](https://arxiv.org/abs/2612.35894) · 2026-12-21 · Method and evaluation sections or original results tables
@@ -1412,6 +1627,31 @@ Isolates quantization effects by changing particular tensors under paired simula
 
 [Source 1](https://arxiv.org/html/2612.35884) · [Source 2](https://arxiv.org/abs/2612.35884)
 
+## CPAR
+
+[CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](https://arxiv.org/abs/2612.35237) · 2026-12-21 · Tables 1 and 2 on LIBERO, LIBERO-Plus, LIBERO-Pro.
+
+Starts prediction from a noisy version of the present state and progressively refines proposed actions with future dynamics.
+
+**Interpretation limits.** Table 2 averages four perturbation categories. This protocol differs from the five-category comparison in other studies.
+
+- **libero / CPAR**: 98.1 Success (%); Primary · Current-state initialization; primary-table-checked; paper date 2026-12-21. Checked Table 1. The paper reports a four-suite average with no large-scale embodied pretraining. [Original results](https://arxiv.org/html/2612.35237)
+- **libero-plus / CPAR**: 78.2 Success (%); Primary · Current-state initialization; primary-table-checked; paper date 2026-12-21. Checked Table 1. Seven perturbation categories. [Original results](https://arxiv.org/html/2612.35237)
+- **libero-pro / CPAR**: 50.3 Success (%); Primary · Current-state initialization; primary-table-checked; paper date 2026-12-21. Checked Table 2. Object, position, semantic and task perturbations. Position alone is 0.6%. [Original results](https://arxiv.org/html/2612.35237)
+
+[Source 1](https://arxiv.org/html/2612.35237) · [Source 2](https://arxiv.org/abs/2612.35237)
+
+## AsyncRUA
+
+[Keep Moving, Robot](https://arxiv.org/abs/2612.35234) · 2026-12-21 · Tables 2 to 7 and transfer evaluation on LIBERO, LIBERO-PRO, LIBERO-Plus.
+
+Overlaps planning with motion by forecasting handoff states and correcting commands as new observations arrive. Motion blending reduces stops between targets.
+
+**Interpretation limits.** The reported idle time excludes the first turn. Success, latency and continuity require separate comparisons on paired episodes.
+
+
+[Source 1](https://arxiv.org/html/2612.35234) · [Source 2](https://arxiv.org/abs/2612.35234) · [Source 3](https://suhzhang.github.io/AsyncRUA/)
+
 ## Free-RUA
 
 [Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding](https://arxiv.org/abs/2612.32974) · 2026-12-20 · Method and evaluation sections or original results tables
@@ -1614,6 +1854,17 @@ Tests direct and residual predictive adapters against a parameter-matched action
 - **libero / AcrossWAM2.0**: 85.7 Success (%); Primary · Residual prediction; primary-table-checked; paper date 2026-12-19. Checked Table 1. Three training seeds with 100 matched LIBERO-10 episodes per seed. [Original results](https://arxiv.org/html/2612.31402)
 
 [Source 1](https://arxiv.org/html/2612.31402) · [Source 2](https://arxiv.org/abs/2612.31402)
+
+## Instruction Following or Behavior Selection
+
+[Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO](https://arxiv.org/abs/2612.32277) · 2026-12-19 · Tables 3 to 5 on LIBERO.
+
+Perturbs language and visual scenes separately to test what drives behavior in a fine-tuned manipulation policy.
+
+**Interpretation limits.** The 24 experiments cover 10,059 simulated episodes of a specific π0.5 policy. An observed response to a new scene does not establish language comprehension.
+
+
+[Source 1](https://arxiv.org/html/2612.32277) · [Source 2](https://arxiv.org/abs/2612.32277) · [Source 3](https://bu-depend-lab.github.io/pi05-capability-map/)
 
 ## Agentic Reset Synthesis
 
@@ -2253,6 +2504,28 @@ An agent inspects images and sensor traces and directly revises policy weights a
 
 
 [Source 1](https://arxiv.org/html/2612.29333) · [Source 2](https://arxiv.org/abs/2612.29333)
+
+## ReSoccer
+
+[ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement](https://arxiv.org/abs/2612.28589) · 2026-12-17 · Simulation and physical kicking comparisons on Isaac Lab.
+
+Combines human review with repeated offline-to-online learning to improve a humanoid kicking policy without motion-capture supervision.
+
+**Interpretation limits.** The faster hardware kick and equal simulation success measure different properties. Human input remains part of development.
+
+
+[Source 1](https://arxiv.org/html/2612.28589) · [Source 2](https://arxiv.org/abs/2612.28589) · [Source 3](https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/)
+
+## Ego2Robot
+
+[Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](https://arxiv.org/abs/2612.28251) · 2026-12-17 · Paired replay experiments on MuJoCo.
+
+Extracts contact constraints, support surfaces and intended outcomes from first-person video to generate object-centric simulation replays.
+
+**Interpretation limits.** The paired evaluation covers 145 perturbations. Passing a simulation check does not establish hardware feasibility.
+
+
+[Source 1](https://arxiv.org/html/2612.28251) · [Source 2](https://arxiv.org/abs/2612.28251) · [Source 3](https://spencerjlsun.github.io/ego2robot-sim/)
 
 ## COHERE
 
@@ -3311,7 +3584,7 @@ Combines scene reconstruction, generative task construction, simulation and mode
 **Interpretation limits.** The startup comparison retains caches and uses one launch per configuration. Throughput, scene construction coverage and robot task completion measure different stages.
 
 
-[Source 1](https://arxiv.org/html/2612.18550) · [Source 2](https://arxiv.org/abs/2612.18550)
+[Source 1](https://arxiv.org/html/2612.18550v2) · [Source 2](https://arxiv.org/html/2612.18550) · [Source 3](https://arxiv.org/abs/2612.18550)
 
 ## SHADOW
 
@@ -4398,6 +4671,17 @@ Learns distinct visual states for each arm and predicts their causal interaction
 
 [Source 1](https://arxiv.org/html/2612.01138) · [Source 2](https://arxiv.org/abs/2612.01138)
 
+## UnloadBench
+
+[UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing](https://arxiv.org/abs/2612.02100) · 2026-12-01 · Tables 2 and 3 on UnloadBench.
+
+Evaluates complete unloading jobs through a simulation ledger that checks delivery, damage and disturbance using privileged state withheld from the controller.
+
+**Interpretation limits.** The 1,000 scenes span four difficulty levels. The benchmark invalidates physically inconsistent episodes and scores throughput separately.
+
+
+[Source 1](https://arxiv.org/html/2612.02100) · [Source 2](https://arxiv.org/abs/2612.02100)
+
 ## HoloAgent-1
 
 [HoloAgent-1 Technical Report](https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf) · 2026-12 · Table 4 of the December 21 arXiv submission covers 2,100 episodes and a four-category view of 1,700. Table 5 repeats the earlier 210-episode study.
@@ -4414,6 +4698,23 @@ A planner uses live observations, tool feedback and task memory to delegate mani
 - **robodojo / HoloAgent-1 + HWM-0**: 58.24 Task progress score; Primary · Horizon · Five dimensions including Open; primary-table-checked; paper date 2026-12-21. Full success rate: 51.18%. Checked Table 4. Equal dimension weights across 2,100 simulated episodes. Separate from the 210-episode subset. [Original results](https://arxiv.org/html/2612.35204v1)
 
 [Source 1](https://media.githubusercontent.com/media/HorizonRobotics/HoloAgent/main/docs/holoagent-1/HoloAgent-1-Technical-Report.pdf) · [Source 2](https://github.com/HorizonRobotics/HoloAgent) · [Source 3](https://arxiv.org/html/2612.35204v1)
+
+## Versal
+
+[Versal: Generalizable, Language-Steerable Control Across Every Robot](https://latentversetech.com/assets/docs/versal_technical_report.pdf) · 2026-12 · Sections 3.1 to 3.4 cover physical trials, 1,800 atomic instruction tests per checkpoint, precision adaptation and integrated agent execution.
+
+Trains a dual-camera controller on public demonstrations with detailed language supervision. A shared tool-center-point action space supports different arms. A separate agent can plan and monitor subtasks asynchronously.
+
+**Interpretation limits.** Table 2 tests the pretrained checkpoint without RoboDojo fine-tuning. Table 3 uses 30 paired-instruction hardware trials. Results with a planner include additional inference and feedback.
+
+- **versalscope / Versal · ARX X5**: 16.1 Success (%); Primary · Pretrained · success; primary-table-checked; paper date 2026-12. Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 1080 trials. Instruction following scores the trajectory. Success checks task completion. [Original results](https://latentversetech.com/assets/docs/versal_technical_report.pdf)
+- **versalscope / Versal · ARX X5**: 23 Instruction following (0–100); Primary · Pretrained · instruction; primary-table-checked; paper date 2026-12. Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 1080 trials. Instruction following scores the trajectory. Success checks task completion. [Original results](https://latentversetech.com/assets/docs/versal_technical_report.pdf)
+- **versalscope / Versal · Franka 2F-85**: 8.9 Success (%); Primary · Pretrained · success; primary-table-checked; paper date 2026-12. Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 360 trials. Instruction following scores the trajectory. Success checks task completion. [Original results](https://latentversetech.com/assets/docs/versal_technical_report.pdf)
+- **versalscope / Versal · Franka 2F-85**: 16.9 Instruction following (0–100); Primary · Pretrained · instruction; primary-table-checked; paper date 2026-12. Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 360 trials. Instruction following scores the trajectory. Success checks task completion. [Original results](https://latentversetech.com/assets/docs/versal_technical_report.pdf)
+- **versalscope / Versal · Tianji Marvin**: 7.5 Success (%); Primary · Pretrained · success; primary-table-checked; paper date 2026-12. Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 360 trials. Instruction following scores the trajectory. Success checks task completion. [Original results](https://latentversetech.com/assets/docs/versal_technical_report.pdf)
+- **versalscope / Versal · Tianji Marvin**: 17.1 Instruction following (0–100); Primary · Pretrained · instruction; primary-table-checked; paper date 2026-12. Checked Section 3.2, Table 2. Single checkpoint with no RoboDojo post-training. 360 trials. Instruction following scores the trajectory. Success checks task completion. [Original results](https://latentversetech.com/assets/docs/versal_technical_report.pdf)
+
+[Source 1](https://latentversetech.com/assets/docs/versal_technical_report.pdf) · [Source 2](https://latentversetech.com/blog/versal.html) · [Source 3](https://github.com/LatentVerseTech/Versal) · [Source 4](https://github.com/LatentVerseTech/VersalScope)
 
 ## Harness²
 
@@ -4482,7 +4783,7 @@ Assembles articulated assets from part meshes and kinematic templates. An inner 
 **Interpretation limits.** Table 2 covers 40 held-out objects. The improvement concerns the skill procedure and simulated joint geometry. It does not establish policy weight updates or physical assembly success.
 
 
-[Source 1](https://arxiv.org/html/2611.40798) · [Source 2](https://arxiv.org/abs/2611.40798) · [Source 3](https://alaya-lab.github.io/AgentAssemble/)
+[Source 1](https://arxiv.org/html/2611.40798v2) · [Source 2](https://arxiv.org/html/2611.40798) · [Source 3](https://arxiv.org/abs/2611.40798) · [Source 4](https://alaya-lab.github.io/AgentAssemble/)
 
 ## Towards Agentic Embodied Intelligence
 
@@ -4563,6 +4864,18 @@ Executes generated simulation programs and uses task feedback to repair individu
 
 [Source 1](https://arxiv.org/html/2611.40749) · [Source 2](https://arxiv.org/abs/2611.40749) · [Source 3](https://aigeeksgroup.github.io/Code2RSI)
 
+## Pixel Code Policy
+
+[Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations](https://arxiv.org/abs/2611.40331) · 2026-11-30 · Table III and Table S3 on RoboTwin 2.0.
+
+Uses demonstrations to search for executable visuomotor programs that run directly from visual observations.
+
+**Interpretation limits.** The 50-task result uses clean scenes for development and testing. Depth-enabled and jointly trained baselines have different inputs and training conditions.
+
+- **robotwin / Pixel Code Policy**: 78.24 Success (%); Primary · Clean-only training; primary-table-checked; paper date 2026-11-30. Checked Table III. 100 expert-feasible scenes per task for all 50 tasks. No randomized evaluation in this table. [Original results](https://arxiv.org/html/2611.40331)
+
+[Source 1](https://arxiv.org/html/2611.40331) · [Source 2](https://arxiv.org/abs/2611.40331) · [Source 3](https://jianghanxiao.github.io/pixel-code-policy/)
+
 ## Embodied Virtual-to-Real Agents
 
 [Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds](https://arxiv.org/abs/2611.39809) · 2026-11-29 · Survey framework and comparison of research directions
@@ -4606,6 +4919,17 @@ Builds reusable physical schemas from exploration in a multiphysics simulator wi
 
 
 [Source 1](https://arxiv.org/html/2611.39251) · [Source 2](https://arxiv.org/abs/2611.39251) · [Source 3](https://string-1-0.github.io/)
+
+## Recursive Hardware Improvement
+
+[Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware](https://arxiv.org/abs/2611.39816) · 2026-11-29 · Mechanism revision and hardware transfer on MuJoCo.
+
+Uses failures to revise both robot hardware and the programs that control it. The agent evaluates each modified design before making another change.
+
+**Interpretation limits.** A physical box lift with newly designed gripper sleeves illustrates transfer on one task. Simulation explores a wider design space.
+
+
+[Source 1](https://arxiv.org/html/2611.39816) · [Source 2](https://arxiv.org/abs/2611.39816)
 
 ## CaTS
 
@@ -4676,6 +5000,40 @@ Pairs a code-writing robot agent with an adversarial proposer that generates var
 
 [Source 1](https://arxiv.org/html/2611.37676) · [Source 2](https://arxiv.org/abs/2611.37676) · [Source 3](https://rally-robot.github.io/)
 
+## COMPASS · compiled task fields
+
+[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941) · 2026-11-27 · Action steering and controller ablations.
+
+Compiles language instructions and scene evidence into a stateful potential field that steers action selection by a dexterous policy.
+
+**Interpretation limits.** The controller supplies motor skills while the agent specifies preferences before execution. Transfer depends on the available skills.
+
+
+[Source 1](https://arxiv.org/html/2611.37941) · [Source 2](https://arxiv.org/abs/2611.37941) · [Source 3](https://compass-field.github.io)
+
+## RoboMite
+
+[RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041) · 2026-11-27 · Tables 2 to 4 on RoboMite.
+
+Links later manipulation tasks to facts encountered during earlier tasks. The agent must recover past actions, incidental observations, evidence and recurring preferences.
+
+**Interpretation limits.** The offline dependency questions isolate recall. Full-sequence completion also depends on object grounding and execution.
+
+
+[Source 1](https://arxiv.org/html/2611.37041) · [Source 2](https://arxiv.org/abs/2611.37041)
+
+## Predictive Code Worlds
+
+[Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](https://arxiv.org/abs/2611.36808) · 2026-11-27 · Table 1 and disturbance tests on LIBERO-Pro, BEHAVIOR-1K, robosuite.
+
+Writes an executable model of task state and expected action effects. The agent uses prediction errors to detect unexpected disturbances and recover.
+
+**Interpretation limits.** The 80-task comparison uses held-out seeds without injected disturbances. Recovery under disruption has a separate protocol.
+
+- **libero-pro / Predictive Code Worlds**: 89.4 Success (%); Primary · Undisturbed evaluation; primary-table-checked; paper date 2026-11-27. Checked Table 1. Qwen3.8-Flash with self-improvement. Held-out seeds without additional disturbance. [Original results](https://arxiv.org/html/2611.36808)
+
+[Source 1](https://arxiv.org/html/2611.36808) · [Source 2](https://arxiv.org/abs/2611.36808)
+
 ## SeGo-WAM
 
 [SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice](https://arxiv.org/abs/2611.35609) · 2026-11-26 · Method and evaluation sections or original results tables
@@ -4690,6 +5048,19 @@ Predicts future semantics, depth and actions together. Appearance prediction sup
 - **robotwin / SeGo-WAM · Full**: 94.06 Success (%); Primary · Color and ground-truth depth · Full; primary-table-checked; paper date 2026-11-26. Checked Section 4.1 and Tables 1 and S1. Simulation supplies ground-truth depth alongside color. Training includes clean and randomized demonstrations. Both tests are in distribution. Equal weighting of Easy and Hard. Clean test 94.54%, randomized test 93.58%. [Original results](https://arxiv.org/html/2611.35609)
 
 [Source 1](https://arxiv.org/html/2611.35609) · [Source 2](https://arxiv.org/abs/2611.35609) · [Source 3](https://rainyrobo.github.io/SeGo-WAM/)
+
+## LEAP
+
+[LEAP: Lean as Policy for Verifiable Robot Control](https://arxiv.org/abs/2611.36564) · 2026-11-26 · Tables 2 and 3 and transfer evaluation on LIBERO-Pro, RoboDojo, RoboCasa365.
+
+Expresses feasible actions in Lean and samples joint commands from verified action families. A new plan can incorporate feedback from execution.
+
+**Interpretation limits.** Table 2 compares open-loop control with one replan across 50 instances per suite. Formal feasibility applies to the modeled constraints.
+
+- **libero-pro / LEAP · Open loop**: 61.5 Success (%); Primary · Lean action families; primary-table-checked; paper date 2026-11-26. Checked Table 2. Claude Opus 5.5, 50 instances per suite. Open loop execution. [Original results](https://arxiv.org/html/2611.36564)
+- **libero-pro / LEAP · One replan**: 95 Success (%); Primary · Lean action families; primary-table-checked; paper date 2026-11-26. Checked Table 2. Claude Opus 5.5, 50 instances per suite. One replan execution. [Original results](https://arxiv.org/html/2611.36564)
+
+[Source 1](https://arxiv.org/html/2611.36564) · [Source 2](https://arxiv.org/abs/2611.36564) · [Source 3](https://lean-as-policy.github.io/)
 
 ## RehearsalWorld
 
@@ -4742,6 +5113,74 @@ Regulates changes to robot programs between runs and records which revisions aff
 
 [Source 1](https://arxiv.org/html/2611.33739) · [Source 2](https://arxiv.org/abs/2611.33739)
 
+## DemoFoundry
+
+[DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering](https://arxiv.org/abs/2611.34671) · 2026-11-25 · Demonstration generation and transfer on MuJoCo.
+
+Combines programmatic scene construction and generative rendering to produce robot demonstrations from aligned proxy and reference videos.
+
+**Interpretation limits.** Matching demonstration counts controls data volume. Synthesized appearance and actual physical interaction remain distinct sources of evidence.
+
+
+[Source 1](https://arxiv.org/html/2611.34671) · [Source 2](https://arxiv.org/abs/2611.34671) · [Source 3](https://robbinw.github.io/DemoFoundry-Web)
+
+## DTU-Bench
+
+[Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538) · 2026-11-25 · Tables 1 to 3 on LIBERO, DTU-Bench.
+
+Changes instructions at different execution stages and tracks whether policies continue the prior goal after a revision.
+
+**Interpretation limits.** The 40 updates cover seven types and three stages. Starting with the revised goal leaves the robot in a different state from switching during execution.
+
+
+[Source 1](https://arxiv.org/html/2611.34538) · [Source 2](https://arxiv.org/abs/2611.34538) · [Source 3](https://dtu-bench.github.io/)
+
+## LUDIUS
+
+[LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions](https://arxiv.org/abs/2611.34328) · 2026-11-25 · Table 1 and evaluation protocol on LUDIUS.
+
+Tests social judgment through both dialogue and robot behavior across simulated weeks of household interaction.
+
+**Interpretation limits.** The six editions sample different contexts. Performance on a stated social rule may diverge from behavior during an episode.
+
+
+[Source 1](https://arxiv.org/html/2611.34328) · [Source 2](https://arxiv.org/abs/2611.34328)
+
+## WorldPhy
+
+[WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics](https://arxiv.org/abs/2611.34130) · 2026-11-25 · Tables 2 to 4 on WorldPhy.
+
+Uses human judgments to train an evaluator for six aspects of physical plausibility and instruction following in generated robot scenes.
+
+**Interpretation limits.** The 300 prompts and initial frames support comparisons of 13 video models. Video fidelity does not measure task completion by a controller.
+
+
+[Source 1](https://arxiv.org/html/2611.34130) · [Source 2](https://arxiv.org/abs/2611.34130)
+
+## SEEK · execution knowledge
+
+[SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents](https://arxiv.org/abs/2611.33915) · 2026-11-25 · Table 2 on RoboDojo.
+
+Retains measured effects from earlier attempts and revises reusable procedures to adapt to new scene conditions.
+
+**Interpretation limits.** The five-attempt comparison averages five dimensions including Open. The other SEEK paper studies skill memory under partial observation.
+
+- **robodojo / SEEK · execution knowledge**: 80.8 Task progress score; Primary · Five attempts; primary-table-checked; paper date 2026-11-25. Full success rate: 76.2%. Checked Table 2. Includes Open with five attempts and no demonstrations. Distinct from the official Agent protocol. [Original results](https://arxiv.org/html/2611.33915)
+
+[Source 1](https://arxiv.org/html/2611.33915) · [Source 2](https://arxiv.org/abs/2611.33915) · [Source 3](https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/)
+
+## Skeptic
+
+[Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery](https://arxiv.org/abs/2611.33560) · 2026-11-25 · Paired skill refinement experiments on LIBERO-Pro.
+
+Checks proposed explanations of physical failures before incorporating lessons into a shared skill library.
+
+**Interpretation limits.** Matched revision budgets and frozen weights isolate program repair. Success on development cases can differ from performance on held-out starts.
+
+- **libero-pro / Skeptic · Qwen3.8-27B**: 78.3 Success (%); Primary · Position and task; primary-table-checked; paper date 2026-11-25. Checked Table 1. 80 tasks with 50 held-out seeds per task. Mean over eight columns. [Original results](https://arxiv.org/html/2611.33560)
+
+[Source 1](https://arxiv.org/html/2611.33560) · [Source 2](https://arxiv.org/abs/2611.33560)
+
 ## G0.7
 
 [G0.7: Scaling Up a Fast World Action Model with Long Context](https://arxiv.org/abs/2611.31822) · 2026-11-24 · Method and evaluation sections or original results tables
@@ -4789,6 +5228,133 @@ Trains a vision-language model to control robots through multiple turns of tool 
 
 [Source 1](https://arxiv.org/html/2611.32016) · [Source 2](https://arxiv.org/abs/2611.32016) · [Source 3](https://aim-uofa.github.io/RoboHarness-RL/)
 
+## Atomic Policy
+
+[Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning](https://arxiv.org/abs/2611.32813) · 2026-11-24 · Skill planning and recovery experiments on MolmoSpaces, MuJoCo.
+
+Estimates a symbolic state and goal, plans a sequence of learned skills and corrects execution through observed feedback.
+
+**Interpretation limits.** The skill vocabulary limits which plans can execute. Long-horizon recovery depends on recognizing when the active skill has failed.
+
+
+[Source 1](https://arxiv.org/html/2611.32813) · [Source 2](https://arxiv.org/abs/2611.32813) · [Source 3](https://aaronzkd.github.io/atomic-policy/)
+
+## MRBench
+
+[MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation](https://arxiv.org/abs/2611.32803) · 2026-11-24 · Tables 2 and 3 on MRBench.
+
+Changes the resources and reach available to a robot team while preserving the goal to test which members are necessary.
+
+**Interpretation limits.** Eight tasks each have five configurations. Selecting the right team and executing a plan with that team are separate outcomes.
+
+
+[Source 1](https://arxiv.org/html/2611.32803) · [Source 2](https://arxiv.org/abs/2611.32803) · [Source 3](https://showlab.github.io/MRBench/)
+
+## DeCoNav-Act
+
+[DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation](https://arxiv.org/abs/2611.32683) · 2026-11-24 · Tables 2 to 4 on DeCoNav-Act.
+
+Tests whether cooperating mobile manipulators leave the world in a state the next robot can use, including physical handoffs.
+
+**Interpretation limits.** The benchmark includes 350 homogeneous and 150 heterogeneous cases. The 98 handoff trials start from a controlled state.
+
+
+[Source 1](https://arxiv.org/html/2611.32683) · [Source 2](https://arxiv.org/abs/2611.32683)
+
+## Follow-Bench 2.0
+
+[Follow-Bench 2.0: An End-to-End 3D Benchmark for Socially-Aware Robot Person Following](https://arxiv.org/abs/2611.32579) · 2026-11-24 · Tables 2 and 3 on Follow-Bench 2.0.
+
+Evaluates person following under crowds, occlusion and distractors while coupling visual tracking to movement planning.
+
+**Interpretation limits.** Following from behind and beside the person impose different constraints. The operator trials use fixed scenario schedules.
+
+
+[Source 1](https://arxiv.org/html/2611.32579) · [Source 2](https://arxiv.org/abs/2611.32579) · [Source 3](https://medlartea.github.io/follow-bench-v2/)
+
+## Next-Manip
+
+[Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation](https://arxiv.org/abs/2611.32533) · 2026-11-24 · Tables 1, 2, 4 and 5 on RoboDojo.
+
+Allocates control between a reasoning agent and a learned policy as the task progresses. The agent can take over when execution stalls.
+
+**Interpretation limits.** Tables 1 and 2 average 12 selected tasks with 20 episodes each. Their task mean is distinct from the official category mean.
+
+- **robodojo / Next-Manip**: 67.88 Task progress score; Primary · Task-weighted subset; primary-table-checked; paper date 2026-11-24. Full success rate: 59.58%. Checked Tables 1 and 2. 20 trials per task. The policy and planner share control. [Original results](https://arxiv.org/html/2611.32533)
+
+[Source 1](https://arxiv.org/html/2611.32533) · [Source 2](https://arxiv.org/abs/2611.32533)
+
+## ViTacLab
+
+[ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation](https://arxiv.org/abs/2611.32476) · 2026-11-24 · Tables II to IV on ViTacBench, ViTacSim.
+
+Derives tactile images and sparse and dense contact forces from a physics solver. A pose-aware policy integrates different numbers of tactile inputs.
+
+**Interpretation limits.** Table II tests representative simulated tasks. The hardware gripper study uses 50 trials per task. Blind grasping remains difficult.
+
+
+[Source 1](https://arxiv.org/html/2611.32476) · [Source 2](https://arxiv.org/abs/2611.32476)
+
+## Boundary-Aware Policy Learning
+
+[Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://arxiv.org/abs/2611.32238) · 2026-11-24 · Table 1 and Tables S1 and S3 on RoboTwin 2.0, RoboDojo.
+
+Trains motor skills to make handoff states easier for a planning agent to reach and recognize. Exploration memory is frozen for evaluation.
+
+**Interpretation limits.** RoboTwin training and exploration use clean scenes. The RoboDojo study covers 26 tasks in Generalization, Memory and Open.
+
+- **robotwin / Boundary-Aware Policy Learning**: 95.6 Success (%); Primary · Clean-only exploration; primary-table-checked; paper date 2026-11-24. Checked Table 1. Data collection and exploration use clean scenes. Memory remains frozen at evaluation. [Original results](https://arxiv.org/html/2611.32238)
+- **robotwin / Boundary-Aware Policy Learning**: 98.4 Success (%); Primary · Clean-only exploration; primary-table-checked; paper date 2026-11-24. Checked Table 1. Data collection and exploration use clean scenes. Memory remains frozen at evaluation. [Original results](https://arxiv.org/html/2611.32238)
+- **robodojo / Boundary-Aware Policy Learning**: 69.2 Success (%); Primary · Task-weighted subset; primary-table-checked; paper date 2026-11-24. Checked Table 1 and Table S1. Generalization, Memory and Open only. Uses randomized layouts on generalization tasks. [Original results](https://arxiv.org/html/2611.32238)
+
+[Source 1](https://arxiv.org/html/2611.32238) · [Source 2](https://arxiv.org/abs/2611.32238) · [Source 3](https://kaipengfang.github.io/bapl-agentic-manip)
+
+## RoboClock
+
+[Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence](https://arxiv.org/abs/2611.32233) · 2026-11-24 · Tables 1 to 4 on RoboClock.
+
+Measures whether manipulation stays within time windows, responds before deadlines and meets throughput targets when inference delay counts.
+
+**Interpretation limits.** The 60 tasks span five domains. Table 3 separates 45 fine-tuning tasks from 15 held-out tasks.
+
+
+[Source 1](https://arxiv.org/html/2611.32233) · [Source 2](https://arxiv.org/abs/2611.32233)
+
+## RoboProbe
+
+[RoboProbe: Benchmarking Physical Plausibility of Robot World Models](https://arxiv.org/abs/2611.32152) · 2026-11-24 · Tables 1, 2 and 4 on RP-Bench.
+
+Combines tracking, segmentation and geometric checks with targeted visual reasoning to detect physical violations in robot videos.
+
+**Interpretation limits.** The five checks depend on visible evidence. The deformation analysis excludes identity mismatches that change the robot itself.
+
+
+[Source 1](https://arxiv.org/html/2611.32152) · [Source 2](https://arxiv.org/abs/2611.32152) · [Source 3](https://harvard-ai-and-robotics-lab.github.io/roboprobe/)
+
+## MARGIN
+
+[MARGIN: A Risk-Aware Agent for Robot Program Refinement](https://arxiv.org/abs/2611.32093) · 2026-11-24 · Table 1 and transfer experiments on LIBERO-Pro, LIBERO-90, robosuite.
+
+Uses the time remaining in the slowest successful rollout to identify brittle programs and prioritize repairs under a fixed execution budget.
+
+**Interpretation limits.** The six-category mean excludes Long. Table 1 gives the eight-category mean including Long in parentheses.
+
+- **libero-pro / MARGIN · 6 categories**: 99.1 Success (%); Primary · Position and task; primary-table-checked; paper date 2026-11-24. Checked Table 1. Position and task changes. Excludes Long.Risk-based program selection with a fixed budget. [Original results](https://arxiv.org/html/2611.32093)
+- **libero-pro / MARGIN · 8 categories**: 98.2 Success (%); Primary · Position and task; primary-table-checked; paper date 2026-11-24. Checked Table 1. Position and task changes. Includes Long.Risk-based program selection with a fixed budget. [Original results](https://arxiv.org/html/2611.32093)
+
+[Source 1](https://arxiv.org/html/2611.32093) · [Source 2](https://arxiv.org/abs/2611.32093)
+
+## RESET
+
+[RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments](https://arxiv.org/abs/2611.31894) · 2026-11-24 · Simulation and hardware evaluation on MuJoCo.
+
+Builds a contact-rich simulator and a fixed evaluation criterion from one demonstration. Programs improve against that reference across embodiments.
+
+**Interpretation limits.** The physical study covers 280 trials on four robots. Success depends on how closely the reconstructed world captures the relevant contacts.
+
+
+[Source 1](https://arxiv.org/html/2611.31894) · [Source 2](https://arxiv.org/abs/2611.31894) · [Source 3](https://zainzh.github.io/RESET/)
+
 ## Self-Upgrading Embodied Agents
 
 [Self-Upgrading Embodied Agents](https://arxiv.org/abs/2611.31117) · 2026-11-23 · Method and evaluation sections or original results tables
@@ -4824,6 +5390,95 @@ Combines local attention with recurrent states and persistent motion memory so n
 
 [Source 1](https://arxiv.org/html/2611.29897) · [Source 2](https://arxiv.org/abs/2611.29897) · [Source 3](https://aigeeksgroup.github.io/MotionMamba2.0)
 
+## ACAP
+
+[ACAP: Asynchronous Coding Agents for Efficient Robot Control](https://arxiv.org/abs/2611.31205) · 2026-11-23 · Physical rollout timing and progress.
+
+Schedules coding agents for robot components asynchronously while coordinating actions that depend on several components moving together.
+
+**Interpretation limits.** The physical comparison uses 72 trials across 25 task and platform combinations. Task-balanced time differs from pooled time per trial.
+
+
+[Source 1](https://arxiv.org/html/2611.31205) · [Source 2](https://arxiv.org/abs/2611.31205)
+
+## Embo-Harness
+
+[Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness](https://arxiv.org/abs/2611.31201) · 2026-11-23 · Manipulation study on RoboLab-120.
+
+Varies prompts, planning, action representation and tool interfaces to test which choices improve a frontier model acting as a policy.
+
+**Interpretation limits.** Reasoning effort and the number of actions per call change both inference cost and opportunities for feedback.
+
+
+[Source 1](https://arxiv.org/html/2611.31201) · [Source 2](https://arxiv.org/abs/2611.31201) · [Source 3](https://dravenalg.github.io/projects/Embo-Harness/)
+
+## Real2Worlds2Real
+
+[Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation](https://arxiv.org/abs/2611.31098) · 2026-11-23 · Scene construction and manipulation transfer.
+
+Builds simulation scenes from limited views and revisits geometry and physics using execution feedback. The agent then generates training data and develops policies.
+
+**Interpretation limits.** The evaluation separates scene fidelity from task improvement. A larger range of generated worlds also changes the training distribution.
+
+
+[Source 1](https://arxiv.org/html/2611.31098) · [Source 2](https://arxiv.org/abs/2611.31098) · [Source 3](https://real2worlds2real.github.io/)
+
+## ReWeave
+
+[ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation](https://arxiv.org/abs/2611.31053) · 2026-11-23 · Tables 1 to 3 on LIBERO-PRO, RoboDojo.
+
+Uses interaction to organize related tasks and revise a shared agent harness without policy weight updates.
+
+**Interpretation limits.** The primary comparison distinguishes position and task changes. The shared distillation and continual learning tests cover smaller task sets.
+
+- **libero-pro / ReWeave · 6 categories**: 99.5 Success (%); Primary · Position and task; primary-table-checked; paper date 2026-11-23. Checked Table 1. Position and task changes. Excludes Long. Frozen policy with calibrated depth and revised task programs. [Original results](https://arxiv.org/html/2611.31053)
+- **libero-pro / ReWeave · 8 categories**: 98.75 Success (%); Primary · Position and task; primary-table-checked; paper date 2026-11-23. Checked Table 1. Position and task changes. Includes Long. Frozen policy with calibrated depth and revised task programs. [Original results](https://arxiv.org/html/2611.31053)
+- **robodojo / ReWeave**: 63.43 Task progress score; Primary · Frozen controller; primary-table-checked; paper date 2026-11-23. Full success rate: 58.25%. Checked Table 2. 42 tasks with Open included. The agent uses a frozen controller, three calibrated RGB-D cameras and a revised harness. Separate from the four-dimension official Agent protocol. [Original results](https://arxiv.org/html/2611.31053)
+
+[Source 1](https://arxiv.org/html/2611.31053) · [Source 2](https://arxiv.org/abs/2611.31053)
+
+## Robo-MOPD
+
+[Generalizing Robot-Use Agents via Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2611.30997) · 2026-11-23 · Tables 1 and S4 on LIBERO-PRO, RoboCasa365.
+
+Consolidates specialist robot-use agents through multi-teacher on-policy distillation across domains.
+
+**Interpretation limits.** The round-eight checkpoint uses 800 paired Task and Swap episodes and a separate 250-episode kitchen evaluation.
+
+- **libero-pro / Robo-MOPD**: 72.9 Success (%); Primary · Task and Swap; primary-table-checked; paper date 2026-11-23. Checked Table S4. Round 8 consolidation across two domains. 800 manipulation episodes, separate from the kitchen evaluation. [Original results](https://arxiv.org/html/2611.30997)
+
+[Source 1](https://arxiv.org/html/2611.30997) · [Source 2](https://arxiv.org/abs/2611.30997)
+
+## RoboHarness-Zero
+
+[Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero](https://arxiv.org/abs/2611.30550) · 2026-11-23 · Cross-policy experiments and failure audit on RoboCasa365.
+
+Delegates target selection and progress tracking to a reasoning model while keeping contact-rich execution in a frozen robot policy.
+
+**Interpretation limits.** Transfer across policies depends on which mistakes the shared interface can detect. The earlier failure audit samples 193 failures.
+
+
+[Source 1](https://arxiv.org/html/2611.30550) · [Source 2](https://arxiv.org/abs/2611.30550) · [Source 3](https://odessey159.github.io/roboharness-zero/)
+
+## JiL
+
+[Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution](https://arxiv.org/abs/2611.30188) · 2026-11-23 · Table 1 on RoboTwin 2.0, LIBERO-Plus.
+
+Learns a confidence estimate from internal action and video features. Low confidence triggers a slower reasoning system whose feedback can later be distilled.
+
+**Interpretation limits.** Table 1 separates conditional calls from standalone deployment after consolidation. RoboTwin uses clean-only training.
+
+- **robotwin / JiL · Fast-WAM**: 74.5 Success (%); Primary · Clean-only training; primary-table-checked; paper date 2026-11-23. Checked Table 1. 50 tasks. Conditional agent assistance, 30% agent setting. [Original results](https://arxiv.org/html/2611.30188)
+- **libero-plus / JiL · Fast-WAM**: 81.4 Success (%); Primary · Confidence calibration; primary-table-checked; paper date 2026-11-23. Checked Table 1. All suites under seven perturbation families. Conditional agent assistance, 30% agent setting. [Original results](https://arxiv.org/html/2611.30188)
+- **robotwin / JiL · LingBot-VA**: 84.1 Success (%); Primary · Clean-only training; primary-table-checked; paper date 2026-11-23. Checked Table 1. 50 tasks. Conditional agent assistance, 30% agent setting. [Original results](https://arxiv.org/html/2611.30188)
+- **libero-plus / JiL · LingBot-VA**: 88.3 Success (%); Primary · Confidence calibration; primary-table-checked; paper date 2026-11-23. Checked Table 1. All suites under seven perturbation families. Conditional agent assistance, 30% agent setting. [Original results](https://arxiv.org/html/2611.30188)
+- **robotwin / JiL · Fast-WAM · standalone**: 63.4 Success (%); Primary · Clean-only training; primary-table-checked; paper date 2026-11-23. Checked Table 1. 50 tasks. Consolidated controller, no agent calls. [Original results](https://arxiv.org/html/2611.30188)
+- **libero-plus / JiL · Fast-WAM · standalone**: 71.6 Success (%); Primary · Confidence calibration; primary-table-checked; paper date 2026-11-23. Checked Table 1. All suites under seven perturbation families. Consolidated controller, no agent calls. [Original results](https://arxiv.org/html/2611.30188)
+- **robotwin / JiL · LingBot-VA · standalone**: 75.5 Success (%); Primary · Clean-only training; primary-table-checked; paper date 2026-11-23. Checked Table 1. 50 tasks. Consolidated controller, no agent calls. [Original results](https://arxiv.org/html/2611.30188)
+- **libero-plus / JiL · LingBot-VA · standalone**: 82.6 Success (%); Primary · Confidence calibration; primary-table-checked; paper date 2026-11-23. Checked Table 1. All suites under seven perturbation families. Consolidated controller, no agent calls. [Original results](https://arxiv.org/html/2611.30188)
+
+[Source 1](https://arxiv.org/html/2611.30188) · [Source 2](https://arxiv.org/abs/2611.30188)
+
 ## RoboColiseum
 
 [RoboColiseum: Co-evolution of Simulation, Evaluation, and Models](https://arxiv.org/abs/2611.27042) · 2026-11-20 · Method and evaluation sections or original results tables
@@ -4845,6 +5500,17 @@ Converts planner and policy navigation traces into action targets while retainin
 
 
 [Source 1](https://arxiv.org/html/2611.16246) · [Source 2](https://arxiv.org/abs/2611.16246) · [Source 3](https://jinze-tao.github.io/H2E-What-Can-a-VLA-Learn-from-the-Agent-That-Calls-It/)
+
+## Flex-RSI
+
+[Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents](https://arxiv.org/abs/2611.08946) · 2026-11-06 · Table 1 and paired improvement experiments on RoboDojo, RoboCasa365, H*Bench, RoboLab-120, LIBERO-MAX, LIBERO-PRO, Flex-RSI.
+
+Separates changes to a task solution from changes to the agent that proposes it. Each round retains candidates based on held-out validation.
+
+**Interpretation limits.** The 24 tasks span six areas with different checks. Compare methods within each budget and account for harness editing.
+
+
+[Source 1](https://arxiv.org/html/2611.08946) · [Source 2](https://arxiv.org/abs/2611.08946) · [Source 3](https://flex-rsi.github.io)
 
 ## Diagnosis-Guided Adaptive Recovery
 
@@ -4931,6 +5597,17 @@ Combines three memory mechanisms to infer hidden task state when similar observa
 
 [Source 1](https://arxiv.org/html/2609.38886) · [Source 2](https://arxiv.org/abs/2609.38886) · [Source 3](https://nanamma.github.io/HIDE-SEEK/)
 
+## EgoHumanoid-V2
+
+[EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation](https://arxiv.org/abs/2609.37181) · 2026-09-29 · Human demonstration and teleoperation comparison.
+
+Aligns human demonstrations to whole-body robot actions through kinematic correction and dynamics-aware refinement.
+
+**Interpretation limits.** Collection cost is measured per episode. The comparison with teleoperation depends on the task and robot configuration.
+
+
+[Source 1](https://arxiv.org/html/2609.37181) · [Source 2](https://arxiv.org/abs/2609.37181)
+
 ## CoHuB
 
 [CoHuB: A Simulation Benchmark for Multi-Humanoid Collaboration](https://arxiv.org/abs/2609.34782) · 2026-09-28 · Task definitions (CoHuB).
@@ -4941,6 +5618,17 @@ Evaluates coordination among humanoids acting from individual egocentric views i
 
 
 [Source 1](https://arxiv.org/html/2609.34782) · [Source 2](https://arxiv.org/abs/2609.34782) · [Source 3](https://meat124.github.io/CoHuB/)
+
+## AffordanceWAM
+
+[AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation](https://arxiv.org/abs/2609.22332) · 2026-09-16 · Manipulation and transfer evaluation on CALVIN, RoboCasa.
+
+Predicts where interaction is possible using a scalar and a spatial heatmap associated with generated future observations.
+
+**Interpretation limits.** The transfer comparison changes the source of demonstrations. Generated affordances remain predictions rather than measured contacts.
+
+
+[Source 1](https://arxiv.org/html/2609.22332) · [Source 2](https://arxiv.org/abs/2609.22332) · [Source 3](https://skywalker-yqz.github.io/AffordanceWAM/)
 
 ## Bench2Dex
 
@@ -4978,6 +5666,17 @@ Uses a causal sequence of visual observations, robot states and actions for onli
 
 [Source 1](https://arxiv.org/html/2608.27033) · [Source 2](https://arxiv.org/abs/2608.27033) · [Source 3](https://riemann-dynamics.github.io/Riemann-1.0-Website/)
 
+## HumanoidVLN
+
+[HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments](https://arxiv.org/abs/2608.12860) · 2026-08-13 · Navigation and tracking evaluation on R2R, RxR, MP3D, HumanoidVLN, Isaac Sim.
+
+Couples navigation decisions to physical locomotion through interchangeable path trackers across four humanoid embodiments.
+
+**Interpretation limits.** Camera height, tracking dynamics and embodiment affect navigation. The four robot configurations share the simulation environment.
+
+
+[Source 1](https://arxiv.org/html/2608.12860) · [Source 2](https://arxiv.org/abs/2608.12860) · [Source 3](https://humanoid-vln.github.io/)
+
 ## RoboSynChallenge
 
 [RoboSynChallenge: Mastering Real-World Dexterity via Generalizing Synthesized Manipulation Skills](https://arxiv.org/abs/2608.12416) · 2026-08-12 · Method and evaluation sections or original results tables
@@ -5005,6 +5704,17 @@ A coding agent decomposes instructions into manipulation primitives, uses execut
 - **robotwin / Harness VLA · CC**: 58.4 Success (%); Primary · Frozen LingBot-VLA backend · randomized test; primary-table-checked; paper date 2026-07-09. Checked Table 6. The agent delegates primitives to a frozen post-trained controller. Reports only clean-to-random performance. [Original results](https://arxiv.org/html/2607.08448)
 
 [Source 1](https://arxiv.org/html/2607.08448) · [Source 2](https://arxiv.org/abs/2607.08448) · [Source 3](https://harnessvla.github.io/)
+
+## MuseVLA
+
+[MuseVLA: Adaptive Multimodal Sensing for Robotic Manipulation](https://arxiv.org/abs/2606.17598) · 2026-06-16 · Sensor selection and unseen-task experiments.
+
+Selects a sensing modality and target from language and visual context before calling additional sensors on demand.
+
+**Interpretation limits.** Zero-shot results require the corresponding physical sensors and target localization. The sensing budget differs from fixed-input policies.
+
+
+[Source 1](https://arxiv.org/html/2606.17598) · [Source 2](https://arxiv.org/abs/2606.17598) · [Source 3](https://microsoft.github.io/MuseVLA/)
 
 ## LIBERO-Occ
 
@@ -7970,6 +8680,17 @@ A shared all-modality backbone supports understanding, generation, simulation, a
 
 [Source 1](https://arxiv.org/abs/2606.02800) · [Source 2](https://research.nvidia.com/labs/cosmos-lab/cosmos3/)
 
+## RoboStressBench
+
+[RoboStressBench: Benchmarking VLM Robustness to Physical Visual Stress in Embodied Scenes](https://arxiv.org/abs/2606.00828) · 2026-05-30 · Four physical stress factors and their intersections on RoboStressBench.
+
+Separates changes in material, viewpoint, lighting and geometry to test visual robustness in physical robot scenes.
+
+**Interpretation limits.** Stress factors can overlap. Perception accuracy under a perturbation does not establish closed-loop control reliability.
+
+
+[Source 1](https://arxiv.org/html/2606.00828) · [Source 2](https://arxiv.org/abs/2606.00828)
+
 ## Qwen-VLA
 
 [Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments](https://arxiv.org/abs/2605.30280) · 2026-05-28 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
@@ -8236,6 +8957,19 @@ Varies action phrasing and object descriptions independently while preserving th
 - **libero-para / Xiaomi-Robotics-0**: 76 Success (%); Primary · LIBERO-Para benchmark study; primary-table-checked; paper date 2026-03-30. Checked Tables 2 and 3. Five seeds per task and paraphrase configuration. Uniform success is the main value. Nominal Goal success was 98.8% and the separate difficulty-weighted PRIDE score was 69.2. [Original results](https://arxiv.org/html/2603.28301)
 
 [Source 1](https://arxiv.org/html/2603.28301) · [Source 2](https://arxiv.org/abs/2603.28301)
+
+## DFM-VLA
+
+[DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching](https://arxiv.org/abs/2603.26320) · 2026-03-27 · Table 2 and manipulation tests on LIBERO, LIBERO-Plus, CALVIN.
+
+Uses discrete flow matching to refine action tokens iteratively so earlier predictions can change as the trajectory develops.
+
+**Interpretation limits.** Table 2 compares original and shifted manipulation separately. The ablation removes the training component under the same evaluation recipe.
+
+- **libero / DFM-VLA**: 98 Success (%); Primary · Discrete flow; primary-table-checked; paper date 2026-03-27. Checked Table 2. Full model with iterative token refinement. [Original results](https://arxiv.org/html/2603.26320)
+- **libero-plus / DFM-VLA**: 77.8 Success (%); Primary · Discrete flow; primary-table-checked; paper date 2026-03-27. Checked Table 2. The total uses the full model, distinct from the ablation without MAAT. [Original results](https://arxiv.org/html/2603.26320)
+
+[Source 1](https://arxiv.org/html/2603.26320) · [Source 2](https://arxiv.org/abs/2603.26320) · [Source 3](https://chris1220313648.github.io/DFM-VLA/)
 
 ## GigaWorld-Policy
 

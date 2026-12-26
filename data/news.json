@@ -311,6 +311,25 @@
     ]
   },
   {
+    "id": "industry-versal-2026",
+    "paperId": "versal-2026",
+    "title": "Versal",
+    "published": "2026-12",
+    "discovered": "2026-12-26",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://latentversetech.com/assets/docs/versal_technical_report.pdf",
+    "summary": "Trains a dual-camera controller on public demonstrations with detailed language supervision. A shared tool-center-point action space supports different arms. A separate agent can plan and monitor subtasks asynchronously.",
+    "company": "LatentVerse",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://latentversetech.com/blog/versal.html",
+      "https://latentversetech.com/assets/docs/versal_technical_report.pdf",
+      "https://github.com/LatentVerseTech/Versal",
+      "https://github.com/LatentVerseTech/VersalScope"
+    ]
+  },
+  {
     "id": "industry-holoagent-1-2026",
     "paperId": "holoagent-1-2026",
     "title": "HoloAgent-1",
