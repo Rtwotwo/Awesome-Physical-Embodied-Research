@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-26. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 270.
+Checked: 2026-12-27. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 295.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -405,6 +405,31 @@ Checked: 2026-12-26. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | ReWeave | [63.43 Score / 58.25% SR](https://arxiv.org/html/2611.31053) | [ReWeave](https://arxiv.org/abs/2611.31053) | primary-table-checked; Checked Table 2. 42 tasks with Open included. The agent uses a frozen controller, three calibrated RGB-D cameras and a revised harness. Separate from the four-dimension official Agent protocol. |
+
+### Primary · Zero-shot ARX X5
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LightManip-0 | [31.9 Score / 28.5% SR](https://www.lightorigins.com/en/blog/lightmanip-0) | [LightManip-0](https://www.lightorigins.com/en/blog/lightmanip-0) | primary-table-checked; Checked Figure 11. Eight Open tasks with explicit reasoning and planning. Success over the seven tasks excluding general pickup is 22.0%. No full-board rank. |
+
+### Primary · Policy and agent
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Agent on Guard | [57.26 Score / 50.57% SR](https://arxiv.org/html/2611.30101) | [Agent on Guard](https://arxiv.org/abs/2611.30101) | primary-table-checked; Checked Table 1. 42 tasks and 50 episodes per task. Generalization combines 25 standard and 25 randomized episodes. The five-category mean includes Open. |
+
+### Primary · Fixed text memory
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SimplEvo · Including Open | [75.32 Score / 69.63% SR](https://arxiv.org/html/2611.11509) | [SimplEvo](https://arxiv.org/abs/2611.11509) | primary-table-checked; Checked Table 2. Paper test layouts, 50 per task across 42 tasks. The four-category comparison excludes Open. The overall comparison includes it. The two numbers use the same memory. |
+| SimplEvo · Excluding Open | [74.09 Score / 67.67% SR](https://arxiv.org/html/2611.11509) | [SimplEvo](https://arxiv.org/abs/2611.11509) | primary-table-checked; Checked Table 2. Paper test layouts, 50 per task across 42 tasks. The four-category comparison excludes Open. The overall comparison includes it. The two numbers use the same memory. |
+
+### Primary · Retained programs
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| ReSkill | [83.6% · Ten tasks](https://arxiv.org/html/2611.10510) | [ReSkill](https://arxiv.org/abs/2611.10510) | primary-table-checked; Checked Table 1. 282 successes across 337 recorded robustness and selection runs, seed 1 and layouts 10 to 54. No model calls at runtime. This subset has no full-board rank. |
 
 ## RoboTwin 2.0
 
@@ -1092,6 +1117,21 @@ Checked: 2026-12-26. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | Boundary-Aware Policy Learning | [95.6% · Clean](https://arxiv.org/html/2611.32238) | [Boundary-Aware Policy Learning](https://arxiv.org/abs/2611.32238) | primary-table-checked; Checked Table 1. Data collection and exploration use clean scenes. Memory remains frozen at evaluation. |
 | Boundary-Aware Policy Learning | [98.4% · Randomized](https://arxiv.org/html/2611.32238) | [Boundary-Aware Policy Learning](https://arxiv.org/abs/2611.32238) | primary-table-checked; Checked Table 1. Data collection and exploration use clean scenes. Memory remains frozen at evaluation. |
+
+### Primary · One demonstration and clean rehearsal
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboScript · GPT-6.1-Sol | [83.4% · Clean and Randomized](https://arxiv.org/pdf/2611.12885) | [RoboScript](https://arxiv.org/abs/2611.12885) | primary-table-checked; Checked Table 1 and Section 5.1. 50 tasks with one selected clean demonstration per task. Clean practice precedes frozen memory testing on ten episodes per task in each setting, with unseen instructions. No trained action policy. |
+| RoboScript · GPT-5.6-Luna | [77.9% · Clean and Randomized](https://arxiv.org/pdf/2611.12885) | [RoboScript](https://arxiv.org/abs/2611.12885) | primary-table-checked; Checked Table 1 and Section 5.1. 50 tasks with one selected clean demonstration per task. Clean practice precedes frozen memory testing on ten episodes per task in each setting, with unseen instructions. No trained action policy. |
+| RoboScript · DeepSeek-V4.1-Flash | [78.1% · Clean and Randomized](https://arxiv.org/pdf/2611.12885) | [RoboScript](https://arxiv.org/abs/2611.12885) | primary-table-checked; Checked Table 1 and Section 5.1. 50 tasks with one selected clean demonstration per task. Clean practice precedes frozen memory testing on ten episodes per task in each setting, with unseen instructions. No trained action policy. |
+
+### Primary · Plan conditioning
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LightManip-0 · Short prompts | [57.4% · Seven tasks](https://www.lightorigins.com/en/blog/lightmanip-0) | [LightManip-0](https://www.lightorigins.com/en/blog/lightmanip-0) | primary-table-checked; Checked Figure 12. The same checkpoint runs with two instruction formats. The report specifies 100 episodes per task. No complete 50-task Clean or Randomized result is inferred. |
+| LightManip-0 · Grounded plans | [75.1% · Seven tasks](https://www.lightorigins.com/en/blog/lightmanip-0) | [LightManip-0](https://www.lightorigins.com/en/blog/lightmanip-0) | primary-table-checked; Checked Figure 12. The same checkpoint runs with two instruction formats. The report specifies 100 episodes per task. No complete 50-task Clean or Randomized result is inferred. |
 
 ## LIBERO
 
@@ -1883,6 +1923,43 @@ Checked: 2026-12-26. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | DFM-VLA | [98% · Four suites](https://arxiv.org/html/2603.26320) | [DFM-VLA](https://arxiv.org/abs/2603.26320) | primary-table-checked; Checked Table 2. Full model with iterative token refinement. |
 
+### Primary · SPAR scheduling
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| AsyncRUA · Synchronous | [99.45% · Four suites](https://arxiv.org/html/2612.35234) | [AsyncRUA](https://arxiv.org/abs/2612.35234) | primary-table-checked; Checked Tables 1 and 6. Synchronous SPAR schedule. 1,989 successes in 2,000 trials. Mean episode time of 11.47 seconds includes failures. Table 6 separates joint successes. |
+| AsyncRUA · Asynchronous | [99.3% · Four suites](https://arxiv.org/html/2612.35234) | [AsyncRUA](https://arxiv.org/abs/2612.35234) | primary-table-checked; Checked Tables 1 and 6. Asynchronous SPAR schedule. 1,986 successes in 2,000 trials. Mean episode time of 7.92 seconds includes failures. Table 6 separates joint successes. |
+
+### Primary · RoboACE fixed panels
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboACE · Before evolution | [63.5% · 40 tasks with five reserved initializations each](https://arxiv.org/html/2611.13034) | [RoboACE](https://arxiv.org/abs/2611.13034) | primary-table-checked; Checked Tables 1 and 2. 200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures. |
+| RoboACE · After evolution | [99% · 40 tasks with five reserved initializations each](https://arxiv.org/html/2611.13034) | [RoboACE](https://arxiv.org/abs/2611.13034) | primary-table-checked; Checked Tables 1 and 2. 200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures. |
+
+### Primary · Greedy code execution
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| EmbodyAgent · SFT | [14 Successes (out of 100) · Spatial only](https://arxiv.org/html/2611.26196) | [EmbodyAgent](https://arxiv.org/abs/2611.26196) | primary-table-checked; Checked Table 1. Ten held-out states for each of ten Spatial tasks. Greedy decoding. The reinforcement learning checkpoint is from round 64. |
+| EmbodyAgent · RL | [84 Successes (out of 100) · Spatial only](https://arxiv.org/html/2611.26196) | [EmbodyAgent](https://arxiv.org/abs/2611.26196) | primary-table-checked; Checked Table 1. Ten held-out states for each of ten Spatial tasks. Greedy decoding. The reinforcement learning checkpoint is from round 64. |
+
+### Primary · Failure-driven post-training
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Agentic-Teacher · Base | [79.4% · LIBERO-10 only](https://arxiv.org/html/2611.17394) | [Agentic-Teacher](https://arxiv.org/abs/2611.17394) | primary-table-checked; Checked Table II. Ten long-horizon tasks with the base or corrected π0 policy. Table II lists a 10.4-point difference. The abstract gives 8.4 points. |
+| Agentic-Teacher · Corrected | [89.8% · LIBERO-10 only](https://arxiv.org/html/2611.17394) | [Agentic-Teacher](https://arxiv.org/abs/2611.17394) | primary-table-checked; Checked Table II. Ten long-horizon tasks with the base or corrected π0 policy. Table II lists a 10.4-point difference. The abstract gives 8.4 points. |
+
+### Primary · LeWM reader ablations
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LeWM · Base | [86.82% · Four suites](https://arxiv.org/html/2612.39328) | [LeWM policy adaptation](https://arxiv.org/abs/2612.39328) | primary-table-checked; Checked Table III. 1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations. |
+| LeWM · History | [88.86% · Four suites](https://arxiv.org/html/2612.39328) | [LeWM policy adaptation](https://arxiv.org/abs/2612.39328) | primary-table-checked; Checked Table III. 1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations. |
+| LeWM · Gripper | [89.33% · Four suites](https://arxiv.org/html/2612.39328) | [LeWM policy adaptation](https://arxiv.org/abs/2612.39328) | primary-table-checked; Checked Table III. 1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations. |
+| LeWM · Both | [91.54% · Four suites](https://arxiv.org/html/2612.39328) | [LeWM policy adaptation](https://arxiv.org/abs/2612.39328) | primary-table-checked; Checked Table III. 1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -2108,6 +2185,28 @@ Checked: 2026-12-26. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | Predictive Code Worlds | [89.4% · 80 tasks](https://arxiv.org/html/2611.36808) | [Predictive Code Worlds](https://arxiv.org/abs/2611.36808) | primary-table-checked; Checked Table 1. Qwen3.8-Flash with self-improvement. Held-out seeds without additional disturbance. |
+
+### Primary · SPAR scheduling
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| AsyncRUA · Synchronous | [77.85% · Four suites](https://arxiv.org/html/2612.35234) | [AsyncRUA](https://arxiv.org/abs/2612.35234) | primary-table-checked; Checked Tables 1 and 6. Synchronous SPAR schedule. 6,228 successes in 8,000 trials. Mean episode time of 14.86 seconds includes failures. Table 6 separates joint successes. |
+| AsyncRUA · Asynchronous | [79.4% · Four suites](https://arxiv.org/html/2612.35234) | [AsyncRUA](https://arxiv.org/abs/2612.35234) | primary-table-checked; Checked Tables 1 and 6. Asynchronous SPAR schedule. 6,352 successes in 8,000 trials. Mean episode time of 11.59 seconds includes failures. Table 6 separates joint successes. |
+
+### Primary · RoboACE fixed panels
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboACE · Before evolution | [59% · Four available perturbation dimensions](https://arxiv.org/html/2611.13034) | [RoboACE](https://arxiv.org/abs/2611.13034) | primary-table-checked; Checked Tables 1 and 2. 200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures. |
+| RoboACE · After evolution | [74% · Four available perturbation dimensions](https://arxiv.org/html/2611.13034) | [RoboACE](https://arxiv.org/abs/2611.13034) | primary-table-checked; Checked Tables 1 and 2. 200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures. |
+
+### Primary · Transfer from RoboDojo
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RSIJudge · Empty library | [45 Successes (out of 60) · Six tasks](https://arxiv.org/html/2611.08318) | [RSIJudge](https://arxiv.org/abs/2611.08318) | primary-table-checked; Checked Table 2. Ten seeds per task scored with the native target criteria. The two learned libraries come from ten RoboDojo tasks. The empty library serves as the control. |
+| RSIJudge · Hidden criteria | [48 Successes (out of 60) · Six tasks](https://arxiv.org/html/2611.08318) | [RSIJudge](https://arxiv.org/abs/2611.08318) | primary-table-checked; Checked Table 2. Ten seeds per task scored with the native target criteria. The two learned libraries come from ten RoboDojo tasks. The empty library serves as the control. |
+| RSIJudge · Exposed criteria | [46 Successes (out of 60) · Six tasks](https://arxiv.org/html/2611.08318) | [RSIJudge](https://arxiv.org/abs/2611.08318) | primary-table-checked; Checked Table 2. Ten seeds per task scored with the native target criteria. The two learned libraries come from ten RoboDojo tasks. The empty library serves as the control. |
 
 ## LIBERO-Plus
 
@@ -2427,6 +2526,20 @@ Checked: 2026-12-26. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | JiL · Fast-WAM · standalone | [71.6% · Seven shifts](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. All suites under seven perturbation families. Consolidated controller, no agent calls. |
 | JiL · LingBot-VA · standalone | [82.6% · Seven shifts](https://arxiv.org/html/2611.30188) | [JiL](https://arxiv.org/abs/2611.30188) | primary-table-checked; Checked Table 1. All suites under seven perturbation families. Consolidated controller, no agent calls. |
 
+### Primary · SPAR scheduling
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| AsyncRUA · Synchronous | [90.15% · Four suites](https://arxiv.org/html/2612.35234) | [AsyncRUA](https://arxiv.org/abs/2612.35234) | primary-table-checked; Checked Tables 1 and 6. Synchronous SPAR schedule. 9,042 successes in 10,030 trials. Mean episode time of 12.91 seconds includes failures. Table 6 separates joint successes. |
+| AsyncRUA · Asynchronous | [90.5% · Four suites](https://arxiv.org/html/2612.35234) | [AsyncRUA](https://arxiv.org/abs/2612.35234) | primary-table-checked; Checked Tables 1 and 6. Asynchronous SPAR schedule. 9,077 successes in 10,030 trials. Mean episode time of 9.51 seconds includes failures. Table 6 separates joint successes. |
+
+### Primary · RoboACE fixed panels
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboACE · Before evolution | [64.5% · Seven perturbation categories](https://arxiv.org/html/2611.13034) | [RoboACE](https://arxiv.org/abs/2611.13034) | primary-table-checked; Checked Tables 1 and 2. 200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures. |
+| RoboACE · After evolution | [94.5% · Seven perturbation categories](https://arxiv.org/html/2611.13034) | [RoboACE](https://arxiv.org/abs/2611.13034) | primary-table-checked; Checked Tables 1 and 2. 200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures. |
+
 ## RMBench
 
 ### Primary · Hierarchical visual and action memory
@@ -2721,6 +2834,33 @@ Checked: 2026-12-26. RoboDojo: 94 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | ProDigi | [91.7% · 120 tasks](https://arxiv.org/html/2612.41434) | [ProDigi](https://arxiv.org/abs/2612.41434) | primary-table-checked; Checked Table 1. 110 of 120 tasks with Proception 1. The authors separately report 113 after scoring corrections. The standard single-arm setup is different. |
+
+## LIBERO-X
+
+### Primary · RoboACE fixed panels
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboACE · Before evolution | [19.5% · Five challenge levels](https://arxiv.org/html/2611.13034) | [RoboACE](https://arxiv.org/abs/2611.13034) | primary-table-checked; Checked Tables 1 and 2. 200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures. |
+| RoboACE · After evolution | [30.5% · Five challenge levels](https://arxiv.org/html/2611.13034) | [RoboACE](https://arxiv.org/abs/2611.13034) | primary-table-checked; Checked Tables 1 and 2. 200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures. |
+
+## RoboHD
+
+### Primary · XR with dynamic interrupts
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Tripwire · Success | [38.7% · 168 scenes](https://arxiv.org/html/2611.27182) | [Tripwire](https://arxiv.org/abs/2611.27182) (benchmark study) | primary-table-checked; Checked Table 2. GPT-6.1-Sol rewrites interrupts while XR controls the robot. Safety and task completion have distinct denominators. |
+| Tripwire · Safety | [81.3% · 150 scenes](https://arxiv.org/html/2611.27182) | [Tripwire](https://arxiv.org/abs/2611.27182) (benchmark study) | primary-table-checked; Checked Table 2. GPT-6.1-Sol rewrites interrupts while XR controls the robot. Safety and task completion have distinct denominators. |
+
+## ForceBench
+
+### Primary · ForceBench training study
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| π0.5 · No force | [23.25% · Eight tasks](https://arxiv.org/html/2610.19604) | [ForceBench](https://arxiv.org/abs/2610.19604) (benchmark study) | primary-table-checked; Checked Table I. 200 episodes per task and method with a shared backbone. Each task contributes equally to the reported mean. |
+| π0.5 · Prompt Fusion | [35.31% · Eight tasks](https://arxiv.org/html/2610.19604) | [ForceBench](https://arxiv.org/abs/2610.19604) (benchmark study) | primary-table-checked; Checked Table I. 200 episodes per task and method with a shared backbone. Each task contributes equally to the reported mean. |
 
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 

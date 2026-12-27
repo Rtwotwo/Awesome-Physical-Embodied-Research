@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-26. This catalog covers **135 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-27. This catalog covers **143 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -55,6 +55,10 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboClock](https://arxiv.org/html/2611.32233) | 60 tasks across five domains | Task success with deadlines, time windows and throughput requirements |
 | [ViTacBench](https://arxiv.org/html/2611.32476) | Six representative tasks in Table II | Task success by sensing condition |
 | [MRBench](https://showlab.github.io/MRBench/) | Eight tasks with five resource configurations each | Team selection accuracy and execution success |
+| [ForceBench](https://forcebench-platform.github.io/) | 1,600 demonstrations and 200 episodes per task and method | Mean success over eight tasks |
+| [HiddenPhys](https://showlab.github.io/ForceHarness) | Seven tasks with 20 test seeds each | Successful trials and damage events |
+| [DexJoCo](https://dexjoco.github.io) | 11 tasks and 1,100 demonstration trajectories | Mean task success by randomization setting |
+| [DexJoCo-X](https://arxiv.org/abs/2610.03278) | Seven hands, six tasks and 2,100 demonstrations | Task success across hand and task pairs |
 
 ### Long-Horizon and Memory
 
@@ -153,6 +157,9 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [EmbodiedPerf](https://wan-research-group.github.io/EmbodiedPerf/) | 13 policies across four suites in H100 profiling | Task outcome, energy, latency and deadline misses |
 | [RoboStressBench](https://arxiv.org/html/2606.00828) | Four stress factors and a 670-question option-shuffling diagnostic | Question accuracy by stress type |
 | [PhysHear-Bench](https://physhear.github.io) | Two tracks covering multiple sources and multiple speakers | Perception and reasoning accuracy by track |
+| [LIBERO-X](https://zackhxn.github.io/LIBERO-X/) | Five difficulty levels, ten trials per task | Accuracy by level |
+| [RoboHD](https://umass-embodied-agi.github.io/TripwireAgent/) | 42 tasks with four disturbances each, 168 scenes | Task success and contact-free execution |
+| [RoboRisk](https://zhuqinfeng1999.github.io/LEASH) | 92 simulation tasks and 13 physical tasks in five categories | Harm rate and safe success rate |
 
 ### Household and Mobile Manipulation
 
@@ -167,6 +174,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [DeCoNav-Act](https://arxiv.org/html/2611.32683) | 350 homogeneous and 150 heterogeneous tasks | End-to-end success and successful handoff |
 | [UnloadBench](https://arxiv.org/html/2612.02100) | 1,000 scenes and four difficulty tiers | Unloading score, effective cartons per hour and validity |
 | [LUDIUS](https://github.com/ludo-robotics-ai/ludius-bench) | 15 social skills across six editions | Contextual judgment and observed behavior |
+| [TAMPAgent kitchen tasks](https://arxiv.org/abs/2611.03584) | Ten kitchen tasks in four categories | Goal completion and attempts to solve |
 
 ### Real-World Evaluation
 
@@ -1803,6 +1811,102 @@ Evaluates household interaction over time through words and actions.
 **Limits.** The editions differ in context and coverage. Verbal responses do not guarantee matching physical behavior.
 
 [Source 1](https://arxiv.org/html/2611.34328) · [Source 2](https://arxiv.org/abs/2611.34328)
+
+### LIBERO-X
+
+[Paper / report](https://arxiv.org/abs/2602.06556) · benchmark
+
+Adds spatial, visual and language changes across levels. The authors train five policies on 2,520 demonstrations from 600 tasks in 100 scenes.
+
+**Protocol.** MuJoCo tabletop manipulation
+
+**Limits.** Table II reports each level separately. The RoboACE subset and the original four LIBERO suites use different tasks and budgets.
+
+[Source 1](https://arxiv.org/html/2602.06556) · [Source 2](https://arxiv.org/abs/2602.06556)
+
+### RoboHD
+
+[Paper / report](https://arxiv.org/abs/2611.27182) · [Official code](https://github.com/UMass-Embodied-AGI/TripwireAgent) · benchmark
+
+Changes physical access, object state, task state or visibility while a person interacts with the robot. Contact invalidates completion.
+
+**Protocol.** RoboCasa365 with a reactive person
+
+**Limits.** For the XR controller, Table 2 evaluates task success over 168 scenes and safety over 150. A stationary controller can avoid contact without solving the task.
+
+[Source 1](https://arxiv.org/html/2611.27182) · [Source 2](https://arxiv.org/abs/2611.27182)
+
+### RoboRisk
+
+[Paper / report](https://arxiv.org/abs/2611.14115) · [Official code](https://github.com/zhuqinfeng1999/LEASH) · benchmark
+
+Checks refusal, plan repair, hazards during execution, injected instructions and persistent memory in closed-loop trials.
+
+**Protocol.** Simulated and physical robot trials
+
+**Limits.** Lower harm and higher safe success are desirable. The 39-run interface subset differs from the 276 simulation runs and 13 physical runs in Table 2.
+
+[Source 1](https://arxiv.org/html/2611.14115) · [Source 2](https://arxiv.org/abs/2611.14115)
+
+### ForceBench
+
+[Paper / report](https://arxiv.org/abs/2610.19604) · [Official code](https://github.com/forcebench-platform/ForceBench) · benchmark
+
+Uses the same backbone for six ways of encoding force and a baseline without force. Each task has its own completion condition.
+
+**Protocol.** Franka arm in Isaac Lab
+
+**Limits.** ForceHarness uses ten episodes per task with simulator changes. The original hardware study uses a separate 20-trial protocol.
+
+[Source 1](https://arxiv.org/html/2610.19604) · [Source 2](https://arxiv.org/abs/2610.19604)
+
+### HiddenPhys
+
+[Paper / report](https://arxiv.org/abs/2611.21099) · [Official code](https://github.com/showlab/ForceHarness) · benchmark
+
+Varies properties such as mass and center of mass. Each task checks the final state and records excessive force on handles.
+
+**Protocol.** MuJoCo and robosuite
+
+**Limits.** Table 5 distinguishes task-specific expert code, action policies trained on demonstrations and agent tools. Its four-task shift test has 80 trials per condition.
+
+[Source 1](https://arxiv.org/html/2611.21099) · [Source 2](https://arxiv.org/abs/2611.21099)
+
+### DexJoCo
+
+[Paper / report](https://arxiv.org/abs/2605.16257) · [Official code](https://github.com/brave-eai/dexjoco/tree/main/dexjoco1) · benchmark
+
+Tests functional object use, coordination and long sequences. Table II changes object randomization and full scene randomization separately.
+
+**Protocol.** MuJoCo, single and paired hands
+
+**Limits.** The version-one folder preserves this task set. DexJoCo2 in the repository overview and the multi-hand DexJoCo-X study use different tasks.
+
+[Source 1](https://arxiv.org/html/2605.16257) · [Source 2](https://arxiv.org/abs/2605.16257)
+
+### DexJoCo-X
+
+[Paper / report](https://arxiv.org/abs/2610.03278) · benchmark
+
+Controls the task and interface to compare native actions and learned representations. Each pair receives three evaluations of 50 rollouts.
+
+**Protocol.** Shared single-arm and bimanual scenes
+
+**Limits.** Table I rounds individual cells. Use the reported aggregate for the matching backbone and training protocol.
+
+[Source 1](https://arxiv.org/html/2610.03278) · [Source 2](https://arxiv.org/abs/2610.03278)
+
+### TAMPAgent kitchen tasks
+
+[Paper / report](https://arxiv.org/abs/2611.03584) · benchmark
+
+A mobile robot must locate an apple and move it to a plate. Changing occlusions and obstructions can require a search or a preparatory push.
+
+**Protocol.** Rainbow Y1 and Unitree G1 in MuJoCo
+
+**Limits.** The Y1 has 20 trials per method except the learning study on task nine. The G1 uses five episodes on each of the first six tasks.
+
+[Source 1](https://arxiv.org/html/2611.03584) · [Source 2](https://arxiv.org/abs/2611.03584)
 
 ## Remaining exact-report gaps
 

@@ -1610,7 +1610,7 @@
       "https://github.com/ffanyt/Mibot-RUA-Preview",
       "https://github.com/ffanyt/Mibot-RUA-Preview/blob/main/CITATION.cff"
     ],
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "robodojo:WorldScape Policy 2.5-Preview",
@@ -2794,9 +2794,10 @@
     "unresolvedReason": "No exact formal paper verified; do not infer company affiliation from community metadata",
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md"
+      "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md",
+      "https://huggingface.co/nvidia/GR00T-N1.6-3B"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "libero:thinkact",
@@ -2867,7 +2868,7 @@
       "https://vlaleaderboard.com/benchmark/libero",
       "https://github.com/solofang/3DWMT"
     ],
-    "verifiedAt": "2026-12-13"
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "libero:rotvla",
@@ -3561,7 +3562,7 @@
       "https://github.com/bl-wang1/Riemann-RUA",
       "https://huggingface.co/bolwang/Riemann-RUA-27B"
     ],
-    "verifiedAt": "2026-12-26"
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "robodojo:Ghost Bot",
@@ -3587,7 +3588,7 @@
       "https://arxiv.org/abs/2612.39739",
       "https://github.com/EvolvingLMMs-Lab/the-harness"
     ],
-    "verifiedAt": "2026-12-26"
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "robodojo:UniWAVE",

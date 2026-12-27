@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-27",
+  "coverageComplete": false,
+  "newCandidates": 0,
+  "duplicateCandidates": 130,
+  "sources": [
+    {
+      "source": "arXiv Embodied Models",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-12-27",
+      "pages": [
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612272359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "ff30a0aa1ab0b422cb08b172b9febdc8c1dcd3573f24135420541e2b1662ccb6"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612272359%5D&start=100&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "ed42caf6795940af0fb2c9c61c2ff27e56ab662822700697d81310f3c3b77d33"
+        },
+        {
+          "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22vision-language-action%22+OR+ti%3A%22world+action%22+OR+ti%3A%22embodied%22%29+AND+NOT+cat%3Acs.RO+AND+submittedDate%3A%5B202611230000+TO+202612272359%5D&start=200&max_results=100&sortBy=submittedDate&sortOrder=descending",
+          "records": 100,
+          "sha256": "9e8f824e044540bdc37d182bc820aa858dcaf2fddebc159cbd65651ae67231bc"
+        }
+      ],
+      "status": "partial",
+      "errors": [
+        "HTTPError: HTTP Error 429: Unknown Error"
+      ],
+      "candidates": 130,
+      "retryFrom": "2026-11-23",
+      "id": "arxiv-embodied"
+    }
+  ],
+  "note": "Candidates only. Public media archives cannot establish complete WeChat coverage."
+}

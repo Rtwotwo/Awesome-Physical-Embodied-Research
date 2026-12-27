@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-26. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-27. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -143,6 +143,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **When does the model use a predicted future?** [W-WAM](https://arxiv.org/html/2612.41454) predicts future video for supervision during training. At deployment its standard controller acts on current observations. Against Q-VLA with a matched action expert and data schedule, its advantage grows from 1.05 percentage points on LIBERO to 6.43 on Plus. The variant that attends to future video at inference uses a different computation budget.
 - **Can the controller follow a precise request?** [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) scores 23.0 out of 100 for trajectory-level instruction following and succeeds on 16.1% of 1,080 ARX X5 trials. On unseen instructions the same metrics fall to 14.4 and 9.3%. These are atomic trials. The integrated planner tackles longer sequences in a separate experiment.
 - **Which budget changed?** [LEAP](https://arxiv.org/html/2611.36564) reports 61.5% with open-loop commands and 95.0% with one replan. [JiL](https://arxiv.org/html/2611.30188) uses a 30% agent budget during assisted execution. After distillation its standalone policy makes no agent calls. Compare each variant within its own execution budget.
+
+## December 27 evidence update
+
+- **What changes when a model gets a plan?** [LightManip-0](https://www.lightorigins.com/en/blog/lightmanip-0) keeps its weights fixed and changes the instruction on seven RoboTwin tasks. Grounded plans raise success from 57.4% to 75.1%. The separate 28.5% result covers Open-8 on RoboDojo. [RoboScript](https://arxiv.org/pdf/2611.12885#page=8) rehearses in clean scenes and freezes task memory before testing all 50 tasks.
+- **Where does experience persist?** [SimplEvo](https://arxiv.org/html/2611.11509) revises text between practice episodes. [ReSkill](https://arxiv.org/html/2611.10510) edits functions before deploying programs that make no model calls. [EmbodyAgent](https://arxiv.org/html/2611.26196) updates model weights. Its supervised and reinforcement learning checkpoints solve 14 and 84 of the same 100 held-out Spatial cases.
+- **Does faster execution preserve success?** [AsyncRUA](https://arxiv.org/html/2612.35234) cuts mean time from 11.47 to 7.92 seconds on 2,000 LIBERO trials. Success changes from 99.45% to 99.30%. The Plus and PRO panels have different sizes and both show higher success with asynchronous execution.
+- **Which sensor evidence reaches the agent?** [ForceHarness](https://arxiv.org/html/2611.21099) converts live measurements into estimates that guide a frozen planner. [Touch-AoE](https://arxiv.org/html/2612.37032) uses measured contact as supervision to infer touch from video. The latter tests prediction, while the former measures closed-loop action.
 
 ## Evidence issues and follow-up
 

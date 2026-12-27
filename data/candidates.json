@@ -578,24 +578,6 @@
     ]
   },
   {
-    "id": "2611-32245",
-    "title": "VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation",
-    "url": "https://arxiv.org/abs/2611.32245",
-    "authors": [
-      "Jiajie Zhang",
-      "Yankai Xiang",
-      "Changhao Chen"
-    ],
-    "published": "2026-11-24",
-    "updated": "2026-11-26",
-    "abstract": "Composing frozen Vision-Language-Action (VLA) skills under an agentic planner promises scalable long-horizon manipulation without long-horizon demonstrations, yet strong atomic skills routinely fail at seams even under a correct plan. Standard remedies reset the robot's pose or draft entry conditions in language, missing the physical cause we uncover via causal interventions: even after re-homing, a frozen VLA rigidly retraces its habitual trajectory and collides with displaced scene residue, whether or not it can see it. We propose the Skill Envelope, a policy-measured 3D geometric precondition capturing the volume a frozen skill sweeps during successful executions. Exploiting the insight that the rigidity making a frozen skill fragile at seams also makes its trajectory predictable in advance, we expose each envelope as two classical 3D tools (CHECK to detect blocking residue and FREE to locate safe placement regions), establishing a division of labor where VLAs execute in-distribution manipulation and code repairs out-of-distribution states. On LIBERO-Goal with frozen $π_{0.5}$, our zero-failure envelope predicts collisions at 0.946 AUROC (0.944 from one RGB-D view) and beats frontier VLMs on seam readiness (0.902 vs. 0.793); using it for skill ordering and code repair lifts success from 82.8% to 92.3% on two-step seams and from 29.7% to 93.8% on drawer-bearing 3-4 step chains, matching privileged world reset. Together, these results show that reliable VLA composition hinges on measuring a policy's physical workspace rather than guessing preconditions in language. Ongoing work closes the loop with autonomous LLM orchestration, synthesized free-object recovery, and cross-policy evaluation on cluttered benchmarks and real hardware.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-08",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2611-32256",
     "title": "RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horizon Manipulation",
     "url": "https://arxiv.org/abs/2611.32256",
@@ -30268,24 +30250,6 @@
     ]
   },
   {
-    "id": "2612-30258",
-    "title": "Code as Policies via Geometry-Conditioned Evolution",
-    "url": "https://arxiv.org/abs/2612.30258",
-    "authors": [
-      "Yuanlin Duan",
-      "Wensen Mao",
-      "He Zhu"
-    ],
-    "published": "2026-12-18",
-    "updated": "2026-12-21",
-    "abstract": "Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and interaction locations. We introduce LOGIC, a geometry-conditioned policy synthesis framework that maps task instructions to a search space structured around geometric hypotheses and task-relevant control parameters. For each hypothesis, an LLM constructs an execution plan, identifies the parameters needed to carry it out, and generates parameterized control programs. Environment rollouts guide both parameter optimization and selection among hypothesis-conditioned programs. Execution feedback also refines the search space itself: failures guide revisions to the geometric hypotheses and task-relevant parameterizations that define subsequent policy candidates. New programs are then generated and optimized within this revised space. This combination of search-space construction, execution-based optimization, and feedback-driven refinement enables the synthesis of policies that compute end-effector poses and gripper commands without predefined task-level skill APIs. Experiments across manipulation and tool-use tasks, using both simulator-provided geometry and geometry estimated from RGB-D observations, show substantial improvements over code-as-policies and evolutionary baselines.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-22",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-30334",
     "title": "ForceWorld: A Force World Simulator with Visual and Force Feedback",
     "url": "https://arxiv.org/abs/2612.30334",
@@ -33441,27 +33405,6 @@
     ]
   },
   {
-    "id": "2612-36161",
-    "title": "DexDual: Coordination-Aware and Contact-Guided Action Generation for High-DoF Bimanual Dexterous Manipulation",
-    "url": "https://arxiv.org/abs/2612.36161",
-    "authors": [
-      "Di Wu",
-      "Hongqing Liu",
-      "Jiahao Zhu",
-      "Wei Chai",
-      "Xuetao Xing",
-      "Huaxia Xia"
-    ],
-    "published": "2026-12-22",
-    "updated": "2026-12-22",
-    "abstract": "Existing methods typically treat both hands' multi-joint actions as a unified whole, without explicitly modeling dynamic inter-hand coordination or intra-hand finger-object contact, limiting adaptation to changing global coordination and local physical-interaction demands. To address this issue, we propose DexDual, an action-generation framework for high-DoF bimanual dexterous manipulation. First, we propose Bimanual Collaboration Pattern Embedding, which maps bimanual coordination patterns to action-token embeddings to explicitly model dynamic functional coordination between the two hands. Second, we propose a contact-guided action-dimension-adaptive generation mechanism that uses predicted future per-finger contact probabilities to dynamically adjust the Flow Matching loss weights of the corresponding finger joints. In addition, we design a contact-prediction-guided asynchronous Flow Matching mechanism that assigns local denoising clocks to different action dimensions according to per-frame, per-finger contact probabilities, thereby prioritizing the denoising of action dimensions associated with critical physical interactions. Across the five bimanual tasks in DexJoCo, DexDual achieves average success rates of 56.67% and 41.73% under object- and full-randomization settings, respectively, exceeding $π_{0.5}$ by 24.77 and 23.43 percentage points. It also achieves favorable closed-loop performance on selected bimanual tasks in DexJoCo-X and Bench2Dex and is validated on two real-robot bimanual dexterous manipulation tasks.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-23",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-36183",
     "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
     "url": "https://arxiv.org/abs/2612.36183",
@@ -33977,34 +33920,6 @@
     "published": "2026-12-22",
     "updated": "2026-12-22",
     "abstract": "A joint-embedding predictive architecture (JEPA) can accurately predict visual features that omit the physical information a robot needs to choose an action. Building on JEPA Dots, a dual-latent world model that separates physical dynamics from task intentions, we introduce JEPA Dots 2, which grounds language-guided robot actions through cross-view object and goal queries. We regularize visual features in subspaces to avoid collapse. The predictor uses only the observation history and motor commands. The policy also uses the instruction to guide two queries across camera views, one for the object to manipulate and one for its destination. In each of five LIBERO scenes, Dots 2 placed a bowl on the plate or the stove as instructed. On TR2, the dual-arm platform developed at Z Robotics, Dots 2 adapted its actions to changes in the scene. One policy redirected a block when the operator moved the target frame, and another regrasped a pen after it slipped.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-23",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2612-37032",
-    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-    "url": "https://arxiv.org/abs/2612.37032",
-    "authors": [
-      "Yifan Yang",
-      "Yanlin Jin",
-      "Bowen Yang",
-      "Yunliang Wang",
-      "Zishuo Li",
-      "Zhaowen Zhou",
-      "Changtao Miao",
-      "Zhao Zhang",
-      "Qun Zhang",
-      "Yingtian Xu",
-      "Bo Zhang",
-      "Zhe Li",
-      "Kai Zhu"
-    ],
-    "published": "2026-12-22",
-    "updated": "2026-12-24",
-    "abstract": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
     "status": "pending-primary-review",
     "discoveredAt": "2026-12-23",
     "discoveredVia": [
@@ -35097,30 +35012,6 @@
     ]
   },
   {
-    "id": "2612-39173",
-    "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-    "url": "https://arxiv.org/abs/2612.39173",
-    "authors": [
-      "Haobo Li",
-      "Yanhong Zeng",
-      "Zeyu Lou",
-      "ZePeng Lin",
-      "Haoran Qian",
-      "Qin Zhao",
-      "Zhihao Xie",
-      "Yujun Shen",
-      "Zhipeng Zhang"
-    ],
-    "published": "2026-12-23",
-    "updated": "2026-12-24",
-    "abstract": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploited: the model learns to suppress hard-to-predict arm motion, which raises the reward while contradicting the given actions. Motivated by these findings, we propose DreamTamer, a reinforcement learning (RL) post-training method that decides \\emph{where} to learn, by concentrating optimization on the outcome-determining early steps, and \\emph{what} to learn, by combining visual similarity with a motion reward and penalizing low-quality samples. On Ctrl-World, DreamDojo, and Genie Envisioner, DreamTamer improves both mean and worst-of-four prediction quality and substantially reduces variance across seeds. Ablations show that each component contributes and that DreamTamer outperforms Flow-GRPO-fast with fewer training steps. Experiments on real-robot trajectories from RoboArena show that its predictions preserve the outcome of the real execution more often, raising success recall from 72.7\\% (Ctrl-World) and 81.3\\% (PersistWorld) to 90.6\\%. All training and evaluation code and model checkpoints are publicly available at https://github.com/robbyant-research/DreamTamer.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-25",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-39182",
     "title": "ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts",
     "url": "https://arxiv.org/abs/2612.39182",
@@ -35216,53 +35107,6 @@
     "published": "2026-12-23",
     "updated": "2026-12-23",
     "abstract": "Ego-velocity is a key input to the odometry of hand-held devices, robots and micro-mobility vehicles. Single-chip mmWave radar measures it from the Doppler of the static world, which forms a cosine ridge in the Doppler-azimuth spectrum. End-to-end networks have to learn this geometry from data, generalize poorly to other radar configurations and degrade under Doppler aliasing, and least-squares methods assign each cell a direction that the narrow array of a single-chip radar cannot resolve. We present ReDO, which keeps the geometry exact and learns only which cells to trust. A parameter-free ridge voting layer turns a learned per-cell evidence map into a posterior over the full velocity grid, aliasing included, and is trained with frame-level labels. One refinement step back-projects this posterior onto the spectrum to separate the heading, encoded at the zero-Doppler crossings, from velocity-independent leakage. On Radarize, IQ-1M and ColoRadar, ReDO lowers the median error of the best published learned baseline by 19-50% with 340 to 410 times fewer parameters, and above the unambiguous velocity its error exceeds 0.5 m/s on at most 0.5% of the frames, against up to 79% for published learned methods. Transferred between datasets with frozen weights and the calibrated geometry of the target radar, it keeps the speed scale, has the lowest median error among the learned methods in seven of eight pairs, and between ColoRadar and the walking data of IQ-1M its gross-error rate stays at most 1.1%. On our own radar platform it estimates the speed zero-shot, comparable to the best baselines.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-25",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2612-39252",
-    "title": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
-    "url": "https://arxiv.org/abs/2612.39252",
-    "authors": [
-      "Qingyu Fan",
-      "Yong Wang",
-      "Lei Zhou",
-      "Jinkun Hao",
-      "Tianyu Wang",
-      "Yanhong Zeng",
-      "Kecheng Zheng",
-      "Xing Zhu",
-      "Yujun Shen",
-      "Zuxuan Wu"
-    ],
-    "published": "2026-12-23",
-    "updated": "2026-12-23",
-    "abstract": "Collecting robot demonstrations for dexterous manipulation at scale is costly. Egocentric human demonstrations capture diverse hand-object interactions and provide scalable supervision for policy pretraining. However, transferring human hand-motion supervision to multiple robot hands requires an action interface that connects human poses with robot-specific control spaces. We present Ego2Dex, a framework that preserves human hand-pose supervision during pretraining while enabling adaptation to multiple dexterous robot hands through a shared hand latent space. Hand-specific Transformer encoders and decoders learn this space from human hand poses and native robot joint configurations using self-reconstruction and paired cross-hand supervision. We train a world-action model to jointly predict future visual latents and action chunks composed of relative wrist motion and hand latents. Our method achieves state-of-the-art performance across multiple dexterous manipulation benchmarks, with further validation in real-world manipulation. Ablation studies show the advantages of hand latents over the fixed-slot action representation and the benefits of a dedicated human-hand branch for cross-hand decoding.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-25",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2612-39328",
-    "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
-    "url": "https://arxiv.org/abs/2612.39328",
-    "authors": [
-      "Kunyi Tang",
-      "Shupei Gong",
-      "Haojie Zhang",
-      "Jing Wang",
-      "Shuailong Mou",
-      "Jun Wu",
-      "Qiuguo Zhu"
-    ],
-    "published": "2026-12-23",
-    "updated": "2026-12-23",
-    "abstract": "Representation collapse is a central challenge in training joint-embedding predictive architectures (JEPAs). LeWorldModel (LeWM) uses sketched isotropic Gaussian regularization (SIGReg) to prevent collapse. Whether a closer Gaussian match yields more useful visual features for manipulation remains unclear. We study a compact LeWM variant pretrained on robot demonstrations. Across four adaptation settings, neither a closer Gaussian match nor higher effective rank consistently predicts better control. Retaining SIGReg during fine-tuning improves the match but lowers success in all three training runs. Paired trials on three tasks indicate that projector adaptation mainly affects contact, whereas full adaptation mainly improves completion after contact. To adapt the visual encoder end-to-end, we design a compact action head that combines consecutive observations with a separate task token and decodes action chunks through a conditional mixer. Training the 17M-parameter base policy end-to-end raises mean success on 40 LIBERO tasks from 54.77% with frozen features to 86.82%, compared with 83.08% for OFT-style regression (58M) and 81.13% for flow matching (83M). With history and gripper readers, the full policy achieves 91.54% under the main protocol and 95.25% in a separate full-data experiment. On three Piper tasks, it succeeds in 101 of 120 trials versus 83 for a PSG-JEPA baseline.",
     "status": "pending-primary-review",
     "discoveredAt": "2026-12-25",
     "discoveredVia": [
@@ -35492,28 +35336,6 @@
     "discoveredAt": "2026-12-25",
     "discoveredVia": [
       "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2612-40159",
-    "title": "UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking",
-    "url": "https://arxiv.org/abs/2612.40159",
-    "authors": [
-      "Jianan Zhang",
-      "Yitian Chen",
-      "Andrew Xu",
-      "Hailong Wang",
-      "Yanan Zhang",
-      "Wei Jia",
-      "Erkang Cheng"
-    ],
-    "published": "2026-12-24",
-    "updated": "2026-12-24",
-    "abstract": "Language-guided embodied visual tracking requires following a designated person despite distractors, occlusions, and viewpoint changes. However, existing policies often rely on coarse target representations or external perception modules, while RGB-only prediction leaves the designated person's future spatial extent implicit. To address these limitations, we propose UniTWM, a unified target-centric world modeling framework that connects current target grounding, structured visual foresight, and tracking decisions. A unified spatiotemporal representation jointly models person segmentation, language-guided target selection, and future amodal target masks, with RGB prediction providing complementary scene context. This formulation grounds the target at pixel resolution and learns its spatial evolution beyond direct visibility. Foresight-conditioned decision making integrates current and historical target memory with predictive representations to guide tracking actions. Current and predictive features are obtained in a single forward pass through the shared world model, without external detectors or segmenters or iterative future-frame generation. On EVT-Bench, UniTWM achieves the highest success and tracking rates among compared single-view methods across all three tasks, exceeding the best compared multi-view success rate by 18.9 percentage points on ambiguity tracking. It also outperforms compared baselines on Gym-UnrealCV.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-25",
-    "discoveredVia": [
-      "arXiv Embodied Models"
     ]
   },
   {
@@ -35937,28 +35759,6 @@
     ]
   },
   {
-    "id": "2612-40788",
-    "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
-    "url": "https://arxiv.org/abs/2612.40788",
-    "authors": [
-      "Haoxuan Xu",
-      "Yinghao Liu",
-      "Chengfeng Zhao",
-      "Haoran Xu",
-      "Yao Sun",
-      "Liang Pan",
-      "Yuan Liu"
-    ],
-    "published": "2026-12-24",
-    "updated": "2026-12-24",
-    "abstract": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual errors can remain even after reference refinement. We observe that the reference errors that affect task success change at contact: an error of the whole hand slows down learning before contact, and an error of the fingers can break the grasp after contact. Based on this observation, we present DexTrust, a residual RL framework that decides which part of the reference to trust, and when. A tactile contact gate detects contact from fingertip forces. Before contact, the reward follows the hand-object distance in simulation, and after contact, it follows the motion of the reference object. DexTrust further corrects the bias of the reference online and restarts episodes from pre-contact states that the policy has reached. On DexYCB and TACO, DexTrust outperforms existing methods on three dexterous hands, and on ACE-Data-0 it remains robust as the reference quality decreases. It trains each policy in about half an hour on a single GPU. Project page: https://haoxuanxu1024.github.io/DexTrust/",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-25",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-41052",
     "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
     "url": "https://arxiv.org/abs/2612.41052",
@@ -36076,27 +35876,6 @@
     "discoveredAt": "2026-12-25",
     "discoveredVia": [
       "arXiv Embodied Models"
-    ]
-  },
-  {
-    "id": "2612-41192",
-    "title": "One-shot contact-rich manipulation via keypoint-anchored retargeting",
-    "url": "https://arxiv.org/abs/2612.41192",
-    "authors": [
-      "Xinjian Deng",
-      "Jianhua Liu",
-      "Haozhe Wang",
-      "Huishi Huang",
-      "Hao Gong",
-      "Marcelo H. Ang"
-    ],
-    "published": "2026-12-24",
-    "updated": "2026-12-24",
-    "abstract": "Retargeting a demonstrated manipulation skill to a new scene requires millimeter-level precision even though the object's appearance, scale and pose have all changed - the situation of one-shot robot programming on short-batch lines, where a fixture is rebuilt every few days and no data budget exists to retrain a policy. We present a retargeting method that consumes one demonstration and trains nothing. It separates what is visually ambiguous from what is computable: a vision-language model answers a few multiple-choice questions - chiefly, which two of the points marked on the image are the object's axial endpoints - and once those answers are fixed, the object's six-degree-of-freedom pose follows in closed form from four keypoints built from the segmentation mask and depth image. A bounded registration refines the pose and admittance control absorbs the residual contact error. On a five-task simulation benchmark the pipeline succeeds in 81% of 300 trials given correct discrete answers, and in 68% with the open model Qwen3-VL-32B answering them, against 45% for a mark-based and 23% for a constraint-writing baseline on the same scenes; on a second model family the lead over the mark-based baseline disappears, so it is a property of the model as much as of the interface. On a physical UR3 arm the pipeline completes 34 of 50 rollouts across five contact-rich tasks. Because success rests on a handful of countable answers, a deployment can be checked in advance: about 60 offline queries per task separated the two models tested before any rollout.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-25",
-    "discoveredVia": [
-      "arXiv Robotics"
     ]
   }
 ]

@@ -1,5 +1,22 @@
 [
   {
+    "id": "industry-lightmanip-0-2026",
+    "paperId": "lightmanip-0-2026",
+    "title": "LightManip-0",
+    "published": "2026-12-24",
+    "discovered": "2026-12-27",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://www.lightorigins.com/en/blog/lightmanip-0",
+    "summary": "Generates spatial plans and discrete actions in one autoregressive sequence. Light Origins uses held-out action loss to choose data mixtures and reinforces recovery behavior in simulated rollouts.",
+    "company": "Light Origins",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://www.lightorigins.com/en/blog/lightmanip-0",
+      "https://github.com/lightorigins/lightmanip-deploy"
+    ]
+  },
+  {
     "id": "industry-2612-38163",
     "paperId": "2612-38163",
     "title": "Litchi",

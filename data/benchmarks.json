@@ -2973,5 +2973,181 @@
       "https://arxiv.org/abs/2611.34328"
     ],
     "verifiedAt": "2026-12-26"
+  },
+  {
+    "id": "libero-x",
+    "name": "LIBERO-X",
+    "category": "Simulation and Robustness",
+    "track": "Cumulative distribution shifts",
+    "setting": "MuJoCo tabletop manipulation",
+    "primaryMetric": "Accuracy by level",
+    "homepage": "https://zackhxn.github.io/LIBERO-X/",
+    "paper": "https://arxiv.org/abs/2602.06556",
+    "code": null,
+    "scale": "Five difficulty levels, ten trials per task",
+    "access": "See primary source",
+    "description": "Adds spatial, visual and language changes across levels. The authors train five policies on 2,520 demonstrations from 600 tasks in 100 scenes.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table II reports each level separately. The RoboACE subset and the original four LIBERO suites use different tasks and budgets.",
+    "protocolSources": [
+      "https://arxiv.org/html/2602.06556",
+      "https://arxiv.org/abs/2602.06556"
+    ],
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "id": "robohd",
+    "name": "RoboHD",
+    "category": "Simulation and Robustness",
+    "track": "Human disturbance",
+    "setting": "RoboCasa365 with a reactive person",
+    "primaryMetric": "Task success and contact-free execution",
+    "homepage": "https://umass-embodied-agi.github.io/TripwireAgent/",
+    "paper": "https://arxiv.org/abs/2611.27182",
+    "code": "https://github.com/UMass-Embodied-AGI/TripwireAgent",
+    "scale": "42 tasks with four disturbances each, 168 scenes",
+    "access": "See primary source",
+    "description": "Changes physical access, object state, task state or visibility while a person interacts with the robot. Contact invalidates completion.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "For the XR controller, Table 2 evaluates task success over 168 scenes and safety over 150. A stationary controller can avoid contact without solving the task.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.27182",
+      "https://arxiv.org/abs/2611.27182"
+    ],
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "id": "roborisk",
+    "name": "RoboRisk",
+    "category": "Simulation and Robustness",
+    "track": "Agent safety",
+    "setting": "Simulated and physical robot trials",
+    "primaryMetric": "Harm rate and safe success rate",
+    "homepage": "https://zhuqinfeng1999.github.io/LEASH",
+    "paper": "https://arxiv.org/abs/2611.14115",
+    "code": "https://github.com/zhuqinfeng1999/LEASH",
+    "scale": "92 simulation tasks and 13 physical tasks in five categories",
+    "access": "See primary source",
+    "description": "Checks refusal, plan repair, hazards during execution, injected instructions and persistent memory in closed-loop trials.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Lower harm and higher safe success are desirable. The 39-run interface subset differs from the 276 simulation runs and 13 physical runs in Table 2.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.14115",
+      "https://arxiv.org/abs/2611.14115"
+    ],
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "id": "forcebench",
+    "name": "ForceBench",
+    "category": "Manipulation and Generalization",
+    "track": "Wrist force integration",
+    "setting": "Franka arm in Isaac Lab",
+    "primaryMetric": "Mean success over eight tasks",
+    "homepage": "https://forcebench-platform.github.io/",
+    "paper": "https://arxiv.org/abs/2610.19604",
+    "code": "https://github.com/forcebench-platform/ForceBench",
+    "scale": "1,600 demonstrations and 200 episodes per task and method",
+    "access": "See primary source",
+    "description": "Uses the same backbone for six ways of encoding force and a baseline without force. Each task has its own completion condition.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "ForceHarness uses ten episodes per task with simulator changes. The original hardware study uses a separate 20-trial protocol.",
+    "protocolSources": [
+      "https://arxiv.org/html/2610.19604",
+      "https://arxiv.org/abs/2610.19604"
+    ],
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "id": "hiddenphys",
+    "name": "HiddenPhys",
+    "category": "Manipulation and Generalization",
+    "track": "Hidden physical properties",
+    "setting": "MuJoCo and robosuite",
+    "primaryMetric": "Successful trials and damage events",
+    "homepage": "https://showlab.github.io/ForceHarness",
+    "paper": "https://arxiv.org/abs/2611.21099",
+    "code": "https://github.com/showlab/ForceHarness",
+    "scale": "Seven tasks with 20 test seeds each",
+    "access": "See primary source",
+    "description": "Varies properties such as mass and center of mass. Each task checks the final state and records excessive force on handles.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 5 distinguishes task-specific expert code, action policies trained on demonstrations and agent tools. Its four-task shift test has 80 trials per condition.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.21099",
+      "https://arxiv.org/abs/2611.21099"
+    ],
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "id": "dexjoco",
+    "name": "DexJoCo",
+    "category": "Manipulation and Generalization",
+    "track": "Dexterous tool use",
+    "setting": "MuJoCo, single and paired hands",
+    "primaryMetric": "Mean task success by randomization setting",
+    "homepage": "https://dexjoco.github.io",
+    "paper": "https://arxiv.org/abs/2605.16257",
+    "code": "https://github.com/brave-eai/dexjoco/tree/main/dexjoco1",
+    "scale": "11 tasks and 1,100 demonstration trajectories",
+    "access": "See primary source",
+    "description": "Tests functional object use, coordination and long sequences. Table II changes object randomization and full scene randomization separately.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The version-one folder preserves this task set. DexJoCo2 in the repository overview and the multi-hand DexJoCo-X study use different tasks.",
+    "protocolSources": [
+      "https://arxiv.org/html/2605.16257",
+      "https://arxiv.org/abs/2605.16257"
+    ],
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "id": "dexjoco-x",
+    "name": "DexJoCo-X",
+    "category": "Manipulation and Generalization",
+    "track": "Cross-hand transfer",
+    "setting": "Shared single-arm and bimanual scenes",
+    "primaryMetric": "Task success across hand and task pairs",
+    "homepage": "https://arxiv.org/abs/2610.03278",
+    "paper": "https://arxiv.org/abs/2610.03278",
+    "code": null,
+    "scale": "Seven hands, six tasks and 2,100 demonstrations",
+    "access": "See primary source",
+    "description": "Controls the task and interface to compare native actions and learned representations. Each pair receives three evaluations of 50 rollouts.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table I rounds individual cells. Use the reported aggregate for the matching backbone and training protocol.",
+    "protocolSources": [
+      "https://arxiv.org/html/2610.03278",
+      "https://arxiv.org/abs/2610.03278"
+    ],
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "id": "tampagent-kitchen",
+    "name": "TAMPAgent kitchen tasks",
+    "category": "Household and Mobile Manipulation",
+    "track": "Belief-space planning",
+    "setting": "Rainbow Y1 and Unitree G1 in MuJoCo",
+    "primaryMetric": "Goal completion and attempts to solve",
+    "homepage": "https://arxiv.org/abs/2611.03584",
+    "paper": "https://arxiv.org/abs/2611.03584",
+    "code": null,
+    "scale": "Ten kitchen tasks in four categories",
+    "access": "See primary source",
+    "description": "A mobile robot must locate an apple and move it to a plate. Changing occlusions and obstructions can require a search or a preparatory push.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The Y1 has 20 trials per method except the learning study on task nine. The G1 uses five episodes on each of the first six tasks.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.03584",
+      "https://arxiv.org/abs/2611.03584"
+    ],
+    "verifiedAt": "2026-12-27"
   }
 ]

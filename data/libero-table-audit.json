@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -3550,6 +3550,331 @@
       "details": {},
       "checkedAt": "2026-12-26",
       "protocol": "All suites under seven perturbation families. Consolidated controller, no agent calls.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:async-rua-synchronous",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35234",
+      "location": "Tables 1 and 6",
+      "score": 99.45,
+      "details": {
+        "spatial": 100,
+        "object": 100,
+        "goal": 100,
+        "long": 97.8
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "Synchronous SPAR schedule. 1,989 successes in 2,000 trials. Mean episode time of 11.47 seconds includes failures. Table 6 separates joint successes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:async-rua-asynchronous",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35234",
+      "location": "Tables 1 and 6",
+      "score": 99.3,
+      "details": {
+        "spatial": 99.8,
+        "object": 100,
+        "goal": 99.4,
+        "long": 98
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "Asynchronous SPAR schedule. 1,986 successes in 2,000 trials. Mean episode time of 7.92 seconds includes failures. Table 6 separates joint successes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:async-rua-synchronous",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35234",
+      "location": "Tables 1 and 6",
+      "score": 90.15,
+      "details": {
+        "spatial": 93.55,
+        "object": 95.08,
+        "goal": 85.06,
+        "long": 87.22
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "Synchronous SPAR schedule. 9,042 successes in 10,030 trials. Mean episode time of 12.91 seconds includes failures. Table 6 separates joint successes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:async-rua-asynchronous",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35234",
+      "location": "Tables 1 and 6",
+      "score": 90.5,
+      "details": {
+        "spatial": 93.05,
+        "object": 95.12,
+        "goal": 85.91,
+        "long": 88.17
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "Asynchronous SPAR schedule. 9,077 successes in 10,030 trials. Mean episode time of 9.51 seconds includes failures. Table 6 separates joint successes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:async-rua-synchronous",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35234",
+      "location": "Tables 1 and 6",
+      "score": 77.85,
+      "details": {
+        "spatial": 85.15,
+        "object": 91.4,
+        "goal": 68.7,
+        "long": 66.15
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "Synchronous SPAR schedule. 6,228 successes in 8,000 trials. Mean episode time of 14.86 seconds includes failures. Table 6 separates joint successes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:async-rua-asynchronous",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35234",
+      "location": "Tables 1 and 6",
+      "score": 79.4,
+      "details": {
+        "spatial": 86.9,
+        "object": 91.9,
+        "goal": 72.8,
+        "long": 66
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "Asynchronous SPAR schedule. 6,352 successes in 8,000 trials. Mean episode time of 11.59 seconds includes failures. Table 6 separates joint successes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:roboace-before",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.13034",
+      "location": "Tables 1 and 2",
+      "score": 63.5,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:roboace-after",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.13034",
+      "location": "Tables 1 and 2",
+      "score": 99,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:roboace-before",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.13034",
+      "location": "Tables 1 and 2",
+      "score": 64.5,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:roboace-after",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.13034",
+      "location": "Tables 1 and 2",
+      "score": 94.5,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboace-before",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.13034",
+      "location": "Tables 1 and 2",
+      "score": 59,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboace-after",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.13034",
+      "location": "Tables 1 and 2",
+      "score": 74,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-x:primary:roboace-before",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.13034",
+      "location": "Tables 1 and 2",
+      "score": 19.5,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-x:primary:roboace-after",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.13034",
+      "location": "Tables 1 and 2",
+      "score": 30.5,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "200 fixed conditions per panel. Practice uses original LIBERO only. Frozen deployment counts timeouts and infrastructure errors as failures.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:embodyagent-sft",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.26196",
+      "location": "Table 1",
+      "score": 14,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "Ten held-out states for each of ten Spatial tasks. Greedy decoding. The reinforcement learning checkpoint is from round 64.",
+      "metric": "Successes (out of 100)"
+    },
+    {
+      "resultId": "libero:primary:embodyagent-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.26196",
+      "location": "Table 1",
+      "score": 84,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "Ten held-out states for each of ten Spatial tasks. Greedy decoding. The reinforcement learning checkpoint is from round 64.",
+      "metric": "Successes (out of 100)"
+    },
+    {
+      "resultId": "libero:primary:agentic-teacher-base",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.17394",
+      "location": "Table II",
+      "score": 79.4,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "Ten long-horizon tasks with the base or corrected π0 policy. Table II lists a 10.4-point difference. The abstract gives 8.4 points.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:agentic-teacher-corrected",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.17394",
+      "location": "Table II",
+      "score": 89.8,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "Ten long-horizon tasks with the base or corrected π0 policy. Table II lists a 10.4-point difference. The abstract gives 8.4 points.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:rsijudge-empty",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.08318",
+      "location": "Table 2",
+      "score": 45,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "Ten seeds per task scored with the native target criteria. The two learned libraries come from ten RoboDojo tasks. The empty library serves as the control.",
+      "metric": "Successes (out of 60)"
+    },
+    {
+      "resultId": "libero-pro:primary:rsijudge-hidden",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.08318",
+      "location": "Table 2",
+      "score": 48,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "Ten seeds per task scored with the native target criteria. The two learned libraries come from ten RoboDojo tasks. The empty library serves as the control.",
+      "metric": "Successes (out of 60)"
+    },
+    {
+      "resultId": "libero-pro:primary:rsijudge-exposed",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2611.08318",
+      "location": "Table 2",
+      "score": 46,
+      "details": {},
+      "checkedAt": "2026-12-27",
+      "protocol": "Ten seeds per task scored with the native target criteria. The two learned libraries come from ten RoboDojo tasks. The empty library serves as the control.",
+      "metric": "Successes (out of 60)"
+    },
+    {
+      "resultId": "libero:primary:lewm-base",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39328",
+      "location": "Table III",
+      "score": 86.82,
+      "details": {
+        "spatial": 94.98,
+        "object": 90.29,
+        "goal": 91.29,
+        "long": 70.73
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:lewm-history",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39328",
+      "location": "Table III",
+      "score": 88.86,
+      "details": {
+        "spatial": 94.29,
+        "object": 91.13,
+        "goal": 93.71,
+        "long": 76.31
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:lewm-gripper",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39328",
+      "location": "Table III",
+      "score": 89.33,
+      "details": {
+        "spatial": 95.11,
+        "object": 96.2,
+        "goal": 91.47,
+        "long": 74.53
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:lewm-both",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.39328",
+      "location": "Table III",
+      "score": 91.54,
+      "details": {
+        "spatial": 94.27,
+        "object": 97.24,
+        "goal": 93.96,
+        "long": 80.69
+      },
+      "checkedAt": "2026-12-27",
+      "protocol": "1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations.",
       "metric": "Success (%)"
     }
   ]

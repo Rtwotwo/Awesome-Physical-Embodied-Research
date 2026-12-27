@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-26",
-  "verifiedAt": "2026-12-26",
+  "coverageEnd": "2026-12-27",
+  "verifiedAt": "2026-12-27",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -31,6 +31,40 @@
     "XPeng Robotics"
   ],
   "entries": [
+    {
+      "paperId": "lightmanip-0-2026",
+      "date": "2026-12-24",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "companies": [
+        "Light Origins"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Generates spatial plans and discrete actions in one autoregressive sequence. Light Origins uses held-out action loss to choose data mixtures and reinforces recovery behavior in simulated rollouts.",
+      "companyEvidence": "Light Origins publishes the complete report on its own site, dated December 24. Its citation explicitly identifies the Light Origins Team and the technical report type. The document details the training mixture, token interface, reinforcement learning system and controlled evaluations.",
+      "sources": [
+        "https://www.lightorigins.com/en/blog/lightmanip-0",
+        "https://github.com/lightorigins/lightmanip-deploy"
+      ],
+      "verifiedAt": "2026-12-27",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://www.lightorigins.com/en/blog/lightmanip-0",
+        "documentUrl": "https://www.lightorigins.com/en/blog/lightmanip-0",
+        "sections": [
+          "Reasoning and control in one token stream",
+          "Data mixture scaling laws",
+          "LightRL: scaling simulation rollouts",
+          "Figure 10, three digital twins",
+          "Figure 11, RoboDojo Open-8",
+          "Figure 12, plan conditioning on RoboTwin 2.0",
+          "Cite this work"
+        ],
+        "scope": "Internal simulation rises from 50.9% to 67.1% on task families used for reinforcement learning. On seven RoboTwin tasks the same checkpoint reaches 57.4% with short instructions and 75.1% with grounded plans.",
+        "checkedAt": "2026-12-27",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
     {
       "paperId": "2612-38163",
       "date": "2026-12-23",
@@ -6864,6 +6898,423 @@
       "sources": [
         "https://arxiv.org/html/2609.37181"
       ]
+    },
+    {
+      "name": "Agent on Guard",
+      "paper": "https://arxiv.org/abs/2611.30101",
+      "project": null,
+      "reason": "Research on Agent on Guard documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.30101"
+      ]
+    },
+    {
+      "name": "SimplEvo",
+      "paper": "https://arxiv.org/abs/2611.11509",
+      "project": null,
+      "reason": "Research on SimplEvo documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.11509"
+      ]
+    },
+    {
+      "name": "EmbodyAgent",
+      "paper": "https://arxiv.org/abs/2611.26196",
+      "project": null,
+      "reason": "Research on EmbodyAgent documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.26196"
+      ]
+    },
+    {
+      "name": "Skill Envelope",
+      "paper": "https://arxiv.org/abs/2611.32245",
+      "project": null,
+      "reason": "Research on Skill Envelope documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.32245"
+      ]
+    },
+    {
+      "name": "Agentic-Teacher",
+      "paper": "https://arxiv.org/abs/2611.17394",
+      "project": "https://agentic-teacher-2026.github.io/",
+      "reason": "Research on Agentic-Teacher documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.17394",
+        "https://agentic-teacher-2026.github.io/"
+      ]
+    },
+    {
+      "name": "RoboACE",
+      "paper": "https://arxiv.org/abs/2611.13034",
+      "project": null,
+      "reason": "Research on RoboACE documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.13034"
+      ]
+    },
+    {
+      "name": "RSIJudge",
+      "paper": "https://arxiv.org/abs/2611.08318",
+      "project": "https://dagroup-pku.github.io/PyRUA-Lean/RSIJudge/",
+      "reason": "Research on RSIJudge documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.08318",
+        "https://dagroup-pku.github.io/PyRUA-Lean/RSIJudge/"
+      ]
+    },
+    {
+      "name": "ReSkill",
+      "paper": "https://arxiv.org/abs/2611.10510",
+      "project": "https://zainzh.github.io/ReSkill/",
+      "reason": "Research on ReSkill documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.10510",
+        "https://zainzh.github.io/ReSkill/"
+      ]
+    },
+    {
+      "name": "EvoTER",
+      "paper": "https://arxiv.org/abs/2611.27797",
+      "project": "https://evoter-project.github.io/",
+      "reason": "Research on EvoTER documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.27797",
+        "https://evoter-project.github.io/"
+      ]
+    },
+    {
+      "name": "ACE-CaP-0",
+      "paper": "https://arxiv.org/abs/2611.16872",
+      "project": "https://acerobotics2025.github.io/ACE-CaP/",
+      "reason": "Research on ACE-CaP-0 documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.16872",
+        "https://acerobotics2025.github.io/ACE-CaP/"
+      ]
+    },
+    {
+      "name": "RoC",
+      "paper": "https://arxiv.org/abs/2611.26341",
+      "project": "https://exploreing2333.github.io/RoC/",
+      "reason": "Research on RoC documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.26341",
+        "https://exploreing2333.github.io/RoC/"
+      ]
+    },
+    {
+      "name": "Tripwire",
+      "paper": "https://arxiv.org/abs/2611.27182",
+      "project": "https://umass-embodied-agi.github.io/TripwireAgent/",
+      "reason": "Research on Tripwire documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.27182",
+        "https://umass-embodied-agi.github.io/TripwireAgent/"
+      ]
+    },
+    {
+      "name": "LEASH",
+      "paper": "https://arxiv.org/abs/2611.14115",
+      "project": "https://zhuqinfeng1999.github.io/LEASH",
+      "reason": "Research on LEASH documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.14115",
+        "https://zhuqinfeng1999.github.io/LEASH"
+      ]
+    },
+    {
+      "name": "ForceHarness",
+      "paper": "https://arxiv.org/abs/2611.21099",
+      "project": "https://showlab.github.io/ForceHarness",
+      "reason": "Research on ForceHarness documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.21099",
+        "https://showlab.github.io/ForceHarness"
+      ]
+    },
+    {
+      "name": "Contact Harness",
+      "paper": "https://arxiv.org/abs/2611.29377",
+      "project": "https://ntumars.github.io/ContactHarness/",
+      "reason": "Research on Contact Harness documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/pdf/2611.29377",
+        "https://ntumars.github.io/ContactHarness/"
+      ]
+    },
+    {
+      "name": "RoboScript",
+      "paper": "https://arxiv.org/abs/2611.12885",
+      "project": "https://github.com/ArcheOne-AI/RoboScript",
+      "reason": "Research on RoboScript documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/pdf/2611.12885"
+      ]
+    },
+    {
+      "name": "AMP1",
+      "paper": "https://arxiv.org/abs/2611.09892",
+      "project": "https://apple-aiml-research.github.io/ml-amp/",
+      "reason": "Research on AMP1 documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.09892",
+        "https://apple-aiml-research.github.io/ml-amp/"
+      ]
+    },
+    {
+      "name": "Computer-Use Agents",
+      "paper": "https://arxiv.org/abs/2611.09847",
+      "project": "https://pranjal2041.github.io/cua-embodied",
+      "reason": "Research on Computer-Use Agents documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.09847",
+        "https://pranjal2041.github.io/cua-embodied"
+      ]
+    },
+    {
+      "name": "TAMPAgent",
+      "paper": "https://arxiv.org/abs/2611.03584",
+      "project": null,
+      "reason": "Research on TAMPAgent documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.03584"
+      ]
+    },
+    {
+      "name": "NavRSI",
+      "paper": "https://arxiv.org/abs/2611.27499",
+      "project": "https://daiguangzhao.github.io/NavRSI",
+      "reason": "Research on NavRSI documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.27499",
+        "https://daiguangzhao.github.io/NavRSI"
+      ]
+    },
+    {
+      "name": "SuperNav",
+      "paper": "https://arxiv.org/abs/2610.12126",
+      "project": "https://zju3dv.github.io/SuperNav/",
+      "reason": "Research on SuperNav documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2610.12126",
+        "https://zju3dv.github.io/SuperNav/"
+      ]
+    },
+    {
+      "name": "SuperNav-1.5",
+      "paper": "https://arxiv.org/abs/2611.29912",
+      "project": "https://zju3dv.github.io/SuperNav-1.5/",
+      "reason": "Research on SuperNav-1.5 documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.29912",
+        "https://zju3dv.github.io/SuperNav-1.5/"
+      ]
+    },
+    {
+      "name": "Robot self-learning study",
+      "paper": "https://arxiv.org/abs/2611.09030",
+      "project": "https://robosimstudio.github.io/",
+      "reason": "Research on Robot self-learning study documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.09030",
+        "https://robosimstudio.github.io/"
+      ]
+    },
+    {
+      "name": "Flip Anything",
+      "paper": "https://arxiv.org/abs/2611.11941",
+      "project": "https://berkeleyautomation.github.io/flipanything/",
+      "reason": "Research on Flip Anything documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.11941",
+        "https://berkeleyautomation.github.io/flipanything/"
+      ]
+    },
+    {
+      "name": "CUE",
+      "paper": "https://arxiv.org/abs/2611.02691",
+      "project": "https://cue-dynamics.github.io/",
+      "reason": "Research on CUE documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2611.02691",
+        "https://cue-dynamics.github.io/"
+      ]
+    },
+    {
+      "name": "LOGIC",
+      "paper": "https://arxiv.org/abs/2612.30258",
+      "project": null,
+      "reason": "Research on LOGIC documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.30258"
+      ]
+    },
+    {
+      "name": "Axis-Lateral Keypoints",
+      "paper": "https://arxiv.org/abs/2612.41192",
+      "project": "https://github.com/ThoughtToTorque/alk-retarget-anon",
+      "reason": "Research on Axis-Lateral Keypoints documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.41192"
+      ]
+    },
+    {
+      "name": "DreamTamer",
+      "paper": "https://arxiv.org/abs/2612.39173",
+      "project": "https://github.com/robbyant-research/DreamTamer",
+      "reason": "Research on DreamTamer documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.39173"
+      ]
+    },
+    {
+      "name": "Ego2Dex",
+      "paper": "https://arxiv.org/abs/2612.39252",
+      "project": "https://robbyant-research.github.io/Ego2Dex",
+      "reason": "Research on Ego2Dex documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.39252",
+        "https://robbyant-research.github.io/Ego2Dex"
+      ]
+    },
+    {
+      "name": "DexTrust",
+      "paper": "https://arxiv.org/abs/2612.40788",
+      "project": "https://haoxuanxu1024.github.io/DexTrust/",
+      "reason": "Research on DexTrust documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.40788",
+        "https://haoxuanxu1024.github.io/DexTrust/"
+      ]
+    },
+    {
+      "name": "UniTWM",
+      "paper": "https://arxiv.org/abs/2612.40159",
+      "project": "https://zjnhfut.github.io/unitwm/",
+      "reason": "Research on UniTWM documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.40159",
+        "https://zjnhfut.github.io/unitwm/"
+      ]
+    },
+    {
+      "name": "Touch-AoE",
+      "paper": "https://arxiv.org/abs/2612.37032",
+      "project": "https://ant-research.github.io/Touch-AoE/",
+      "reason": "Research on Touch-AoE documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.37032",
+        "https://ant-research.github.io/Touch-AoE/"
+      ]
+    },
+    {
+      "name": "LeWM policy adaptation",
+      "paper": "https://arxiv.org/abs/2612.39328",
+      "project": "https://oionus.github.io/brc",
+      "reason": "Research on LeWM policy adaptation documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.39328",
+        "https://oionus.github.io/brc"
+      ]
+    },
+    {
+      "name": "DexDual",
+      "paper": "https://arxiv.org/abs/2612.36161",
+      "project": null,
+      "reason": "Research on DexDual documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2612.36161"
+      ]
+    },
+    {
+      "name": "LIBERO-X",
+      "paper": "https://arxiv.org/abs/2602.06556",
+      "project": "https://zackhxn.github.io/LIBERO-X/",
+      "reason": "Research on LIBERO-X documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2602.06556",
+        "https://zackhxn.github.io/LIBERO-X/"
+      ]
+    },
+    {
+      "name": "DexJoCo",
+      "paper": "https://arxiv.org/abs/2605.16257",
+      "project": "https://dexjoco.github.io",
+      "reason": "Research on DexJoCo documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2605.16257",
+        "https://dexjoco.github.io"
+      ]
+    },
+    {
+      "name": "DexJoCo-X",
+      "paper": "https://arxiv.org/abs/2610.03278",
+      "project": null,
+      "reason": "Research on DexJoCo-X documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2610.03278"
+      ]
+    },
+    {
+      "name": "ForceBench",
+      "paper": "https://arxiv.org/abs/2610.19604",
+      "project": "https://forcebench-platform.github.io/",
+      "reason": "Research on ForceBench documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2610.19604",
+        "https://forcebench-platform.github.io/"
+      ]
+    },
+    {
+      "name": "RoboSimStudio",
+      "paper": "https://arxiv.org/abs/2610.18835",
+      "project": "https://robosimstudio.github.io",
+      "reason": "Research on RoboSimStudio documents a method or evaluation. No formal company technical report release verified.",
+      "checkedAt": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/html/2610.18835",
+        "https://robosimstudio.github.io"
+      ]
     }
   ],
   "coverage": [
@@ -7040,6 +7491,14 @@
       "status": "verified-reports",
       "names": [
         "Versal"
+      ],
+      "pending": []
+    },
+    {
+      "company": "Light Origins",
+      "status": "verified-reports",
+      "names": [
+        "LightManip-0"
       ],
       "pending": []
     }

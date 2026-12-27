@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-27",
   "coverage": {
     "robodojo-sim": 94,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 270,
-    "benchmark-resources": 135,
+    "libero-primary-tables": 295,
+    "benchmark-resources": 143,
     "unresolved-model-reports": 37
   },
   "knownIssues": [
@@ -428,13 +428,22 @@
       "benchmark": "libero",
       "model": "GR00TN1.6",
       "relation": "unresolved",
-      "reason": "No exact formal paper verified; do not infer company affiliation from community metadata"
+      "reason": "No exact formal paper verified; do not infer company affiliation from community metadata",
+      "sources": [
+        "https://vlaleaderboard.com/benchmark/libero",
+        "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md",
+        "https://huggingface.co/nvidia/GR00T-N1.6-3B"
+      ]
     },
     {
       "benchmark": "libero",
       "model": "3DWMT-ABC (Full)",
       "relation": "unresolved",
-      "reason": "The repository referenced by the community index returned 404. No exact primary paper or original score table was verified."
+      "reason": "The repository referenced by the community index returned 404. No exact primary paper or original score table was verified.",
+      "sources": [
+        "https://vlaleaderboard.com/benchmark/libero",
+        "https://github.com/solofang/3DWMT"
+      ]
     },
     {
       "benchmark": "robodojo",
@@ -575,9 +584,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-26",
-    "robodojo": "94 simulation and 14 real entries unchanged. The Harness Max matches the four Ghost Bot category pairs. The exact starred adapter remains unverified. RUA-R1 includes Open.",
-    "robotwin": "39 entries, task data and timeline unchanged. RUA-R1 excludes a simulator timeout. Clean-only exploration and randomized testing are distinct.",
-    "libero": "Checked original tables for matched controllers, agent budgets, and three-suite versus four-suite perturbations. The four-axis and five-category tests are separate."
+    "checkedAt": "2026-12-27",
+    "robodojo": "94 simulation and 14 physical entries unchanged. Added separate paper observations for Open only, five categories, four categories and a ten-task subset. Ghost Bot remains a family reference.",
+    "robotwin": "All 39 entries, task definitions and timeline unchanged. RoboScript uses ten tests per setting per task. LightManip-0 reports a seven-task intervention.",
+    "libero": "Checked original SPAR timing and trial counts, RoboACE transfer panels, Spatial-only code execution and LIBERO-10 corrections. GR00T N1.6 still has conflicting counts and percentages. The 3DWMT repository remains unavailable."
   }
 }

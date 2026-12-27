@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-26**. **72** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-27**. **73** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -8,6 +8,7 @@ Coverage: **2026-01-01—2026-12-26**. **72** complete company technical reports
 
 | Date | Company | Technical report | Technical focus |
 |---|---|---|---|
+| 2026-12-24 (report release) | Light Origins | [LightManip-0](https://www.lightorigins.com/en/blog/lightmanip-0) | Generates spatial plans and discrete actions in one autoregressive sequence. Light Origins uses held-out action loss to choose data mixtures and reinforces recovery behavior in simulated rollouts. |
 | 2026-12-23 | Litchi AI | [Litchi](https://arxiv.org/pdf/2612.38163) | Combines reusable physics solvers, task construction and policy evaluation in a multiscale simulator. Agents expand the simulator as they encounter new interactions. |
 | 2026-12-17 | X-Humanoid | [Pelican-Sim 2.0](https://arxiv.org/html/2612.28983) | Encodes waypoint motion and object manipulation as composable action videos. Three diffusion streams model the scene and controls, with keyframe retrieval for longer interactions. |
 | 2026-12-15 | Horizon Robotics | [HWM-0](https://arxiv.org/pdf/2612.24933) | Learns embodied understanding, future video and shared task-space actions from egocentric video, real robot data and simulation. |
