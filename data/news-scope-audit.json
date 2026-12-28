@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-27",
-  "previousEntryCount": 555,
+  "checkedAt": "2026-12-28",
+  "previousEntryCount": 595,
   "includedCount": 73,
-  "catalogOnlyCount": 482,
+  "catalogOnlyCount": 522,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -7942,6 +7942,511 @@
         "https://robosimstudio.github.io",
         "https://arxiv.org/abs/2610.18835",
         "https://arxiv.org/html/2610.18835"
+      ]
+    },
+    {
+      "paperId": "2612-41074",
+      "name": "ForeGuard",
+      "paper": "https://arxiv.org/abs/2612.41074",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on ForeGuard documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.41074",
+        "https://arxiv.org/html/2612.41074"
+      ]
+    },
+    {
+      "paperId": "2612-38342",
+      "name": "CoCo",
+      "paper": "https://arxiv.org/abs/2612.38342",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on CoCo documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.38342",
+        "https://arxiv.org/html/2612.38342"
+      ]
+    },
+    {
+      "paperId": "2612-40251",
+      "name": "InteractionGym",
+      "paper": "https://arxiv.org/abs/2612.40251",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on InteractionGym documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.40251",
+        "https://arxiv.org/html/2612.40251"
+      ]
+    },
+    {
+      "paperId": "2612-40587",
+      "name": "EquiKey",
+      "paper": "https://arxiv.org/abs/2612.40587",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on EquiKey documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://ycsh15151.github.io/EquiKey-Page",
+        "https://arxiv.org/abs/2612.40587",
+        "https://arxiv.org/html/2612.40587"
+      ]
+    },
+    {
+      "paperId": "2612-40615",
+      "name": "NetScribe",
+      "paper": "https://arxiv.org/abs/2612.40615",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on NetScribe documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.40615",
+        "https://arxiv.org/html/2612.40615"
+      ]
+    },
+    {
+      "paperId": "2612-40204",
+      "name": "NeuROAM",
+      "paper": "https://arxiv.org/abs/2612.40204",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on NeuROAM documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://neufieldrobotics.github.io/NeuROAM/",
+        "https://arxiv.org/abs/2612.40204",
+        "https://arxiv.org/html/2612.40204"
+      ]
+    },
+    {
+      "paperId": "2612-40565",
+      "name": "MAC-Nav",
+      "paper": "https://arxiv.org/abs/2612.40565",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on MAC-Nav documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.40565",
+        "https://arxiv.org/html/2612.40565"
+      ]
+    },
+    {
+      "paperId": "2612-40651",
+      "name": "IntelX",
+      "paper": "https://arxiv.org/abs/2612.40651",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on IntelX documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://irvlutd.github.io/IntelX/",
+        "https://arxiv.org/abs/2612.40651",
+        "https://arxiv.org/html/2612.40651"
+      ]
+    },
+    {
+      "paperId": "2612-41132",
+      "name": "COLD",
+      "paper": "https://arxiv.org/abs/2612.41132",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on COLD documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://prevalenter.github.io/COLD/",
+        "https://arxiv.org/abs/2612.41132",
+        "https://arxiv.org/html/2612.41132"
+      ]
+    },
+    {
+      "paperId": "2612-40583",
+      "name": "LeanRetarget",
+      "paper": "https://arxiv.org/abs/2612.40583",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on LeanRetarget documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://lean-retarget.github.io/",
+        "https://arxiv.org/abs/2612.40583",
+        "https://arxiv.org/html/2612.40583"
+      ]
+    },
+    {
+      "paperId": "2612-40013",
+      "name": "Virtual Hand",
+      "paper": "https://arxiv.org/abs/2612.40013",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Virtual Hand documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.40013",
+        "https://arxiv.org/html/2612.40013"
+      ]
+    },
+    {
+      "paperId": "2612-40531",
+      "name": "Constrained Chunking",
+      "paper": "https://arxiv.org/abs/2612.40531",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Constrained Chunking documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.40531",
+        "https://arxiv.org/html/2612.40531"
+      ]
+    },
+    {
+      "paperId": "2612-37691",
+      "name": "Keep-In-Touch",
+      "paper": "https://arxiv.org/abs/2612.37691",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Keep-In-Touch documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://hojjunekim.github.io/kit",
+        "https://arxiv.org/abs/2612.37691",
+        "https://arxiv.org/html/2612.37691"
+      ]
+    },
+    {
+      "paperId": "2612-39146",
+      "name": "AI-MP",
+      "paper": "https://arxiv.org/abs/2612.39146",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on AI-MP documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://tohoku-neurobotics.github.io/aimp",
+        "https://arxiv.org/abs/2612.39146",
+        "https://arxiv.org/html/2612.39146"
+      ]
+    },
+    {
+      "paperId": "2612-34636",
+      "name": "Universal Dynamics Alignment",
+      "paper": "https://arxiv.org/abs/2612.34636",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Universal Dynamics Alignment documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.34636",
+        "https://arxiv.org/html/2612.34636"
+      ]
+    },
+    {
+      "paperId": "2612-35238",
+      "name": "From Dive to Rise",
+      "paper": "https://arxiv.org/abs/2612.35238",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on From Dive to Rise documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.35238",
+        "https://arxiv.org/html/2612.35238"
+      ]
+    },
+    {
+      "paperId": "2612-39492",
+      "name": "FastWhirl",
+      "paper": "https://arxiv.org/abs/2612.39492",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on FastWhirl documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://fastwhirl.github.io/",
+        "https://arxiv.org/abs/2612.39492",
+        "https://arxiv.org/html/2612.39492"
+      ]
+    },
+    {
+      "paperId": "2612-35065",
+      "name": "DyFlow",
+      "paper": "https://arxiv.org/abs/2612.35065",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on DyFlow documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.35065",
+        "https://arxiv.org/html/2612.35065"
+      ]
+    },
+    {
+      "paperId": "2612-35168",
+      "name": "Visual Projection",
+      "paper": "https://arxiv.org/abs/2612.35168",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Visual Projection documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.35168",
+        "https://arxiv.org/html/2612.35168"
+      ]
+    },
+    {
+      "paperId": "2612-36440",
+      "name": "PIVOT",
+      "paper": "https://arxiv.org/abs/2612.36440",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on PIVOT documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.36440",
+        "https://arxiv.org/html/2612.36440"
+      ]
+    },
+    {
+      "paperId": "2612-34555",
+      "name": "MirrorMan",
+      "paper": "https://arxiv.org/abs/2612.34555",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on MirrorMan documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://yeelou.github.io/MirrorMan-web",
+        "https://arxiv.org/abs/2612.34555",
+        "https://arxiv.org/html/2612.34555"
+      ]
+    },
+    {
+      "paperId": "2611-08039",
+      "name": "HITCH",
+      "paper": "https://arxiv.org/abs/2611.08039",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on HITCH documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2611.08039",
+        "https://arxiv.org/html/2611.08039"
+      ]
+    },
+    {
+      "paperId": "2611-16632",
+      "name": "Reins",
+      "paper": "https://arxiv.org/abs/2611.16632",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Reins documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2611.16632",
+        "https://arxiv.org/html/2611.16632"
+      ]
+    },
+    {
+      "paperId": "2611-16221",
+      "name": "BWM-Forge",
+      "paper": "https://arxiv.org/abs/2611.16221",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on BWM-Forge documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://bwm-forge.github.io/",
+        "https://arxiv.org/abs/2611.16221",
+        "https://arxiv.org/html/2611.16221"
+      ]
+    },
+    {
+      "paperId": "2610-42141",
+      "name": "RoboArchitect",
+      "paper": "https://arxiv.org/abs/2610.42141",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on RoboArchitect documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://roboarchitect-ai.github.io/",
+        "https://arxiv.org/abs/2610.42141",
+        "https://arxiv.org/html/2610.42141"
+      ]
+    },
+    {
+      "paperId": "2610-42053",
+      "name": "REA",
+      "paper": "https://arxiv.org/abs/2610.42053",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The REA runtime paper evaluates routing strategies. The author project does not establish a complete company technical report release.",
+      "sources": [
+        "https://mikeeeeeeeeeeeeee.github.io/REA/",
+        "https://arxiv.org/abs/2610.42053",
+        "https://arxiv.org/html/2610.42053"
+      ]
+    },
+    {
+      "paperId": "2610-41216",
+      "name": "TinyAstral",
+      "paper": "https://arxiv.org/abs/2610.41216",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on TinyAstral documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://garfield-kh.github.io/TinyAstral/",
+        "https://arxiv.org/abs/2610.41216",
+        "https://arxiv.org/html/2610.41216"
+      ]
+    },
+    {
+      "paperId": "2610-40565",
+      "name": "Gym-Anything for Robotics",
+      "paper": "https://arxiv.org/abs/2610.40565",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Gym-Anything for Robotics documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://gym-anything.github.io/robotics",
+        "https://arxiv.org/abs/2610.40565",
+        "https://arxiv.org/html/2610.40565"
+      ]
+    },
+    {
+      "paperId": "2610-39446",
+      "name": "EvoLife",
+      "paper": "https://arxiv.org/abs/2610.39446",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on EvoLife documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://kai-sheng-caesar.github.io/EvoLife-Web/",
+        "https://arxiv.org/abs/2610.39446",
+        "https://arxiv.org/html/2610.39446"
+      ]
+    },
+    {
+      "paperId": "2610-36013",
+      "name": "OmniBrain-0",
+      "paper": "https://arxiv.org/abs/2610.36013",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The OmniBrain-0 project credits a company team and two universities. The project and arXiv identify a joint research paper. A company-issued system report was not verified.",
+      "sources": [
+        "https://public-bots.github.io/OmniBrain-0/",
+        "https://arxiv.org/abs/2610.36013",
+        "https://arxiv.org/html/2610.36013"
+      ]
+    },
+    {
+      "paperId": "2610-31427",
+      "name": "FastHarness",
+      "paper": "https://arxiv.org/abs/2610.31427",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on FastHarness documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://github.com/FastHarness/fast-harness",
+        "https://arxiv.org/abs/2610.31427",
+        "https://arxiv.org/html/2610.31427"
+      ]
+    },
+    {
+      "paperId": "2610-30136",
+      "name": "AW-0",
+      "paper": "https://arxiv.org/abs/2610.30136",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on AW-0 documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://agentic-wam.github.io/",
+        "https://arxiv.org/abs/2610.30136",
+        "https://arxiv.org/html/2610.30136"
+      ]
+    },
+    {
+      "paperId": "2610-28589",
+      "name": "AgenticRoboRL",
+      "paper": "https://arxiv.org/abs/2610.28589",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on AgenticRoboRL documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://l-codingspace.github.io/AgenticRoboRL/",
+        "https://arxiv.org/abs/2610.28589",
+        "https://arxiv.org/html/2610.28589"
+      ]
+    },
+    {
+      "paperId": "2610-25114",
+      "name": "Skill-RSI",
+      "paper": "https://arxiv.org/abs/2610.25114",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Skill-RSI documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://github.com/Orillusion/embodied-skill-rsi",
+        "https://arxiv.org/abs/2610.25114",
+        "https://arxiv.org/html/2610.25114"
+      ]
+    },
+    {
+      "paperId": "2610-30043",
+      "name": "TARSphere",
+      "paper": "https://arxiv.org/abs/2610.30043",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on TARSphere documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://xuyicheng-zju.github.io/TARSphere/",
+        "https://arxiv.org/abs/2610.30043",
+        "https://arxiv.org/html/2610.30043"
+      ]
+    },
+    {
+      "paperId": "2610-35817",
+      "name": "Zero-real Agent Policy",
+      "paper": "https://arxiv.org/abs/2610.35817",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on Zero-real Agent Policy documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://zero-real.github.io/",
+        "https://arxiv.org/abs/2610.35817",
+        "https://arxiv.org/html/2610.35817"
+      ]
+    },
+    {
+      "paperId": "2606-08278",
+      "name": "SIMPLE",
+      "paper": "https://arxiv.org/abs/2606.08278",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on SIMPLE documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://github.com/physical-superintelligence-lab/SIMPLE",
+        "https://arxiv.org/abs/2606.08278",
+        "https://arxiv.org/html/2606.08278"
+      ]
+    },
+    {
+      "paperId": "2606-17833",
+      "name": "HumanoidArena",
+      "paper": "https://arxiv.org/abs/2606.17833",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on HumanoidArena documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://humanoidarena.github.io",
+        "https://arxiv.org/abs/2606.17833",
+        "https://arxiv.org/html/2606.17833"
+      ]
+    },
+    {
+      "paperId": "2508-00288",
+      "name": "UAV-ON",
+      "paper": "https://arxiv.org/abs/2508.00288",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on UAV-ON documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://github.com/Kyaren/UAV_ON",
+        "https://arxiv.org/abs/2508.00288",
+        "https://arxiv.org/html/2508.00288"
+      ]
+    },
+    {
+      "paperId": "2612-01021",
+      "name": "UAV-ON 2.0",
+      "paper": "https://arxiv.org/abs/2612.01021",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Research on UAV-ON 2.0 documents a method or evaluation. No formal company technical report release verified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.01021",
+        "https://arxiv.org/html/2612.01021"
       ]
     }
   ]

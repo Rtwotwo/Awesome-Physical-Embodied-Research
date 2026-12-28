@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-27. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-28. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -150,6 +150,13 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - **Where does experience persist?** [SimplEvo](https://arxiv.org/html/2611.11509) revises text between practice episodes. [ReSkill](https://arxiv.org/html/2611.10510) edits functions before deploying programs that make no model calls. [EmbodyAgent](https://arxiv.org/html/2611.26196) updates model weights. Its supervised and reinforcement learning checkpoints solve 14 and 84 of the same 100 held-out Spatial cases.
 - **Does faster execution preserve success?** [AsyncRUA](https://arxiv.org/html/2612.35234) cuts mean time from 11.47 to 7.92 seconds on 2,000 LIBERO trials. Success changes from 99.45% to 99.30%. The Plus and PRO panels have different sizes and both show higher success with asynchronous execution.
 - **Which sensor evidence reaches the agent?** [ForceHarness](https://arxiv.org/html/2611.21099) converts live measurements into estimates that guide a frozen planner. [Touch-AoE](https://arxiv.org/html/2612.37032) uses measured contact as supervision to infer touch from video. The latter tests prediction, while the former measures closed-loop action.
+
+## December 28 evidence update
+
+- **What did the agent learn?** [RoboArchitect](https://arxiv.org/html/2610.42141) rewrites tools and memory around a frozen controller. [TinyAstral](https://arxiv.org/html/2610.41216) first revises the interface, then trains a smaller planner from the teacher's trajectories. [AgenticRoboRL](https://arxiv.org/html/2610.28589) updates planner weights while keeping the controller fixed. Its LIBERO-Pro comparison without external memory moves from 18.1% to 65.1% after supervised learning and 71.0% after reinforcement learning.
+- **Which information is available during execution?** [DyFlow](https://arxiv.org/html/2612.35065) distills motion from adjacent observations into queries, so execution requires no future frame. [EquiKey](https://arxiv.org/html/2612.40587) consumes color and depth at the start to predict keyposes. [MirrorMan](https://arxiv.org/html/2612.34555) uses pressure during training and one color camera at deployment.
+- **When do skill programs help?** [AW-0](https://arxiv.org/html/2610.30136) generates future visual states alongside code and actions. Letting code take over some steps raises randomized success from 20.6% to 29.2% and lowers clean success from 80.8% to 63.1%. The average falls from 50.7% to 46.2%.
+- **Which layouts informed the memory?** [SimplEvo](https://arxiv.org/html/2611.11509) reports 67.67% without Open on its paper layouts. The [December 27 RoboDojo submission](https://robodojo-benchmark.com/leaderboard?bench=sim) has 61.71% and an official exception for evaluation overlap and setup changes. Neither value substitutes for the other.
 
 ## Evidence issues and follow-up
 

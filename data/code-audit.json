@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "unverified": 539,
-    "released": 325,
+    "unverified": 562,
+    "released": 340,
     "pending": 25,
-    "partial": 78,
+    "partial": 80,
     "project-only": 40
   },
   "entries": [
@@ -18819,6 +18819,811 @@
           "role": "implementation-files",
           "url": "https://github.com/lightorigins/lightmanip-deploy/tree/main/lightmanip/robots",
           "detail": "Deployment examples connect the hosted model to YAM, G1 and AS2 robots. The repository does not provide model training or weights."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-41074",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.41074"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-38342",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.38342"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40251",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40251"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40587",
+      "status": "released",
+      "implementation": "https://github.com/ycsh15151/EquiKey",
+      "repository": "https://github.com/ycsh15151/EquiKey",
+      "license": "MIT",
+      "checkedAt": "2026-12-28",
+      "note": "The package contains dataset, model, process and training modules.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40587"
+        },
+        {
+          "role": "author-link",
+          "url": "https://ycsh15151.github.io/EquiKey-Page"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/ycsh15151/EquiKey"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/ycsh15151/EquiKey/tree/main/src/EquiKey",
+          "detail": "The package contains dataset, model, process and training modules."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40615",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40615"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40204",
+      "status": "partial",
+      "implementation": "https://github.com/neufieldrobotics/NeuROAM",
+      "repository": "https://github.com/neufieldrobotics/NeuROAM",
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "The release includes image, inertial and point cloud extraction scripts. Baseline mapping implementations were not verified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40204"
+        },
+        {
+          "role": "author-link",
+          "url": "https://neufieldrobotics.github.io/NeuROAM/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/neufieldrobotics/NeuROAM"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/neufieldrobotics/NeuROAM/tree/main/data_post_processing",
+          "detail": "The release includes image, inertial and point cloud extraction scripts. Baseline mapping implementations were not verified."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40565",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40565"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40651",
+      "status": "released",
+      "implementation": "https://github.com/IRVLUTD/IntelX",
+      "repository": "https://github.com/IRVLUTD/IntelX",
+      "license": "MIT",
+      "checkedAt": "2026-12-28",
+      "note": "The package provides models, planners, simulation and baseline implementations.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40651"
+        },
+        {
+          "role": "author-link",
+          "url": "https://irvlutd.github.io/IntelX/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/IRVLUTD/IntelX"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/IRVLUTD/IntelX/tree/main/src/intelx",
+          "detail": "The package provides models, planners, simulation and baseline implementations."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-41132",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.41132"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40583",
+      "status": "released",
+      "implementation": "https://github.com/lean-retarget/lean-retarget",
+      "repository": "https://github.com/lean-retarget/lean-retarget",
+      "license": "MITNC-1.0",
+      "checkedAt": "2026-12-28",
+      "note": "The package contains action_retarget, kinematic_retarget and physics_retarget. The license has additional terms.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40583"
+        },
+        {
+          "role": "author-link",
+          "url": "https://lean-retarget.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/lean-retarget/lean-retarget"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/lean-retarget/lean-retarget/tree/main/src/leanretarget",
+          "detail": "The package contains action_retarget, kinematic_retarget and physics_retarget. The license has additional terms."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40013",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40013"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-40531",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.40531"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-37691",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.37691"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-39146",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.39146"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-34636",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.34636"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-35238",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.35238"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-39492",
+      "status": "released",
+      "implementation": "https://github.com/JiajuYin/FastWhirl",
+      "repository": "https://github.com/JiajuYin/FastWhirl",
+      "license": "BSD-3-Clause",
+      "checkedAt": "2026-12-28",
+      "note": "The package contains environments, dynamics_math.py and geometry.py.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.39492"
+        },
+        {
+          "role": "author-link",
+          "url": "https://fastwhirl.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/JiajuYin/FastWhirl"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/JiajuYin/FastWhirl/tree/main/source/fastwhirl/fastwhirl",
+          "detail": "The package contains environments, dynamics_math.py and geometry.py."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-35065",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.35065"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-35168",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.35168"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-36440",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.36440"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-34555",
+      "status": "partial",
+      "implementation": "https://github.com/YeeLou/MirrorMan",
+      "repository": "https://github.com/YeeLou/MirrorMan",
+      "license": "CC BY 4.0",
+      "checkedAt": "2026-12-28",
+      "note": "The release has controller, pipeline and policy modules plus scripts/run_mirrm_vision.py. The train directory announces future training code.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.34555"
+        },
+        {
+          "role": "author-link",
+          "url": "https://yeelou.github.io/MirrorMan-web"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/YeeLou/MirrorMan"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/YeeLou/MirrorMan/tree/main/robojudo",
+          "detail": "The release has controller, pipeline and policy modules plus scripts/run_mirrm_vision.py. The train directory announces future training code."
+        }
+      ]
+    },
+    {
+      "paperId": "2611-08039",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.08039"
+        }
+      ]
+    },
+    {
+      "paperId": "2611-16632",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.16632"
+        }
+      ]
+    },
+    {
+      "paperId": "2611-16221",
+      "status": "released",
+      "implementation": "https://github.com/Lcixs/BWM-Forge",
+      "repository": "https://github.com/Lcixs/BWM-Forge",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-28",
+      "note": "The Harness directory releases harness.py, experience_store.py and experience_adapter.py alongside Blender and Render modules.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.16221"
+        },
+        {
+          "role": "author-link",
+          "url": "https://bwm-forge.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Lcixs/BWM-Forge"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Lcixs/BWM-Forge/tree/main/Harness",
+          "detail": "The Harness directory releases harness.py, experience_store.py and experience_adapter.py alongside Blender and Render modules."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-42141",
+      "status": "released",
+      "implementation": "https://github.com/roboarchitect-ai/RoboArchitect",
+      "repository": "https://github.com/roboarchitect-ai/RoboArchitect",
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "The package contains harness, protocol, coding_model.py, episode.py and evaluation.py.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.42141"
+        },
+        {
+          "role": "author-link",
+          "url": "https://roboarchitect-ai.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/roboarchitect-ai/RoboArchitect"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/roboarchitect-ai/RoboArchitect/tree/main/roboarchitect",
+          "detail": "The package contains harness, protocol, coding_model.py, episode.py and evaluation.py."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-42053",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.42053"
+        }
+      ]
+    },
+    {
+      "paperId": "2610-41216",
+      "status": "released",
+      "implementation": "https://github.com/Garfield-kh/TinyAstral",
+      "repository": "https://github.com/Garfield-kh/TinyAstral",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-28",
+      "note": "The package contains adapters, geometry, memory and run.py. The release includes rsi, train and serving.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.41216"
+        },
+        {
+          "role": "author-link",
+          "url": "https://garfield-kh.github.io/TinyAstral/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Garfield-kh/TinyAstral"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Garfield-kh/TinyAstral/tree/main/harness",
+          "detail": "The package contains adapters, geometry, memory and run.py. The release includes rsi, train and serving."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-40565",
+      "status": "released",
+      "implementation": "https://github.com/gym-anything/robotics",
+      "repository": "https://github.com/gym-anything/robotics",
+      "license": "MIT",
+      "checkedAt": "2026-12-28",
+      "note": "The release includes environments and splits, simulator source and agent implementations.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.40565"
+        },
+        {
+          "role": "author-link",
+          "url": "https://gym-anything.github.io/robotics"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/gym-anything/robotics"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/gym-anything/robotics/tree/main/benchmarks/roboworld",
+          "detail": "The release includes environments and splits, simulator source and agent implementations."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-39446",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.39446"
+        }
+      ]
+    },
+    {
+      "paperId": "2610-36013",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.36013"
+        }
+      ]
+    },
+    {
+      "paperId": "2610-31427",
+      "status": "released",
+      "implementation": "https://github.com/FastHarness/fast-harness",
+      "repository": "https://github.com/FastHarness/fast-harness",
+      "license": "MIT",
+      "checkedAt": "2026-12-28",
+      "note": "The implementation contains engine.py, memory.py, recovery.py, reviewer.py and robodojo.py.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.31427"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/FastHarness/fast-harness"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/FastHarness/fast-harness/tree/main/fast_harness",
+          "detail": "The implementation contains engine.py, memory.py, recovery.py, reviewer.py and robodojo.py."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-30136",
+      "status": "released",
+      "implementation": "https://github.com/ZhuoyangLiu2005/agentic-wam",
+      "repository": "https://github.com/ZhuoyangLiu2005/agentic-wam",
+      "license": "BSD-2-Clause",
+      "checkedAt": "2026-12-28",
+      "note": "The source package is accompanied by codegen, deploy and robotwin modules.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.30136"
+        },
+        {
+          "role": "author-link",
+          "url": "https://agentic-wam.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/ZhuoyangLiu2005/agentic-wam"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/ZhuoyangLiu2005/agentic-wam/tree/main/src/agenticwam",
+          "detail": "The source package is accompanied by codegen, deploy and robotwin modules."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-28589",
+      "status": "released",
+      "implementation": "https://github.com/L-CodingSpace/AgenticRoboRL",
+      "repository": "https://github.com/L-CodingSpace/AgenticRoboRL",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-28",
+      "note": "The package includes rollout, trainer and data modules. The repository provides harnesses and an RPent patch.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.28589"
+        },
+        {
+          "role": "author-link",
+          "url": "https://l-codingspace.github.io/AgenticRoboRL/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/L-CodingSpace/AgenticRoboRL"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/L-CodingSpace/AgenticRoboRL/tree/main/agenticroborl",
+          "detail": "The package includes rollout, trainer and data modules. The repository provides harnesses and an RPent patch."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-25114",
+      "status": "released",
+      "implementation": "https://github.com/Orillusion/embodied-skill-rsi",
+      "repository": "https://github.com/Orillusion/embodied-skill-rsi",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-28",
+      "note": "The runtime includes adapters, api.py and audit.py. The repository also publishes frozen_skills and the evaluation protocol.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.25114"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Orillusion/embodied-skill-rsi"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Orillusion/embodied-skill-rsi/tree/main/runtime",
+          "detail": "The runtime includes adapters, api.py and audit.py. The repository also publishes frozen_skills and the evaluation protocol."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-30043",
+      "status": "released",
+      "implementation": "https://github.com/xuyicheng-zju/TARSphere",
+      "repository": "https://github.com/xuyicheng-zju/TARSphere",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-28",
+      "note": "The package includes simulator, humans, bench, harness and evaluation modules.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.30043"
+        },
+        {
+          "role": "author-link",
+          "url": "https://xuyicheng-zju.github.io/TARSphere/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/xuyicheng-zju/TARSphere"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/xuyicheng-zju/TARSphere/tree/main/tarsphere",
+          "detail": "The package includes simulator, humans, bench, harness and evaluation modules."
+        }
+      ]
+    },
+    {
+      "paperId": "2610-35817",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2610.35817"
+        }
+      ]
+    },
+    {
+      "paperId": "2606-08278",
+      "status": "released",
+      "implementation": "https://github.com/physical-superintelligence-lab/SIMPLE",
+      "repository": "https://github.com/physical-superintelligence-lab/SIMPLE",
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "The source includes benchmarks, datagen, engines, envs and evals. The repository links arXiv 2606.08278.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2606.08278"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/physical-superintelligence-lab/SIMPLE"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/physical-superintelligence-lab/SIMPLE/tree/main/src/simple",
+          "detail": "The source includes benchmarks, datagen, engines, envs and evals. The repository links arXiv 2606.08278."
+        }
+      ]
+    },
+    {
+      "paperId": "2606-17833",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2606.17833"
+        }
+      ]
+    },
+    {
+      "paperId": "2508-00288",
+      "status": "released",
+      "implementation": "https://github.com/Kyaren/UAV_ON",
+      "repository": "https://github.com/Kyaren/UAV_ON",
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "The repository supplies env_uav.py, closeloop_util.py, model wrappers and evaluation scripts. Its README flags four scene issues.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2508.00288"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Kyaren/UAV_ON"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Kyaren/UAV_ON/tree/main/src",
+          "detail": "The repository supplies env_uav.py, closeloop_util.py, model wrappers and evaluation scripts. Its README flags four scene issues."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-01021",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-28",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.01021"
         }
       ]
     }

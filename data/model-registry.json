@@ -1610,7 +1610,7 @@
       "https://github.com/ffanyt/Mibot-RUA-Preview",
       "https://github.com/ffanyt/Mibot-RUA-Preview/blob/main/CITATION.cff"
     ],
-    "verifiedAt": "2026-12-27"
+    "verifiedAt": "2026-12-28"
   },
   {
     "id": "robodojo:WorldScape Policy 2.5-Preview",
@@ -2797,7 +2797,7 @@
       "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md",
       "https://huggingface.co/nvidia/GR00T-N1.6-3B"
     ],
-    "verifiedAt": "2026-12-27"
+    "verifiedAt": "2026-12-28"
   },
   {
     "id": "libero:thinkact",
@@ -2868,7 +2868,7 @@
       "https://vlaleaderboard.com/benchmark/libero",
       "https://github.com/solofang/3DWMT"
     ],
-    "verifiedAt": "2026-12-27"
+    "verifiedAt": "2026-12-28"
   },
   {
     "id": "libero:rotvla",
@@ -3562,7 +3562,7 @@
       "https://github.com/bl-wang1/Riemann-RUA",
       "https://huggingface.co/bolwang/Riemann-RUA-27B"
     ],
-    "verifiedAt": "2026-12-27"
+    "verifiedAt": "2026-12-28"
   },
   {
     "id": "robodojo:Ghost Bot",
@@ -3612,5 +3612,49 @@
       "https://arxiv.org/html/2612.11656"
     ],
     "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "robodojo:SimplEvo",
+    "benchmarkId": "robodojo",
+    "model": "SimplEvo",
+    "paperId": "2611-11509",
+    "paper": "https://arxiv.org/abs/2611.11509",
+    "paperRelation": "family_report",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": null,
+    "method": "The board describes fixed per-task memories refined from rollout feedback.",
+    "limits": "The official exception cites overlap between adaptation and evaluation layouts, stored task-specific information and changes to the evaluation setup. This starred submission excludes Open. The paper reports different scores on its own test layouts. Exact adapter identity remains unverified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js",
+      "https://arxiv.org/html/2611.11509",
+      "https://arxiv.org/abs/2611.11509"
+    ],
+    "verifiedAt": "2026-12-28"
+  },
+  {
+    "id": "robodojo:Galbot-RUA",
+    "benchmarkId": "robodojo",
+    "model": "Galbot-RUA",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry.",
+    "method": "The board identifies an agent. Its policy interface and observation inputs remain unverified.",
+    "limits": "The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js"
+    ],
+    "verifiedAt": "2026-12-28"
   }
 ]

@@ -3678,6 +3678,738 @@
     "codeLicense": null
   },
   {
+    "id": "2612-41132",
+    "name": "COLD",
+    "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+    "authors": [
+      "Xing Liu",
+      "Jun Wan",
+      "Haochen Liu",
+      "Zhenyu Zou",
+      "Yunlong Dong"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [
+      "Isaac Lab"
+    ],
+    "paper": "https://arxiv.org/abs/2612.41132",
+    "project": "https://prevalenter.github.io/COLD/",
+    "summary": "Uses operator comments, recorded video, point clouds and joint traces to edit the next open-loop trajectory. The original reinforcement learning policy stays fixed.",
+    "focus": "Uses operator comments, recorded video, point clouds and joint traces to edit the next open-loop trajectory. The original reinforcement learning policy stays fixed.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.41132",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.41132",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "Isaac Lab",
+          "role": "simulator",
+          "location": "Table IV, policies used to generate source trajectories",
+          "source": "https://arxiv.org/html/2612.41132"
+        }
+      ],
+      "notes": "The named simulator is documented in the source."
+    },
+    "analysis": {
+      "approach": "Uses operator comments, recorded video, point clouds and joint traces to edit the next open-loop trajectory. The original reinforcement learning policy stays fixed.",
+      "limits": "Corrections use feedback between attempts. The operator and repeated replays contribute to the reported physical result.",
+      "sources": [
+        "https://arxiv.org/html/2612.41132",
+        "https://arxiv.org/abs/2612.41132",
+        "https://prevalenter.github.io/COLD/"
+      ],
+      "scope": "Section III and Tables II and III. Isaac Lab is used for simulation.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.41132"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-41074",
+    "name": "ForeGuard",
+    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+    "authors": [
+      "Bohao Liao",
+      "Boyu Deng",
+      "Qipeng Song",
+      "Jin Cao",
+      "Jieling Wang",
+      "Jingchao Wang"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "UAV-ON"
+    ],
+    "paper": "https://arxiv.org/abs/2612.41074",
+    "project": null,
+    "summary": "Checks potential navigation decisions against the instruction, predicted spatial conflicts and visual evidence of the goal. The agent can reconsider a plan before execution.",
+    "focus": "Checks potential navigation decisions against the instruction, predicted spatial conflicts and visual evidence of the goal. The agent can reconsider a plan before execution.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.41074",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.41074",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "UAV-ON",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.41074",
+          "location": "Tables 1 to 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Checks potential navigation decisions against the instruction, predicted spatial conflicts and visual evidence of the goal. The agent can reconsider a plan before execution.",
+      "limits": "Four agents are tested on aerial object navigation. Collision, mistaken stopping and successful arrival are separate outcomes.",
+      "sources": [
+        "https://arxiv.org/html/2612.41074",
+        "https://arxiv.org/abs/2612.41074"
+      ],
+      "scope": "Tables 1 to 3 on UAV-ON.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.41074"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-40651",
+    "name": "IntelX",
+    "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+    "authors": [
+      "Saurav Dosi",
+      "Itay Kadosh",
+      "Yu Xiang"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "KTH floor plans",
+      "AWS RoboMaker Small House"
+    ],
+    "paper": "https://arxiv.org/abs/2612.40651",
+    "project": "https://irvlutd.github.io/IntelX/",
+    "summary": "Predicts the area a candidate viewpoint would reveal and uses that estimate to guide indoor exploration without synthesizing the missing map geometry.",
+    "focus": "Predicts the area a candidate viewpoint would reveal and uses that estimate to guide indoor exploration without synthesizing the missing map geometry.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40651",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40651",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "KTH floor plans",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.40651",
+          "location": "Source maps and Tables 1 to 3"
+        },
+        {
+          "name": "AWS RoboMaker Small House",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.40651",
+          "location": "Source maps and Tables 1 to 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Predicts the area a candidate viewpoint would reveal and uses that estimate to guide indoor exploration without synthesizing the missing map geometry.",
+      "limits": "The path-length target is 99% coverage. Three held-out plans and three external corpora test transfer across map layouts.",
+      "sources": [
+        "https://arxiv.org/html/2612.40651",
+        "https://arxiv.org/abs/2612.40651",
+        "https://irvlutd.github.io/IntelX/"
+      ],
+      "scope": "Source maps and Tables 1 to 3 on KTH floor plans, AWS RoboMaker Small House.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/IRVLUTD/IntelX",
+    "code": "https://github.com/IRVLUTD/IntelX",
+    "codeScope": "core",
+    "codeNote": "The package provides models, planners, simulation and baseline implementations.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40651"
+      },
+      {
+        "role": "author-link",
+        "url": "https://irvlutd.github.io/IntelX/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/IRVLUTD/IntelX"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/IRVLUTD/IntelX/tree/main/src/intelx",
+        "detail": "The package provides models, planners, simulation and baseline implementations."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "MIT"
+  },
+  {
+    "id": "2612-40587",
+    "name": "EquiKey",
+    "title": "EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation",
+    "authors": [
+      "Zhian Su",
+      "Wei Yu",
+      "Yicheng Ma",
+      "Xidan Zhang",
+      "Weijie Kong",
+      "Huixu Dong"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [
+      "RoboTwin 2.0"
+    ],
+    "paper": "https://arxiv.org/abs/2612.40587",
+    "project": "https://ycsh15151.github.io/EquiKey-Page",
+    "summary": "Uses a single demonstration to adapt an object-centered keypose predictor. The initial color and depth observation supplies geometry to guide a frozen action policy.",
+    "focus": "Uses a single demonstration to adapt an object-centered keypose predictor. The initial color and depth observation supplies geometry to guide a frozen action policy.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40587",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40587",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.40587",
+          "location": "Section 3.2 and Tables 1 to 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Uses a single demonstration to adapt an object-centered keypose predictor. The initial color and depth observation supplies geometry to guide a frozen action policy.",
+      "limits": "Table 1 covers ten out-of-distribution tasks. Easy and Hard refer to this subset. The physical experiments have a separate protocol.",
+      "sources": [
+        "https://arxiv.org/html/2612.40587",
+        "https://arxiv.org/abs/2612.40587",
+        "https://ycsh15151.github.io/EquiKey-Page"
+      ],
+      "scope": "Section 3.2 and Tables 1 to 3 on RoboTwin 2.0.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/ycsh15151/EquiKey",
+    "code": "https://github.com/ycsh15151/EquiKey",
+    "codeScope": "core",
+    "codeNote": "The package contains dataset, model, process and training modules.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40587"
+      },
+      {
+        "role": "author-link",
+        "url": "https://ycsh15151.github.io/EquiKey-Page"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/ycsh15151/EquiKey"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/ycsh15151/EquiKey/tree/main/src/EquiKey",
+        "detail": "The package contains dataset, model, process and training modules."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "MIT"
+  },
+  {
+    "id": "2612-40583",
+    "name": "LeanRetarget",
+    "title": "LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?",
+    "authors": [
+      "Mingrui Yu",
+      "Yufei Jia",
+      "Hao-Fang Cheng",
+      "Changhao Wang",
+      "Yongpeng Jiang",
+      "Shuqi Zhao",
+      "Yixiao Wang",
+      "Masayoshi Tomizuka"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [
+      "DexRetargetBench"
+    ],
+    "paper": "https://arxiv.org/abs/2612.40583",
+    "project": "https://lean-retarget.github.io/",
+    "summary": "Aligns the hand with the object before policy learning and initializes commands with inverse dynamics and trajectory optimization.",
+    "focus": "Aligns the hand with the object before policy learning and initializes commands with inverse dynamics and trajectory optimization.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40583",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40583",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "DexRetargetBench",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.40583",
+          "location": "Tables I and II"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Aligns the hand with the object before policy learning and initializes commands with inverse dynamics and trajectory optimization.",
+      "limits": "The 50 sequences test retargeting under specified reference motions. Tracking error and contact fidelity matter even when all trials pass.",
+      "sources": [
+        "https://arxiv.org/html/2612.40583",
+        "https://arxiv.org/abs/2612.40583",
+        "https://lean-retarget.github.io/"
+      ],
+      "scope": "Tables I and II on DexRetargetBench.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/lean-retarget/lean-retarget",
+    "code": "https://github.com/lean-retarget/lean-retarget",
+    "codeScope": "core",
+    "codeNote": "The package contains action_retarget, kinematic_retarget and physics_retarget. The license has additional terms.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40583"
+      },
+      {
+        "role": "author-link",
+        "url": "https://lean-retarget.github.io/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/lean-retarget/lean-retarget"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/lean-retarget/lean-retarget/tree/main/src/leanretarget",
+        "detail": "The package contains action_retarget, kinematic_retarget and physics_retarget. The license has additional terms."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "MITNC-1.0"
+  },
+  {
+    "id": "2612-40565",
+    "name": "MAC-Nav",
+    "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+    "authors": [
+      "Li Wang",
+      "Yi Gao",
+      "Yasin Yazicioglu"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "HM3D",
+      "Habitat-Sim"
+    ],
+    "paper": "https://arxiv.org/abs/2612.40565",
+    "project": null,
+    "summary": "Extracts short structured messages from navigation decisions, preserving negations when robots relay observations. The agents coordinate without a shared map.",
+    "focus": "Extracts short structured messages from navigation decisions, preserving negations when robots relay observations. The agents coordinate without a shared map.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40565",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40565",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "HM3D",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.40565",
+          "location": "Tables II and III"
+        },
+        {
+          "name": "Habitat-Sim",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2612.40565",
+          "location": "Tables II and III"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Extracts short structured messages from navigation decisions, preserving negations when robots relay observations. The agents coordinate without a shared map.",
+      "limits": "Tests on 13 indoor scenes vary team size and message frequency. Longer or more frequent communication can reduce success.",
+      "sources": [
+        "https://arxiv.org/html/2612.40565",
+        "https://arxiv.org/abs/2612.40565"
+      ],
+      "scope": "Tables II and III on HM3D, Habitat-Sim.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40565"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-40531",
+    "name": "Constrained Chunking",
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "authors": [
+      "Yuxing Qin",
+      "Shuai Tian",
+      "Yuhui Chen",
+      "Yupeng Zheng",
+      "Mingcai Zhou",
+      "Zhengtao Zhang",
+      "Haoran Li",
+      "Dongbin Zhao"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.40531",
+    "project": null,
+    "summary": "Refines action chunks against predicted contact costs before execution. Storing the refined actions in replay lets subsequent reinforcement learning updates incorporate the corrections.",
+    "focus": "Refines action chunks against predicted contact costs before execution. Storing the refined actions in replay lets subsequent reinforcement learning updates incorporate the corrections.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40531",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40531",
+      "status": "unverified",
+      "entries": [],
+      "notes": "The reviewed evidence does not establish a name for the dataset column."
+    },
+    "analysis": {
+      "approach": "Refines action chunks against predicted contact costs before execution. Storing the refined actions in replay lets subsequent reinforcement learning updates incorporate the corrections.",
+      "limits": "Four physical tasks measure peak forces and task success. The learned cost boundary cannot guarantee safe behavior on unseen contacts.",
+      "sources": [
+        "https://arxiv.org/html/2612.40531",
+        "https://arxiv.org/abs/2612.40531"
+      ],
+      "scope": "Section III and Tables I to III.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40531"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-40251",
+    "name": "InteractionGym",
+    "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+    "authors": [
+      "Yinhong Liu"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "InteractionGym"
+    ],
+    "paper": "https://arxiv.org/abs/2612.40251",
+    "project": null,
+    "summary": "Models each participant and the shared environment separately. A clock records when observations arrive and when actions take effect so agents can respond to interruptions.",
+    "focus": "Models each participant and the shared environment separately. A clock records when observations arrive and when actions take effect so agents can respond to interruptions.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40251",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40251",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "InteractionGym",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2612.40251",
+          "location": "Tables 1 to 3 and interaction trace"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Models each participant and the shared environment separately. A clock records when observations arrive and when actions take effect so agents can respond to interruptions.",
+      "limits": "The paper traces a spoken request through tool calls and state changes. Its examples include simulated interfaces and do not establish physical robot control accuracy.",
+      "sources": [
+        "https://arxiv.org/html/2612.40251",
+        "https://arxiv.org/abs/2612.40251"
+      ],
+      "scope": "Tables 1 to 3 and interaction trace on InteractionGym.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40251"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-40204",
+    "name": "NeuROAM",
+    "title": "NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements",
+    "authors": [
+      "Aniket Gupta",
+      "Zihao Dong",
+      "Ajinkya Bhandare",
+      "Andrew Snowdy",
+      "Carlos Anzola Castellanos",
+      "Abhinav Reddy Kowkuntla",
+      "Alenna Spiro",
+      "Bishoy Galoaa",
+      "Dennis Giaya",
+      "Jasen Levoy",
+      "Jonah Jaffe",
+      "Lillian Miles",
+      "Mia Yim",
+      "Nikolas R. Sanderson",
+      "Parth Mahajan",
+      "Raj Harshit Srirangam",
+      "Rohith Poola",
+      "Srijan Dokania",
+      "Tapan Shashikant Patil",
+      "Xiangyu Bai",
+      "Zhexin Xu",
+      "Sarah Ostadabbas",
+      "Huaizu Jiang",
+      "Michael Everett",
+      "Hanumant Singh",
+      "David M. Rosen",
+      "Alan Papalia"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [
+      "NeuROAM"
+    ],
+    "paper": "https://arxiv.org/abs/2612.40204",
+    "project": "https://neufieldrobotics.github.io/NeuROAM/",
+    "summary": "Synchronizes observations from five heterogeneous robots across indoor and outdoor routes to study localization and mapping when robots reconnect intermittently.",
+    "focus": "Synchronizes observations from five heterogeneous robots across indoor and outdoor routes to study localization and mapping when robots reconnect intermittently.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40204",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40204",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "NeuROAM",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2612.40204",
+          "location": "Tables 2 and 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Synchronizes observations from five heterogeneous robots across indoor and outdoor routes to study localization and mapping when robots reconnect intermittently.",
+      "limits": "Table 3 measures trajectory errors by sensor combination. The 67 recorded sequences cover 12.7 km on a single campus.",
+      "sources": [
+        "https://arxiv.org/html/2612.40204",
+        "https://arxiv.org/abs/2612.40204",
+        "https://neufieldrobotics.github.io/NeuROAM/"
+      ],
+      "scope": "Tables 2 and 3 on NeuROAM.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/neufieldrobotics/NeuROAM",
+    "code": "https://github.com/neufieldrobotics/NeuROAM",
+    "codeScope": "partial",
+    "codeNote": "The release includes image, inertial and point cloud extraction scripts. Baseline mapping implementations were not verified.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40204"
+      },
+      {
+        "role": "author-link",
+        "url": "https://neufieldrobotics.github.io/NeuROAM/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/neufieldrobotics/NeuROAM"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/neufieldrobotics/NeuROAM/tree/main/data_post_processing",
+        "detail": "The release includes image, inertial and point cloud extraction scripts. Baseline mapping implementations were not verified."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
     "id": "2612-40345",
     "name": "Tactile Token Pruning",
     "title": "Fast Touch Processing via Tactile Token Pruning",
@@ -6715,6 +7447,422 @@
     "codeReviewedAt": "2026-12-27",
     "codeLicense": "MIT",
     "updated": "2026-12-24"
+  },
+  {
+    "id": "2612-40615",
+    "name": "NetScribe",
+    "title": "NetScribe: Learning to Write Robot Policy Networks from Expert Networks",
+    "authors": [
+      "Wenzhen Li",
+      "Haojian Huang",
+      "Xiaofang Wu",
+      "Chenxu Zhang",
+      "Yunlong Jia",
+      "Weitao Ma",
+      "Xinjie Zhi",
+      "Peiwen Wu",
+      "Ming Li",
+      "Dongfu Yin"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-23",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [
+      "Meta-World",
+      "ManiSkill3",
+      "RoboDojo"
+    ],
+    "paper": "https://arxiv.org/abs/2612.40615",
+    "project": null,
+    "summary": "Generates weight tokens from the instruction and starting images. Adding them to a shared network creates a visual controller that responds to new observations at every step.",
+    "focus": "Generates weight tokens from the instruction and starting images. Adding them to a shared network creates a visual controller that responds to new observations at every step.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40615",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40615",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "Meta-World",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.40615",
+          "location": "Tables 1 and 2"
+        },
+        {
+          "name": "ManiSkill3",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.40615",
+          "location": "Tables 1 and 2"
+        },
+        {
+          "name": "RoboDojo",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.40615",
+          "location": "Tables 1 and 2"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Generates weight tokens from the instruction and starting images. Adding them to a shared network creates a visual controller that responds to new observations at every step.",
+      "limits": "The library covers 182 tasks. Table 2 uses 50 episodes per task and separates familiar tasks, within-task changes and held-out tasks. The RoboDojo training subset differs from Open.",
+      "sources": [
+        "https://arxiv.org/html/2612.40615",
+        "https://arxiv.org/abs/2612.40615"
+      ],
+      "scope": "Tables 1 and 2 on Meta-World, ManiSkill3, RoboDojo.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40615"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-40013",
+    "name": "Virtual Hand",
+    "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+    "authors": [
+      "Kai Pei",
+      "Jiaqi Shan",
+      "Boyu Yang",
+      "Chencheng Wu",
+      "Siqi Zhang",
+      "Jiakang Wang",
+      "Qiufeng Wang",
+      "Yaran Chen"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-23",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [
+      "MuJoCo"
+    ],
+    "paper": "https://arxiv.org/abs/2612.40013",
+    "project": null,
+    "summary": "Renders a canonical grasp from estimated poses before sending observations to a frozen policy. A transformed command compensates for how the gripper actually holds the object.",
+    "focus": "Renders a canonical grasp from estimated poses before sending observations to a frozen policy. A transformed command compensates for how the gripper actually holds the object.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.40013",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.40013",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "MuJoCo",
+          "role": "simulator",
+          "location": "Expert demonstration generation and Section IV",
+          "source": "https://arxiv.org/html/2612.40013"
+        }
+      ],
+      "notes": "The named simulator is documented in the source."
+    },
+    "analysis": {
+      "approach": "Renders a canonical grasp from estimated poses before sending observations to a frozen policy. A transformed command compensates for how the gripper actually holds the object.",
+      "limits": "The 45-degree tilt result is simulated. The physical study uses two tasks with 2.5 mm radial clearance and reports 120 episodes.",
+      "sources": [
+        "https://arxiv.org/html/2612.40013",
+        "https://arxiv.org/abs/2612.40013"
+      ],
+      "scope": "Tables II and III. MuJoCo is used for simulation.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.40013"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-39492",
+    "name": "FastWhirl",
+    "title": "FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation",
+    "authors": [
+      "Jiaju Yin",
+      "Ke Zhang",
+      "Jie Tan",
+      "Lixin Xu",
+      "Renjing Xu"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-23",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [
+      "MuJoCo"
+    ],
+    "paper": "https://arxiv.org/abs/2612.39492",
+    "project": "https://fastwhirl.github.io/",
+    "summary": "Backpropagates through a differentiable hand and object model to train reorientation policies. The method controls gradients during rapid contact changes.",
+    "focus": "Backpropagates through a differentiable hand and object model to train reorientation policies. The method controls gradients during rapid contact changes.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.39492",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.39492",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "MuJoCo",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2612.39492",
+          "location": "Tables I to III and command replay"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Backpropagates through a differentiable hand and object model to train reorientation policies. The method controls gradients during rapid contact changes.",
+      "limits": "Training times for one object and multiple objects differ. The authors evaluate transfer to a physical hand separately from simulator replay.",
+      "sources": [
+        "https://arxiv.org/html/2612.39492",
+        "https://arxiv.org/abs/2612.39492",
+        "https://fastwhirl.github.io/"
+      ],
+      "scope": "Tables I to III and command replay on MuJoCo.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/JiajuYin/FastWhirl",
+    "code": "https://github.com/JiajuYin/FastWhirl",
+    "codeScope": "core",
+    "codeNote": "The package contains environments, dynamics_math.py and geometry.py.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.39492"
+      },
+      {
+        "role": "author-link",
+        "url": "https://fastwhirl.github.io/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/JiajuYin/FastWhirl"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/JiajuYin/FastWhirl/tree/main/source/fastwhirl/fastwhirl",
+        "detail": "The package contains environments, dynamics_math.py and geometry.py."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "BSD-3-Clause"
+  },
+  {
+    "id": "2612-39146",
+    "name": "AI-MP",
+    "title": "Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives",
+    "authors": [
+      "Irfan Tito Kurniawan",
+      "Guanda Li",
+      "Wei Zhu",
+      "Mitsuhiro Hayashibe"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-23",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [
+      "Isaac Lab"
+    ],
+    "paper": "https://arxiv.org/abs/2612.39146",
+    "project": "https://tohoku-neurobotics.github.io/aimp",
+    "summary": "Learns a single walking controller from one short level-ground motion clip per style. The controller adapts speed and terrain while preserving the reference style.",
+    "focus": "Learns a single walking controller from one short level-ground motion clip per style. The controller adapts speed and terrain while preserving the reference style.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.39146",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.39146",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "Isaac Lab",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2612.39146",
+          "location": "Table III and outdoor evaluation"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Learns a single walking controller from one short level-ground motion clip per style. The controller adapts speed and terrain while preserving the reference style.",
+      "limits": "The training repertoire includes 12 styles. Outdoor stair testing spans seven styles and 42 crossings. Energy comparisons match speed.",
+      "sources": [
+        "https://arxiv.org/html/2612.39146",
+        "https://arxiv.org/abs/2612.39146",
+        "https://tohoku-neurobotics.github.io/aimp"
+      ],
+      "scope": "Table III and outdoor evaluation on Isaac Lab.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.39146"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-38342",
+    "name": "CoCo",
+    "title": "Code of Conduct: Code-Only Policies for Embodied Urban Navigation",
+    "authors": [
+      "Alan Liang",
+      "Mengyang Li",
+      "Shengmin Song",
+      "Youquan Liu",
+      "Minghao Wang",
+      "Yu Yang",
+      "Dongyue Lu",
+      "Wei Chow",
+      "Yue Liao",
+      "Lingdong Kong",
+      "Runnan Chen"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-23",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [
+      "ABotN-Bench",
+      "PointBench",
+      "CityNav"
+    ],
+    "paper": "https://arxiv.org/abs/2612.38342",
+    "project": null,
+    "summary": "A coding agent revises control functions offline. The resulting program navigates crowded streets on a shared clock without waiting for a language model during execution.",
+    "focus": "A coding agent revises control functions offline. The resulting program navigates crowded streets on a shared clock without waiting for a language model during execution.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.38342",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.38342",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "ABotN-Bench",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.38342",
+          "location": "Tables 1 to 3 and transfer evaluation"
+        },
+        {
+          "name": "PointBench",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.38342",
+          "location": "Tables 1 to 3 and transfer evaluation"
+        },
+        {
+          "name": "CityNav",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2612.38342",
+          "location": "Tables 1 to 3 and transfer evaluation"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "A coding agent revises control functions offline. The resulting program navigates crowded streets on a shared clock without waiting for a language model during execution.",
+      "limits": "CityNav holds out entire districts. Its safe arrival metric differs from the reported outdoor PointBench success rate.",
+      "sources": [
+        "https://arxiv.org/html/2612.38342",
+        "https://arxiv.org/abs/2612.38342"
+      ],
+      "scope": "Tables 1 to 3 and transfer evaluation on ABotN-Bench, PointBench, CityNav.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.38342"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
   },
   {
     "id": "2612-37035",
@@ -9934,6 +11082,182 @@
     ],
     "codeReviewedAt": "2026-12-27",
     "codeLicense": null
+  },
+  {
+    "id": "2612-37691",
+    "name": "Keep-In-Touch",
+    "title": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
+    "authors": [
+      "Hojune Kim",
+      "Vishal Subbiah",
+      "Kota Kondo",
+      "Evonne Johnson",
+      "Timothy Chen",
+      "Mac Schwager"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-22",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [
+      "MuJoCo Warp"
+    ],
+    "paper": "https://arxiv.org/abs/2612.37691",
+    "project": "https://hojjunekim.github.io/kit",
+    "summary": "Transfers the timing and location of contacts from generated human demonstrations through reconstruction, retargeting and whole-body control.",
+    "focus": "Transfers the timing and location of contacts from generated human demonstrations through reconstruction, retargeting and whole-body control.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.37691",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.37691",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "MuJoCo Warp",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2612.37691",
+          "location": "Tables I to III"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Transfers the timing and location of contacts from generated human demonstrations through reconstruction, retargeting and whole-body control.",
+      "limits": "Three tasks are demonstrated on a Unitree G1. The extended baseline changes training settings and uses more simulator steps.",
+      "sources": [
+        "https://arxiv.org/html/2612.37691",
+        "https://arxiv.org/abs/2612.37691",
+        "https://hojjunekim.github.io/kit"
+      ],
+      "scope": "Tables I to III on MuJoCo Warp.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.37691"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-36440",
+    "name": "PIVOT",
+    "title": "PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations",
+    "authors": [
+      "Anda He",
+      "Haojian Huang"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-22",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [
+      "LIBERO",
+      "LIBERO-PRO"
+    ],
+    "paper": "https://arxiv.org/abs/2612.36440",
+    "project": null,
+    "summary": "Uses one successful demonstration to calibrate progress from frozen action-model features. The resulting score can select among short action previews or weight training examples.",
+    "focus": "Uses one successful demonstration to calibrate progress from frozen action-model features. The resulting score can select among short action previews or weight training examples.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.36440",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.36440",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "LIBERO",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.36440",
+          "location": "Tables 4 and 5"
+        },
+        {
+          "name": "LIBERO-PRO",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.36440",
+          "location": "Tables 4 and 5"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Uses one successful demonstration to calibrate progress from frozen action-model features. The resulting score can select among short action previews or weight training examples.",
+      "limits": "Table 4 evaluates closed-loop selection over four complete suites and eight separate position-swap tasks. Offline behavior cloning changes the policy in a different experiment.",
+      "sources": [
+        "https://arxiv.org/html/2612.36440",
+        "https://arxiv.org/abs/2612.36440"
+      ],
+      "scope": "Tables 4 and 5 on LIBERO, LIBERO-PRO.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.36440"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero",
+        "model": "PIVOT · Base policy",
+        "context": "71.2 Success (%); Primary · Action selection; primary-table-checked; paper date 2026-12-22. Checked Table 4. Ten tasks and 300 episodes per suite. Equal suite weighting. This comparison changes preview selection and excludes offline cloning.",
+        "source": "https://arxiv.org/html/2612.36440"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "PIVOT · Base policy",
+        "context": "49 Success (%); Primary · Action selection; primary-table-checked; paper date 2026-12-22. Checked Table 4. 400 episodes across eight tasks. Mean of task success rates. This is a position-only subset.",
+        "source": "https://arxiv.org/html/2612.36440"
+      },
+      {
+        "benchmark": "libero",
+        "model": "PIVOT",
+        "context": "74.3 Success (%); Primary · Action selection; primary-table-checked; paper date 2026-12-22. Checked Table 4. Ten tasks and 300 episodes per suite. Equal suite weighting. This comparison changes preview selection and excludes offline cloning.",
+        "source": "https://arxiv.org/html/2612.36440"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "PIVOT",
+        "context": "64.8 Success (%); Primary · Action selection; primary-table-checked; paper date 2026-12-22. Checked Table 4. 400 episodes across eight tasks. Mean of task success rates. This is a position-only subset.",
+        "source": "https://arxiv.org/html/2612.36440"
+      }
+    ]
   },
   {
     "id": "2612-35894",
@@ -13273,6 +14597,417 @@
         "source": "https://arxiv.org/html/2612.35234"
       }
     ]
+  },
+  {
+    "id": "2612-35238",
+    "name": "From Dive to Rise",
+    "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
+    "authors": [
+      "Shihe Zhou",
+      "Yichao Zhong",
+      "Haoguang Mai",
+      "Zhiqiang Zhang",
+      "Hongyang Li",
+      "Zhenjie Yang"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-21",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [
+      "MuJoCo Warp"
+    ],
+    "paper": "https://arxiv.org/abs/2612.35238",
+    "project": null,
+    "summary": "Detects ball release and predicts the interception point with a filter. A recovery policy learns from a privileged teacher and uses robot sensors after a dive.",
+    "focus": "Detects ball release and predicts the interception point with a filter. A recovery policy learns from a privileged teacher and uses robot sensors after a dive.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.35238",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.35238",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "MuJoCo Warp",
+          "role": "simulator",
+          "location": "Simulation and shots, Section 4.3",
+          "source": "https://arxiv.org/html/2612.35238"
+        }
+      ],
+      "notes": "The named simulator is documented in the source."
+    },
+    "analysis": {
+      "approach": "Detects ball release and predicts the interception point with a filter. A recovery policy learns from a privileged teacher and uses robot sensors after a dive.",
+      "limits": "The simulated 400-shot study uses calibrated latency. Sixty recovery trials and live shots on hardware measure different stages.",
+      "sources": [
+        "https://arxiv.org/html/2612.35238",
+        "https://arxiv.org/abs/2612.35238"
+      ],
+      "scope": "Tables 1 to 3 and hardware evaluation. MuJoCo Warp is used for simulation.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.35238"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-35168",
+    "name": "Visual Projection",
+    "title": "When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models",
+    "authors": [
+      "Xutao Wen",
+      "Qianyu Ye",
+      "Jingxi Lin",
+      "Kai Zhang",
+      "Weihao Zhao",
+      "Kunyang Lin",
+      "Ping Luo"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-21",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [
+      "RoboTwin",
+      "LIBERO-10",
+      "VLA-Arena"
+    ],
+    "paper": "https://arxiv.org/abs/2612.35168",
+    "project": null,
+    "summary": "Measures how strongly visual features contribute to action decisions and whether their updates align with the total attention update. Aggregating the signal over time yields a failure score.",
+    "focus": "Measures how strongly visual features contribute to action decisions and whether their updates align with the total attention update. Aggregating the signal over time yields a failure score.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.35168",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.35168",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "RoboTwin",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.35168",
+          "location": "Tables 1 to 3 and S1"
+        },
+        {
+          "name": "LIBERO-10",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.35168",
+          "location": "Tables 1 to 3 and S1"
+        },
+        {
+          "name": "VLA-Arena",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.35168",
+          "location": "Tables 1 to 3 and S1"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Measures how strongly visual features contribute to action decisions and whether their updates align with the total attention update. Aggregating the signal over time yields a failure score.",
+      "limits": "The analysis covers 4,800 trajectories. Failure detection metrics depend on the model and benchmark pair and do not measure control success.",
+      "sources": [
+        "https://arxiv.org/html/2612.35168",
+        "https://arxiv.org/abs/2612.35168"
+      ],
+      "scope": "Tables 1 to 3 and S1 on RoboTwin, LIBERO-10, VLA-Arena.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.35168"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-35065",
+    "name": "DyFlow",
+    "title": "DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies",
+    "authors": [
+      "Qiyu Sun",
+      "Zhewen Zhang",
+      "Xun Liu",
+      "Tianli Feng",
+      "JingXu",
+      "Yang Tang"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-21",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [
+      "CALVIN",
+      "LIBERO",
+      "SIMPLER"
+    ],
+    "paper": "https://arxiv.org/abs/2612.35065",
+    "project": null,
+    "summary": "Extracts motion features from adjacent observations during pretraining and distills them into learned queries. The policy predicts motion information without observing a future frame at deployment.",
+    "focus": "Extracts motion features from adjacent observations during pretraining and distills them into learned queries. The policy predicts motion information without observing a future frame at deployment.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.35065",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.35065",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "CALVIN",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.35065",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "LIBERO",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.35065",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "SIMPLER",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.35065",
+          "location": "Tables 1 to 4"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Extracts motion features from adjacent observations during pretraining and distills them into learned queries. The policy predicts motion information without observing a future frame at deployment.",
+      "limits": "Table 2 reports 50 episodes per task on the four LIBERO suites. Sequence completion on CALVIN and the SIMPLER trials follow separate protocols.",
+      "sources": [
+        "https://arxiv.org/html/2612.35065",
+        "https://arxiv.org/abs/2612.35065"
+      ],
+      "scope": "Tables 1 to 4 on CALVIN, LIBERO, SIMPLER.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.35065"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero",
+        "model": "DyFlow",
+        "context": "98 Success (%); Primary · Motion distillation; primary-table-checked; paper date 2026-12-21. Checked Table 2. Official demonstrations with 50 test episodes per task across four suites. The motion teacher sees adjacent observations during training.",
+        "source": "https://arxiv.org/html/2612.35065"
+      }
+    ]
+  },
+  {
+    "id": "2612-34636",
+    "name": "Universal Dynamics Alignment",
+    "title": "UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation",
+    "authors": [
+      "Zehui Zhao",
+      "Jiajun Hu",
+      "Hongxi Wang",
+      "Yudong Fan",
+      "Zewei Zhang",
+      "Hongming Chen",
+      "Zhuoran Li",
+      "Liang Pan",
+      "Heming Wang",
+      "Jia Pan",
+      "Tingxiang Fan",
+      "Maiyue Chen"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-21",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.34636",
+    "project": null,
+    "summary": "Learns a direct mapping from world-frame human motion to the commands of a whole-body controller. A motion prior regularizes commands so demonstrations can be reused after controller changes.",
+    "focus": "Learns a direct mapping from world-frame human motion to the commands of a whole-body controller. A motion prior regularizes commands so demonstrations can be reused after controller changes.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.34636",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.34636",
+      "status": "unverified",
+      "entries": [],
+      "notes": "The reviewed evidence does not establish a name for the dataset column."
+    },
+    "analysis": {
+      "approach": "Learns a direct mapping from world-frame human motion to the commands of a whole-body controller. A motion prior regularizes commands so demonstrations can be reused after controller changes.",
+      "limits": "Body and hand tracking errors are evaluated separately. Downstream task success depends on the controller used to convert the demonstrations.",
+      "sources": [
+        "https://arxiv.org/html/2612.34636",
+        "https://arxiv.org/abs/2612.34636"
+      ],
+      "scope": "Tables I to III.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.34636"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2612-34555",
+    "name": "MirrorMan",
+    "title": "MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation",
+    "authors": [
+      "Yi Lu",
+      "Tianyu Xiong",
+      "Qiu Shen",
+      "Xun Cao"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-21",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [
+      "MuJoCo"
+    ],
+    "paper": "https://arxiv.org/abs/2612.34555",
+    "project": "https://yeelou.github.io/MirrorMan-web",
+    "summary": "Optimizes the complete video-to-motion pipeline with a differentiable world model and a motion prior. Pressure supervision helps resolve foot contact during training. Deployment takes monocular video.",
+    "focus": "Optimizes the complete video-to-motion pipeline with a differentiable world model and a motion prior. Pressure supervision helps resolve foot contact during training. Deployment takes monocular video.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.34555",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.34555",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "MuJoCo",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2612.34555",
+          "location": "Tables I to III and deployment"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Optimizes the complete video-to-motion pipeline with a differentiable world model and a motion prior. Pressure supervision helps resolve foot contact during training. Deployment takes monocular video.",
+      "limits": "Table I compares two tracking controllers. The reported 30 frames per second and 0.26-second delay measure throughput and lag separately.",
+      "sources": [
+        "https://arxiv.org/html/2612.34555",
+        "https://arxiv.org/abs/2612.34555",
+        "https://yeelou.github.io/MirrorMan-web"
+      ],
+      "scope": "Tables I to III and deployment on MuJoCo.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/YeeLou/MirrorMan",
+    "code": "https://github.com/YeeLou/MirrorMan",
+    "codeScope": "partial",
+    "codeNote": "The release has controller, pipeline and policy modules plus scripts/run_mirrm_vision.py. The train directory announces future training code.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.34555"
+      },
+      {
+        "role": "author-link",
+        "url": "https://yeelou.github.io/MirrorMan-web"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/YeeLou/MirrorMan"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/YeeLou/MirrorMan/tree/main/robojudo",
+        "detail": "The release has controller, pipeline and policy modules plus scripts/run_mirrm_vision.py. The train directory announces future training code."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "CC BY 4.0"
   },
   {
     "id": "2612-32974",
@@ -36455,6 +38190,79 @@
     "updated": "2026-12-04"
   },
   {
+    "id": "2612-01021",
+    "name": "UAV-ON 2.0",
+    "title": "UAV-ON 2.0: Towards Realistic Aerial Object-Goal Navigation",
+    "authors": [
+      "Jianqiang Xiao",
+      "Haoxiang Shi",
+      "Guangyang Li",
+      "Xu Chen",
+      "Xiang Deng",
+      "Liqiang Nie"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-01",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "UAV-ON 2.0"
+    ],
+    "paper": "https://arxiv.org/abs/2612.01021",
+    "project": null,
+    "summary": "Couples semantic target search to trajectory planning and flight execution. Separate settings introduce occlusion and target motion.",
+    "focus": "Couples semantic target search to trajectory planning and flight execution. Separate settings introduce occlusion and target motion.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2612.01021",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2612.01021",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "UAV-ON 2.0",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2612.01021",
+          "location": "Sections 3.2 and 3.3 and Tables 2 and 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Couples semantic target search to trajectory planning and flight execution. Separate settings introduce occlusion and target motion.",
+      "limits": "The 4,000 episodes span 20 map families and 35 scene instances. Oracle visibility and a safe approach measure different events.",
+      "sources": [
+        "https://arxiv.org/html/2612.01021",
+        "https://arxiv.org/abs/2612.01021"
+      ],
+      "scope": "Sections 3.2 and 3.3 and Tables 2 and 3 on UAV-ON 2.0.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.01021"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
     "id": "holoagent-1-2026",
     "name": "HoloAgent-1",
     "title": "HoloAgent-1 Technical Report",
@@ -44132,6 +45940,152 @@
     "codeLicense": null
   },
   {
+    "id": "2611-16632",
+    "name": "Reins",
+    "title": "Reins: Frontier Multimodal Models Driving Real Robot Arms on Long-Horizon Tasks, Zero-Shot",
+    "authors": [
+      "Pengfei Ye",
+      "Zhiyang Dou",
+      "Yuxiang Ma",
+      "Haonan Chen",
+      "Heng Yang",
+      "Edward H. Adelson"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-11",
+    "submitted": "2026-11-12",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2611.16632",
+    "project": null,
+    "summary": "Chains conditional commands so an unexpected contact stops execution locally. A second model describes changes in the scene while the actor plans.",
+    "focus": "Chains conditional commands so an unexpected contact stops execution locally. A second model describes changes in the scene while the actor plans.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2611.16632",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2611.16632",
+      "status": "unverified",
+      "entries": [],
+      "notes": "The reviewed evidence does not establish a name for the dataset column."
+    },
+    "analysis": {
+      "approach": "Chains conditional commands so an unexpected contact stops execution locally. A second model describes changes in the scene while the actor plans.",
+      "limits": "The 88% result covers five tasks on hardware. The optional scene reconstruction tool described in the appendix was unused in the reported trials.",
+      "sources": [
+        "https://arxiv.org/html/2611.16632",
+        "https://arxiv.org/abs/2611.16632"
+      ],
+      "scope": "Section 3 and Appendix C.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2611.16632"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2611-16221",
+    "name": "BWM-Forge",
+    "title": "BWM-Forge: Agentic World Programming for Embodied Intelligence",
+    "authors": [
+      "BWM Team"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-11",
+    "submitted": "2026-11-12",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [
+      "VBench-Long"
+    ],
+    "paper": "https://arxiv.org/abs/2611.16221",
+    "project": "https://bwm-forge.github.io/",
+    "summary": "A coding agent turns an image, motion trace or demonstration into an editable Blender scene. Reusable programs specify motion and cameras for rendering robot videos.",
+    "focus": "A coding agent turns an image, motion trace or demonstration into an editable Blender scene. Reusable programs specify motion and cameras for rendering robot videos.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2611.16221",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2611.16221",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "VBench-Long",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2611.16221",
+          "location": "Tables 1 and 2"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "A coding agent turns an image, motion trace or demonstration into an editable Blender scene. Reusable programs specify motion and cameras for rendering robot videos.",
+      "limits": "VBench-Long and RoboJudge-9B evaluate the rendered clips. Neither score establishes that a controller can execute the resulting motion.",
+      "sources": [
+        "https://arxiv.org/html/2611.16221",
+        "https://arxiv.org/abs/2611.16221",
+        "https://bwm-forge.github.io/"
+      ],
+      "scope": "Tables 1 and 2 on VBench-Long.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/Lcixs/BWM-Forge",
+    "code": "https://github.com/Lcixs/BWM-Forge",
+    "codeScope": "core",
+    "codeNote": "The Harness directory releases harness.py, experience_store.py and experience_adapter.py alongside Blender and Render modules.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2611.16221"
+      },
+      {
+        "role": "author-link",
+        "url": "https://bwm-forge.github.io/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/Lcixs/BWM-Forge"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/Lcixs/BWM-Forge/tree/main/Harness",
+        "detail": "The Harness directory releases harness.py, experience_store.py and experience_adapter.py alongside Blender and Render modules."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "Apache-2.0"
+  },
+  {
     "id": "2611-14115",
     "name": "LEASH",
     "title": "LEASH: Stay Safe in Agentic Robotics",
@@ -44608,13 +46562,15 @@
     },
     "analysis": {
       "approach": "Converts a demonstration into instructions and revises a short text memory after practice episodes. At evaluation the agent uses the fixed memory without further training.",
-      "limits": "The 510 EBench episodes and 42 RoboDojo tasks use different layout splits. Table 2 gives separate averages with and without Open.",
+      "limits": "Table 2 reports 74.09 progress and 67.67% success without Open on the paper test layouts. The December 27 starred board entry reports 68.12 and 61.71%. The board flags overlap between memory adaptation and public test layouts. These evaluations are separate.",
       "sources": [
         "https://arxiv.org/html/2611.11509",
-        "https://arxiv.org/abs/2611.11509"
+        "https://arxiv.org/abs/2611.11509",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js"
       ],
       "scope": "Tables 1 to 3 on EBench, RoboDojo.",
-      "reviewedAt": "2026-12-27"
+      "reviewedAt": "2026-12-28"
     },
     "codeStatus": "unverified",
     "openSource": false,
@@ -44631,6 +46587,12 @@
     "codeReviewedAt": "2026-12-27",
     "codeLicense": null,
     "benchmarkEvidence": [
+      {
+        "benchmark": "robodojo",
+        "model": "SimplEvo",
+        "context": "68.12 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-27. Full success rate: 61.71%. Family reference only; not the exact checkpoint described in this paper. The official exception cites overlap between adaptation and evaluation layouts, stored task-specific information and changes to the evaluation setup. This starred submission excludes Open. The paper reports different scores on its own test layouts. Exact adapter identity remains unverified.",
+        "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
+      },
       {
         "benchmark": "robodojo",
         "model": "SimplEvo · Including Open",
@@ -45320,6 +47282,101 @@
     ]
   },
   {
+    "id": "2611-08039",
+    "name": "HITCH",
+    "title": "HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness",
+    "authors": [
+      "Qingzhou Lu",
+      "Chenxin Liu",
+      "Xinming Wang",
+      "Liu Cao",
+      "Yanjiang Guo",
+      "Mengdi Xu",
+      "Jianyu Chen"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-11",
+    "submitted": "2026-11-05",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "SIMPLE",
+      "HumanoidArena"
+    ],
+    "paper": "https://arxiv.org/abs/2611.08039",
+    "project": null,
+    "summary": "Translates gaze, hand, torso and walking commands into coordinated motion with a learned whole-body tracker. Teacher trajectories on five base tasks teach the planner to use this interface.",
+    "focus": "Translates gaze, hand, torso and walking commands into coordinated motion with a learned whole-body tracker. Teacher trajectories on five base tasks teach the planner to use this interface.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2611.08039",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2611.08039",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "SIMPLE",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2611.08039",
+          "location": "Tables II and III"
+        },
+        {
+          "name": "HumanoidArena",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2611.08039",
+          "location": "Tables II and III"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Translates gaze, hand, torso and walking commands into coordinated motion with a learned whole-body tracker. Teacher trajectories on five base tasks teach the planner to use this interface.",
+      "limits": "Each SIMPLE setting covers 180 episodes. HumanoidArena uses an 80-episode subset. Results with task-specific trajectories have additional supervision.",
+      "sources": [
+        "https://arxiv.org/html/2611.08039",
+        "https://arxiv.org/abs/2611.08039"
+      ],
+      "scope": "Tables II and III on SIMPLE, HumanoidArena.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2611.08039"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "benchmarkEvidence": [
+      {
+        "benchmark": "simple-humanoid",
+        "model": "HITCH · Base tasks",
+        "context": "51.1 Success (%); Primary · HITCH without reasoning; primary-table-checked; paper date 2026-11-05. Checked Table III. Qwen3.8-27B trained on five base tasks. No task-specific trajectories or reasoning at test time. The evaluation spans 180 episodes.",
+        "source": "https://arxiv.org/html/2611.08039"
+      },
+      {
+        "benchmark": "humanoidarena",
+        "model": "HITCH · Base tasks",
+        "context": "42.5 Success (%); Primary · HITCH without reasoning; primary-table-checked; paper date 2026-11-05. Checked Table III. Qwen3.8-27B trained on five base tasks. No task-specific trajectories or reasoning at test time. The evaluation spans 80 episodes.",
+        "source": "https://arxiv.org/html/2611.08039"
+      }
+    ]
+  },
+  {
     "id": "2611-04226",
     "name": "Diagnosis-Guided Adaptive Recovery",
     "title": "Diagnosis-Guided Adaptive Recovery for Robot-Use Agents",
@@ -45667,6 +47724,447 @@
     "codeLicense": null
   },
   {
+    "id": "2610-42141",
+    "name": "RoboArchitect",
+    "title": "RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory",
+    "authors": [
+      "Shengguang Wu",
+      "Suning Huang",
+      "Cherie Ho",
+      "Ria Doshi",
+      "Hao Zhu",
+      "Serena Yeung-Levy"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-30",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [
+      "LIBERO-Pro-10",
+      "RoboCerebra",
+      "VLABench",
+      "SimplerEnv",
+      "RoboCasa365"
+    ],
+    "paper": "https://arxiv.org/abs/2610.42141",
+    "project": "https://roboarchitect-ai.github.io/",
+    "summary": "A coding model examines failed rollouts and revises the tools, prompts and memory surrounding a frozen controller.",
+    "focus": "A coding model examines failed rollouts and revises the tools, prompts and memory surrounding a frozen controller.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.42141",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.42141",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "LIBERO-Pro-10",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.42141",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "RoboCerebra",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.42141",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "VLABench",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.42141",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "SimplerEnv",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.42141",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "RoboCasa365",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.42141",
+          "location": "Tables 1 to 4"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "A coding model examines failed rollouts and revises the tools, prompts and memory surrounding a frozen controller.",
+      "limits": "Table 1 distinguishes unseen scenes from unseen tasks. Its LIBERO subset changes object locations in the Long suite. The averages across controllers include different training histories.",
+      "sources": [
+        "https://arxiv.org/html/2610.42141",
+        "https://arxiv.org/abs/2610.42141",
+        "https://roboarchitect-ai.github.io/"
+      ],
+      "scope": "Tables 1 to 4 on LIBERO-Pro-10, RoboCerebra, VLABench, SimplerEnv, RoboCasa365.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/roboarchitect-ai/RoboArchitect",
+    "code": "https://github.com/roboarchitect-ai/RoboArchitect",
+    "codeScope": "core",
+    "codeNote": "The package contains harness, protocol, coding_model.py, episode.py and evaluation.py.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.42141"
+      },
+      {
+        "role": "author-link",
+        "url": "https://roboarchitect-ai.github.io/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/roboarchitect-ai/RoboArchitect"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/roboarchitect-ai/RoboArchitect/tree/main/roboarchitect",
+        "detail": "The package contains harness, protocol, coding_model.py, episode.py and evaluation.py."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · MolmoAct-2 · Unseen scenes",
+        "context": "32 Success (%); Primary · RoboArchitect unseen scenes; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the MolmoAct-2 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · MolmoAct-2 · Unseen tasks",
+        "context": "15 Success (%); Primary · RoboArchitect unseen tasks; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the MolmoAct-2 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · OpenVLA-7B · Unseen scenes",
+        "context": "26 Success (%); Primary · RoboArchitect unseen scenes; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the OpenVLA-7B controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · OpenVLA-7B · Unseen tasks",
+        "context": "22.5 Success (%); Primary · RoboArchitect unseen tasks; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the OpenVLA-7B controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · π0.5 · Unseen scenes",
+        "context": "24 Success (%); Primary · RoboArchitect unseen scenes; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the π0.5 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · π0.5 · Unseen tasks",
+        "context": "2.5 Success (%); Primary · RoboArchitect unseen tasks; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the π0.5 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · RLinf-π0.5 · Unseen scenes",
+        "context": "40 Success (%); Primary · RoboArchitect unseen scenes; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the RLinf-π0.5 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · RLinf-π0.5 · Unseen tasks",
+        "context": "10 Success (%); Primary · RoboArchitect unseen tasks; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the RLinf-π0.5 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · SmolVLA · Unseen scenes",
+        "context": "38 Success (%); Primary · RoboArchitect unseen scenes; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the SmolVLA controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "RoboArchitect · SmolVLA · Unseen tasks",
+        "context": "27.5 Success (%); Primary · RoboArchitect unseen tasks; primary-table-checked; paper date 2026-10-30. Checked Table 1. Iterative tool and memory edits with the SmolVLA controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+        "source": "https://arxiv.org/html/2610.42141"
+      }
+    ]
+  },
+  {
+    "id": "2610-42053",
+    "name": "REA",
+    "title": "REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control",
+    "authors": [
+      "Pengfei Zhou",
+      "Yixing Ma",
+      "Zhengfeiyang Zhang",
+      "Haoyuan Chen",
+      "Zhenglin Wan",
+      "Hexin Wang",
+      "Wangbo Zhao",
+      "Yang You"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-30",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "LIBERO-Pro",
+      "RoboTwin 2.0",
+      "BEHAVIOR-1K"
+    ],
+    "paper": "https://arxiv.org/abs/2610.42053",
+    "project": "https://mikeeeeeeeeeeeeee.github.io/REA/",
+    "summary": "Routes tasks to control policies with a memory of their cost and reliability. One variant consults a reasoning model at dispatch and another selects a fallback from stored results.",
+    "focus": "Routes tasks to control policies with a memory of their cost and reliability. One variant consults a reasoning model at dispatch and another selects a fallback from stored results.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.42053",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.42053",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "LIBERO-Pro",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.42053",
+          "location": "Tables 1 to 3 and transfer experiments"
+        },
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.42053",
+          "location": "Tables 1 to 3 and transfer experiments"
+        },
+        {
+          "name": "BEHAVIOR-1K",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.42053",
+          "location": "Tables 1 to 3 and transfer experiments"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Routes tasks to control policies with a memory of their cost and reliability. One variant consults a reasoning model at dispatch and another selects a fallback from stored results.",
+      "limits": "The main LIBERO-Pro evaluation excludes Long. Only 37 of its 60 tasks share identical program files with the comparison systems. RoboTwin uses 100 episodes in total.",
+      "sources": [
+        "https://arxiv.org/html/2610.42053",
+        "https://arxiv.org/abs/2610.42053",
+        "https://mikeeeeeeeeeeeeee.github.io/REA/"
+      ],
+      "scope": "Tables 1 to 3 and transfer experiments on LIBERO-Pro, RoboTwin 2.0, BEHAVIOR-1K.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.42053"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero-pro",
+        "model": "REA · Memory",
+        "context": "95.9 Success (%); Primary · REA routing; primary-table-checked; paper date 2026-10-30. Checked Tables 1 and 3. 3,000 episodes across 60 tasks with 50 seeds each. Only 37 tasks share the same program files with all comparison methods. The paper excludes object, language and environment changes.",
+        "source": "https://arxiv.org/html/2610.42053"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "REA · Agent at dispatch",
+        "context": "95.9 Success (%); Primary · REA routing; primary-table-checked; paper date 2026-10-30. Checked Tables 1 and 3. 3,000 episodes across 60 tasks with 50 seeds each. Only 37 tasks share the same program files with all comparison methods. The paper excludes object, language and environment changes.",
+        "source": "https://arxiv.org/html/2610.42053"
+      },
+      {
+        "benchmark": "robotwin",
+        "model": "REA · Code",
+        "context": "55 Success (%); Primary · REA 100 scenes; primary-table-checked; paper date 2026-10-30. Checked Table 2. 27 of 50 clean and 28 of 50 randomized scenes succeeded. The overall percentage covers 100 episodes. The historical policies and the extension ran in different windows.",
+        "source": "https://arxiv.org/html/2610.42053"
+      },
+      {
+        "benchmark": "robotwin",
+        "model": "REA · Learned",
+        "context": "84 Success (%); Primary · REA 100 scenes; primary-table-checked; paper date 2026-10-30. Checked Table 2. 44 of 50 clean and 40 of 50 randomized scenes succeeded. The overall percentage covers 100 episodes. The historical policies and the extension ran in different windows.",
+        "source": "https://arxiv.org/html/2610.42053"
+      },
+      {
+        "benchmark": "robotwin",
+        "model": "REA · Mixed",
+        "context": "86 Success (%); Primary · REA 100 scenes; primary-table-checked; paper date 2026-10-30. Checked Table 2. 44 of 50 clean and 42 of 50 randomized scenes succeeded. The overall percentage covers 100 episodes. The historical policies and the extension ran in different windows.",
+        "source": "https://arxiv.org/html/2610.42053"
+      }
+    ]
+  },
+  {
+    "id": "2610-41216",
+    "name": "TinyAstral",
+    "title": "TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents",
+    "authors": [
+      "Kehong Gong",
+      "Xiaoxu Zheng",
+      "Guanli Hou",
+      "Seunghun Lee",
+      "Mengqi Guo",
+      "Runjia Tan",
+      "Zhengyu Wen",
+      "Qi Wang",
+      "Xiaoyu He",
+      "Mingyuan Zhang",
+      "Michael Bi Mi"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-30",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [
+      "RoboTwin 2.0",
+      "Guava",
+      "LIBERO-PRO",
+      "SimplerEnv",
+      "VLABench",
+      "EB-Manip."
+    ],
+    "paper": "https://arxiv.org/abs/2610.41216",
+    "project": "https://garfield-kh.github.io/TinyAstral/",
+    "summary": "Tests proposed tool and prompt changes on paired episodes. Once the interface is fixed, reasoning and recovery trajectories from the teacher train a smaller planner.",
+    "focus": "Tests proposed tool and prompt changes on paired episodes. Once the interface is fixed, reasoning and recovery trajectories from the teacher train a smaller planner.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.41216",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.41216",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.41216",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "Guava",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.41216",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "LIBERO-PRO",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.41216",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "SimplerEnv",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.41216",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "VLABench",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.41216",
+          "location": "Tables 1 to 4"
+        },
+        {
+          "name": "EB-Manip.",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.41216",
+          "location": "Tables 1 to 4"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Tests proposed tool and prompt changes on paired episodes. Once the interface is fixed, reasoning and recovery trajectories from the teacher train a smaller planner.",
+      "limits": "The three training benchmarks use strict success. Three transfer benchmarks use their own measures. Accelerator time is measured on a separate sample.",
+      "sources": [
+        "https://arxiv.org/html/2610.41216",
+        "https://arxiv.org/abs/2610.41216",
+        "https://garfield-kh.github.io/TinyAstral/"
+      ],
+      "scope": "Tables 1 to 4 on RoboTwin 2.0, Guava, LIBERO-PRO, SimplerEnv, VLABench, EB-Manip..",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/Garfield-kh/TinyAstral",
+    "code": "https://github.com/Garfield-kh/TinyAstral",
+    "codeScope": "core",
+    "codeNote": "The package contains adapters, geometry, memory and run.py. The release includes rsi, train and serving.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.41216"
+      },
+      {
+        "role": "author-link",
+        "url": "https://garfield-kh.github.io/TinyAstral/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/Garfield-kh/TinyAstral"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/Garfield-kh/TinyAstral/tree/main/harness",
+        "detail": "The package contains adapters, geometry, memory and run.py. The release includes rsi, train and serving."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "Apache-2.0",
+    "updated": "2026-11-12",
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero-pro",
+        "model": "TinyAstral · 2B",
+        "context": "69 Success (%); Primary · TinyAstral strict success; primary-table-checked; paper date 2026-10-30. Checked Table 2. 300 episodes covering original conditions and four perturbation types with two seeds per case. The benchmark family supplies training data.",
+        "source": "https://arxiv.org/html/2610.41216"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "TinyAstral · 4B",
+        "context": "78.3 Success (%); Primary · TinyAstral strict success; primary-table-checked; paper date 2026-10-30. Checked Table 2. 300 episodes covering original conditions and four perturbation types with two seeds per case. The benchmark family supplies training data.",
+        "source": "https://arxiv.org/html/2610.41216"
+      }
+    ]
+  },
+  {
     "id": "2610-40799",
     "name": "CaPtain",
     "title": "CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic",
@@ -45776,6 +48274,1011 @@
         "source": "https://arxiv.org/html/2610.40799"
       }
     ]
+  },
+  {
+    "id": "2610-40565",
+    "name": "Gym-Anything for Robotics",
+    "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
+    "authors": [
+      "Pranjal Aggarwal",
+      "Sean Welleck"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-29",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [
+      "RoboWorld"
+    ],
+    "paper": "https://arxiv.org/abs/2610.40565",
+    "project": "https://gym-anything.github.io/robotics",
+    "summary": "Coding agents construct simulations and executable task checks. The authors use these environments to train policies and test agents on new jobs.",
+    "focus": "Coding agents construct simulations and executable task checks. The authors use these environments to train policies and test agents on new jobs.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.40565",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.40565",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "RoboWorld",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2610.40565",
+          "location": "Tables 1 to 3 and 6"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Coding agents construct simulations and executable task checks. The authors use these environments to train policies and test agents on new jobs.",
+      "limits": "The easier 25-task training subset is distinct from the 25 held-out environments. Reward can increase without completing the task.",
+      "sources": [
+        "https://arxiv.org/html/2610.40565",
+        "https://arxiv.org/abs/2610.40565",
+        "https://gym-anything.github.io/robotics"
+      ],
+      "scope": "Tables 1 to 3 and 6 on RoboWorld.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/gym-anything/robotics",
+    "code": "https://github.com/gym-anything/robotics",
+    "codeScope": "core",
+    "codeNote": "The release includes environments and splits, simulator source and agent implementations.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.40565"
+      },
+      {
+        "role": "author-link",
+        "url": "https://gym-anything.github.io/robotics"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/gym-anything/robotics"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/gym-anything/robotics/tree/main/benchmarks/roboworld",
+        "detail": "The release includes environments and splits, simulator source and agent implementations."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "MIT"
+  },
+  {
+    "id": "2610-39446",
+    "name": "EvoLife",
+    "title": "Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory",
+    "authors": [
+      "Kai Sheng",
+      "Liuyi Wang",
+      "Jinlong Li",
+      "Haojie Dai",
+      "Chengju Liu",
+      "Qijun Chen"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-29",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "R2R-CE",
+      "RxR-CE",
+      "HM3D-OVON",
+      "HM3D v2",
+      "VL-LN",
+      "CoIN",
+      "LHPR-VLN",
+      "GOAT-Bench"
+    ],
+    "paper": "https://arxiv.org/abs/2610.39446",
+    "project": "https://kai-sheng-caesar.github.io/EvoLife-Web/",
+    "summary": "Lets a navigation agent move, request help and store routes for future visits. Memory and questions provide additional evidence when instructions are incomplete.",
+    "focus": "Lets a navigation agent move, request help and store routes for future visits. Memory and questions provide additional evidence when instructions are incomplete.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.39446",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.39446",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "R2R-CE",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.39446",
+          "location": "Tables 2 to 5"
+        },
+        {
+          "name": "RxR-CE",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.39446",
+          "location": "Tables 2 to 5"
+        },
+        {
+          "name": "HM3D-OVON",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.39446",
+          "location": "Tables 2 to 5"
+        },
+        {
+          "name": "HM3D v2",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.39446",
+          "location": "Tables 2 to 5"
+        },
+        {
+          "name": "VL-LN",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.39446",
+          "location": "Tables 2 to 5"
+        },
+        {
+          "name": "CoIN",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.39446",
+          "location": "Tables 2 to 5"
+        },
+        {
+          "name": "LHPR-VLN",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.39446",
+          "location": "Tables 2 to 5"
+        },
+        {
+          "name": "GOAT-Bench",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.39446",
+          "location": "Tables 2 to 5"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Lets a navigation agent move, request help and store routes for future visits. Memory and questions provide additional evidence when instructions are incomplete.",
+      "limits": "Table 2 lists episode and subtask counts separately. Sequential goals require every stop to succeed. Asking a person changes the information budget.",
+      "sources": [
+        "https://arxiv.org/html/2610.39446",
+        "https://arxiv.org/abs/2610.39446",
+        "https://kai-sheng-caesar.github.io/EvoLife-Web/"
+      ],
+      "scope": "Tables 2 to 5 on R2R-CE, RxR-CE, HM3D-OVON, HM3D v2, VL-LN, CoIN, LHPR-VLN, GOAT-Bench.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.39446"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
+  },
+  {
+    "id": "2610-36013",
+    "name": "OmniBrain-0",
+    "title": "OmniBrain-0: A Unified Agentic Model for Embodied Intelligence",
+    "authors": [
+      "Xiaomi Embodied Intelligence Team",
+      "Yuechen Luo",
+      "Chong He",
+      "Fang Li",
+      "Shaoqing Xu",
+      "Jingkai Wang",
+      "Menglun Su",
+      "Jiaxin Liu",
+      "Shengyin Jiang",
+      "Zhiyi Lai",
+      "Long Chen",
+      "Longlong Wang",
+      "Liang Hu",
+      "Haochen Liu",
+      "Yuncheng Jiang",
+      "Hongwei Xie",
+      "Jieming Cui",
+      "Hanbing Li",
+      "Junjie Huang",
+      "Zhixiang Duan",
+      "Hexin Zhang",
+      "Weixiang Liang",
+      "Ying Gong",
+      "Yuhan Wang",
+      "Yong Pan",
+      "Pengna Li",
+      "Kangyi Wu",
+      "Ken Deng",
+      "Kun Ma",
+      "Fuxi Wen",
+      "Zhi-xin Yang",
+      "Hangjun Ye"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-26",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "LIBERO-Pro",
+      "LIBERO-Plus",
+      "RoboCasa365",
+      "RoboTwin 2.0",
+      "R2R-CE"
+    ],
+    "paper": "https://arxiv.org/abs/2610.36013",
+    "project": "https://public-bots.github.io/OmniBrain-0/",
+    "summary": "Distills specialized teachers into a shared planner for navigation and manipulation. A separate agent revises evaluation rubrics and step reminders from execution traces.",
+    "focus": "Distills specialized teachers into a shared planner for navigation and manipulation. A separate agent revises evaluation rubrics and step reminders from execution traces.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.36013",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.36013",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "LIBERO-Pro",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.36013",
+          "location": "Tables 1 to 5 and Section 9"
+        },
+        {
+          "name": "LIBERO-Plus",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.36013",
+          "location": "Tables 1 to 5 and Section 9"
+        },
+        {
+          "name": "RoboCasa365",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.36013",
+          "location": "Tables 1 to 5 and Section 9"
+        },
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.36013",
+          "location": "Tables 1 to 5 and Section 9"
+        },
+        {
+          "name": "R2R-CE",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.36013",
+          "location": "Tables 1 to 5 and Section 9"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Distills specialized teachers into a shared planner for navigation and manipulation. A separate agent revises evaluation rubrics and step reminders from execution traces.",
+      "limits": "The four-suite task and swap test has 800 episodes. The seven perturbation groups use 840 episodes. RoboTwin evaluates five seeds per setting and task.",
+      "sources": [
+        "https://arxiv.org/html/2610.36013",
+        "https://arxiv.org/abs/2610.36013",
+        "https://public-bots.github.io/OmniBrain-0/"
+      ],
+      "scope": "Tables 1 to 5 and Section 9 on LIBERO-Pro, LIBERO-Plus, RoboCasa365, RoboTwin 2.0, R2R-CE.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.36013"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero-pro",
+        "model": "OmniBrain-0 · 4B",
+        "context": "62.4 Success (%); Primary · OmniBrain-0 task and swap; primary-table-checked; paper date 2026-10-26. Checked Table 1 and Section 9. 100 episodes per condition across eight conditions, 800 total. Task and swap shifts only.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "libero-plus",
+        "model": "OmniBrain-0 · 4B",
+        "context": "82.3 Success (%); Primary · OmniBrain-0 sampled variants; primary-table-checked; paper date 2026-10-26. Checked Table 2 and Section 9. Four suites with 30 tasks per perturbation and suite, all on seed zero. This is an 840-episode sample.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "robotwin",
+        "model": "OmniBrain-0 · 4B",
+        "context": "87.2 Success (%); Primary · OmniBrain-0 five-seed test; primary-table-checked; paper date 2026-10-26. Checked Table 4 and Section 9. 50 tasks and five seeds per setting per task, 500 episodes overall.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "robocasa365",
+        "model": "OmniBrain-0 · 4B",
+        "context": "33.6 Success (%); Primary · OmniBrain-0 task macro average; primary-table-checked; paper date 2026-10-26. Checked Table 3 and Section 9. Each of 50 tasks is weighted equally. The 18 atomic tasks use ten seeds each and both groups of 16 composite tasks use five. The 340 episodes carry unequal weights.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "OmniBrain-0 · 9B",
+        "context": "65.5 Success (%); Primary · OmniBrain-0 task and swap; primary-table-checked; paper date 2026-10-26. Checked Table 1 and Section 9. 100 episodes per condition across eight conditions, 800 total. Task and swap shifts only.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "libero-plus",
+        "model": "OmniBrain-0 · 9B",
+        "context": "83.8 Success (%); Primary · OmniBrain-0 sampled variants; primary-table-checked; paper date 2026-10-26. Checked Table 2 and Section 9. Four suites with 30 tasks per perturbation and suite, all on seed zero. This is an 840-episode sample.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "robotwin",
+        "model": "OmniBrain-0 · 9B",
+        "context": "88.2 Success (%); Primary · OmniBrain-0 five-seed test; primary-table-checked; paper date 2026-10-26. Checked Table 4 and Section 9. 50 tasks and five seeds per setting per task, 500 episodes overall.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "robocasa365",
+        "model": "OmniBrain-0 · 9B",
+        "context": "39.6 Success (%); Primary · OmniBrain-0 task macro average; primary-table-checked; paper date 2026-10-26. Checked Table 3 and Section 9. Each of 50 tasks is weighted equally. The 18 atomic tasks use ten seeds each and both groups of 16 composite tasks use five. The 340 episodes carry unequal weights.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "OmniBrain-0 · RSI",
+        "context": "69.3 Success (%); Primary · OmniBrain-0 task and swap; primary-table-checked; paper date 2026-10-26. Checked Table 1 and Section 9. 100 episodes per condition across eight conditions, 800 total. Task and swap shifts only.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "libero-plus",
+        "model": "OmniBrain-0 · RSI",
+        "context": "84.5 Success (%); Primary · OmniBrain-0 sampled variants; primary-table-checked; paper date 2026-10-26. Checked Table 2 and Section 9. Four suites with 30 tasks per perturbation and suite, all on seed zero. This is an 840-episode sample.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "robotwin",
+        "model": "OmniBrain-0 · RSI",
+        "context": "89.4 Success (%); Primary · OmniBrain-0 five-seed test; primary-table-checked; paper date 2026-10-26. Checked Table 4 and Section 9. 50 tasks and five seeds per setting per task, 500 episodes overall.",
+        "source": "https://arxiv.org/html/2610.36013"
+      },
+      {
+        "benchmark": "robocasa365",
+        "model": "OmniBrain-0 · RSI",
+        "context": "43.2 Success (%); Primary · OmniBrain-0 task macro average; primary-table-checked; paper date 2026-10-26. Checked Table 3 and Section 9. Each of 50 tasks is weighted equally. The 18 atomic tasks use ten seeds each and both groups of 16 composite tasks use five. The 340 episodes carry unequal weights.",
+        "source": "https://arxiv.org/html/2610.36013"
+      }
+    ]
+  },
+  {
+    "id": "2610-35817",
+    "name": "Zero-real Agent Policy",
+    "title": "Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics",
+    "authors": [
+      "Benjamin Pikus",
+      "Daniel Saunders",
+      "Mircea Mironenco",
+      "Salman Mohammadi",
+      "Mathew Mathew",
+      "Sirou Zhu",
+      "Divya Makkar",
+      "Xuhua Huang",
+      "Qinbo Li",
+      "Supreeth Narasimhaswamy",
+      "Siyuan Cen",
+      "Dejia Xu",
+      "Shyamal Buch",
+      "Thomas Neff"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-26",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "RoboLab-120"
+    ],
+    "paper": "https://arxiv.org/abs/2610.35817",
+    "project": "https://zero-real.github.io/",
+    "summary": "Uses successful simulated interactions to improve the motion skills of a pretrained planner without real demonstrations or teacher distillation.",
+    "focus": "Uses successful simulated interactions to improve the motion skills of a pretrained planner without real demonstrations or teacher distillation.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.35817",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.35817",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "RoboLab-120",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.35817",
+          "location": "Tables 1 to 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Uses successful simulated interactions to improve the motion skills of a pretrained planner without real demonstrations or teacher distillation.",
+      "limits": "Table 1 adapts RoboLab-120 to two arms. The physical tasks have a different distribution and the same harness is used to compare planners.",
+      "sources": [
+        "https://arxiv.org/html/2610.35817",
+        "https://arxiv.org/abs/2610.35817",
+        "https://zero-real.github.io/"
+      ],
+      "scope": "Tables 1 to 3 on RoboLab-120.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.35817"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "updated": "2026-11-03"
+  },
+  {
+    "id": "2610-31427",
+    "name": "FastHarness",
+    "title": "FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies",
+    "authors": [
+      "Tao Lin",
+      "Yuxin Du",
+      "Haoxiao Wang",
+      "Zile Zhong",
+      "Bo Zhao"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-22",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "RoboDojo"
+    ],
+    "paper": "https://arxiv.org/abs/2610.31427",
+    "project": null,
+    "summary": "Uses stage memory to skip routine reviews and reserves model calls for uncertain steps and recovery. The action policy remains frozen and continues to see current observations.",
+    "focus": "Uses stage memory to skip routine reviews and reserves model calls for uncertain steps and recovery. The action policy remains frozen and continues to see current observations.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.31427",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.31427",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "RoboDojo",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.31427",
+          "location": "Tables 1 to 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Uses stage memory to skip routine reviews and reserves model calls for uncertain steps and recovery. The action policy remains frozen and continues to see current observations.",
+      "limits": "Four simulated tasks have different budgets. Completion, reviewer cost and recovery events describe distinct aspects of the experiment.",
+      "sources": [
+        "https://arxiv.org/html/2610.31427",
+        "https://arxiv.org/abs/2610.31427"
+      ],
+      "scope": "Tables 1 to 3 on RoboDojo.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/FastHarness/fast-harness",
+    "code": "https://github.com/FastHarness/fast-harness",
+    "codeScope": "core",
+    "codeNote": "The implementation contains engine.py, memory.py, recovery.py, reviewer.py and robodojo.py.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.31427"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/FastHarness/fast-harness"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/FastHarness/fast-harness/tree/main/fast_harness",
+        "detail": "The implementation contains engine.py, memory.py, recovery.py, reviewer.py and robodojo.py."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "MIT"
+  },
+  {
+    "id": "2610-30136",
+    "name": "AW-0",
+    "title": "Agentic World Action Models",
+    "authors": [
+      "Zhuoyang Liu",
+      "Dantong Niu",
+      "Botong Zhang",
+      "Boning Shao",
+      "Jing Wang",
+      "Ruijie Zheng",
+      "Yuvan Sharma",
+      "Runyu Lu",
+      "Jiaming Liu",
+      "Renrui Zhang",
+      "Roei Herzig",
+      "Yutong Bai",
+      "Ken Goldberg",
+      "Danfei Xu",
+      "Yuke Zhu",
+      "Guanzhi Wang",
+      "Linxi \"Jim\" Fan",
+      "Trevor Darrell"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-21",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [
+      "RoboTwin 2.0"
+    ],
+    "paper": "https://arxiv.org/abs/2610.30136",
+    "project": "https://agentic-wam.github.io/",
+    "summary": "Models code, future video and motor actions as coupled streams. A hybrid inference mode chooses between executing a generated skill and following direct action chunks.",
+    "focus": "Models code, future video and motor actions as coupled streams. A hybrid inference mode chooses between executing a generated skill and following direct action chunks.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.30136",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.30136",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.30136",
+          "location": "Tables 1, 11 and 12"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Models code, future video and motor actions as coupled streams. A hybrid inference mode chooses between executing a generated skill and following direct action chunks.",
+      "limits": "The hybrid mode improves randomized success while lowering clean success. Control-channel usage depends on the episode outcome and differs from the percentage of tasks solved.",
+      "sources": [
+        "https://arxiv.org/html/2610.30136",
+        "https://arxiv.org/abs/2610.30136",
+        "https://agentic-wam.github.io/"
+      ],
+      "scope": "Tables 1, 11 and 12 on RoboTwin 2.0.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/ZhuoyangLiu2005/agentic-wam",
+    "code": "https://github.com/ZhuoyangLiu2005/agentic-wam",
+    "codeScope": "core",
+    "codeNote": "The source package is accompanied by codegen, deploy and robotwin modules.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.30136"
+      },
+      {
+        "role": "author-link",
+        "url": "https://agentic-wam.github.io/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/ZhuoyangLiu2005/agentic-wam"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/ZhuoyangLiu2005/agentic-wam/tree/main/src/agenticwam",
+        "detail": "The source package is accompanied by codegen, deploy and robotwin modules."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "BSD-2-Clause",
+    "benchmarkEvidence": [
+      {
+        "benchmark": "robotwin",
+        "model": "AW-0 · Direct",
+        "context": "50.7 Success (%); Primary · AW-0 execution modes; primary-table-checked; paper date 2026-10-21. Checked Tables 1, 11 and 12. 50 rollouts per task per setting across 50 tasks. The hybrid mode can execute skill code in place of an action chunk.",
+        "source": "https://arxiv.org/html/2610.30136"
+      },
+      {
+        "benchmark": "robotwin",
+        "model": "AW-0 · Hybrid",
+        "context": "46.2 Success (%); Primary · AW-0 execution modes; primary-table-checked; paper date 2026-10-21. Checked Tables 1, 11 and 12. 50 rollouts per task per setting across 50 tasks. The hybrid mode can execute skill code in place of an action chunk.",
+        "source": "https://arxiv.org/html/2610.30136"
+      }
+    ]
+  },
+  {
+    "id": "2610-30043",
+    "name": "TARSphere",
+    "title": "TARSphere: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments",
+    "authors": [
+      "Yicheng Xu",
+      "Zhikai Xu",
+      "Ziyuan Chen",
+      "Yuhang Dong",
+      "Tao Zhang",
+      "Zhucun Xue",
+      "Yong Liu",
+      "Jiangning Zhang"
+    ],
+    "track": "robot-use-agents",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-21",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "GRScenes-100",
+      "TARSphere-Bench",
+      "Isaac Sim"
+    ],
+    "paper": "https://arxiv.org/abs/2610.30043",
+    "project": "https://xuyicheng-zju.github.io/TARSphere/",
+    "summary": "Tracks memory and physical execution while simulated people update requests. A state machine controls social events and dialogue during navigation and delivery.",
+    "focus": "Tracks memory and physical execution while simulated people update requests. A state machine controls social events and dialogue during navigation and delivery.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.30043",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.30043",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "GRScenes-100",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.30043",
+          "location": "Section 3 and Table 2"
+        },
+        {
+          "name": "TARSphere-Bench",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2610.30043",
+          "location": "Section 3 and Table 2"
+        },
+        {
+          "name": "Isaac Sim",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2610.30043",
+          "location": "Section 3 and Table 2"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Tracks memory and physical execution while simulated people update requests. A state machine controls social events and dialogue during navigation and delivery.",
+      "limits": "The benchmark scores progress and success separately. Means use valid scored runs. Falls and collisions are measured even when a task makes progress.",
+      "sources": [
+        "https://arxiv.org/html/2610.30043",
+        "https://arxiv.org/abs/2610.30043",
+        "https://xuyicheng-zju.github.io/TARSphere/"
+      ],
+      "scope": "Section 3 and Table 2 on GRScenes-100, TARSphere-Bench, Isaac Sim.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/xuyicheng-zju/TARSphere",
+    "code": "https://github.com/xuyicheng-zju/TARSphere",
+    "codeScope": "core",
+    "codeNote": "The package includes simulator, humans, bench, harness and evaluation modules.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.30043"
+      },
+      {
+        "role": "author-link",
+        "url": "https://xuyicheng-zju.github.io/TARSphere/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/xuyicheng-zju/TARSphere"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/xuyicheng-zju/TARSphere/tree/main/tarsphere",
+        "detail": "The package includes simulator, humans, bench, harness and evaluation modules."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "Apache-2.0"
+  },
+  {
+    "id": "2610-28589",
+    "name": "AgenticRoboRL",
+    "title": "AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics",
+    "authors": [
+      "Xinxin Liu",
+      "Bingxin Xu",
+      "Wenrui Bao",
+      "Ming Li",
+      "Wentao Bao",
+      "Chen Chen",
+      "Yuzhang Shang"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-20",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [
+      "LIBERO-Pro",
+      "LIBERO-Plus"
+    ],
+    "paper": "https://arxiv.org/abs/2610.28589",
+    "project": "https://l-codingspace.github.io/AgenticRoboRL/",
+    "summary": "Updates the planner through supervised learning and reinforcement learning while holding the low-level policy and tool interface fixed. Adapters connect different robot execution environments.",
+    "focus": "Updates the planner through supervised learning and reinforcement learning while holding the low-level policy and tool interface fixed. Adapters connect different robot execution environments.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.28589",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.28589",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "LIBERO-Pro",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.28589",
+          "location": "Tables 1 to 3"
+        },
+        {
+          "name": "LIBERO-Plus",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.28589",
+          "location": "Tables 1 to 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Updates the planner through supervised learning and reinforcement learning while holding the low-level policy and tool interface fixed. Adapters connect different robot execution environments.",
+      "limits": "The main comparison fixes the RPent interface. The 800-episode task and swap panel and the 10,030-condition perturbation test have different coverage.",
+      "sources": [
+        "https://arxiv.org/html/2610.28589",
+        "https://arxiv.org/abs/2610.28589",
+        "https://l-codingspace.github.io/AgenticRoboRL/"
+      ],
+      "scope": "Tables 1 to 3 on LIBERO-Pro, LIBERO-Plus.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/L-CodingSpace/AgenticRoboRL",
+    "code": "https://github.com/L-CodingSpace/AgenticRoboRL",
+    "codeScope": "core",
+    "codeNote": "The package includes rollout, trainer and data modules. The repository provides harnesses and an RPent patch.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.28589"
+      },
+      {
+        "role": "author-link",
+        "url": "https://l-codingspace.github.io/AgenticRoboRL/"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/L-CodingSpace/AgenticRoboRL"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/L-CodingSpace/AgenticRoboRL/tree/main/agenticroborl",
+        "detail": "The package includes rollout, trainer and data modules. The repository provides harnesses and an RPent patch."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "Apache-2.0",
+    "updated": "2026-10-21",
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero-pro",
+        "model": "AgenticRoboRL · Base",
+        "context": "18.1 Success (%); Primary · Planner post-training; primary-table-checked; paper date 2026-10-20. Checked Table 1. RPent with a 9B planner, frozen low-level controller and no external memory. Eight conditions including Long. Ten tasks and ten initial states per condition total 800 episodes.",
+        "source": "https://arxiv.org/html/2610.28589"
+      },
+      {
+        "benchmark": "libero-plus",
+        "model": "AgenticRoboRL · Base",
+        "context": "19.2 Success (%); Primary · Planner post-training; primary-table-checked; paper date 2026-10-20. Checked Table 2. RPent with a 9B planner, frozen low-level controller and no external memory. All 10,030 configurations. The planner has no Plus-specific training.",
+        "source": "https://arxiv.org/html/2610.28589"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "AgenticRoboRL · Supervised",
+        "context": "65.1 Success (%); Primary · Planner post-training; primary-table-checked; paper date 2026-10-20. Checked Table 1. RPent with a 9B planner, frozen low-level controller and no external memory. Eight conditions including Long. Ten tasks and ten initial states per condition total 800 episodes.",
+        "source": "https://arxiv.org/html/2610.28589"
+      },
+      {
+        "benchmark": "libero-plus",
+        "model": "AgenticRoboRL · Supervised",
+        "context": "66.7 Success (%); Primary · Planner post-training; primary-table-checked; paper date 2026-10-20. Checked Table 2. RPent with a 9B planner, frozen low-level controller and no external memory. All 10,030 configurations. The planner has no Plus-specific training.",
+        "source": "https://arxiv.org/html/2610.28589"
+      },
+      {
+        "benchmark": "libero-pro",
+        "model": "AgenticRoboRL · Reinforcement learning",
+        "context": "71 Success (%); Primary · Planner post-training; primary-table-checked; paper date 2026-10-20. Checked Table 1. RPent with a 9B planner, frozen low-level controller and no external memory. Eight conditions including Long. Ten tasks and ten initial states per condition total 800 episodes.",
+        "source": "https://arxiv.org/html/2610.28589"
+      },
+      {
+        "benchmark": "libero-plus",
+        "model": "AgenticRoboRL · Reinforcement learning",
+        "context": "72.2 Success (%); Primary · Planner post-training; primary-table-checked; paper date 2026-10-20. Checked Table 2. RPent with a 9B planner, frozen low-level controller and no external memory. All 10,030 configurations. The planner has no Plus-specific training.",
+        "source": "https://arxiv.org/html/2610.28589"
+      }
+    ]
+  },
+  {
+    "id": "2610-25114",
+    "name": "Skill-RSI",
+    "title": "Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds",
+    "authors": [
+      "Jingwen Bai",
+      "Guochao Bai",
+      "Canbo Zhang",
+      "Shuangqi Li",
+      "Minchao Hu",
+      "Weichun Huang",
+      "Shuang Liu"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-10",
+    "submitted": "2026-10-18",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [
+      "RoboTwin 2.0"
+    ],
+    "paper": "https://arxiv.org/abs/2610.25114",
+    "project": null,
+    "summary": "Compiles a manipulation procedure into portable code and freezes it before drawing validation layouts. The same skill can run alone or under a lower-cost model.",
+    "focus": "Compiles a manipulation procedure into portable code and freezes it before drawing validation layouts. The same skill can run alone or under a lower-cost model.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2610.25114",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2610.25114",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2610.25114",
+          "location": "Tables 2 and 3"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Compiles a manipulation procedure into portable code and freezes it before drawing validation layouts. The same skill can run alone or under a lower-cost model.",
+      "limits": "Four of seven tasks produced seven frozen skills. The most difficult task failed the joint requirement for success and zero safety aborts. Direct model control was not tested.",
+      "sources": [
+        "https://arxiv.org/html/2610.25114",
+        "https://arxiv.org/abs/2610.25114"
+      ],
+      "scope": "Tables 2 and 3 on RoboTwin 2.0.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/Orillusion/embodied-skill-rsi",
+    "code": "https://github.com/Orillusion/embodied-skill-rsi",
+    "codeScope": "core",
+    "codeNote": "The runtime includes adapters, api.py and audit.py. The repository also publishes frozen_skills and the evaluation protocol.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2610.25114"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/Orillusion/embodied-skill-rsi"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/Orillusion/embodied-skill-rsi/tree/main/runtime",
+        "detail": "The runtime includes adapters, api.py and audit.py. The repository also publishes frozen_skills and the evaluation protocol."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": "Apache-2.0"
   },
   {
     "id": "2610-19604",
@@ -47785,6 +51288,90 @@
     "codeReviewedAt": "2026-12-26",
     "codeLicense": null,
     "updated": "2026-12-24"
+  },
+  {
+    "id": "2606-17833",
+    "name": "HumanoidArena",
+    "title": "HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning",
+    "authors": [
+      "Taowen Wang",
+      "Zikang Xie",
+      "Bin Yang",
+      "Yunheng Wang",
+      "Zizhao Yuan",
+      "Yuetong Fang",
+      "Yixiao Feng",
+      "Yichi Wang",
+      "Xingyu Chen",
+      "Haodong Chen",
+      "Qiwei Wu",
+      "Weisheng Xu",
+      "Lihan Chen",
+      "Lusong Li",
+      "Zecui Zeng",
+      "Renjing Xu"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-06",
+    "submitted": "2026-06-16",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [
+      "HumanoidArena"
+    ],
+    "paper": "https://arxiv.org/abs/2606.17833",
+    "project": "https://humanoidarena.github.io",
+    "summary": "Pairs an egocentric planner with a motion tracker and tests whether intermediate whole-body commands transfer across tracking backends.",
+    "focus": "Pairs an egocentric planner with a motion tracker and tests whether intermediate whole-body commands transfer across tracking backends.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2606.17833",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2606.17833",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "HumanoidArena",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2606.17833",
+          "location": "Sections 3.4 and 3.5 and Tables 1 and 2"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Pairs an egocentric planner with a motion tracker and tests whether intermediate whole-body commands transfer across tracking backends.",
+      "limits": "The seven tasks require active lower-body coordination. A tracker change tests a different failure mode from a scene perturbation.",
+      "sources": [
+        "https://arxiv.org/html/2606.17833",
+        "https://arxiv.org/abs/2606.17833",
+        "https://humanoidarena.github.io"
+      ],
+      "scope": "Sections 3.4 and 3.5 and Tables 1 and 2 on HumanoidArena.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "unverified",
+    "openSource": false,
+    "githubRepo": null,
+    "code": null,
+    "codeScope": null,
+    "codeNote": "No exact public implementation established by the reviewed sources.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2606.17833"
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null
   },
   {
     "id": "2606-10862",
@@ -82308,6 +85895,109 @@
     ]
   },
   {
+    "id": "2606-08278",
+    "name": "SIMPLE",
+    "title": "SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation",
+    "authors": [
+      "Songlin Wei",
+      "Zhenhao Ni",
+      "Jie Liu",
+      "Zhenyu Zhao",
+      "Junjie Ye",
+      "Hongyi Jing",
+      "Junkai Xia",
+      "Xiawei Liu",
+      "Michael Leong",
+      "Liang Heng",
+      "Di Huang",
+      "Yue Wang"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-06",
+    "submitted": "2026-06-06",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [
+      "SIMPLE",
+      "MuJoCo",
+      "Isaac Sim"
+    ],
+    "paper": "https://arxiv.org/abs/2606.08278",
+    "project": null,
+    "summary": "Combines contact simulation and photorealistic rendering to evaluate humanoid locomotion and manipulation. Motion planning and teleoperation provide alternative training data.",
+    "focus": "Combines contact simulation and photorealistic rendering to evaluate humanoid locomotion and manipulation. Motion planning and teleoperation provide alternative training data.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2606.08278",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2606.08278",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "SIMPLE",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2606.08278",
+          "location": "Section 3 and Tables 1 to 4"
+        },
+        {
+          "name": "MuJoCo",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2606.08278",
+          "location": "Section 3 and Tables 1 to 4"
+        },
+        {
+          "name": "Isaac Sim",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2606.08278",
+          "location": "Section 3 and Tables 1 to 4"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Combines contact simulation and photorealistic rendering to evaluate humanoid locomotion and manipulation. Motion planning and teleoperation provide alternative training data.",
+      "limits": "The resource includes 16 tasks across 50 scenes. Table 1 compares six tasks across three randomization levels. Physical transfer assumes similar settings.",
+      "sources": [
+        "https://arxiv.org/html/2606.08278",
+        "https://arxiv.org/abs/2606.08278"
+      ],
+      "scope": "Section 3 and Tables 1 to 4 cover MuJoCo dynamics, Isaac Sim rendering, data generation and single-task evaluation.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/physical-superintelligence-lab/SIMPLE",
+    "code": "https://github.com/physical-superintelligence-lab/SIMPLE",
+    "codeScope": "core",
+    "codeNote": "The source includes benchmarks, datagen, engines, envs and evals. The repository links arXiv 2606.08278.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2606.08278"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/physical-superintelligence-lab/SIMPLE"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/physical-superintelligence-lab/SIMPLE/tree/main/src/simple",
+        "detail": "The source includes benchmarks, datagen, engines, envs and evals. The repository links arXiv 2606.08278."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "updated": "2026-10-12"
+  },
+  {
     "id": "2606-06627",
     "name": "Human Video Cotraining",
     "title": "What Matters When Cotraining Robot Manipulation Policies on Everyday Human Videos?",
@@ -96764,6 +100454,99 @@
     ],
     "codeReviewedAt": "2026-12-08",
     "codeLicense": null
+  },
+  {
+    "id": "2508-00288",
+    "name": "UAV-ON",
+    "title": "UAV-ON: A Benchmark for Open-World Object Goal Navigation with Aerial Agents",
+    "authors": [
+      "Jianqiang Xiao",
+      "Yuexuan Sun",
+      "Yixin Shao",
+      "Boxi Gan",
+      "Rongqiang Liu",
+      "Yanjin Wu",
+      "Weili Guan",
+      "Xiang Deng"
+    ],
+    "track": "robot-use-agents",
+    "year": 2025,
+    "published": "2025-08",
+    "submitted": "2025-08-01",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "robot-use-agents"
+    ],
+    "datasets": [
+      "UAV-ON",
+      "Unreal Engine"
+    ],
+    "paper": "https://arxiv.org/abs/2508.00288",
+    "project": null,
+    "summary": "Tests aerial search for an instance described through appearance, category and physical extent. Navigation starts with a semantic goal instead of a detailed route.",
+    "focus": "Tests aerial search for an instance described through appearance, category and physical extent. Navigation starts with a semantic goal instead of a detailed route.",
+    "stars": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-28",
+    "metadataSource": "https://arxiv.org/abs/2508.00288",
+    "discoveredAt": "2026-12-28",
+    "discoveredVia": "Review of primary research sources",
+    "datasetReview": {
+      "reviewedAt": "2026-12-28",
+      "source": "https://arxiv.org/html/2508.00288",
+      "status": "partial",
+      "entries": [
+        {
+          "name": "UAV-ON",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2508.00288",
+          "location": "Tables 1 and 2 and repository environment note"
+        },
+        {
+          "name": "Unreal Engine",
+          "role": "simulator",
+          "source": "https://arxiv.org/html/2508.00288",
+          "location": "Tables 1 and 2 and repository environment note"
+        }
+      ],
+      "notes": "Names and roles checked in the cited source."
+    },
+    "analysis": {
+      "approach": "Tests aerial search for an instance described through appearance, category and physical extent. Navigation starts with a semantic goal instead of a detailed route.",
+      "limits": "The original study describes 14 environments and 1,270 targets. The authors now recommend ten environments because of depth and visibility problems in four packaged scenes.",
+      "sources": [
+        "https://arxiv.org/html/2508.00288",
+        "https://arxiv.org/abs/2508.00288",
+        "https://github.com/Kyaren/UAV_ON"
+      ],
+      "scope": "Tables 1 and 2 and repository environment note on UAV-ON, Unreal Engine.",
+      "reviewedAt": "2026-12-28"
+    },
+    "codeStatus": "released",
+    "openSource": true,
+    "githubRepo": "https://github.com/Kyaren/UAV_ON",
+    "code": "https://github.com/Kyaren/UAV_ON",
+    "codeScope": "core",
+    "codeNote": "The repository supplies env_uav.py, closeloop_util.py, model wrappers and evaluation scripts. Its README flags four scene issues.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2508.00288"
+      },
+      {
+        "role": "author-link",
+        "url": "https://github.com/Kyaren/UAV_ON"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/Kyaren/UAV_ON/tree/main/src",
+        "detail": "The repository supplies env_uav.py, closeloop_util.py, model wrappers and evaluation scripts. Its README flags four scene issues."
+      }
+    ],
+    "codeReviewedAt": "2026-12-28",
+    "codeLicense": null,
+    "updated": "2026-07-27"
   },
   {
     "id": "2507-23523",

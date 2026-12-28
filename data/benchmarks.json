@@ -3149,5 +3149,159 @@
       "https://arxiv.org/abs/2611.03584"
     ],
     "verifiedAt": "2026-12-27"
+  },
+  {
+    "id": "simple-humanoid",
+    "name": "SIMPLE",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Whole-body task execution",
+    "setting": "MuJoCo physics and Isaac Sim rendering",
+    "primaryMetric": "Successful trials at each randomization level",
+    "homepage": "https://github.com/physical-superintelligence-lab/SIMPLE",
+    "paper": "https://arxiv.org/abs/2606.08278",
+    "code": "https://github.com/physical-superintelligence-lab/SIMPLE",
+    "scale": "16 tasks across 50 indoor scenes with over 1,000 objects",
+    "access": "See primary source",
+    "description": "Pairs motion planning and teleoperation demonstrations with whole-body tasks. The first table evaluates six tasks at three levels of randomization.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Report the collection method and randomization level. The HITCH subset uses its own demonstration and time budgets.",
+    "protocolSources": [
+      "https://arxiv.org/html/2606.08278",
+      "https://arxiv.org/abs/2606.08278"
+    ],
+    "verifiedAt": "2026-12-28"
+  },
+  {
+    "id": "humanoidarena",
+    "name": "HumanoidArena",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Hierarchical control",
+    "setting": "Egocentric vision with a whole-body tracker",
+    "primaryMetric": "Success rate and drop after tracker substitution",
+    "homepage": "https://humanoidarena.github.io",
+    "paper": "https://arxiv.org/abs/2606.17833",
+    "code": null,
+    "scale": "Seven tasks requiring leg coordination",
+    "access": "See primary source",
+    "description": "The high-level controller predicts intermediate commands for TWIST2 or SONIC. Tables 1 and 2 separate matched and swapped trackers.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Fall detection and task-specific stopping conditions matter. Results on a selected subset cannot represent the full seven-task suite.",
+    "protocolSources": [
+      "https://arxiv.org/html/2606.17833",
+      "https://arxiv.org/abs/2606.17833"
+    ],
+    "verifiedAt": "2026-12-28"
+  },
+  {
+    "id": "tarsphere-bench",
+    "name": "TARSphere-Bench",
+    "category": "Long-Horizon and Memory",
+    "track": "Changing instructions and social interaction",
+    "setting": "Unitree G1 in Isaac Sim with simulated people",
+    "primaryMetric": "Task progress, success, collisions and falls",
+    "homepage": "https://xuyicheng-zju.github.io/TARSphere/benchmark.html",
+    "paper": "https://arxiv.org/abs/2610.30043",
+    "code": "https://github.com/xuyicheng-zju/TARSphere",
+    "scale": "360 episodes across 30 indoor scenes",
+    "access": "See primary source",
+    "description": "Pairs navigation and delivery tasks with five kinds of change, including interruptions, revised requests and coordination with a person.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Progress includes partial completion. Table 2 averages valid runs and measures path efficiency on successful base episodes.",
+    "protocolSources": [
+      "https://arxiv.org/html/2610.30043",
+      "https://arxiv.org/abs/2610.30043"
+    ],
+    "verifiedAt": "2026-12-28"
+  },
+  {
+    "id": "roboworld-jobs",
+    "name": "RoboWorld",
+    "category": "Manipulation and Generalization",
+    "track": "Generated physical tasks",
+    "setting": "Fixed arms, mobile manipulators and humanoids",
+    "primaryMetric": "Task completion and mean reward",
+    "homepage": "https://gym-anything.github.io/robotics",
+    "paper": "https://arxiv.org/abs/2610.40565",
+    "code": "https://github.com/gym-anything/robotics",
+    "scale": "25 simulations with 175 training and 25 test environments",
+    "access": "See primary source",
+    "description": "Agents construct simulations of physical work and write task checks. Table 3 separates robot types on an easier training subset.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The 25 training examples and 25 held-out environments differ. Keep graded reward separate from complete success and distinguish this suite from RoboWorld100.",
+    "protocolSources": [
+      "https://arxiv.org/html/2610.40565",
+      "https://arxiv.org/abs/2610.40565"
+    ],
+    "verifiedAt": "2026-12-28"
+  },
+  {
+    "id": "citynav-coco",
+    "name": "CityNav (CoCo)",
+    "category": "Embodied Navigation",
+    "track": "Urban navigation with moving traffic",
+    "setting": "Shared simulation clock",
+    "primaryMetric": "Safe success and CityNav Index",
+    "homepage": "https://arxiv.org/abs/2612.38342",
+    "paper": "https://arxiv.org/abs/2612.38342",
+    "code": null,
+    "scale": "2,800 journeys in 134 districts",
+    "access": "See primary source",
+    "description": "The district split assigns 2,000 training, 300 validation and 500 test journeys. The same journeys have guidance and route difficulty labels.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Traffic continues during planning. A result obtained by pausing the environment has a different timing budget. This suite is separate from aerial CityNav.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.38342",
+      "https://arxiv.org/abs/2612.38342"
+    ],
+    "verifiedAt": "2026-12-28"
+  },
+  {
+    "id": "uav-on",
+    "name": "UAV-ON",
+    "category": "Embodied Navigation",
+    "track": "Instance search from language",
+    "setting": "Aerial agent in Unreal Engine",
+    "primaryMetric": "Success, oracle success, path efficiency and distance",
+    "homepage": "https://github.com/Kyaren/UAV_ON",
+    "paper": "https://arxiv.org/abs/2508.00288",
+    "code": "https://github.com/Kyaren/UAV_ON",
+    "scale": "1,270 targets in 14 environments",
+    "access": "See primary source",
+    "description": "Search starts from an object description. Table 2 separates performance by target size.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The authors recommend ten environments after finding depth issues in CityPark, BrushifyRoad and DownTown and dense fog in Slum. Report the scene list used.",
+    "protocolSources": [
+      "https://arxiv.org/html/2508.00288",
+      "https://arxiv.org/abs/2508.00288"
+    ],
+    "verifiedAt": "2026-12-28"
+  },
+  {
+    "id": "uav-on-2",
+    "name": "UAV-ON 2.0",
+    "category": "Embodied Navigation",
+    "track": "Dynamic object search",
+    "setting": "Aerial navigation with trajectory execution",
+    "primaryMetric": "Success, oracle success, safe oracle success and path efficiency",
+    "homepage": "https://arxiv.org/abs/2612.01021",
+    "paper": "https://arxiv.org/abs/2612.01021",
+    "code": null,
+    "scale": "4,000 episodes in 35 scene instances across 20 map families",
+    "access": "See primary source",
+    "description": "Distinguishes visible, occluded and moving targets. Scene and object generalization have separate protocols.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The 2,000 test episodes include additional flight constraints. The original static-target benchmark and repository cannot establish this version.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.01021",
+      "https://arxiv.org/abs/2612.01021"
+    ],
+    "verifiedAt": "2026-12-28"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -3875,6 +3875,362 @@
       },
       "checkedAt": "2026-12-27",
       "protocol": "1,693 demonstrations across 40 tasks. Each additional reader trains for five epochs on top of the 30-epoch base. The separate full-data protocol uses 2,000 demonstrations.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:dyflow",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.35065",
+      "location": "Table 2",
+      "score": 98,
+      "details": {
+        "spatial": 98.4,
+        "object": 99.4,
+        "goal": 98.6,
+        "long": 95.4
+      },
+      "checkedAt": "2026-12-28",
+      "protocol": "Official demonstrations with 50 test episodes per task across four suites. The motion teacher sees adjacent observations during training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:pivot-base",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36440",
+      "location": "Table 4",
+      "score": 71.2,
+      "details": {
+        "spatial": 77,
+        "object": 89,
+        "goal": 87.3,
+        "long": 31.3
+      },
+      "checkedAt": "2026-12-28",
+      "protocol": "Ten tasks and 300 episodes per suite. Equal suite weighting. This comparison changes preview selection and excludes offline cloning.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:pivot-base",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36440",
+      "location": "Table 4",
+      "score": 49,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "400 episodes across eight tasks. Mean of task success rates. This is a position-only subset.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero:primary:pivot-selector",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36440",
+      "location": "Table 4",
+      "score": 74.3,
+      "details": {
+        "spatial": 80.7,
+        "object": 94.3,
+        "goal": 88,
+        "long": 34.3
+      },
+      "checkedAt": "2026-12-28",
+      "protocol": "Ten tasks and 300 episodes per suite. Equal suite weighting. This comparison changes preview selection and excludes offline cloning.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:pivot-selector",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.36440",
+      "location": "Table 4",
+      "score": 64.8,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "400 episodes across eight tasks. Mean of task success rates. This is a position-only subset.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:agenticroborl-base",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.28589",
+      "location": "Table 1",
+      "score": 18.1,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "RPent with a 9B planner, frozen low-level controller and no external memory. Eight conditions including Long. Ten tasks and ten initial states per condition total 800 episodes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:agenticroborl-base",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.28589",
+      "location": "Table 2",
+      "score": 19.2,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "RPent with a 9B planner, frozen low-level controller and no external memory. All 10,030 configurations. The planner has no Plus-specific training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:agenticroborl-sft",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.28589",
+      "location": "Table 1",
+      "score": 65.1,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "RPent with a 9B planner, frozen low-level controller and no external memory. Eight conditions including Long. Ten tasks and ten initial states per condition total 800 episodes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:agenticroborl-sft",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.28589",
+      "location": "Table 2",
+      "score": 66.7,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "RPent with a 9B planner, frozen low-level controller and no external memory. All 10,030 configurations. The planner has no Plus-specific training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:agenticroborl-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.28589",
+      "location": "Table 1",
+      "score": 71,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "RPent with a 9B planner, frozen low-level controller and no external memory. Eight conditions including Long. Ten tasks and ten initial states per condition total 800 episodes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:agenticroborl-rl",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.28589",
+      "location": "Table 2",
+      "score": 72.2,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "RPent with a 9B planner, frozen low-level controller and no external memory. All 10,030 configurations. The planner has no Plus-specific training.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:omnibrain-4b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.36013",
+      "location": "Table 1 and Section 9",
+      "score": 62.4,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "100 episodes per condition across eight conditions, 800 total. Task and swap shifts only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:omnibrain-4b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.36013",
+      "location": "Table 2 and Section 9",
+      "score": 82.3,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Four suites with 30 tasks per perturbation and suite, all on seed zero. This is an 840-episode sample.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:omnibrain-9b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.36013",
+      "location": "Table 1 and Section 9",
+      "score": 65.5,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "100 episodes per condition across eight conditions, 800 total. Task and swap shifts only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:omnibrain-9b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.36013",
+      "location": "Table 2 and Section 9",
+      "score": 83.8,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Four suites with 30 tasks per perturbation and suite, all on seed zero. This is an 840-episode sample.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:omnibrain-rsi",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.36013",
+      "location": "Table 1 and Section 9",
+      "score": 69.3,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "100 episodes per condition across eight conditions, 800 total. Task and swap shifts only.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-plus:primary:omnibrain-rsi",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.36013",
+      "location": "Table 2 and Section 9",
+      "score": 84.5,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Four suites with 30 tasks per perturbation and suite, all on seed zero. This is an 840-episode sample.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:rea-m",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42053",
+      "location": "Tables 1 and 3",
+      "score": 95.9,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "3,000 episodes across 60 tasks with 50 seeds each. Only 37 tasks share the same program files with all comparison methods. The paper excludes object, language and environment changes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:rea-a",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42053",
+      "location": "Tables 1 and 3",
+      "score": 95.9,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "3,000 episodes across 60 tasks with 50 seeds each. Only 37 tasks share the same program files with all comparison methods. The paper excludes object, language and environment changes.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-molmo-scene",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 32,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the MolmoAct-2 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-molmo-task",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 15,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the MolmoAct-2 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-open-scene",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 26,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the OpenVLA-7B controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-open-task",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 22.5,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the OpenVLA-7B controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-pi05-scene",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 24,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the π0.5 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-pi05-task",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 2.5,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the π0.5 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-rlinf-scene",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 40,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the RLinf-π0.5 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-rlinf-task",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 10,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the RLinf-π0.5 controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-smol-scene",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 38,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the SmolVLA controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:roboarchitect-smol-task",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.42141",
+      "location": "Table 1",
+      "score": 27.5,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "Iterative tool and memory edits with the SmolVLA controller frozen. The evaluation uses swapped object locations on LIBERO-Pro-10. The controller training corpora differ.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:tinyastral-2b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.41216",
+      "location": "Table 2",
+      "score": 69,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "300 episodes covering original conditions and four perturbation types with two seeds per case. The benchmark family supplies training data.",
+      "metric": "Success (%)"
+    },
+    {
+      "resultId": "libero-pro:primary:tinyastral-4b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2610.41216",
+      "location": "Table 2",
+      "score": 78.3,
+      "details": {},
+      "checkedAt": "2026-12-28",
+      "protocol": "300 episodes covering original conditions and four perturbation types with two seeds per case. The benchmark family supplies training data.",
       "metric": "Success (%)"
     }
   ]

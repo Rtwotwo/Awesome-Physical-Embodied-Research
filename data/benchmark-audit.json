@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "coverage": {
-    "robodojo-sim": 94,
+    "robodojo-sim": 96,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 295,
-    "benchmark-resources": 143,
-    "unresolved-model-reports": 37
+    "libero-primary-tables": 326,
+    "benchmark-resources": 150,
+    "unresolved-model-reports": 38
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -20,7 +20,7 @@
     {
       "leaderboard": "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "data": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-DNZZmlFE.js",
+      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js",
       "benchmarkPaper": "https://arxiv.org/abs/2607.04434"
     },
     "https://robotwin-platform.github.io/data/robotwin_leaderboard.json"
@@ -581,12 +581,36 @@
         "https://joshmiao.github.io/UniWAVE/",
         "https://arxiv.org/html/2612.11656"
       ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "SimplEvo",
+      "relation": "family_report",
+      "reason": "The official exception cites overlap between adaptation and evaluation layouts, stored task-specific information and changes to the evaluation setup. This starred submission excludes Open. The paper reports different scores on its own test layouts. Exact adapter identity remains unverified.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js",
+        "https://arxiv.org/html/2611.11509",
+        "https://arxiv.org/abs/2611.11509"
+      ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Galbot-RUA",
+      "relation": "unresolved",
+      "reason": "The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry.",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js"
+      ]
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-27",
-    "robodojo": "94 simulation and 14 physical entries unchanged. Added separate paper observations for Open only, five categories, four categories and a ten-task subset. Ghost Bot remains a family reference.",
-    "robotwin": "All 39 entries, task definitions and timeline unchanged. RoboScript uses ten tests per setting per task. LightManip-0 reports a seven-task intervention.",
-    "libero": "Checked original SPAR timing and trial counts, RoboACE transfer panels, Spatial-only code execution and LIBERO-10 corrections. GR00T N1.6 still has conflicting counts and percentages. The 3DWMT repository remains unavailable."
+    "checkedAt": "2026-12-28",
+    "robodojo": "December 27 source. Galbot-RUA enters the Agent track. SimplEvo has an official exception and a family reference. Eight existing source ranks changed with no change to scores. The 14 physical entries match.",
+    "robotwin": "All 39 entries, task definitions and timeline match. AW-0, OmniBrain-0 and REA use separate testing budgets.",
+    "libero": "Verified original tables for motion distillation, action selection, agent routing and planner updates. REA excludes Long. TinyAstral uses 300 episodes. The GR00T N1.6 discrepancy and missing 3DWMT source remain open."
   }
 }

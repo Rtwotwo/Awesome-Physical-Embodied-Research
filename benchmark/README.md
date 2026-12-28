@@ -1,12 +1,12 @@
 # Benchmark Guide
 
-Checked 2026-12-27. This catalog covers **143 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-28. This catalog covers **150 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
 ## What the results cover
 
-The published snapshots contain 94 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
+The published snapshots contain 96 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
 
 RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark protocols; the community index used for discovery is not an official overall model ranking. Other resources below have protocol documentation, but no new model-score snapshot is claimed for them. A benchmark resource, simulator platform, challenge edition, and model-score index are distinct objects.
 
@@ -59,6 +59,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [HiddenPhys](https://showlab.github.io/ForceHarness) | Seven tasks with 20 test seeds each | Successful trials and damage events |
 | [DexJoCo](https://dexjoco.github.io) | 11 tasks and 1,100 demonstration trajectories | Mean task success by randomization setting |
 | [DexJoCo-X](https://arxiv.org/abs/2610.03278) | Seven hands, six tasks and 2,100 demonstrations | Task success across hand and task pairs |
+| [RoboWorld](https://gym-anything.github.io/robotics) | 25 simulations with 175 training and 25 test environments | Task completion and mean reward |
 
 ### Long-Horizon and Memory
 
@@ -86,6 +87,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [Seasoned Place](https://arxiv.org/html/2612.41439) | Two real rooms, 180 sessions and 362 object instances | Mapping, prediction and event inference metrics |
 | [DTU-Bench](https://dtu-bench.github.io/) | 40 revisions, seven update types and three execution stages | Original task and updated goal success |
 | [RoboMite](https://arxiv.org/html/2611.37041) | 17 suites and 1,700 demonstration trajectories | Sequence success and offline dependency accuracy |
+| [TARSphere-Bench](https://xuyicheng-zju.github.io/TARSphere/benchmark.html) | 360 episodes across 30 indoor scenes | Task progress, success, collisions and falls |
 
 ### Embodied Navigation
 
@@ -101,6 +103,9 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [EDT-Bench](https://arxiv.org/html/2612.31889) | 4,496 expert and perturbed pairs plus 1,024 test flights | Success, tracking, collision and relative position error |
 | [Follow-Bench 2.0](https://medlartea.github.io/follow-bench-v2/) | Four scenarios and four difficulty presets, 50 trials per cell in Table 2 | Following success, time in personal zones, jerk and latency |
 | [HumanoidVLN](https://humanoid-vln.github.io/) | Four robots, four demonstrated navigation models and two path tracker types | Navigation success and normalized dynamic time warping |
+| [CityNav (CoCo)](https://arxiv.org/abs/2612.38342) | 2,800 journeys in 134 districts | Safe success and CityNav Index |
+| [UAV-ON](https://github.com/Kyaren/UAV_ON) | 1,270 targets in 14 environments | Success, oracle success, path efficiency and distance |
+| [UAV-ON 2.0](https://arxiv.org/abs/2612.01021) | 4,000 episodes in 35 scene instances across 20 map families | Success, oracle success, safe oracle success and path efficiency |
 
 ### Humanoid and Whole-Body Control
 
@@ -117,6 +122,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [CoHuB](https://meat124.github.io/CoHuB/) | Eight two-robot and two three-robot tasks | Joint task success |
 | [AWKN-Mark](https://engineai-robotics.github.io/Awaken) | 18 tasks, 62 scored stages and 1,800 teleoperated demonstrations | Stage completion and whole-task performance |
 | [BodyShift](https://sorenshi.github.io/retone-project-page/) | 15,238 paired scenarios per tracker across five trackers | Tracking success and joint jerk |
+| [SIMPLE](https://github.com/physical-superintelligence-lab/SIMPLE) | 16 tasks across 50 indoor scenes with over 1,000 objects | Successful trials at each randomization level |
+| [HumanoidArena](https://humanoidarena.github.io) | Seven tasks requiring leg coordination | Success rate and drop after tracker substitution |
 
 ### Simulation and Robustness
 
@@ -1908,9 +1915,93 @@ A mobile robot must locate an apple and move it to a plate. Changing occlusions 
 
 [Source 1](https://arxiv.org/html/2611.03584) · [Source 2](https://arxiv.org/abs/2611.03584)
 
+### SIMPLE
+
+[Paper / report](https://arxiv.org/abs/2606.08278) · [Official code](https://github.com/physical-superintelligence-lab/SIMPLE) · benchmark
+
+Pairs motion planning and teleoperation demonstrations with whole-body tasks. The first table evaluates six tasks at three levels of randomization.
+
+**Protocol.** MuJoCo physics and Isaac Sim rendering
+
+**Limits.** Report the collection method and randomization level. The HITCH subset uses its own demonstration and time budgets.
+
+[Source 1](https://arxiv.org/html/2606.08278) · [Source 2](https://arxiv.org/abs/2606.08278)
+
+### HumanoidArena
+
+[Paper / report](https://arxiv.org/abs/2606.17833) · benchmark
+
+The high-level controller predicts intermediate commands for TWIST2 or SONIC. Tables 1 and 2 separate matched and swapped trackers.
+
+**Protocol.** Egocentric vision with a whole-body tracker
+
+**Limits.** Fall detection and task-specific stopping conditions matter. Results on a selected subset cannot represent the full seven-task suite.
+
+[Source 1](https://arxiv.org/html/2606.17833) · [Source 2](https://arxiv.org/abs/2606.17833)
+
+### TARSphere-Bench
+
+[Paper / report](https://arxiv.org/abs/2610.30043) · [Official code](https://github.com/xuyicheng-zju/TARSphere) · benchmark
+
+Pairs navigation and delivery tasks with five kinds of change, including interruptions, revised requests and coordination with a person.
+
+**Protocol.** Unitree G1 in Isaac Sim with simulated people
+
+**Limits.** Progress includes partial completion. Table 2 averages valid runs and measures path efficiency on successful base episodes.
+
+[Source 1](https://arxiv.org/html/2610.30043) · [Source 2](https://arxiv.org/abs/2610.30043)
+
+### RoboWorld
+
+[Paper / report](https://arxiv.org/abs/2610.40565) · [Official code](https://github.com/gym-anything/robotics) · benchmark
+
+Agents construct simulations of physical work and write task checks. Table 3 separates robot types on an easier training subset.
+
+**Protocol.** Fixed arms, mobile manipulators and humanoids
+
+**Limits.** The 25 training examples and 25 held-out environments differ. Keep graded reward separate from complete success and distinguish this suite from RoboWorld100.
+
+[Source 1](https://arxiv.org/html/2610.40565) · [Source 2](https://arxiv.org/abs/2610.40565)
+
+### CityNav (CoCo)
+
+[Paper / report](https://arxiv.org/abs/2612.38342) · benchmark
+
+The district split assigns 2,000 training, 300 validation and 500 test journeys. The same journeys have guidance and route difficulty labels.
+
+**Protocol.** Shared simulation clock
+
+**Limits.** Traffic continues during planning. A result obtained by pausing the environment has a different timing budget. This suite is separate from aerial CityNav.
+
+[Source 1](https://arxiv.org/html/2612.38342) · [Source 2](https://arxiv.org/abs/2612.38342)
+
+### UAV-ON
+
+[Paper / report](https://arxiv.org/abs/2508.00288) · [Official code](https://github.com/Kyaren/UAV_ON) · benchmark
+
+Search starts from an object description. Table 2 separates performance by target size.
+
+**Protocol.** Aerial agent in Unreal Engine
+
+**Limits.** The authors recommend ten environments after finding depth issues in CityPark, BrushifyRoad and DownTown and dense fog in Slum. Report the scene list used.
+
+[Source 1](https://arxiv.org/html/2508.00288) · [Source 2](https://arxiv.org/abs/2508.00288)
+
+### UAV-ON 2.0
+
+[Paper / report](https://arxiv.org/abs/2612.01021) · benchmark
+
+Distinguishes visible, occluded and moving targets. Scene and object generalization have separate protocols.
+
+**Protocol.** Aerial navigation with trajectory execution
+
+**Limits.** The 2,000 test episodes include additional flight constraints. The original static-target benchmark and repository cannot establish this version.
+
+[Source 1](https://arxiv.org/html/2612.01021) · [Source 2](https://arxiv.org/abs/2612.01021)
+
 ## Remaining exact-report gaps
 
-37 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
+38 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
@@ -1951,5 +2042,6 @@ A mobile robot must locate an apple and move it to a plate. Changing occlusions 
 | robodojo | HyperBrain-RSI | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 | robodojo | ActBridge v1.0 | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
 | robodojo | Riemann-RUA | The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open. |
+| robodojo | Galbot-RUA | The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry. |
 
 Follow-up checks prioritize these identities and source conflicts. No missing report is filled with a predecessor solely to make the table look complete.
