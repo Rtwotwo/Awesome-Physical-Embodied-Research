@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-28",
+  "checkedAt": "2026-12-30",
   "coverage": {
-    "robodojo-sim": 96,
+    "robodojo-sim": 100,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 326,
-    "benchmark-resources": 150,
-    "unresolved-model-reports": 38
+    "libero-primary-tables": 368,
+    "benchmark-resources": 160,
+    "unresolved-model-reports": 39
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -20,7 +20,7 @@
     {
       "leaderboard": "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "data": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js",
+      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
       "benchmarkPaper": "https://arxiv.org/abs/2607.04434"
     },
     "https://robotwin-platform.github.io/data/robotwin_leaderboard.json"
@@ -162,6 +162,32 @@
         "https://arxiv.org/html/2612.01893v2"
       ],
       "scope": "Version 2 names KARD-Uni Lite as KnowinAgent-Uni Lite. Table 2 confirms 85.45 progress and 83.69% success in Separate mode excluding Open. Tables 4 and 5 cover RSI only."
+    },
+    {
+      "model": "ActBridge v1.0",
+      "paperId": "2612-44558",
+      "paper": "https://arxiv.org/abs/2612.44558",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
+        "https://github.com/yaowu-ai/actbridge-robodojo-submission",
+        "https://arxiv.org/html/2612.44558"
+      ],
+      "scope": "The submission README ties the official 43.48 progress and 29.21% success to internal v1.3 on seed 3. The earlier internal v1.0 scored 63.29 outside the rules. Open is excluded."
+    },
+    {
+      "model": "EffectWAM-Preview",
+      "paperId": "2611-32053",
+      "paper": "https://arxiv.org/abs/2611.32053",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://robodojo-benchmark.com/leaderboard?bench=sim",
+        "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
+        "https://github.com/haocui1715/xx-wam-mem-0.5-preview",
+        "https://arxiv.org/html/2611.32053"
+      ],
+      "scope": "The authors identify Large s020000 as the preview. The released 6,300 episodes over 42 tasks and three seeds yield 47.45 progress and 41.97% success. The original paper run differs."
     }
   ],
   "remainingMappings": [
@@ -531,17 +557,6 @@
     },
     {
       "benchmark": "robodojo",
-      "model": "ActBridge v1.0",
-      "relation": "unresolved",
-      "reason": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
-      "sources": [
-        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-        "https://robodojo-benchmark.com/leaderboard?bench=sim",
-        "https://robodojo-benchmark.com/assets/index-QYZerLiL.js"
-      ]
-    },
-    {
-      "benchmark": "robodojo",
       "model": "Riemann-RUA",
       "relation": "unresolved",
       "reason": "The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open.",
@@ -605,12 +620,30 @@
         "https://robodojo-benchmark.com/leaderboard?bench=sim",
         "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js"
       ]
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "HWM-0",
+      "relation": "family_report",
+      "reason": "Table 2 reports 48.20 progress and 40.89% success. The board reports 48.15 and 41.29%. The exact run is unresolved and HWM-0 Preview is a separate entry."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "XIAOYU-AtomWAM",
+      "relation": "unresolved",
+      "reason": "The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "GigaBrain-Harness",
+      "relation": "unresolved",
+      "reason": "Four categories excluding Open yield 93.86 progress and 92.48% success. A related GigaBrain report does not identify this harness."
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-28",
-    "robodojo": "December 27 source. Galbot-RUA enters the Agent track. SimplEvo has an official exception and a family reference. Eight existing source ranks changed with no change to scores. The 14 physical entries match.",
-    "robotwin": "All 39 entries, task definitions and timeline match. AW-0, OmniBrain-0 and REA use separate testing budgets.",
-    "libero": "Verified original tables for motion distillation, action selection, agent routing and planner updates. REA excludes Long. TinyAstral uses 300 episodes. The GR00T N1.6 discrepancy and missing 3DWMT source remain open."
+    "checkedAt": "2026-12-30",
+    "robodojo": "December 29 snapshot. Four new simulation entries and an updated WALL-OSS-1.0-lite result. All 14 hardware entries match. The ActBridge and EffectWAM submissions identify their runs.",
+    "robotwin": "All 39 official entries and task definitions match. RUA-R1 version 2 measures a separate randomized test.",
+    "libero": "Checked paired replanning, selective reuse, perturbations, camera contamination, key events and frozen controller trials. The RUA-R1 revision changes the perturbation score. Community-only claims remain provisional."
   }
 }

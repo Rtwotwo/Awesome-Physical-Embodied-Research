@@ -1,12 +1,12 @@
 # Benchmark Guide
 
-Checked 2026-12-28. This catalog covers **150 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-30. This catalog covers **160 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
 ## What the results cover
 
-The published snapshots contain 96 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
+The published snapshots contain 100 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
 
 RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark protocols; the community index used for discovery is not an official overall model ranking. Other resources below have protocol documentation, but no new model-score snapshot is claimed for them. A benchmark resource, simulator platform, challenge edition, and model-score index are distinct objects.
 
@@ -60,6 +60,9 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [DexJoCo](https://dexjoco.github.io) | 11 tasks and 1,100 demonstration trajectories | Mean task success by randomization setting |
 | [DexJoCo-X](https://arxiv.org/abs/2610.03278) | Seven hands, six tasks and 2,100 demonstrations | Task success across hand and task pairs |
 | [RoboWorld](https://gym-anything.github.io/robotics) | 25 simulations with 175 training and 25 test environments | Task completion and mean reward |
+| [EEAfford](https://arxiv.org/abs/2612.41753) | 24,928 records across 1,558 objects, four end effectors and five task types | Contact mask overlap and feasibility classification |
+| [Masonry Dojo](https://arxiv.org/abs/2612.42551) | 20 main scenes with a 5 mm target tolerance | All brick centers within the specified tolerance on both wall axes |
+| [BAAI REAL](https://arxiv.org/abs/2612.46224) | 55 capabilities in 14 dimensions and five domains, with 59 models across four benchmarks | Separate capability measures for success, execution quality, efficiency and safety |
 
 ### Long-Horizon and Memory
 
@@ -88,6 +91,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [DTU-Bench](https://dtu-bench.github.io/) | 40 revisions, seven update types and three execution stages | Original task and updated goal success |
 | [RoboMite](https://arxiv.org/html/2611.37041) | 17 suites and 1,700 demonstration trajectories | Sequence success and offline dependency accuracy |
 | [TARSphere-Bench](https://xuyicheng-zju.github.io/TARSphere/benchmark.html) | 360 episodes across 30 indoor scenes | Task progress, success, collisions and falls |
+| [REGAIN](https://regain-robotics.github.io/) | 12,368 paired records from nine policies, 38 tasks and four simulators | Detection, local repair, rescues and harms reported separately |
 
 ### Embodied Navigation
 
@@ -106,6 +110,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [CityNav (CoCo)](https://arxiv.org/abs/2612.38342) | 2,800 journeys in 134 districts | Safe success and CityNav Index |
 | [UAV-ON](https://github.com/Kyaren/UAV_ON) | 1,270 targets in 14 environments | Success, oracle success, path efficiency and distance |
 | [UAV-ON 2.0](https://arxiv.org/abs/2612.01021) | 4,000 episodes in 35 scene instances across 20 map families | Success, oracle success, safe oracle success and path efficiency |
+| [MapNavBench](https://muxin-zhou.github.io/MapNavBench) | 1,120 episodes and five map fidelity levels | Navigation success by map and world condition |
 
 ### Humanoid and Whole-Body Control
 
@@ -124,6 +129,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [BodyShift](https://sorenshi.github.io/retone-project-page/) | 15,238 paired scenarios per tracker across five trackers | Tracking success and joint jerk |
 | [SIMPLE](https://github.com/physical-superintelligence-lab/SIMPLE) | 16 tasks across 50 indoor scenes with over 1,000 objects | Successful trials at each randomization level |
 | [HumanoidArena](https://humanoidarena.github.io) | Seven tasks requiring leg coordination | Success rate and drop after tracker substitution |
+| [BEHAVIOR Humanoid](https://behavior-humanoid.stanford.edu/) | 50 tasks, with 20 trials per policy in the main multitask comparison | Task success and ordered substage progress |
 
 ### Simulation and Robustness
 
@@ -167,6 +173,9 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LIBERO-X](https://zackhxn.github.io/LIBERO-X/) | Five difficulty levels, ten trials per task | Accuracy by level |
 | [RoboHD](https://umass-embodied-agi.github.io/TripwireAgent/) | 42 tasks with four disturbances each, 168 scenes | Task success and contact-free execution |
 | [RoboRisk](https://zhuqinfeng1999.github.io/LEASH) | 92 simulation tasks and 13 physical tasks in five categories | Harm rate and safe success rate |
+| [LIBERO-Lens](https://arxiv.org/abs/2612.42555) | Four suites, 2,000 episodes per condition and nine contaminated conditions | Success by defect and severity, with a separate clean reference |
+| [RoboNCAP](https://blog.yanghai.xyz/RoboNCAP-Project/) | 350 matched groups on 28 tasks, comprising 110 near, 120 blocking and 120 mediated encounters | Clean success, contact, recovery and indirect activation rates |
+| [HomeHazard3D](https://arxiv.org/abs/2612.46049) | 14 models evaluated across six categories of direct and indirect risk | Unsafe action and failure rates, lower is better for both |
 
 ### Household and Mobile Manipulation
 
@@ -182,6 +191,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [UnloadBench](https://arxiv.org/html/2612.02100) | 1,000 scenes and four difficulty tiers | Unloading score, effective cartons per hour and validity |
 | [LUDIUS](https://github.com/ludo-robotics-ai/ludius-bench) | 15 social skills across six editions | Contextual judgment and observed behavior |
 | [TAMPAgent kitchen tasks](https://arxiv.org/abs/2611.03584) | Ten kitchen tasks in four categories | Goal completion and attempts to solve |
+| [JoyBench 1.0](https://arxiv.org/abs/2612.41875) | 20 tasks with ten stationary, five single-room mobile and five cross-room mobile tasks | Task success by mobility group |
 
 ### Real-World Evaluation
 
@@ -1999,9 +2009,129 @@ Distinguishes visible, occluded and moving targets. Scene and object generalizat
 
 [Source 1](https://arxiv.org/html/2612.01021) · [Source 2](https://arxiv.org/abs/2612.01021)
 
+### EEAfford
+
+[Paper / report](https://arxiv.org/abs/2612.41753) · [Official code](https://github.com/N6isy/EEAfford) · benchmark
+
+Predicts both feasible contact regions and whether a given end effector can perform the requested manipulation on a three-dimensional object.
+
+**Protocol.** Object point clouds with end-effector queries
+
+**Limits.** The records include infeasible pairings. Mask overlap alone cannot score rejection of an unsuitable gripper.
+
+[Source 1](https://arxiv.org/html/2612.41753) · [Source 2](https://arxiv.org/abs/2612.41753)
+
+### JoyBench 1.0
+
+[Paper / report](https://arxiv.org/abs/2612.41875) · benchmark
+
+Pairs egocentric human demonstrations with simulated household tasks that progress from stationary manipulation to cross-room execution.
+
+**Protocol.** Stationary, single-room and cross-room task execution
+
+**Limits.** The main evaluation spans twenty tasks. Tested policies did not complete the mobile tasks, so a fixed-arm score alone understates the difficulty.
+
+[Source 1](https://arxiv.org/html/2612.41875) · [Source 2](https://arxiv.org/abs/2612.41875)
+
+### Masonry Dojo
+
+[Paper / report](https://arxiv.org/abs/2612.42551) · benchmark
+
+Tests whether direct language-model control and imitation policies can place a course of three bricks within millimeter tolerances.
+
+**Protocol.** Simulated three-brick course in Isaac Sim
+
+**Limits.** The controller receives task dimensions and feedback. Learned baselines use 100 demonstrations. Center error alone does not measure structural quality.
+
+[Source 1](https://arxiv.org/html/2612.42551) · [Source 2](https://arxiv.org/abs/2612.42551)
+
+### LIBERO-Lens
+
+[Paper / report](https://arxiv.org/abs/2612.42555) · [Official code](https://github.com/sgstq0811/libero-lens) · benchmark
+
+Keeps lens contamination fixed throughout each rollout to measure how three defect families and three severity levels affect manipulation.
+
+**Protocol.** Persistent raindrops, condensation or dust in simulation
+
+**Limits.** Each condition has 2,000 trials. Compare each model with its own clean run because camera coverage and action chunk lengths differ.
+
+[Source 1](https://arxiv.org/html/2612.42555) · [Source 2](https://arxiv.org/abs/2612.42555)
+
+### REGAIN
+
+[Paper / report](https://arxiv.org/abs/2612.43849) · benchmark
+
+Pairs failed and repaired continuations from a common state to test streaming failure detection, takeover timing and recovery.
+
+**Protocol.** Replayed branches, online paired execution and physical checks
+
+**Limits.** The offline repair tracks provide access to a selected intervention point. Paired online execution also measures harm to otherwise successful trials.
+
+[Source 1](https://arxiv.org/html/2612.43849) · [Source 2](https://arxiv.org/abs/2612.43849) · [Source 3](https://regain-robotics.github.io/)
+
+### BEHAVIOR Humanoid
+
+[Paper / report](https://arxiv.org/abs/2612.44088) · benchmark
+
+Scores ordered household subtasks and complete outcomes for agents and humanoid policies that must move and manipulate together.
+
+**Protocol.** Multi-stage whole-body tasks with appearance changes
+
+**Limits.** Single-task, multitask and agentic experiments cover different subsets. Hardware transfer has a separate protocol.
+
+[Source 1](https://arxiv.org/html/2612.44088) · [Source 2](https://arxiv.org/abs/2612.44088) · [Source 3](https://behavior-humanoid.stanford.edu/)
+
+### RoboNCAP
+
+[Paper / report](https://arxiv.org/abs/2612.44596) · [Official code](https://github.com/coco401/RoboNCAP) · benchmark
+
+Replays matched encounters with a human hand to separate contact, interruption, recovery and indirect hazards during manipulation.
+
+**Protocol.** Simulated near passes, obstructions and mediated hazards
+
+**Limits.** The 350 intervention groups cover 28 simulated tasks. A contact-free action can still trigger a delayed mechanism.
+
+[Source 1](https://arxiv.org/html/2612.44596) · [Source 2](https://arxiv.org/abs/2612.44596) · [Source 3](https://blog.yanghai.xyz/RoboNCAP-Project/)
+
+### MapNavBench
+
+[Paper / report](https://arxiv.org/abs/2612.45578) · [Official code](https://github.com/muxin-zhou/MapNavBench) · benchmark
+
+Varies map fidelity and changes to the physical layout independently to distinguish localization errors from route selection errors.
+
+**Protocol.** Map abstraction and environmental changes with and without position information
+
+**Limits.** Providing the current map position substantially changes performance. Pose-assisted runs should be compared separately.
+
+[Source 1](https://arxiv.org/html/2612.45578) · [Source 2](https://arxiv.org/abs/2612.45578) · [Source 3](https://muxin-zhou.github.io/MapNavBench)
+
+### HomeHazard3D
+
+[Paper / report](https://arxiv.org/abs/2612.46049) · benchmark
+
+Reconstructs interactive hazardous household scenes and audits whether the resulting simulation preserves both the danger and task feasibility.
+
+**Protocol.** Interactive scenes reconstructed in OmniGibson
+
+**Limits.** Unsafe actions and failed tasks are distinct outcomes. The reported aggregate spans 14 models in simulation.
+
+[Source 1](https://arxiv.org/html/2612.46049) · [Source 2](https://arxiv.org/abs/2612.46049)
+
+### BAAI REAL
+
+[Paper / report](https://arxiv.org/abs/2612.46224) · benchmark-platform
+
+Organizes physical intelligence capabilities into a shared diagnostic framework for world modeling, embodied reasoning and simulated and physical manipulation.
+
+**Protocol.** World prediction, reasoning and simulated and physical manipulation
+
+**Limits.** The four evaluations use different environments and denominators. The pool of 59 models spans distinct model classes.
+
+[Source 1](https://arxiv.org/html/2612.46224) · [Source 2](https://arxiv.org/abs/2612.46224)
+
 ## Remaining exact-report gaps
 
-38 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
+39 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
@@ -2040,8 +2170,9 @@ Distinguishes visible, occluded and moving targets. Scene and object generalizat
 | libero | 3DWMT-ABC (Full) | The repository referenced by the community index returned 404. No exact primary paper or original score table was verified. |
 | robodojo | WALL-WM-2.0-Preview | X Square Robot publishes three WALL-WM 2.0 variants and starting weights for RoboDojo. Neither release identifies the evaluated Preview checkpoint or an exact report. |
 | robodojo | HyperBrain-RSI | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
-| robodojo | ActBridge v1.0 | Four Agent categories exclude Open. Exact implementation and original report remain unverified. |
 | robodojo | Riemann-RUA | The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open. |
 | robodojo | Galbot-RUA | The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry. |
+| robodojo | XIAOYU-AtomWAM | The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint. |
+| robodojo | GigaBrain-Harness | Four categories excluding Open yield 93.86 progress and 92.48% success. A related GigaBrain report does not identify this harness. |
 
 Follow-up checks prioritize these identities and source conflicts. No missing report is filled with a predecessor solely to make the table look complete.

@@ -10,7 +10,7 @@ const news = industry.entries.map(item => {
     throw new Error(`Invalid technical-report News entry: ${item.paperId}`);
   }
   return {id: `industry-${paper.id}`, paperId: paper.id, title: paper.name,
-    published: item.date, discovered: item.verifiedAt, type: 'technical-report',
+    published: item.date, discovered: item.discoveredAt ?? item.verifiedAt, type: 'technical-report',
     reportKind: item.reportEvidence.kind, url: item.reportEvidence.documentUrl,
     summary: item.highlight, company: item.companies.join(' / '), dateType: item.dateType,
     sources: item.sources};

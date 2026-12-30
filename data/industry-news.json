@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-28",
-  "verifiedAt": "2026-12-28",
+  "coverageEnd": "2026-12-30",
+  "verifiedAt": "2026-12-30",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -11,10 +11,14 @@
     "Amazon",
     "Ant Group / Robbyant",
     "ByteDance Seed",
+    "Dexmal",
+    "Genmo",
     "Google DeepMind",
     "HexaFuture",
     "Kairos Team",
+    "KRAFTON AI",
     "Li Auto",
+    "Litchi AI",
     "Manifold AI",
     "Meituan",
     "Meta",
@@ -25,12 +29,118 @@
     "RoboScience",
     "Runway",
     "StellarEdge AI",
+    "Synthoid.ai",
     "Tencent",
     "Tencent Robotics X (collaboration)",
     "Xiaomi",
     "XPeng Robotics"
   ],
   "entries": [
+    {
+      "paperId": "2612-44337",
+      "date": "2026-12-28",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "firstSubmission": "2026-12-28",
+      "companies": [
+        "Dexmal"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Trains a five-billion-parameter controller on demonstrations paired with reasoning to combine text reading, task planning and dexterous error correction.",
+      "companyEvidence": "The dated OpenDM release links a separate 29-page Dexmal Team technical report covering training and physical and simulated evaluations.",
+      "sources": [
+        "https://github.com/dexmal/opendm",
+        "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+        "https://arxiv.org/abs/2612.44337",
+        "https://arxiv.org/html/2612.44337"
+      ],
+      "verifiedAt": "2026-12-30",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/dexmal/opendm",
+        "documentUrl": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+        "sections": [
+          "Model and training",
+          "Tables 1 and 2, physical manipulation",
+          "Table 3, spatial reasoning",
+          "Tables 4 to 8, benchmark evaluation"
+        ],
+        "scope": "The same zero-shot policy succeeds in 88.46% of DOS W1 trials and 23.08% of SO-101 plus NexArm trials. Table 8 evaluates a separately adapted policy.",
+        "checkedAt": "2026-12-30",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2026-12-30"
+    },
+    {
+      "paperId": "2612-44398",
+      "date": "2026-12-28",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-28",
+      "companies": [
+        "Genmo"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "A causal next-frame model predicts synchronized views and robot actions, supporting both action-conditioned simulation and closed-loop control from a shared checkpoint.",
+      "companyEvidence": "Genmo identifies the independently downloadable 45-page document as a technical report in its institutional citation. The document describes the architecture, latency and control experiments.",
+      "sources": [
+        "https://www.genmo.ai/blog/mochi2",
+        "https://www.genmo.ai/blog/mochi2/mochi2.pdf",
+        "https://arxiv.org/abs/2612.44398",
+        "https://arxiv.org/html/2612.44398"
+      ],
+      "verifiedAt": "2026-12-30",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://www.genmo.ai/blog/mochi2",
+        "documentUrl": "https://www.genmo.ai/blog/mochi2/mochi2.pdf",
+        "sections": [
+          "Model interfaces and training",
+          "Table 1, inference latency",
+          "Tables 4 and 5, manipulation",
+          "Table 7, value estimation"
+        ],
+        "scope": "The authors report 59.59% on MolmoSpaces without DROID-specific tuning and 69 successes in 75 SoftMimicGen YAM trials. The institutional citation specifies December only.",
+        "checkedAt": "2026-12-30",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2026-12-30"
+    },
+    {
+      "paperId": "2612-41881",
+      "date": "2026-12-25",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "firstSubmission": "2026-12-25",
+      "companies": [
+        "Synthoid.ai"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Evolves local controllers in calibrated simulation using deployment observations, then uses hardware errors to refine the simulator. Search runs offline.",
+      "companyEvidence": "The Physical Intelligence Research Team publishes a signed 40-page technical report on the company project site with the search procedure, deployment restrictions and measured transfer.",
+      "sources": [
+        "https://www.synthoid.cn/verifiable-experience-rsi/",
+        "https://www.synthoid.cn/verifiable-experience-rsi/paper/Scaling_Physical_Intelligence_Technical_Report.pdf",
+        "https://arxiv.org/abs/2612.41881",
+        "https://arxiv.org/html/2612.41881"
+      ],
+      "verifiedAt": "2026-12-30",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://www.synthoid.cn/verifiable-experience-rsi/",
+        "documentUrl": "https://www.synthoid.cn/verifiable-experience-rsi/paper/Scaling_Physical_Intelligence_Technical_Report.pdf",
+        "sections": [
+          "Table 2, observation restrictions",
+          "Table 5, RoboDojo",
+          "Table 6, LIBERO and RoboLab-120",
+          "Hardware feedback experiments"
+        ],
+        "scope": "The authors report 961 successes in 1,200 RoboLab-120 trials for v16. The single-seed v9 development run uses a different budget.",
+        "checkedAt": "2026-12-30",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2026-12-29"
+    },
     {
       "paperId": "lightmanip-0-2026",
       "date": "2026-12-24",
@@ -66,6 +176,75 @@
       }
     },
     {
+      "paperId": "2612-42300",
+      "date": "2026-12-24",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "firstSubmission": "2026-12-25",
+      "companies": [
+        "KRAFTON AI"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "A coding agent revises shared perception and hand-motion tools from rollout failures, then optimizes one skill per task with frozen controller weights.",
+      "companyEvidence": "KRAFTON AI distributes a dated, standalone 22-page technical report with the harness design, optimization stages and evaluation. The linked article serves only as its release page.",
+      "sources": [
+        "https://krafton.ai/blog/dexharness/",
+        "https://krafton.ai/blog/dexharness/dexharness-technical-report.pdf",
+        "https://arxiv.org/abs/2612.42300",
+        "https://arxiv.org/html/2612.42300"
+      ],
+      "verifiedAt": "2026-12-30",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://krafton.ai/blog/dexharness/",
+        "documentUrl": "https://krafton.ai/blog/dexharness/dexharness-technical-report.pdf",
+        "sections": [
+          "Harness pre-training",
+          "Task-specific skill optimization",
+          "Figure 5, DexBench",
+          "Table 1, HandsOn transfer"
+        ],
+        "scope": "With GPT-6.3 Astra, mean success across 15 tasks rises from 44.7% to 60.7% after tool training and 76.3% after skill training. Hardware transfer covers two tasks.",
+        "checkedAt": "2026-12-30",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2026-12-29"
+    },
+    {
+      "paperId": "2612-40699",
+      "date": "2026-12-24",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-24",
+      "companies": [
+        "Litchi AI"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Composes task-specific physics solvers, fits parameters to measurements and tests policies trained in simulation on held-out hardware.",
+      "companyEvidence": "The Litchi AI engine repository now links arXiv 2612.40699 separately from the platform white paper. The signed version 2 technical report describes calibration, solver composition and held-out tests.",
+      "sources": [
+        "https://github.com/Litchi-AI/LitchiCore",
+        "https://arxiv.org/pdf/2612.40699",
+        "https://arxiv.org/abs/2612.40699"
+      ],
+      "verifiedAt": "2026-12-30",
+      "reportEvidence": {
+        "kind": "platform-report",
+        "officialUrl": "https://github.com/Litchi-AI/LitchiCore",
+        "documentUrl": "https://arxiv.org/pdf/2612.40699",
+        "sections": [
+          "Task-specific solver design",
+          "Table 1, two levels of validation",
+          "Table 2, held-out hardware trials",
+          "Table 3, development cost"
+        ],
+        "scope": "The authors report 99 successes in 120 physical trials across six tasks. Different tasks use different policies and trial counts.",
+        "checkedAt": "2026-12-30",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2026-12-30"
+    },
+    {
       "paperId": "2612-38163",
       "date": "2026-12-23",
       "datePrecision": "day",
@@ -76,14 +255,15 @@
       ],
       "publicationType": "company-technical-report",
       "highlight": "Combines reusable physics solvers, task construction and policy evaluation in a multiscale simulator. Agents expand the simulator as they encounter new interactions.",
-      "companyEvidence": "Litchi AI hosts the complete version 1 white paper on its platform site. The document describes the solver architecture, iterative calibration and measured reuse with held-out hardware trials.",
+      "companyEvidence": "Litchi AI publishes its platform white paper on its own site and links the versioned manuscript from the engine repository. Version 2 retains the solver reuse and transfer experiments.",
       "sources": [
         "https://litchibot.com/world",
         "https://arxiv.org/pdf/2612.38163",
         "https://arxiv.org/abs/2612.38163",
-        "https://litchibot.com/blogs/litchiworld.pdf"
+        "https://litchibot.com/blogs/litchiworld.pdf",
+        "https://github.com/Litchi-AI/LitchiCore"
       ],
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-30",
       "reportEvidence": {
         "kind": "platform-report",
         "officialUrl": "https://litchibot.com/world",
@@ -94,9 +274,10 @@
           "Pages 9 to 11, scales of simulation"
         ],
         "scope": "Across 75 tasks the share requiring a new solver falls from 68% to 24%. The early physical tests do not validate every scale of the platform.",
-        "checkedAt": "2026-12-25",
+        "checkedAt": "2026-12-30",
         "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
-      }
+      },
+      "discoveredAt": "2026-12-25"
     },
     {
       "paperId": "2612-28983",
@@ -117,7 +298,7 @@
         "https://github.com/Open-X-Humanoid/Pelican-Sim2.0",
         "https://github.com/Open-X-Humanoid/Pelican-Sim2.0"
       ],
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-30",
       "reportEvidence": {
         "kind": "system-report",
         "officialUrl": "https://zoushilong1024.github.io/Pelican-Sim2.0/",
@@ -131,7 +312,8 @@
         "scope": "The authors compare simulated action consequences across WorldOracle, HTEWorld, WorldSimProbe and TriWorldBench. Each benchmark defines its own score.",
         "checkedAt": "2026-12-21",
         "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
-      }
+      },
+      "discoveredAt": "2026-12-21"
     },
     {
       "paperId": "hwm-0-2026",
@@ -6005,17 +6187,6 @@
       ]
     },
     {
-      "name": "LitchiCore",
-      "paper": "https://arxiv.org/abs/2612.40699",
-      "project": "https://github.com/Litchi-AI/LitchiCore",
-      "reason": "The LitchiCore manuscript is labeled a technical report. The organizational repository currently links the platform white paper. A separate official publication link for the engine report remains unconfirmed.",
-      "checkedAt": "2026-12-25",
-      "sources": [
-        "https://arxiv.org/pdf/2612.40699",
-        "https://github.com/Litchi-AI/LitchiCore"
-      ]
-    },
-    {
       "name": "ORIGIN-0",
       "paper": "https://arxiv.org/abs/2612.40796",
       "project": null,
@@ -7737,6 +7908,516 @@
       "sources": [
         "https://arxiv.org/html/2612.01021"
       ]
+    },
+    {
+      "name": "AlphaBrain 2.0",
+      "paper": "https://arxiv.org/abs/2612.45040",
+      "project": null,
+      "reason": "The XLab manuscript is labeled a technical report. A company announcement describes the model, but a separate institutional release linking this exact document remains unverified.",
+      "sources": [
+        "https://arxiv.org/html/2612.45040",
+        "https://arxiv.org/abs/2612.45040"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Uni-MemRSI",
+      "paper": "https://arxiv.org/abs/2612.41662",
+      "project": null,
+      "reason": "The paper documents Uni-MemRSI. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.41662",
+        "https://arxiv.org/abs/2612.41662"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "JoyBench 1.0",
+      "paper": "https://arxiv.org/abs/2612.41875",
+      "project": null,
+      "reason": "The paper documents JoyBench 1.0. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.41875",
+        "https://arxiv.org/abs/2612.41875"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "EvoPMG-Nav",
+      "paper": "https://arxiv.org/abs/2612.42242",
+      "project": null,
+      "reason": "The paper documents EvoPMG-Nav. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42242",
+        "https://arxiv.org/abs/2612.42242"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Narua-0",
+      "paper": "https://arxiv.org/abs/2612.42510",
+      "project": null,
+      "reason": "The paper documents Narua-0. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42510",
+        "https://arxiv.org/abs/2612.42510"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Masonry Dojo",
+      "paper": "https://arxiv.org/abs/2612.42551",
+      "project": null,
+      "reason": "The paper documents Masonry Dojo. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42551",
+        "https://arxiv.org/abs/2612.42551"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "LIBERO-Lens",
+      "paper": "https://arxiv.org/abs/2612.42555",
+      "project": null,
+      "reason": "The paper documents LIBERO-Lens. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42555",
+        "https://arxiv.org/abs/2612.42555"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "LazyRUA",
+      "paper": "https://arxiv.org/abs/2612.42814",
+      "project": null,
+      "reason": "The paper documents LazyRUA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42814",
+        "https://arxiv.org/abs/2612.42814"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Dive2Sky",
+      "paper": "https://arxiv.org/abs/2612.42826",
+      "project": null,
+      "reason": "The paper documents Dive2Sky. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42826",
+        "https://arxiv.org/abs/2612.42826"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "CRANE",
+      "paper": "https://arxiv.org/abs/2612.42946",
+      "project": null,
+      "reason": "The paper documents CRANE. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42946",
+        "https://arxiv.org/abs/2612.42946"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "MidRobo",
+      "paper": "https://arxiv.org/abs/2612.43021",
+      "project": "https://humyushi.github.io/MidRobo/",
+      "reason": "The paper documents MidRobo. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.43021",
+        "https://arxiv.org/abs/2612.43021",
+        "https://humyushi.github.io/MidRobo/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "RUA-RSI",
+      "paper": "https://arxiv.org/abs/2612.43061",
+      "project": "https://rua-rsi.github.io/",
+      "reason": "The paper documents RUA-RSI. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.43061",
+        "https://arxiv.org/abs/2612.43061",
+        "https://rua-rsi.github.io/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Agent2Body",
+      "paper": "https://arxiv.org/abs/2612.43096",
+      "project": null,
+      "reason": "The paper documents Agent2Body. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.43096",
+        "https://arxiv.org/abs/2612.43096"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "E5prit",
+      "paper": "https://arxiv.org/abs/2612.43366",
+      "project": "https://e5prit.github.io/",
+      "reason": "The paper documents E5prit. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.43366",
+        "https://arxiv.org/abs/2612.43366",
+        "https://e5prit.github.io/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "SAGE-PhyRUA",
+      "paper": "https://arxiv.org/abs/2612.43622",
+      "project": null,
+      "reason": "The paper documents SAGE-PhyRUA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.43622",
+        "https://arxiv.org/abs/2612.43622"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "REGAIN",
+      "paper": "https://arxiv.org/abs/2612.43849",
+      "project": "https://regain-robotics.github.io/",
+      "reason": "The paper documents REGAIN. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.43849",
+        "https://arxiv.org/abs/2612.43849",
+        "https://regain-robotics.github.io/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "BEHAVIOR Humanoid",
+      "paper": "https://arxiv.org/abs/2612.44088",
+      "project": "https://behavior-humanoid.stanford.edu/",
+      "reason": "The paper documents BEHAVIOR Humanoid. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.44088",
+        "https://arxiv.org/abs/2612.44088",
+        "https://behavior-humanoid.stanford.edu/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "ActBridge Agent",
+      "paper": "https://arxiv.org/abs/2612.44558",
+      "project": null,
+      "reason": "The paper documents ActBridge Agent. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.44558",
+        "https://arxiv.org/abs/2612.44558"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "RoboNCAP",
+      "paper": "https://arxiv.org/abs/2612.44596",
+      "project": "https://blog.yanghai.xyz/RoboNCAP-Project/",
+      "reason": "The paper documents RoboNCAP. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.44596",
+        "https://arxiv.org/abs/2612.44596",
+        "https://blog.yanghai.xyz/RoboNCAP-Project/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "GoodRUA",
+      "paper": "https://arxiv.org/abs/2612.44628",
+      "project": null,
+      "reason": "The paper documents GoodRUA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.44628",
+        "https://arxiv.org/abs/2612.44628"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "ORA",
+      "paper": "https://arxiv.org/abs/2612.45193",
+      "project": "https://fastrua.ai/ora",
+      "reason": "The paper documents ORA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.45193",
+        "https://arxiv.org/abs/2612.45193",
+        "https://fastrua.ai/ora"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "OmniRUA",
+      "paper": "https://arxiv.org/abs/2612.45239",
+      "project": "https://boss-server-ops.github.io/OmniRUA-Page/",
+      "reason": "The paper documents OmniRUA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.45239",
+        "https://arxiv.org/abs/2612.45239",
+        "https://boss-server-ops.github.io/OmniRUA-Page/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "η₀-RL",
+      "paper": "https://arxiv.org/abs/2612.45317",
+      "project": "https://openmoss.ai/OpenETA-RL/",
+      "reason": "The paper documents η₀-RL. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.45317",
+        "https://arxiv.org/abs/2612.45317",
+        "https://openmoss.ai/OpenETA-RL/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "PodeRUA",
+      "paper": "https://arxiv.org/abs/2612.45377",
+      "project": null,
+      "reason": "The paper documents PodeRUA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.45377",
+        "https://arxiv.org/abs/2612.45377"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "SchemaRUA",
+      "paper": "https://arxiv.org/abs/2612.45878",
+      "project": null,
+      "reason": "The paper documents SchemaRUA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.45878",
+        "https://arxiv.org/abs/2612.45878"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Instant-RUA",
+      "paper": "https://arxiv.org/abs/2612.46283",
+      "project": "https://chenkangjie1123.github.io/Instant-RUA/",
+      "reason": "The paper documents Instant-RUA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.46283",
+        "https://arxiv.org/abs/2612.46283",
+        "https://chenkangjie1123.github.io/Instant-RUA/"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "DuoRUA",
+      "paper": "https://arxiv.org/abs/2612.46803",
+      "project": null,
+      "reason": "The paper documents DuoRUA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.46803",
+        "https://arxiv.org/abs/2612.46803"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "EffectWAM",
+      "paper": "https://arxiv.org/abs/2611.32053",
+      "project": null,
+      "reason": "The paper documents EffectWAM. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2611.32053",
+        "https://arxiv.org/abs/2611.32053"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "EEAfford",
+      "paper": "https://arxiv.org/abs/2612.41753",
+      "project": null,
+      "reason": "The paper documents EEAfford. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.41753",
+        "https://arxiv.org/abs/2612.41753"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "DexWAR",
+      "paper": "https://arxiv.org/abs/2612.41909",
+      "project": null,
+      "reason": "The paper documents DexWAR. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.41909",
+        "https://arxiv.org/abs/2612.41909"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "ImiAgent",
+      "paper": "https://arxiv.org/abs/2612.41945",
+      "project": null,
+      "reason": "The paper documents ImiAgent. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.41945",
+        "https://arxiv.org/abs/2612.41945"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "TrajScale-VLA",
+      "paper": "https://arxiv.org/abs/2612.42222",
+      "project": null,
+      "reason": "The paper documents TrajScale-VLA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42222",
+        "https://arxiv.org/abs/2612.42222"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Code2World2Action",
+      "paper": "https://arxiv.org/abs/2612.42338",
+      "project": null,
+      "reason": "The paper documents Code2World2Action. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42338",
+        "https://arxiv.org/abs/2612.42338"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "ThinkBackVLA",
+      "paper": "https://arxiv.org/abs/2612.42533",
+      "project": null,
+      "reason": "The paper documents ThinkBackVLA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42533",
+        "https://arxiv.org/abs/2612.42533"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "FakeVLA",
+      "paper": "https://arxiv.org/abs/2612.42822",
+      "project": null,
+      "reason": "The paper documents FakeVLA. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42822",
+        "https://arxiv.org/abs/2612.42822"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "AnchorWAM",
+      "paper": "https://arxiv.org/abs/2612.42918",
+      "project": null,
+      "reason": "The paper documents AnchorWAM. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.42918",
+        "https://arxiv.org/abs/2612.42918"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Inverse Forcing",
+      "paper": "https://arxiv.org/abs/2612.44619",
+      "project": null,
+      "reason": "The paper documents Inverse Forcing. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.44619",
+        "https://arxiv.org/abs/2612.44619"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "ABot-Sim 0",
+      "paper": "https://arxiv.org/abs/2612.45318",
+      "project": "https://abot-world.amap.com/simulation-assets",
+      "reason": "A research paper and asset portal were verified. Neither establishes a separately issued company technical report.",
+      "sources": [
+        "https://arxiv.org/html/2612.45318",
+        "https://arxiv.org/abs/2612.45318",
+        "https://abot-world.amap.com/simulation-assets"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "MapNavBench",
+      "paper": "https://arxiv.org/abs/2612.45578",
+      "project": "https://muxin-zhou.github.io/MapNavBench",
+      "reason": "The paper documents MapNavBench. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.45578",
+        "https://arxiv.org/abs/2612.45578",
+        "https://muxin-zhou.github.io/MapNavBench"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "HomeHazard3D",
+      "paper": "https://arxiv.org/abs/2612.46049",
+      "project": null,
+      "reason": "The paper documents HomeHazard3D. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.46049",
+        "https://arxiv.org/abs/2612.46049"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Failure-Driven Flywheel",
+      "paper": "https://arxiv.org/abs/2612.46009",
+      "project": null,
+      "reason": "The paper documents Failure-Driven Flywheel. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.46009",
+        "https://arxiv.org/abs/2612.46009"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "BAAI REAL",
+      "paper": "https://arxiv.org/abs/2612.46224",
+      "project": null,
+      "reason": "An institute-led evaluation framework. The technical manuscript does not establish a company release.",
+      "sources": [
+        "https://arxiv.org/html/2612.46224",
+        "https://arxiv.org/abs/2612.46224"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Recursive Sim-to-Real",
+      "paper": "https://arxiv.org/abs/2612.46234",
+      "project": null,
+      "reason": "The paper documents Recursive Sim-to-Real. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.46234",
+        "https://arxiv.org/abs/2612.46234"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Code-Guided Policy Learning",
+      "paper": "https://arxiv.org/abs/2612.46251",
+      "project": "https://yutong021.github.io/CGPL",
+      "reason": "The paper documents Code-Guided Policy Learning. No separate formal company report release was established.",
+      "sources": [
+        "https://arxiv.org/html/2612.46251",
+        "https://arxiv.org/abs/2612.46251",
+        "https://yutong021.github.io/CGPL"
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "name": "Robota-PD",
+      "paper": "https://arxiv.org/abs/2612.46308",
+      "reason": "The author site and manuscript establish a method study. The repository lists the formal report and code as forthcoming.",
+      "sources": [
+        "https://arxiv.org/html/2612.46308",
+        "https://arxiv.org/abs/2612.46308",
+        "https://robota-ai.github.io/robota-pd/",
+        "https://github.com/robota-ai/robota"
+      ],
+      "project": "https://robota-ai.github.io/robota-pd/",
+      "checkedAt": "2026-12-30"
     }
   ],
   "coverage": [
@@ -7904,7 +8585,8 @@
       "company": "Litchi AI",
       "status": "verified-reports",
       "names": [
-        "Litchi"
+        "Litchi",
+        "LitchiCore"
       ],
       "pending": []
     },
@@ -7923,6 +8605,38 @@
         "LightManip-0"
       ],
       "pending": []
+    },
+    {
+      "company": "Synthoid.ai",
+      "names": [
+        "Verifiable Experience"
+      ],
+      "pending": [],
+      "status": "verified-reports"
+    },
+    {
+      "company": "KRAFTON AI",
+      "names": [
+        "DexHarness"
+      ],
+      "pending": [],
+      "status": "verified-reports"
+    },
+    {
+      "company": "Dexmal",
+      "names": [
+        "DM1-Flash"
+      ],
+      "pending": [],
+      "status": "verified-reports"
+    },
+    {
+      "company": "Genmo",
+      "names": [
+        "Mochi 2"
+      ],
+      "pending": [],
+      "status": "verified-reports"
     }
   ],
   "inclusionStandard": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify."

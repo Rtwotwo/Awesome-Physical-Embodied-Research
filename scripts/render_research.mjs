@@ -1,4 +1,4 @@
-import {readFile,writeFile} from 'node:fs/promises';
+import {readdir,readFile,writeFile} from 'node:fs/promises';
 const root = new URL('../', import.meta.url);
 const read = async name => JSON.parse(await readFile(new URL(`data/${name}.json`, root), 'utf8'));
 const [papers,news,rows,registry,audit] = await Promise.all(['papers','industry-news','leaderboard','model-registry','benchmark-audit'].map(read));
@@ -17,7 +17,15 @@ for (const month of [...new Set(news.entries.map(x=>x.date.slice(0,7)))].sort().
   timeline += '\n';
 }
 timeline += '## Sources and coverage\n\nReport links lead to primary documents; official release evidence and inclusion decisions are recorded in [structured sources](../data/industry-news.json). Blogs and media are discovery aids, not substitutes for complete reports. Ordinary research papers remain in the paper catalog. Figure and Tesla have no qualifying report verified in this audit. Historical discovery updates are retained in [paper-updates.json](../data/paper-updates.json).\n\n';
-timeline += '## Maintenance audit\n\n- [2026-12-07: initial import and subsequent updates](2026-12-07.md)\n- [Three-board verification audit](../data/benchmark-audit.json)\n- [Six resolved bibliography entries](../data/import-resolved.json)\n';
+timeline += '## Maintenance audit\n\n';
+const auditFiles = (await readdir(new URL('News/', root)))
+  .filter(name => /^\d{4}-\d{2}-\d{2}\.md$/.test(name))
+  .sort().reverse();
+for (const file of auditFiles) {
+  const label = file === '2026-12-07.md' ? '2026-12-07 initial import and subsequent updates' : file.slice(0, -3);
+  timeline += '- [' + label + '](' + file + ')\n';
+}
+timeline += '- [Three-board verification audit](../data/benchmark-audit.json)\n- [Six resolved bibliography entries](../data/import-resolved.json)\n';
 await writeFile(new URL('News/README.md',root),timeline);
 let notes='# Model Reading Notes\n\nEach record separates methods, evaluation conditions, and interpretation limits. Sources include original abstracts, project pages, and explicitly identified paper tables; these notes do not claim independent reproduction.\n\n[Model landscape](model-landscape-2026.md) · [Complete paper catalog](../README.md#papers)\n\n';
 for(const p of papers.filter(p=>p.analysis)) {

@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-28. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-30. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -139,7 +139,7 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 
 ## December 26 evidence update
 
-- **Which scores measure transfer?** [RUA-R1](https://arxiv.org/html/2612.41437) updates a 27B model with rewards across seven simulators. Stage 2 reaches 89.0% on 200 LIBERO episodes and 88.3% on 780 LIBERO-PRO episodes across four shifts. [ReWeave](https://arxiv.org/html/2611.31053) keeps its controller frozen and revises programs. Its 98.75% covers position and task shifts across four suites. The two perturbation sets differ.
+- **Which scores measure transfer?** [RUA-R1 version 1](https://arxiv.org/abs/2612.41437v1) updates a 27B model with rewards across seven simulators. Stage 2 reaches 89.0% on 200 LIBERO episodes and 88.3% on 780 LIBERO-PRO episodes across four shifts. [Version 2](https://arxiv.org/html/2612.41437v2) revises the latter to 83.8%. [ReWeave](https://arxiv.org/html/2611.31053) keeps its controller frozen and revises programs. Its 98.75% covers position and task shifts across four suites. The two perturbation sets differ.
 - **When does the model use a predicted future?** [W-WAM](https://arxiv.org/html/2612.41454) predicts future video for supervision during training. At deployment its standard controller acts on current observations. Against Q-VLA with a matched action expert and data schedule, its advantage grows from 1.05 percentage points on LIBERO to 6.43 on Plus. The variant that attends to future video at inference uses a different computation budget.
 - **Can the controller follow a precise request?** [Versal](https://latentversetech.com/assets/docs/versal_technical_report.pdf) scores 23.0 out of 100 for trajectory-level instruction following and succeeds on 16.1% of 1,080 ARX X5 trials. On unseen instructions the same metrics fall to 14.4 and 9.3%. These are atomic trials. The integrated planner tackles longer sequences in a separate experiment.
 - **Which budget changed?** [LEAP](https://arxiv.org/html/2611.36564) reports 61.5% with open-loop commands and 95.0% with one replan. [JiL](https://arxiv.org/html/2611.30188) uses a 30% agent budget during assisted execution. After distillation its standalone policy makes no agent calls. Compare each variant within its own execution budget.
@@ -166,3 +166,15 @@ Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Poli
 - Exact versions such as Noe-0-Preview and Awomo-0.6 still have paper-mapping gaps. Family, predecessor, and method references are not exact-version reports.
 
 Daily maintenance checks these gaps, original-paper revisions, and official leaderboard changes. See [model-registry.json](../data/model-registry.json) for per-version open questions and the [benchmark guide](../benchmark/README.md) for broader evaluation coverage.
+
+## December 30 evidence update
+
+**What changes during adaptation?** [DexHarness](https://krafton.ai/blog/dexharness/dexharness-technical-report.pdf) revises tools and task instructions with the controller frozen. On 300 selected scenes, success rises from 44.7% to 60.7% after shared tools and to 76.3% after skills. [EDIT](https://arxiv.org/html/2612.14417) changes locomotion weights directly. [RUA-RSI](https://arxiv.org/html/2612.43061) creates an approximate scene and revises control code before the target attempt. These methods require different access to weights, resettable scenes and previous experience.
+
+**How much planning does a robot need?** On 400 paired starts, [LazyRUA](https://arxiv.org/html/2612.42814) reduces planner calls from 8.99 to 6.62 per episode while success falls one percentage point. [Instant-RUA](https://arxiv.org/html/2612.46283) reuses stored programs and solves 76 of 80 standard starts. Its timing comparison uses 43 shared successes. Comparing headline rates would confound the number of starts, prior reuse and treatment of failures.
+
+**When does prediction enter the controller?** [Inverse Forcing](https://arxiv.org/html/2612.44619) adds a reverse reconstruction loss during training. [Mochi 2](https://www.genmo.ai/blog/mochi2/mochi2.pdf) uses a causal model for next-frame simulation and action prediction. [AnchorWAM](https://arxiv.org/html/2612.42918) preserves fine timing around contact. Its gain over the matched Fast-WAM run is 0.60 points on standard LIBERO and 10.37 points on Plus. Long alone changes from 59.83% to 76.18% on Plus.
+
+**Which failures remain hidden?** [LIBERO-Lens](https://arxiv.org/html/2612.42555) reports the same 96.8% clean success for OpenVLA-OFT and π0.5, but nine-condition means of 30.0% and 59.0%. [REGAIN](https://arxiv.org/html/2612.43849) measures how intervention can also damage a successful rollout. [RoboNCAP](https://arxiv.org/html/2612.44596) tests whether a hazard can still activate without hand contact.
+
+See the [December 30 review](../News/2026-12-30.md) for the RUA-R1 revision, leaderboard version mappings and report decisions.

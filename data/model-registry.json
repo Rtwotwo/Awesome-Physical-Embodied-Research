@@ -79,9 +79,11 @@
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WallX/README.md",
       "https://github.com/X-Square-Robot/wall-x",
       "https://x2robot.com/en/blog/wall-oss-1",
-      "https://huggingface.co/x-square-robot/wall-oss-1.0-lite-robodojo"
+      "https://huggingface.co/x-square-robot/wall-oss-1.0-lite-robodojo",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js"
     ],
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "robodojo:VPP2",
@@ -1914,14 +1916,14 @@
     "paperRelation": "exact_model_report",
     "project": "https://github.com/serene-sivy/AHA-WAM",
     "method": "A low-frequency video planner maintains rolling KV memory while a high-frequency action DiT queries context; offset training and observation-guided routing support asynchronous execution.",
-    "limits": "The paper's 92.8% is not a result under this board's Clean50 protocol. The current 64.32% clean / 3.2% randomized result shows a large appearance-generalization gap.",
+    "limits": "Revised Table 1 reports 93.40% clean and 92.20% randomized. The separate official Clean50 entry has 64.32% clean and 3.2% randomized.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/AHA_WAM/README.md",
       "https://arxiv.org/abs/2606.09811",
       "https://github.com/serene-sivy/AHA-WAM"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "robotwin:cotrain:FastWAM",
@@ -3498,22 +3500,24 @@
     "id": "robodojo:ActBridge v1.0",
     "benchmarkId": "robodojo",
     "model": "ActBridge v1.0",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "2612-44558",
+    "paper": "https://arxiv.org/abs/2612.44558",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/yaowu-ai/actbridge-robodojo-submission",
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
-    "method": "The official simulation chart classifies this submission as an Agent.",
-    "limits": "Four Agent categories exclude Open. Exact implementation and original report remain unverified.",
+    "unresolvedReason": null,
+    "method": "Uses executable Python to measure a scene from camera views and masks, test reachability and coordinate two arms through a small control interface.",
+    "limits": "The submission README ties the official 43.48 progress and 29.21% success to internal v1.3 on seed 3. The earlier internal v1.0 scored 63.29 outside the rules. Open is excluded.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
-      "https://robodojo-benchmark.com/assets/index-QYZerLiL.js"
+      "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
+      "https://github.com/yaowu-ai/actbridge-robodojo-submission",
+      "https://arxiv.org/html/2612.44558"
     ],
-    "verifiedAt": "2026-12-19"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "robodojo:KnowinAgent-Uni Lite",
@@ -3656,5 +3660,93 @@
       "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js"
     ],
     "verifiedAt": "2026-12-28"
+  },
+  {
+    "id": "robodojo:EffectWAM-Preview",
+    "benchmarkId": "robodojo",
+    "model": "EffectWAM-Preview",
+    "paperId": "2611-32053",
+    "paper": "https://arxiv.org/abs/2611.32053",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/haocui1715/xx-wam-mem-0.5-preview",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "Represents future visual changes relative to the current observation and uses available camera poses to ground actions across calibrated and uncalibrated data.",
+    "limits": "The authors identify Large s020000 as the preview. The released 6,300 episodes over 42 tasks and three seeds yield 47.45 progress and 41.97% success. The original paper run differs.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
+      "https://github.com/haocui1715/xx-wam-mem-0.5-preview",
+      "https://arxiv.org/html/2611.32053"
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "robodojo:HWM-0",
+    "benchmarkId": "robodojo",
+    "model": "HWM-0",
+    "paperId": "hwm-0-2026",
+    "paper": "https://arxiv.org/abs/2612.24933",
+    "paperRelation": "family_report",
+    "project": "https://horizonrobotics.github.io/HWM/",
+    "type": "vla-wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "Learns embodied understanding, future video and shared task-space actions from egocentric video, real robot data and simulation.",
+    "limits": "Table 2 reports 48.20 progress and 40.89% success. The board reports 48.15 and 41.29%. The exact run is unresolved and HWM-0 Preview is a separate entry.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
+      "https://arxiv.org/html/2612.24933",
+      "https://github.com/HorizonRobotics/HWM"
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "robodojo:XIAOYU-AtomWAM",
+    "benchmarkId": "robodojo",
+    "model": "XIAOYU-AtomWAM",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint.",
+    "method": "The official site classifies this as a world action model.",
+    "limits": "The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js"
+    ],
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "robodojo:GigaBrain-Harness",
+    "benchmarkId": "robodojo",
+    "model": "GigaBrain-Harness",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "Four categories excluding Open yield 93.86 progress and 92.48% success. A related GigaBrain report does not identify this harness.",
+    "method": "The official site places this entry in the Agent group.",
+    "limits": "Four categories excluding Open yield 93.86 progress and 92.48% success. A related GigaBrain report does not identify this harness.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js"
+    ],
+    "verifiedAt": "2026-12-30"
   }
 ]

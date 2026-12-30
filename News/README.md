@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-28**. **73** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-30**. **78** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -8,7 +8,12 @@ Coverage: **2026-01-01—2026-12-28**. **73** complete company technical reports
 
 | Date | Company | Technical report | Technical focus |
 |---|---|---|---|
+| 2026-12-28 (report release) | Dexmal | [DM1-Flash](https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf) | Trains a five-billion-parameter controller on demonstrations paired with reasoning to combine text reading, task planning and dexterous error correction. |
+| 2026-12-28 | Genmo | [Mochi 2](https://www.genmo.ai/blog/mochi2/mochi2.pdf) | A causal next-frame model predicts synchronized views and robot actions, supporting both action-conditioned simulation and closed-loop control from a shared checkpoint. |
+| 2026-12-25 (report release) | Synthoid.ai | [Verifiable Experience](https://www.synthoid.cn/verifiable-experience-rsi/paper/Scaling_Physical_Intelligence_Technical_Report.pdf) | Evolves local controllers in calibrated simulation using deployment observations, then uses hardware errors to refine the simulator. Search runs offline. |
 | 2026-12-24 (report release) | Light Origins | [LightManip-0](https://www.lightorigins.com/en/blog/lightmanip-0) | Generates spatial plans and discrete actions in one autoregressive sequence. Light Origins uses held-out action loss to choose data mixtures and reinforces recovery behavior in simulated rollouts. |
+| 2026-12-24 (report release) | KRAFTON AI | [DexHarness](https://krafton.ai/blog/dexharness/dexharness-technical-report.pdf) | A coding agent revises shared perception and hand-motion tools from rollout failures, then optimizes one skill per task with frozen controller weights. |
+| 2026-12-24 | Litchi AI | [LitchiCore](https://arxiv.org/pdf/2612.40699) | Composes task-specific physics solvers, fits parameters to measurements and tests policies trained in simulation on held-out hardware. |
 | 2026-12-23 | Litchi AI | [Litchi](https://arxiv.org/pdf/2612.38163) | Combines reusable physics solvers, task construction and policy evaluation in a multiscale simulator. Agents expand the simulator as they encounter new interactions. |
 | 2026-12-17 | X-Humanoid | [Pelican-Sim 2.0](https://arxiv.org/html/2612.28983) | Encodes waypoint motion and object manipulation as composable action videos. Three diffusion streams model the scene and controls, with keyframe retrieval for longer interactions. |
 | 2026-12-15 | Horizon Robotics | [HWM-0](https://arxiv.org/pdf/2612.24933) | Learns embodied understanding, future video and shared task-space actions from egocentric video, real robot data and simulation. |
@@ -143,6 +148,26 @@ Report links lead to primary documents; official release evidence and inclusion 
 
 ## Maintenance audit
 
-- [2026-12-07: initial import and subsequent updates](2026-12-07.md)
+- [2026-12-30](2026-12-30.md)
+- [2026-12-29](2026-12-29.md)
+- [2026-12-28](2026-12-28.md)
+- [2026-12-27](2026-12-27.md)
+- [2026-12-26](2026-12-26.md)
+- [2026-12-25](2026-12-25.md)
+- [2026-12-23](2026-12-23.md)
+- [2026-12-22](2026-12-22.md)
+- [2026-12-21](2026-12-21.md)
+- [2026-12-20](2026-12-20.md)
+- [2026-12-19](2026-12-19.md)
+- [2026-12-16](2026-12-16.md)
+- [2026-12-15](2026-12-15.md)
+- [2026-12-14](2026-12-14.md)
+- [2026-12-13](2026-12-13.md)
+- [2026-12-12](2026-12-12.md)
+- [2026-12-11](2026-12-11.md)
+- [2026-12-10](2026-12-10.md)
+- [2026-12-09](2026-12-09.md)
+- [2026-12-08](2026-12-08.md)
+- [2026-12-07 initial import and subsequent updates](2026-12-07.md)
 - [Three-board verification audit](../data/benchmark-audit.json)
 - [Six resolved bibliography entries](../data/import-resolved.json)

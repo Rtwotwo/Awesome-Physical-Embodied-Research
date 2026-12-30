@@ -1,5 +1,62 @@
 [
   {
+    "id": "industry-2612-44337",
+    "paperId": "2612-44337",
+    "title": "DM1-Flash",
+    "published": "2026-12-28",
+    "discovered": "2026-12-30",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+    "summary": "Trains a five-billion-parameter controller on demonstrations paired with reasoning to combine text reading, task planning and dexterous error correction.",
+    "company": "Dexmal",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://github.com/dexmal/opendm",
+      "https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf",
+      "https://arxiv.org/abs/2612.44337",
+      "https://arxiv.org/html/2612.44337"
+    ]
+  },
+  {
+    "id": "industry-2612-44398",
+    "paperId": "2612-44398",
+    "title": "Mochi 2",
+    "published": "2026-12-28",
+    "discovered": "2026-12-30",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://www.genmo.ai/blog/mochi2/mochi2.pdf",
+    "summary": "A causal next-frame model predicts synchronized views and robot actions, supporting both action-conditioned simulation and closed-loop control from a shared checkpoint.",
+    "company": "Genmo",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://www.genmo.ai/blog/mochi2",
+      "https://www.genmo.ai/blog/mochi2/mochi2.pdf",
+      "https://arxiv.org/abs/2612.44398",
+      "https://arxiv.org/html/2612.44398"
+    ]
+  },
+  {
+    "id": "industry-2612-41881",
+    "paperId": "2612-41881",
+    "title": "Verifiable Experience",
+    "published": "2026-12-25",
+    "discovered": "2026-12-29",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://www.synthoid.cn/verifiable-experience-rsi/paper/Scaling_Physical_Intelligence_Technical_Report.pdf",
+    "summary": "Evolves local controllers in calibrated simulation using deployment observations, then uses hardware errors to refine the simulator. Search runs offline.",
+    "company": "Synthoid.ai",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://www.synthoid.cn/verifiable-experience-rsi/",
+      "https://www.synthoid.cn/verifiable-experience-rsi/paper/Scaling_Physical_Intelligence_Technical_Report.pdf",
+      "https://arxiv.org/abs/2612.41881",
+      "https://arxiv.org/html/2612.41881"
+    ]
+  },
+  {
     "id": "industry-lightmanip-0-2026",
     "paperId": "lightmanip-0-2026",
     "title": "LightManip-0",
@@ -14,6 +71,43 @@
     "sources": [
       "https://www.lightorigins.com/en/blog/lightmanip-0",
       "https://github.com/lightorigins/lightmanip-deploy"
+    ]
+  },
+  {
+    "id": "industry-2612-42300",
+    "paperId": "2612-42300",
+    "title": "DexHarness",
+    "published": "2026-12-24",
+    "discovered": "2026-12-29",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://krafton.ai/blog/dexharness/dexharness-technical-report.pdf",
+    "summary": "A coding agent revises shared perception and hand-motion tools from rollout failures, then optimizes one skill per task with frozen controller weights.",
+    "company": "KRAFTON AI",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://krafton.ai/blog/dexharness/",
+      "https://krafton.ai/blog/dexharness/dexharness-technical-report.pdf",
+      "https://arxiv.org/abs/2612.42300",
+      "https://arxiv.org/html/2612.42300"
+    ]
+  },
+  {
+    "id": "industry-2612-40699",
+    "paperId": "2612-40699",
+    "title": "LitchiCore",
+    "published": "2026-12-24",
+    "discovered": "2026-12-30",
+    "type": "technical-report",
+    "reportKind": "platform-report",
+    "url": "https://arxiv.org/pdf/2612.40699",
+    "summary": "Composes task-specific physics solvers, fits parameters to measurements and tests policies trained in simulation on held-out hardware.",
+    "company": "Litchi AI",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://github.com/Litchi-AI/LitchiCore",
+      "https://arxiv.org/pdf/2612.40699",
+      "https://arxiv.org/abs/2612.40699"
     ]
   },
   {
@@ -32,7 +126,8 @@
       "https://litchibot.com/world",
       "https://arxiv.org/pdf/2612.38163",
       "https://arxiv.org/abs/2612.38163",
-      "https://litchibot.com/blogs/litchiworld.pdf"
+      "https://litchibot.com/blogs/litchiworld.pdf",
+      "https://github.com/Litchi-AI/LitchiCore"
     ]
   },
   {
