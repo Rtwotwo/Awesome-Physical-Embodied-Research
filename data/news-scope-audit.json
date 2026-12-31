@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-30",
-  "previousEntryCount": 644,
-  "includedCount": 78,
-  "catalogOnlyCount": 566,
+  "checkedAt": "2026-12-31",
+  "previousEntryCount": 704,
+  "includedCount": 81,
+  "catalogOnlyCount": 623,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -5168,11 +5168,11 @@
     },
     {
       "paperId": "2612-34891",
-      "name": "FoCo-WAM",
+      "name": "PreAct",
       "paper": "https://arxiv.org/abs/2612.34891",
       "previousPublicationType": null,
       "decision": "exclude-from-news",
-      "reason": "Research on FoCo-WAM documents a method or evaluation. No formal company technical report release verified.",
+      "reason": "The revised PreAct method paper describes counterfactual prediction for control. A company report was not established.",
       "sources": [
         "https://arxiv.org/abs/2612.34891",
         "https://arxiv.org/html/2612.34891"
@@ -9130,6 +9130,793 @@
       "paperId": "2612-46308",
       "previousPublicationType": null,
       "decision": "exclude-from-news"
+    },
+    {
+      "paperId": "2612-47752",
+      "name": "CellRUA",
+      "paper": "https://arxiv.org/abs/2612.47752",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47752",
+        "https://arxiv.org/abs/2612.47752"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents CellRUA as research on agent behavior. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47935",
+      "name": "Reflex-RUA",
+      "paper": "https://arxiv.org/abs/2612.47935",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47935",
+        "https://arxiv.org/abs/2612.47935"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Reflex-RUA as research on agent behavior. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48877",
+      "name": "PhaseRUA",
+      "paper": "https://arxiv.org/abs/2612.48877",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48877",
+        "https://arxiv.org/abs/2612.48877"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents PhaseRUA as research on agent behavior. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48582",
+      "name": "RoboDB",
+      "paper": "https://arxiv.org/abs/2612.48582",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48582",
+        "https://arxiv.org/abs/2612.48582"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents RoboDB as research on agent behavior. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47702",
+      "name": "Second Nature",
+      "paper": "https://arxiv.org/abs/2612.47702",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47702",
+        "https://arxiv.org/abs/2612.47702"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Second Nature as research on adaptation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47757",
+      "name": "AirDive",
+      "paper": "https://arxiv.org/abs/2612.47757",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47757",
+        "https://arxiv.org/abs/2612.47757",
+        "https://modaxiansheng.github.io/AirDive/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents AirDive as research on agent behavior. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47164",
+      "name": "WoRV-0",
+      "paper": "https://arxiv.org/abs/2612.47164",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47164",
+        "https://arxiv.org/abs/2612.47164",
+        "https://worv-ai.github.io/worv-0"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents WoRV-0 as research on agent behavior. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-46910",
+      "name": "RoboX",
+      "paper": "https://arxiv.org/abs/2612.46910",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46910",
+        "https://arxiv.org/abs/2612.46910"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents RoboX as research on agent behavior. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48731",
+      "name": "VisionCoder",
+      "paper": "https://arxiv.org/abs/2612.48731",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48731",
+        "https://arxiv.org/abs/2612.48731"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents VisionCoder as research on agent behavior. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47970",
+      "name": "RoboMurphy",
+      "paper": "https://arxiv.org/abs/2612.47970",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47970",
+        "https://arxiv.org/abs/2612.47970"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents RoboMurphy as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47997",
+      "name": "RG-VLN",
+      "paper": "https://arxiv.org/abs/2612.47997",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47997",
+        "https://arxiv.org/abs/2612.47997"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents RG-VLN as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48092",
+      "name": "ThinkTime-Bench",
+      "paper": "https://arxiv.org/abs/2612.48092",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48092",
+        "https://arxiv.org/abs/2612.48092",
+        "https://vincent-leon.github.io/ThinkTime-Bench/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents ThinkTime-Bench as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47800",
+      "name": "TOWER",
+      "paper": "https://arxiv.org/abs/2612.47800",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47800",
+        "https://arxiv.org/abs/2612.47800",
+        "https://tower-benchmark.com"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents TOWER as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47170",
+      "name": "Selection Regret",
+      "paper": "https://arxiv.org/abs/2612.47170",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47170",
+        "https://arxiv.org/abs/2612.47170"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Selection Regret as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-46019",
+      "name": "Gripper Cut Audit",
+      "paper": "https://arxiv.org/abs/2612.46019",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46019",
+        "https://arxiv.org/abs/2612.46019"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Gripper Cut Audit as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48619",
+      "name": "Prediction Error and Change",
+      "paper": "https://arxiv.org/abs/2612.48619",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48619",
+        "https://arxiv.org/abs/2612.48619"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Prediction Error and Change as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48606",
+      "name": "MEMI",
+      "paper": "https://arxiv.org/abs/2612.48606",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48606",
+        "https://arxiv.org/abs/2612.48606"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents MEMI as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48670",
+      "name": "ICLDuo",
+      "paper": "https://arxiv.org/abs/2612.48670",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48670",
+        "https://arxiv.org/abs/2612.48670"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents ICLDuo as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47654",
+      "name": "Dobot Robotics",
+      "paper": "https://arxiv.org/abs/2612.47654",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47654",
+        "https://arxiv.org/abs/2612.47654"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The HumanoidDojo policy study documents a competition system. A separate institutional report release was not established."
+    },
+    {
+      "paperId": "2612-47704",
+      "name": "TideWAM",
+      "paper": "https://arxiv.org/abs/2612.47704",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47704",
+        "https://arxiv.org/abs/2612.47704"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents TideWAM as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48085",
+      "name": "WeaveWAM",
+      "paper": "https://arxiv.org/abs/2612.48085",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48085",
+        "https://arxiv.org/abs/2612.48085",
+        "https://guanjiechen118.github.io/WeaveWAM/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents WeaveWAM as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47436",
+      "name": "Action Replay Audit",
+      "paper": "https://arxiv.org/abs/2612.47436",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47436",
+        "https://arxiv.org/abs/2612.47436"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Action Replay Audit as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47340",
+      "name": "HY-VLA-Geo",
+      "paper": "https://arxiv.org/abs/2612.47340",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47340",
+        "https://arxiv.org/abs/2612.47340"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents HY-VLA-Geo as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47391",
+      "name": "Pain Policy",
+      "paper": "https://arxiv.org/abs/2612.47391",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47391",
+        "https://arxiv.org/abs/2612.47391"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Pain Policy as research on whole-body control. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47406",
+      "name": "Gungnir",
+      "paper": "https://arxiv.org/abs/2612.47406",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47406",
+        "https://arxiv.org/abs/2612.47406",
+        "https://gungnir-control.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Gungnir as research on whole-body control. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47421",
+      "name": "Foothold Recovery",
+      "paper": "https://arxiv.org/abs/2612.47421",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47421",
+        "https://arxiv.org/abs/2612.47421",
+        "https://capability-aware.github.io/when-the-ground-gives-way/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Foothold Recovery as research on whole-body control. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47680",
+      "name": "Arm2Body",
+      "paper": "https://arxiv.org/abs/2612.47680",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47680",
+        "https://arxiv.org/abs/2612.47680"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Arm2Body as research on whole-body control. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47947",
+      "name": "OpenMotion",
+      "paper": "https://arxiv.org/abs/2612.47947",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47947",
+        "https://arxiv.org/abs/2612.47947"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents OpenMotion as research on whole-body control. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47872",
+      "name": "BasisMerge",
+      "paper": "https://arxiv.org/abs/2612.47872",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47872",
+        "https://arxiv.org/abs/2612.47872",
+        "https://basismerge.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents BasisMerge as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47921",
+      "name": "PreMo",
+      "paper": "https://arxiv.org/abs/2612.47921",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47921",
+        "https://arxiv.org/abs/2612.47921",
+        "https://premo-motion.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents PreMo as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48262",
+      "name": "CR-VLA",
+      "paper": "https://arxiv.org/abs/2612.48262",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48262",
+        "https://arxiv.org/abs/2612.48262"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents CR-VLA as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48206",
+      "name": "VisuoSelf",
+      "paper": "https://arxiv.org/abs/2612.48206",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48206",
+        "https://arxiv.org/abs/2612.48206"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents VisuoSelf as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48815",
+      "name": "Dual-Sim",
+      "paper": "https://arxiv.org/abs/2612.48815",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48815",
+        "https://arxiv.org/abs/2612.48815",
+        "https://dual-sim-project.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Dual-Sim as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-46047",
+      "name": "TCR-ARM",
+      "paper": "https://arxiv.org/abs/2612.46047",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46047",
+        "https://arxiv.org/abs/2612.46047"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents TCR-ARM as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-46056",
+      "name": "EmbSocialBench",
+      "paper": "https://arxiv.org/abs/2612.46056",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46056",
+        "https://arxiv.org/abs/2612.46056",
+        "https://yutoshibata07.github.io/EmbSocialBench/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents EmbSocialBench as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-45889",
+      "name": "RobotEQ 4.0",
+      "paper": "https://arxiv.org/abs/2612.45889",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.45889",
+        "https://arxiv.org/abs/2612.45889"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents RobotEQ 4.0 as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-44265",
+      "name": "Gamma-Zero",
+      "paper": "https://arxiv.org/abs/2612.44265",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.44265",
+        "https://arxiv.org/abs/2612.44265",
+        "https://gamma0-robotics.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The manuscript calls itself a report, but the research project and inference release do not establish a formal company technical report."
+    },
+    {
+      "paperId": "2612-45358",
+      "name": "MimicDuo",
+      "paper": "https://arxiv.org/abs/2612.45358",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.45358",
+        "https://arxiv.org/abs/2612.45358",
+        "https://mimicduo.github.io"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents MimicDuo as research on whole-body control. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-45543",
+      "name": "FlashMimic",
+      "paper": "https://arxiv.org/abs/2612.45543",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.45543",
+        "https://arxiv.org/abs/2612.45543",
+        "https://flashmimic.github.io"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents FlashMimic as research on whole-body control. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-45830",
+      "name": "LongcheerVLA-1",
+      "paper": "https://arxiv.org/abs/2612.45830",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.45830",
+        "https://arxiv.org/abs/2612.45830"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The manuscript and weight release establish a method study. No independent corporate report release was verified."
+    },
+    {
+      "paperId": "2612-46225",
+      "name": "ED-WAM",
+      "paper": "https://arxiv.org/abs/2612.46225",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46225",
+        "https://arxiv.org/abs/2612.46225",
+        "https://dammongao.github.io/ed-wam/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents ED-WAM as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-46275",
+      "name": "Deixis",
+      "paper": "https://arxiv.org/abs/2612.46275",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46275",
+        "https://arxiv.org/abs/2612.46275",
+        "https://jinzijie-bupt.github.io/Deixis/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Deixis as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-46840",
+      "name": "InstantWAM",
+      "paper": "https://arxiv.org/abs/2612.46840",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46840",
+        "https://arxiv.org/abs/2612.46840"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents InstantWAM as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-46953",
+      "name": "ReCAST-WAM",
+      "paper": "https://arxiv.org/abs/2612.46953",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46953",
+        "https://arxiv.org/abs/2612.46953"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents ReCAST-WAM as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47051",
+      "name": "SoftSkill",
+      "paper": "https://arxiv.org/abs/2612.47051",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47051",
+        "https://arxiv.org/abs/2612.47051",
+        "https://opendrivelab.com/SoftSkill"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents SoftSkill as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47093",
+      "name": "MixWorld",
+      "paper": "https://arxiv.org/abs/2612.47093",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47093",
+        "https://arxiv.org/abs/2612.47093"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents MixWorld as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-46000",
+      "name": "DASH",
+      "paper": "https://arxiv.org/abs/2612.46000",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.46000",
+        "https://arxiv.org/abs/2612.46000"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents DASH as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-24290",
+      "name": "Embodied-AD",
+      "paper": "https://arxiv.org/abs/2612.24290",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.24290",
+        "https://arxiv.org/abs/2612.24290",
+        "https://jam-cc.github.io/Embodied-AD/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents Embodied-AD as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2603-11975",
+      "name": "HomeSafe-Bench",
+      "paper": "https://arxiv.org/abs/2603.11975",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2603.11975",
+        "https://arxiv.org/abs/2603.11975"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents HomeSafe-Bench as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2509-26536",
+      "name": "OceanGym",
+      "paper": "https://arxiv.org/abs/2509.26536",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2509.26536",
+        "https://arxiv.org/abs/2509.26536"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents OceanGym as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2607-28391",
+      "name": "TacWAM",
+      "paper": "https://arxiv.org/abs/2607.28391",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2607.28391",
+        "https://arxiv.org/abs/2607.28391"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents TacWAM as research on predictive modeling. No complete company report release was verified."
+    },
+    {
+      "paperId": "2608-01102",
+      "name": "CAAT",
+      "paper": "https://arxiv.org/abs/2608.01102",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2608.01102",
+        "https://arxiv.org/abs/2608.01102",
+        "https://mrjiangjm.github.io/caat/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents CAAT as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2611-00193",
+      "name": "Anchor 1",
+      "paper": "https://arxiv.org/abs/2611.00193",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2611.00193",
+        "https://arxiv.org/abs/2611.00193"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The Archon Robotics manuscript establishes the controller and hardware tests. A formal report release through the issuing organization was not verified."
+    },
+    {
+      "paperId": "2608-29601",
+      "name": "N0-Foundation",
+      "paper": "https://arxiv.org/abs/2608.29601",
+      "previousPublicationType": null,
+      "sources": [
+        "https://research.neoteai.com/n0-foundation/",
+        "https://research.neoteai.com/assets/n0-foundation-report.pdf",
+        "https://arxiv.org/abs/2608.29601",
+        "https://arxiv.org/html/2608.29601"
+      ],
+      "decision": "include-complete-report",
+      "reason": "NeoteAI and Fudan TEAI jointly issue the 35-page N0-Foundation technical report on the dated company research site. It specifies the system and includes controlled experimental comparisons.",
+      "reportEvidence": {
+        "kind": "platform-report",
+        "officialUrl": "https://research.neoteai.com/n0-foundation/",
+        "documentUrl": "https://research.neoteai.com/assets/n0-foundation-report.pdf",
+        "sections": [
+          "Tactile sensing and synchronized collection",
+          "Table 2, force reconstruction",
+          "Table 3, NeoReal tactile inputs",
+          "Table 4, randomized NeoSim trials"
+        ],
+        "scope": "Table 3 reports 32.5% success and a 47.5 progress score on ten physical tasks with NeoForce conditioning. The release also evaluates twelve simulation tasks.",
+        "checkedAt": "2026-12-31",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      }
+    },
+    {
+      "paperId": "2607-23782",
+      "name": "N0-VTLA",
+      "paper": "https://arxiv.org/abs/2607.23782",
+      "previousPublicationType": null,
+      "sources": [
+        "https://research.neoteai.com/n0-vtla/",
+        "https://research.neoteai.com/assets/n0-vtla-report.pdf",
+        "https://arxiv.org/abs/2607.23782",
+        "https://arxiv.org/html/2607.23782"
+      ],
+      "decision": "include-complete-report",
+      "reason": "NeoteAI and Fudan TEAI jointly issue the 29-page N0-VTLA technical report on the dated company research site. It specifies the system and includes controlled experimental comparisons.",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://research.neoteai.com/n0-vtla/",
+        "documentUrl": "https://research.neoteai.com/assets/n0-vtla-report.pdf",
+        "sections": [
+          "Tactile pathway and token prediction",
+          "Table 1, UniVTAC",
+          "Table 2, NeoSim",
+          "Advantage-conditioned offline policy improvement"
+        ],
+        "scope": "The authors report 63.8% across twenty simulation tasks. Three physical tasks test offline adaptation using a separate deployment corpus.",
+        "checkedAt": "2026-12-31",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      }
+    },
+    {
+      "paperId": "2607-23783",
+      "name": "N0-TWAM",
+      "paper": "https://arxiv.org/abs/2607.23783",
+      "previousPublicationType": null,
+      "sources": [
+        "https://research.neoteai.com/n0-twam/",
+        "https://research.neoteai.com/assets/n0-twam-report.pdf",
+        "https://arxiv.org/abs/2607.23783",
+        "https://arxiv.org/html/2607.23783"
+      ],
+      "decision": "include-complete-report",
+      "reason": "NeoteAI and Fudan TEAI jointly issue the 28-page N0-TWAM technical report on the dated company research site. It specifies the system and includes controlled experimental comparisons.",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://research.neoteai.com/n0-twam/",
+        "documentUrl": "https://research.neoteai.com/assets/n0-twam-report.pdf",
+        "sections": [
+          "Table 1, joint backbone",
+          "Tables 2 and 3, simulated manipulation",
+          "Table 4, physical transfer",
+          "Table 6, tactile realism and encoding"
+        ],
+        "scope": "The eight-task UniVTAC mean is 84.5%, compared with 49.4% on NeoSim and 46.3% on eight physical tasks. The three suites have different conditions.",
+        "checkedAt": "2026-12-31",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      }
+    },
+    {
+      "paperId": "2612-48252",
+      "name": "AdaMorph-MPC",
+      "paper": "https://arxiv.org/abs/2612.48252",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48252",
+        "https://arxiv.org/abs/2612.48252"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents AdaMorph-MPC as research on whole-body control. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48217",
+      "name": "ARMOR and AVERSE",
+      "paper": "https://arxiv.org/abs/2612.48217",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48217",
+        "https://arxiv.org/abs/2612.48217"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents ARMOR and AVERSE as research on robot policies. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-48312",
+      "name": "AVeG",
+      "paper": "https://arxiv.org/abs/2612.48312",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48312",
+        "https://arxiv.org/abs/2612.48312"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents AVeG as research on data or evaluation. No complete company report release was verified."
+    },
+    {
+      "paperId": "2612-47917",
+      "name": "RoGeTA",
+      "paper": "https://arxiv.org/abs/2612.47917",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.47917",
+        "https://arxiv.org/abs/2612.47917"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The primary source presents RoGeTA as research on agent behavior. No complete company report release was verified."
     }
   ]
 }

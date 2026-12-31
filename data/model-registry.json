@@ -118,16 +118,16 @@
     "type": "agent-vla",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "The institutional page reports an October leaderboard edition. The XPolicyLab adapter still leaves the paper unspecified and its original repository link returned 404.",
-    "method": "An agent selects a composition of reusable skills from frozen memory at episode start.",
-    "limits": "The October comparison and the current official Agent track have different coverage. The adapter lists no exact paper.",
+    "unresolvedReason": "The project discusses the October evaluation. The adapter leaves the paper unspecified, and a current code release alone cannot identify the exact run.",
+    "method": "An agent composes reusable skills from frozen memory at episode start. The project links source code and tests in the PhysicalRSI organization.",
+    "limits": "The project discusses the October evaluation. The adapter leaves the paper unspecified, and a current code release alone cannot identify the exact run.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PhysicalRSI/README.md",
-      "https://github.com/yanming03/PhysicalRSI",
-      "https://mmlab.hk/research/PhysicalRSI"
+      "https://mmlab.hk/research/PhysicalRSI",
+      "https://github.com/PhysicalRSI/PhysicalRSI"
     ],
-    "verifiedAt": "2026-12-13"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "robodojo:Awomo-0.5",
@@ -3647,19 +3647,21 @@
     "paperId": null,
     "paper": null,
     "paperRelation": "unresolved",
-    "project": null,
+    "project": "https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Galbot_RUA",
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry.",
-    "method": "The board identifies an agent. Its policy interface and observation inputs remain unverified.",
-    "limits": "The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry.",
+    "unresolvedReason": "The adapter and research blog describe the agent. No formal paper identifying the exact leaderboard version was verified.",
+    "method": "The XPolicyLab adapter combines calibrated perception and kinematics with persistent Python cells for ARX-X5 joint control. It uses one pipeline across tasks.",
+    "limits": "The adapter and research blog describe the agent. No formal paper identifying the exact leaderboard version was verified.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
-      "https://robodojo-benchmark.com/assets/index-BF_Lv3Uk.js"
+      "https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Galbot_RUA",
+      "https://linhxkkkk.github.io/galbot-rua-blog/",
+      "https://robodojo-benchmark.com/assets/index-DjXTle01.js"
     ],
-    "verifiedAt": "2026-12-28"
+    "verifiedAt": "2026-12-31"
   },
   {
     "id": "robodojo:EffectWAM-Preview",

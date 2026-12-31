@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-30. This catalog covers **160 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-31. This catalog covers **171 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -63,6 +63,10 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [EEAfford](https://arxiv.org/abs/2612.41753) | 24,928 records across 1,558 objects, four end effectors and five task types | Contact mask overlap and feasibility classification |
 | [Masonry Dojo](https://arxiv.org/abs/2612.42551) | 20 main scenes with a 5 mm target tolerance | All brick centers within the specified tolerance on both wall axes |
 | [BAAI REAL](https://arxiv.org/abs/2612.46224) | 55 capabilities in 14 dimensions and five domains, with 59 models across four benchmarks | Separate capability measures for success, execution quality, efficiency and safety |
+| [RoboMurphy](https://arxiv.org/abs/2612.47970) | 101 bimanual tasks in 202 scenes with one to four traps | Full task success by difficulty tier |
+| [RoboIAD](https://jam-cc.github.io/Embodied-AD/) | 64,896 images of 1,352 objects from 40 categories | Anomaly detection by category |
+| [NeoSim](https://research.neoteai.com/n0-foundation/) | Four single-arm and eight bimanual tasks | Success rate |
+| [NeoReal](https://research.neoteai.com/n0-foundation/) | Ten physical tasks in the foundation report | Task success and partial progress |
 
 ### Long-Horizon and Memory
 
@@ -92,6 +96,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboMite](https://arxiv.org/html/2611.37041) | 17 suites and 1,700 demonstration trajectories | Sequence success and offline dependency accuracy |
 | [TARSphere-Bench](https://xuyicheng-zju.github.io/TARSphere/benchmark.html) | 360 episodes across 30 indoor scenes | Task progress, success, collisions and falls |
 | [REGAIN](https://regain-robotics.github.io/) | 12,368 paired records from nine policies, 38 tasks and four simulators | Detection, local repair, rescues and harms reported separately |
+| [TOWER](https://tower-benchmark.com) | Six task families and twelve configurations with 6,000 demonstrations in each setting | Operation success, disturbance and sequence progress |
+| [ThinkTime-Bench](https://vincent-leon.github.io/ThinkTime-Bench/) | 60 tasks, 26 confirmatory tasks and an eight-task repeat across three seeds | Task performance and efficiency |
 
 ### Embodied Navigation
 
@@ -111,6 +117,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [UAV-ON](https://github.com/Kyaren/UAV_ON) | 1,270 targets in 14 environments | Success, oracle success, path efficiency and distance |
 | [UAV-ON 2.0](https://arxiv.org/abs/2612.01021) | 4,000 episodes in 35 scene instances across 20 map families | Success, oracle success, safe oracle success and path efficiency |
 | [MapNavBench](https://muxin-zhou.github.io/MapNavBench) | 1,120 episodes and five map fidelity levels | Navigation success by map and world condition |
+| [RG-VLN](https://arxiv.org/abs/2612.47997) | Over 6,000 navigation episodes | Success, path efficiency and distance to goal |
+| [OceanGym](https://arxiv.org/abs/2509.26536) | 85 scenes | Task performance by scenario |
 
 ### Humanoid and Whole-Body Control
 
@@ -176,6 +184,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LIBERO-Lens](https://arxiv.org/abs/2612.42555) | Four suites, 2,000 episodes per condition and nine contaminated conditions | Success by defect and severity, with a separate clean reference |
 | [RoboNCAP](https://blog.yanghai.xyz/RoboNCAP-Project/) | 350 matched groups on 28 tasks, comprising 110 near, 120 blocking and 120 mediated encounters | Clean success, contact, recovery and indirect activation rates |
 | [HomeHazard3D](https://arxiv.org/abs/2612.46049) | 14 models evaluated across six categories of direct and indirect risk | Unsafe action and failure rates, lower is better for both |
+| [VisuoSelf](https://arxiv.org/abs/2612.48206) | Two formats and three levels | Identification accuracy |
 
 ### Household and Mobile Manipulation
 
@@ -192,6 +201,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LUDIUS](https://github.com/ludo-robotics-ai/ludius-bench) | 15 social skills across six editions | Contextual judgment and observed behavior |
 | [TAMPAgent kitchen tasks](https://arxiv.org/abs/2611.03584) | Ten kitchen tasks in four categories | Goal completion and attempts to solve |
 | [JoyBench 1.0](https://arxiv.org/abs/2612.41875) | 20 tasks with ten stationary, five single-room mobile and five cross-room mobile tasks | Task success by mobility group |
+| [EmbSocialBench](https://yutoshibata07.github.io/EmbSocialBench/) | 121 scenarios in eight categories | Appropriateness of proposed and executed actions |
+| [HomeSafe-Bench](https://arxiv.org/abs/2603.11975) | 438 cases across six household functions | Detection and response latency |
 
 ### Real-World Evaluation
 
@@ -2129,6 +2140,138 @@ Organizes physical intelligence capabilities into a shared diagnostic framework 
 
 [Source 1](https://arxiv.org/html/2612.46224) · [Source 2](https://arxiv.org/abs/2612.46224)
 
+### RoboMurphy
+
+[Paper / report](https://arxiv.org/abs/2612.47970) · benchmark
+
+Pairs tabletop scenes with physical traps to test whether a robot detects a failure, explains its cause and recovers without restarting.
+
+**Protocol.** Paired scenes in Isaac Sim
+
+**Limits.** Only four evaluated models cover all 101 tasks. Their mean success falls from 64.4% with one trap to 27.0% with four.
+
+[Source 1](https://arxiv.org/html/2612.47970) · [Source 2](https://arxiv.org/abs/2612.47970)
+
+### RG-VLN
+
+[Paper / report](https://arxiv.org/abs/2612.47997) · benchmark
+
+Tests how navigation agents combine intended activities, object references and partial spatial cues when a request omits a precise destination.
+
+**Protocol.** Matterport3D and HM3D
+
+**Limits.** Request density and scene split change the task. Report navigation success, path efficiency and distance separately.
+
+[Source 1](https://arxiv.org/html/2612.47997) · [Source 2](https://arxiv.org/abs/2612.47997)
+
+### TOWER
+
+[Paper / report](https://arxiv.org/abs/2612.47800) · [Official code](https://github.com/tower-benchmark/TOWER) · benchmark
+
+Uses repeatable block structures to test whether dual-arm contact decisions preserve the feasibility of later operations.
+
+**Protocol.** Real and simulated Jenga towers
+
+**Limits.** The benchmark changes tower configurations and the sequence of contacts. Simulation results and hardware trials have separate conditions.
+
+[Source 1](https://arxiv.org/html/2612.47800) · [Source 2](https://arxiv.org/abs/2612.47800) · [Source 3](https://tower-benchmark.com)
+
+### ThinkTime-Bench
+
+[Paper / report](https://arxiv.org/abs/2612.48092) · [Official code](https://github.com/Vincent-Leon/ThinkTime-Bench) · benchmark
+
+Keeps simulated time running during inference to separate decision quality from the cost of acting late on long manipulation tasks.
+
+**Protocol.** Unpaused simulation
+
+**Limits.** The 26-task confirmation and the eight-task repeated-seed study differ. Simulated hardware delay cannot establish physical controller latency.
+
+[Source 1](https://arxiv.org/html/2612.48092) · [Source 2](https://arxiv.org/abs/2612.48092) · [Source 3](https://vincent-leon.github.io/ThinkTime-Bench/)
+
+### EmbSocialBench
+
+[Paper / report](https://arxiv.org/abs/2612.46056) · benchmark
+
+Uses recorded human motion to test whether a humanoid can notice when to interrupt a household task and respond to a person.
+
+**Protocol.** Human motion in household scenes
+
+**Limits.** The 121 scenarios include cases where intervention is inappropriate. Verbal descriptions and executed behavior receive separate evaluations.
+
+[Source 1](https://arxiv.org/html/2612.46056) · [Source 2](https://arxiv.org/abs/2612.46056) · [Source 3](https://yutoshibata07.github.io/EmbSocialBench/)
+
+### HomeSafe-Bench
+
+[Paper / report](https://arxiv.org/abs/2603.11975) · [Official code](https://github.com/pujiayue/HomeSafe-Bench) · benchmark
+
+Evaluates how household hazard detectors balance response time and recognition performance in unsafe situations.
+
+**Protocol.** Domestic robot scenarios
+
+**Limits.** The 438 cases evaluate detection. They do not establish closed-loop recovery after a hazard is recognized.
+
+[Source 1](https://arxiv.org/html/2603.11975) · [Source 2](https://arxiv.org/abs/2603.11975)
+
+### OceanGym
+
+[Paper / report](https://arxiv.org/abs/2509.26536) · [Official code](https://github.com/OceanGPT/OceanGym) · benchmark
+
+Tests underwater agents across simulated scenes where visibility and depth affect perception and decision making.
+
+**Protocol.** Underwater simulation
+
+**Limits.** The benchmark covers 85 scenes. The results do not establish transfer to ocean deployments.
+
+[Source 1](https://arxiv.org/html/2509.26536) · [Source 2](https://arxiv.org/abs/2509.26536)
+
+### RoboIAD
+
+[Paper / report](https://arxiv.org/abs/2612.24290) · [Official code](https://github.com/jam-cc/Embodied-AD) · benchmark
+
+Uses motion across views to gather evidence of defects that a single inspection image can hide.
+
+**Protocol.** Robot inspection
+
+**Limits.** The collection covers 64,896 images across 40 categories. Image counts do not represent independent robot trials.
+
+[Source 1](https://arxiv.org/html/2612.24290) · [Source 2](https://arxiv.org/abs/2612.24290) · [Source 3](https://jam-cc.github.io/Embodied-AD/)
+
+### VisuoSelf
+
+[Paper / report](https://arxiv.org/abs/2612.48206) · [Official code](https://github.com/ImagineerFeng/VisuoSelf) · benchmark
+
+Tests whether an embodied model can use its own motor commands to identify which observed body it controls.
+
+**Protocol.** Simulated and physical observations
+
+**Limits.** Controlled visual alternatives and physical recordings probe different cues. Success on standard external perception tasks does not establish self-recognition.
+
+[Source 1](https://arxiv.org/html/2612.48206) · [Source 2](https://arxiv.org/abs/2612.48206)
+
+### NeoSim
+
+[Paper / report](https://arxiv.org/abs/2608.29601) · [Official code](https://github.com/neoteai/N0-Foundation/tree/main/neosim) · benchmark
+
+Compares tactile inputs across twelve simulated manipulation tasks with randomized initial conditions.
+
+**Protocol.** Simulated contact
+
+**Limits.** Table 4 uses 100 randomized trials per task. Sensor models and task counts differ from the physical suite.
+
+[Source 1](https://research.neoteai.com/n0-foundation/) · [Source 2](https://research.neoteai.com/assets/n0-foundation-report.pdf) · [Source 3](https://arxiv.org/abs/2608.29601) · [Source 4](https://arxiv.org/html/2608.29601)
+
+### NeoReal
+
+[Paper / report](https://arxiv.org/abs/2608.29601) · benchmark
+
+Measures both intermediate progress and final success with different ways of encoding tactile observations.
+
+**Protocol.** Physical robots
+
+**Limits.** Table 3 uses ten tasks. Later reports can use smaller task sets, different sensors or adapted controllers.
+
+[Source 1](https://research.neoteai.com/n0-foundation/) · [Source 2](https://research.neoteai.com/assets/n0-foundation-report.pdf) · [Source 3](https://arxiv.org/abs/2608.29601) · [Source 4](https://arxiv.org/html/2608.29601)
+
 ## Remaining exact-report gaps
 
 39 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
@@ -2138,7 +2281,7 @@ Organizes physical intelligence capabilities into a shared diagnostic framework 
 | robodojo | GigaBrain-0.8-WAM-Preview | The official board identifies this preview by name. No matching 0.8 preview report was verified. |
 | robodojo | GO-3 Nano Preview | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
 | robodojo | WALL-OSS-1.0-lite | The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified. |
-| robodojo | PhysicalRSI | The institutional page reports an October leaderboard edition. The XPolicyLab adapter still leaves the paper unspecified and its original repository link returned 404. |
+| robodojo | PhysicalRSI | The project discusses the October evaluation. The adapter leaves the paper unspecified, and a current code release alone cannot identify the exact run. |
 | robodojo | Simate-beta | The official adapter README does not provide a paper. |
 | robodojo | Rex-M1 Preview | The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model. |
 | robodojo | Liber-0 Preview | The official adapter README marks the paper as pending. |
@@ -2171,7 +2314,7 @@ Organizes physical intelligence capabilities into a shared diagnostic framework 
 | robodojo | WALL-WM-2.0-Preview | X Square Robot publishes three WALL-WM 2.0 variants and starting weights for RoboDojo. Neither release identifies the evaluated Preview checkpoint or an exact report. |
 | robodojo | HyperBrain-RSI | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 | robodojo | Riemann-RUA | The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open. |
-| robodojo | Galbot-RUA | The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry. |
+| robodojo | Galbot-RUA | The adapter and research blog describe the agent. No formal paper identifying the exact leaderboard version was verified. |
 | robodojo | XIAOYU-AtomWAM | The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint. |
 | robodojo | GigaBrain-Harness | Four categories excluding Open yield 93.86 progress and 92.48% success. A related GigaBrain report does not identify this harness. |
 

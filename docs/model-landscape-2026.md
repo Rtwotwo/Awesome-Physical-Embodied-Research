@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-30. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-31. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -178,3 +178,13 @@ Daily maintenance checks these gaps, original-paper revisions, and official lead
 **Which failures remain hidden?** [LIBERO-Lens](https://arxiv.org/html/2612.42555) reports the same 96.8% clean success for OpenVLA-OFT and π0.5, but nine-condition means of 30.0% and 59.0%. [REGAIN](https://arxiv.org/html/2612.43849) measures how intervention can also damage a successful rollout. [RoboNCAP](https://arxiv.org/html/2612.44596) tests whether a hazard can still activate without hand contact.
 
 See the [December 30 review](../News/2026-12-30.md) for the RUA-R1 revision, leaderboard version mappings and report decisions.
+
+## December 31 · When does a second decision help?
+
+**Deciding when to plan.** [PhaseRUA, Table I](https://arxiv.org/html/2612.48877) moves decisions about task transitions to a language model and leaves routine control to the local system. On 120 LIBERO-PRO attempts it finishes 113, compared with 112 for Robo-Harness K1. Mean time across all episodes falls from 655 to 461 seconds. The time difference is clearer than the one extra completion. [Reflex-RUA, Tables 1 and 2](https://arxiv.org/html/2612.47935) gives a related trade-off on RoboDojo. Including Open, Turbo reports 80.1% success and Flash 71.5%. With GPT-6.3 Astra as the slower planner, their estimated costs per episode are $3.42 and $1.52. The timing includes simulated pauses for planner calls and excludes resets.
+
+**Adapting when the goal changes.** [Second Nature, Table 2](https://arxiv.org/html/2612.47702) compares a reasoning policy with a policy trained to make faster decisions. The replay variant gains one point on 600 held-out scenes, from 83.7% to 84.7%. It drops from 51% to 10.3% on Long and from 48% to 33.5% on counterfactual goals. A test of familiar scenes alone would miss both losses. [PreAct](https://arxiv.org/html/2612.34891) instead predicts the effects of candidate actions before contact. Its five-task evaluation reports a progress score of 42.2 and 14% task success.
+
+**Observed and predicted touch.** In [N0-TWAM, Table 8](https://arxiv.org/html/2607.23783), removing predicted touch reduces NeoSim success from 49.4% to 41.1%. Removing observed touch reduces it to 29.6%. Touch prediction participates in the deployed controller. [N0-VTLA, Table 2](https://arxiv.org/html/2607.23782) uses a different policy and reports 50.8% over the twelve tasks. Its offline adaptation experiments use recorded corrections. [N0-Foundation, Table 3](https://arxiv.org/html/2608.29601) tests a fixed backbone on physical hardware. With NeoForce it achieves 32.5% success and a 47.5 progress score. Those ten tasks have their own denominators.
+
+**Training conditions change the comparison.** [ReCAST-WAM](https://arxiv.org/html/2612.46953) mixes scenes during training while preserving a video target from the original scene. With clean demonstrations and RGB inputs, the randomized result ranges from 55.28% to 80.88% across initializations. [TideWAM](https://arxiv.org/html/2612.47704) reports 83.12% for clean training and clean evaluation. [AirDive](https://arxiv.org/html/2612.47757) reports 75.2% on randomized starts used during development. Only the first comparison holds the adaptation and test conditions fixed while changing initialization.

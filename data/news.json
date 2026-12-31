@@ -855,6 +855,63 @@
     ]
   },
   {
+    "id": "industry-2608-29601",
+    "paperId": "2608-29601",
+    "title": "N0-Foundation",
+    "published": "2026-07-25",
+    "discovered": "2026-12-31",
+    "type": "technical-report",
+    "reportKind": "platform-report",
+    "url": "https://research.neoteai.com/assets/n0-foundation-report.pdf",
+    "summary": "Synchronizes vision, touch and motion across six embodiments and converts sensor signals into force fields for action prediction.",
+    "company": "NeoteAI",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://research.neoteai.com/n0-foundation/",
+      "https://research.neoteai.com/assets/n0-foundation-report.pdf",
+      "https://arxiv.org/abs/2608.29601",
+      "https://arxiv.org/html/2608.29601"
+    ]
+  },
+  {
+    "id": "industry-2607-23782",
+    "paperId": "2607-23782",
+    "title": "N0-VTLA",
+    "published": "2026-07-25",
+    "discovered": "2026-12-31",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://research.neoteai.com/assets/n0-vtla-report.pdf",
+    "summary": "Pretrains on synchronized demonstrations, predicts latent tactile tokens and uses advantage labels to learn from stored corrections and recoveries.",
+    "company": "NeoteAI",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://research.neoteai.com/n0-vtla/",
+      "https://research.neoteai.com/assets/n0-vtla-report.pdf",
+      "https://arxiv.org/abs/2607.23782",
+      "https://arxiv.org/html/2607.23782"
+    ]
+  },
+  {
+    "id": "industry-2607-23783",
+    "paperId": "2607-23783",
+    "title": "N0-TWAM",
+    "published": "2026-07-25",
+    "discovered": "2026-12-31",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://research.neoteai.com/assets/n0-twam-report.pdf",
+    "summary": "Predicts contact and vision jointly while producing actions. Predicted contact also helps decide when to advance to the next manipulation stage.",
+    "company": "NeoteAI",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://research.neoteai.com/n0-twam/",
+      "https://research.neoteai.com/assets/n0-twam-report.pdf",
+      "https://arxiv.org/abs/2607.23783",
+      "https://arxiv.org/html/2607.23783"
+    ]
+  },
+  {
     "id": "industry-2607-17977",
     "paperId": "2607-17977",
     "title": "RynnBrain 1.1",

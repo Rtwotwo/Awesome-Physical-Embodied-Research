@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "unverified": 588,
-    "released": 357,
-    "pending": 26,
-    "partial": 83,
-    "project-only": 42
+    "unverified": 625,
+    "released": 373,
+    "pending": 28,
+    "partial": 89,
+    "project-only": 41
   },
   "entries": [
     {
@@ -5373,22 +5373,26 @@
     },
     {
       "paperId": "2606-03784",
-      "status": "project-only",
-      "repository": null,
-      "implementation": null,
+      "status": "released",
+      "repository": "https://github.com/Oscar-Yang11/ERVLA",
+      "implementation": "https://github.com/Oscar-Yang11/ERVLA",
       "license": null,
       "evidence": [
         {
-          "url": "https://taoshuaiz.github.io/ERVLA/",
-          "role": "author-link"
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2606.03784"
         },
         {
-          "url": "https://github.com/Oscar-Yang11/ERVLA",
-          "role": "release-status",
-          "note": "The code target linked by the author page returned HTTP 404."
+          "role": "author-link",
+          "url": "https://github.com/Oscar-Yang11/ERVLA"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Oscar-Yang11/ERVLA/tree/main/src"
         }
       ],
-      "note": "The author site links checkpoints and a GitHub target that returned 404 during verification."
+      "note": "The author repository links the paper and provides the src implementation.",
+      "checkedAt": "2026-12-31"
     },
     {
       "paperId": "2606-02800",
@@ -20564,6 +20568,1153 @@
           "role": "release-status",
           "url": "https://github.com/robota-ai/robota",
           "note": "The authors explicitly list the Robota-PD code release as coming soon."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47752",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47752"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47935",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47935"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48877",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48877"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48582",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48582"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47702",
+      "status": "pending",
+      "implementation": null,
+      "repository": "https://github.com/NorwegianSmokedSalmon/Second-Nature",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors announce a future code release. No implementation files verified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47702"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/NorwegianSmokedSalmon/Second-Nature"
+        },
+        {
+          "role": "release-status",
+          "url": "https://github.com/NorwegianSmokedSalmon/Second-Nature",
+          "note": "The authors announce a future code release. No implementation files verified."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47757",
+      "status": "released",
+      "implementation": "https://github.com/modaxiansheng/AirDive",
+      "repository": "https://github.com/modaxiansheng/AirDive",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide airdive in the repository for AirDive.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47757"
+        },
+        {
+          "role": "project",
+          "url": "https://modaxiansheng.github.io/AirDive/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/modaxiansheng/AirDive"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/modaxiansheng/AirDive/tree/main/airdive",
+          "note": "The authors provide airdive in the repository for AirDive."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47164",
+      "status": "released",
+      "implementation": "https://github.com/worv-ai/WoRV-0",
+      "repository": "https://github.com/worv-ai/WoRV-0",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide worv0 in the repository for WoRV-0.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47164"
+        },
+        {
+          "role": "project",
+          "url": "https://worv-ai.github.io/worv-0"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/worv-ai/WoRV-0"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/worv-ai/WoRV-0/tree/main/worv0",
+          "note": "The authors provide worv0 in the repository for WoRV-0."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46910",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46910"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48731",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48731"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47970",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47970"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47997",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47997"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48092",
+      "status": "released",
+      "implementation": "https://github.com/Vincent-Leon/ThinkTime-Bench",
+      "repository": "https://github.com/Vincent-Leon/ThinkTime-Bench",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide server in the repository for ThinkTime-Bench.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48092"
+        },
+        {
+          "role": "project",
+          "url": "https://vincent-leon.github.io/ThinkTime-Bench/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Vincent-Leon/ThinkTime-Bench"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Vincent-Leon/ThinkTime-Bench/tree/main/server",
+          "note": "The authors provide server in the repository for ThinkTime-Bench."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47800",
+      "status": "released",
+      "implementation": "https://github.com/tower-benchmark/TOWER",
+      "repository": "https://github.com/tower-benchmark/TOWER",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide benchmarks in the repository for TOWER.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47800"
+        },
+        {
+          "role": "project",
+          "url": "https://tower-benchmark.com"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/tower-benchmark/TOWER"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/tower-benchmark/TOWER/tree/main/benchmarks",
+          "note": "The authors provide benchmarks in the repository for TOWER."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47170",
+      "status": "released",
+      "implementation": "https://github.com/dongdongbh/selection-regret",
+      "repository": "https://github.com/dongdongbh/selection-regret",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The repository includes the evaluator and audit scripts.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47170"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/dongdongbh/selection-regret"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/dongdongbh/selection-regret/tree/main/robojudge",
+          "note": "The repository includes the evaluator and audit scripts."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46019",
+      "status": "released",
+      "implementation": "https://github.com/Xinleilijonathan/gripper-cut-audit",
+      "repository": "https://github.com/Xinleilijonathan/gripper-cut-audit",
+      "license": "MIT",
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide gripper_cut_audit.py in the repository for Gripper Cut Audit.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46019"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Xinleilijonathan/gripper-cut-audit"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Xinleilijonathan/gripper-cut-audit/blob/main/gripper_cut_audit.py",
+          "note": "The authors provide gripper_cut_audit.py in the repository for Gripper Cut Audit."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48619",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48619"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48606",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48606"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48670",
+      "status": "pending",
+      "implementation": null,
+      "repository": "https://github.com/jobswei/ICLDuo",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors list training code, inference code and checkpoints as forthcoming.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48670"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/jobswei/ICLDuo"
+        },
+        {
+          "role": "release-status",
+          "url": "https://github.com/jobswei/ICLDuo",
+          "note": "The authors list training code, inference code and checkpoints as forthcoming."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47654",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47654"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47704",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47704"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48085",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48085"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47436",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47436"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47340",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47340"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47391",
+      "status": "released",
+      "implementation": "https://github.com/SafeAutonomousIntelligence/pain-policy",
+      "repository": "https://github.com/SafeAutonomousIntelligence/pain-policy",
+      "license": "BSD-3-Clause",
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide pain_policy in the repository for Pain Policy.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47391"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/SafeAutonomousIntelligence/pain-policy"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/SafeAutonomousIntelligence/pain-policy/tree/main/pain_policy",
+          "note": "The authors provide pain_policy in the repository for Pain Policy."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47406",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47406"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47421",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47421"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47680",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47680"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47947",
+      "status": "released",
+      "implementation": "https://github.com/Philip-Niu/OpenMotion",
+      "repository": "https://github.com/Philip-Niu/OpenMotion",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide openmotion in the repository for OpenMotion.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47947"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Philip-Niu/OpenMotion"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Philip-Niu/OpenMotion/tree/main/openmotion",
+          "note": "The authors provide openmotion in the repository for OpenMotion."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47872",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47872"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47921",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47921"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48262",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48262"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48206",
+      "status": "released",
+      "implementation": "https://github.com/ImagineerFeng/VisuoSelf",
+      "repository": "https://github.com/ImagineerFeng/VisuoSelf",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide source in the repository for VisuoSelf.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48206"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/ImagineerFeng/VisuoSelf"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/ImagineerFeng/VisuoSelf/tree/main/source",
+          "note": "The authors provide source in the repository for VisuoSelf."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48815",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48815"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46047",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46047"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46056",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46056"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-45889",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.45889"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-44265",
+      "status": "partial",
+      "implementation": "https://github.com/Gamma-Robot/Gamma-Zero",
+      "repository": "https://github.com/Gamma-Robot/Gamma-Zero",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide gamma_zero in the repository for Gamma-Zero.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.44265"
+        },
+        {
+          "role": "project",
+          "url": "https://gamma0-robotics.github.io/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Gamma-Robot/Gamma-Zero"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Gamma-Robot/Gamma-Zero/tree/main/src/gamma_zero",
+          "note": "The authors provide gamma_zero in the repository for Gamma-Zero."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-45358",
+      "status": "released",
+      "implementation": "https://github.com/mimicduo/MimicDuo",
+      "repository": "https://github.com/mimicduo/MimicDuo",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide mimicduo in the repository for MimicDuo.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.45358"
+        },
+        {
+          "role": "project",
+          "url": "https://mimicduo.github.io"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/mimicduo/MimicDuo"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/mimicduo/MimicDuo/tree/main/mimicduo",
+          "note": "The authors provide mimicduo in the repository for MimicDuo."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-45543",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.45543"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-45830",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.45830"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46225",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46225"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46275",
+      "status": "released",
+      "implementation": "https://github.com/jinzijie-bupt/Deixis",
+      "repository": "https://github.com/jinzijie-bupt/Deixis",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide deixis in the repository for Deixis.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46275"
+        },
+        {
+          "role": "project",
+          "url": "https://jinzijie-bupt.github.io/Deixis/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/jinzijie-bupt/Deixis"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/jinzijie-bupt/Deixis/tree/main/deixis",
+          "note": "The authors provide deixis in the repository for Deixis."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46840",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46840"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46953",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46953"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47051",
+      "status": "partial",
+      "implementation": "https://github.com/OpenDriveLab/SoftSkill",
+      "repository": "https://github.com/OpenDriveLab/SoftSkill",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-31",
+      "note": "The repository includes data collection and examples for the reported skills. Full policy training was not established.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47051"
+        },
+        {
+          "role": "project",
+          "url": "https://opendrivelab.com/SoftSkill"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/OpenDriveLab/SoftSkill"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/OpenDriveLab/SoftSkill/tree/main/data_collection",
+          "note": "The repository includes data collection and examples for the reported skills. Full policy training was not established."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47093",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47093"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-46000",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.46000"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-24290",
+      "status": "released",
+      "implementation": "https://github.com/jam-cc/Embodied-AD",
+      "repository": "https://github.com/jam-cc/Embodied-AD",
+      "license": "MIT",
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide roboiad in the repository for Embodied-AD.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.24290"
+        },
+        {
+          "role": "project",
+          "url": "https://jam-cc.github.io/Embodied-AD/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/jam-cc/Embodied-AD"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/jam-cc/Embodied-AD/tree/main/roboiad",
+          "note": "The authors provide roboiad in the repository for Embodied-AD."
+        }
+      ]
+    },
+    {
+      "paperId": "2603-11975",
+      "status": "released",
+      "implementation": "https://github.com/pujiayue/HomeSafe-Bench",
+      "repository": "https://github.com/pujiayue/HomeSafe-Bench",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide detector_dual_brain in the repository for HomeSafe-Bench.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2603.11975"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/pujiayue/HomeSafe-Bench"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/pujiayue/HomeSafe-Bench/tree/main/detector_dual_brain",
+          "note": "The authors provide detector_dual_brain in the repository for HomeSafe-Bench."
+        }
+      ]
+    },
+    {
+      "paperId": "2509-26536",
+      "status": "released",
+      "implementation": "https://github.com/OceanGPT/OceanGym",
+      "repository": "https://github.com/OceanGPT/OceanGym",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide decision in the repository for OceanGym.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2509.26536"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/OceanGPT/OceanGym"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/OceanGPT/OceanGym/tree/main/decision",
+          "note": "The authors provide decision in the repository for OceanGym."
+        }
+      ]
+    },
+    {
+      "paperId": "2607-28391",
+      "status": "released",
+      "implementation": "https://github.com/tsinghua-fib-lab/TacWAM",
+      "repository": "https://github.com/tsinghua-fib-lab/TacWAM",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide tacwam in the repository for TacWAM.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2607.28391"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/tsinghua-fib-lab/TacWAM"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/tsinghua-fib-lab/TacWAM/tree/main/src/tacwam",
+          "note": "The authors provide tacwam in the repository for TacWAM."
+        }
+      ]
+    },
+    {
+      "paperId": "2608-01102",
+      "status": "partial",
+      "implementation": "https://github.com/mrJiangjm/caat-code",
+      "repository": "https://github.com/mrJiangjm/caat-code",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The authors provide backbone_models in the repository for CAAT.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2608.01102"
+        },
+        {
+          "role": "project",
+          "url": "https://mrjiangjm.github.io/caat/"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/mrJiangjm/caat-code"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/mrJiangjm/caat-code/tree/main/backbone_models",
+          "note": "The authors provide backbone_models in the repository for CAAT."
+        }
+      ]
+    },
+    {
+      "paperId": "2611-00193",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.00193"
+        }
+      ]
+    },
+    {
+      "paperId": "2608-29601",
+      "status": "partial",
+      "implementation": "https://github.com/neoteai/N0-Foundation",
+      "repository": "https://github.com/neoteai/N0-Foundation",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The official repository releases neoforce and supporting tools. The full data and pretraining pipeline were not verified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2608.29601"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/neoteai/N0-Foundation"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/neoteai/N0-Foundation/tree/main/neoforce",
+          "note": "The official repository releases neoforce and supporting tools. The full data and pretraining pipeline were not verified."
+        }
+      ]
+    },
+    {
+      "paperId": "2607-23782",
+      "status": "partial",
+      "implementation": "https://github.com/neoteai/N0-VTLA",
+      "repository": "https://github.com/neoteai/N0-VTLA",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The official repository releases n0vtla and supporting tools. The full data and pretraining pipeline were not verified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2607.23782"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/neoteai/N0-VTLA"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/neoteai/N0-VTLA/tree/main/n0vtla",
+          "note": "The official repository releases n0vtla and supporting tools. The full data and pretraining pipeline were not verified."
+        }
+      ]
+    },
+    {
+      "paperId": "2607-23783",
+      "status": "partial",
+      "implementation": "https://github.com/neoteai/N0-TWAM",
+      "repository": "https://github.com/neoteai/N0-TWAM",
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "The official repository releases n0_twam and supporting tools. The full data and pretraining pipeline were not verified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2607.23783"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/neoteai/N0-TWAM"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/neoteai/N0-TWAM/tree/main/n0_twam",
+          "note": "The official repository releases n0_twam and supporting tools. The full data and pretraining pipeline were not verified."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48252",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48252"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48217",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48217"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-48312",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.48312"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-47917",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-31",
+      "note": "No exact public implementation verified in the reviewed primary sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.47917"
         }
       ]
     }

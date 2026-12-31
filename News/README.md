@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-30**. **78** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-31**. **81** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -80,6 +80,9 @@ Coverage: **2026-01-01—2026-12-30**. **78** complete company technical reports
 | Date | Company | Technical report | Technical focus |
 |---|---|---|---|
 | 2026-07-29 (report release) | Google DeepMind | [Gemini Robotics 2 Safety](https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf) | Evaluates whether embodied reasoning agents reject unsafe requests, trigger protective stops, recognize tasks beyond their capabilities, and ask humans for clarification. |
+| 2026-07-25 (report release) | NeoteAI | [N0-Foundation](https://research.neoteai.com/assets/n0-foundation-report.pdf) | Synchronizes vision, touch and motion across six embodiments and converts sensor signals into force fields for action prediction. |
+| 2026-07-25 (report release) | NeoteAI | [N0-VTLA](https://research.neoteai.com/assets/n0-vtla-report.pdf) | Pretrains on synchronized demonstrations, predicts latent tactile tokens and uses advantage labels to learn from stored corrections and recoveries. |
+| 2026-07-25 (report release) | NeoteAI | [N0-TWAM](https://research.neoteai.com/assets/n0-twam-report.pdf) | Predicts contact and vision jointly while producing actions. Predicted contact also helps decide when to advance to the next manipulation stage. |
 | 2026-07-20 | Alibaba DAMO | [RynnBrain 1.1](https://arxiv.org/pdf/2607.17977) | Adds contact-point prediction, 3D grounding, and cross-embodiment action masks to connect embodied understanding with executable actions. |
 | 2026-07-16 | Xiaomi | [Xiaomi-Robotics-1](https://arxiv.org/pdf/2607.15330) | Scales real-robot trajectories beyond 100,000 hours to study how data growth affects VLA policy performance and generalization. |
 | 2026-07-14 | Tencent | [Hy-Embodied-VLM 1.0](https://arxiv.org/pdf/2607.12894) | Organizes embodied reasoning around state understanding, action transitions, and sequential decisions for physical-world agents. |
@@ -148,6 +151,7 @@ Report links lead to primary documents; official release evidence and inclusion 
 
 ## Maintenance audit
 
+- [2026-12-31](2026-12-31.md)
 - [2026-12-30](2026-12-30.md)
 - [2026-12-29](2026-12-29.md)
 - [2026-12-28](2026-12-28.md)

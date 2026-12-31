@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "coverage": {
     "robodojo-sim": 100,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 368,
-    "benchmark-resources": 160,
+    "libero-primary-tables": 404,
+    "benchmark-resources": 171,
     "unresolved-model-reports": 39
   },
   "knownIssues": [
@@ -210,7 +210,7 @@
       "benchmark": "robodojo",
       "model": "PhysicalRSI",
       "relation": "unresolved",
-      "reason": "The institutional page reports an October leaderboard edition. The XPolicyLab adapter still leaves the paper unspecified and its original repository link returned 404."
+      "reason": "The project discusses the October evaluation. The adapter leaves the paper unspecified, and a current code release alone cannot identify the exact run."
     },
     {
       "benchmark": "robodojo",
@@ -614,7 +614,7 @@
       "benchmark": "robodojo",
       "model": "Galbot-RUA",
       "relation": "unresolved",
-      "reason": "The official Agent track reports 96.73 progress and 95.65% success without Open. No primary report or public adapter was verified for this exact entry.",
+      "reason": "The adapter and research blog describe the agent. No formal paper identifying the exact leaderboard version was verified.",
       "sources": [
         "https://robodojo-benchmark.com/data/leaderboard.generated.json",
         "https://robodojo-benchmark.com/leaderboard?bench=sim",
@@ -641,9 +641,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-30",
-    "robodojo": "December 29 snapshot. Four new simulation entries and an updated WALL-OSS-1.0-lite result. All 14 hardware entries match. The ActBridge and EffectWAM submissions identify their runs.",
-    "robotwin": "All 39 official entries and task definitions match. RUA-R1 version 2 measures a separate randomized test.",
-    "libero": "Checked paired replanning, selective reuse, perturbations, camera contamination, key events and frozen controller trials. The RUA-R1 revision changes the perturbation score. Community-only claims remain provisional."
+    "checkedAt": "2026-12-31",
+    "robodojo": "All 100 simulation and 14 hardware entries match. Galbot-RUA now has a public adapter. PhysicalRSI links its implementation. Neither establishes an exact benchmark paper.",
+    "robotwin": "All 39 entries match. ReCAST-WAM, TideWAM, ED-WAM and AirDive use different training or evaluation conditions and are separate from official ranks.",
+    "libero": "Checked suite selection, trial counts, goal edits, training and bandwidth conditions against original tables. Community-only claims still require primary evidence."
   }
 }
