@@ -5,7 +5,7 @@ const [papers,news,rows,registry,audit] = await Promise.all(['papers','industry-
 const byId = new Map(papers.map(p=>[p.id,p]));
 const esc = value => String(value ?? '—').replaceAll('|','\\|').replaceAll('\n',' ');
 const link = (label,url) => `[${esc(label)}](${url})`;
-let timeline = '# Industry Research News · 2026\n\n';
+let timeline = '# Industry Research News\n\n';
 timeline += `Coverage: **${news.coverageStart}—${news.coverageEnd}**. **${news.entries.length}** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.\n\n`;
 timeline += '[Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)\n\n';
 for (const month of [...new Set(news.entries.map(x=>x.date.slice(0,7)))].sort().reverse()) {

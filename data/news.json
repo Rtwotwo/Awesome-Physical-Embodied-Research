@@ -1,5 +1,64 @@
 [
   {
+    "id": "industry-2612-49170",
+    "paperId": "2612-49170",
+    "title": "Neso-Flash",
+    "published": "2026-12-31",
+    "discovered": "2027-01-01",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://raw.githubusercontent.com/molinx-ai/Neso/neso-flash/assets/Neso_Flash.pdf",
+    "summary": "Uses one model as a subtask planner and a feedback controller. The controller adjusts motion from fresh camera views and returns an outcome before replanning.",
+    "company": "MolinX",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://github.com/molinx-ai/Neso/tree/neso-flash",
+      "https://raw.githubusercontent.com/molinx-ai/Neso/neso-flash/assets/Neso_Flash.pdf",
+      "https://arxiv.org/abs/2612.49170",
+      "https://arxiv.org/html/2612.49170",
+      "https://github.com/molinx-ai/Neso"
+    ]
+  },
+  {
+    "id": "industry-2612-50262",
+    "paperId": "2612-50262",
+    "title": "ZYT-MoBoT-0.5",
+    "published": "2026-12-31",
+    "discovered": "2027-01-01",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/pdf/2612.50262",
+    "summary": "Combines a mobility agent that reasons about space while moving with an optional general-purpose planner for route decomposition and verification.",
+    "company": "ZYT",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://zyt-aim.github.io/ZYT-MoBoT-0.5/",
+      "https://arxiv.org/pdf/2612.50262",
+      "https://arxiv.org/abs/2612.50262",
+      "https://arxiv.org/html/2612.50262"
+    ]
+  },
+  {
+    "id": "industry-2612-49308",
+    "paperId": "2612-49308",
+    "title": "OpenLAM",
+    "published": "2026-12-30",
+    "discovered": "2027-01-01",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf",
+    "summary": "Encodes a pair of video frames into seven latent action vectors and uses them to supervise motion generation and robot policies without command labels for pretraining.",
+    "company": "Primotion",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://github.com/primotion-ai/OpenLAM",
+      "https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf",
+      "https://arxiv.org/abs/2612.49308",
+      "https://arxiv.org/pdf/2612.49308",
+      "https://primotion-ai.github.io/OpenLAM/"
+    ]
+  },
+  {
     "id": "industry-2612-44337",
     "paperId": "2612-44337",
     "title": "DM1-Flash",
@@ -35,6 +94,25 @@
       "https://www.genmo.ai/blog/mochi2/mochi2.pdf",
       "https://arxiv.org/abs/2612.44398",
       "https://arxiv.org/html/2612.44398"
+    ]
+  },
+  {
+    "id": "industry-2612-44790",
+    "paperId": "2612-44790",
+    "title": "HERON-E0",
+    "published": "2026-12-28",
+    "discovered": "2027-01-01",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/pdf/2612.44790",
+    "summary": "Maps human and robot trajectories onto a common skeleton to pretrain a motion policy between task reasoning and low-level tracking.",
+    "company": "Noetix Robotics",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://github.com/Noetix-Robotics/HERON-E0",
+      "https://arxiv.org/pdf/2612.44790",
+      "https://arxiv.org/abs/2612.44790",
+      "https://arxiv.org/html/2612.44790"
     ]
   },
   {
@@ -475,6 +553,26 @@
       "https://github.com/HorizonRobotics/HoloMotion",
       "https://arxiv.org/html/2611.39976v2",
       "https://arxiv.org/abs/2611.39976"
+    ]
+  },
+  {
+    "id": "industry-2612-02557",
+    "paperId": "2612-02557",
+    "title": "Neso",
+    "published": "2026-11-30",
+    "discovered": "2027-01-01",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/pdf/2612.02557",
+    "summary": "Trains a language model to use a robot through reinforcement learning on executable manipulation tasks and evaluates transfer to unseen scenarios.",
+    "company": "MolinX",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://github.com/molinx-ai/Neso",
+      "https://arxiv.org/pdf/2612.02557",
+      "https://arxiv.org/abs/2612.02557",
+      "https://arxiv.org/html/2612.02557",
+      "https://molinx.com/research/neso/"
     ]
   },
   {

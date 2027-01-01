@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "coverage": {
     "robodojo-sim": 100,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 404,
-    "benchmark-resources": 171,
+    "libero-primary-tables": 438,
+    "benchmark-resources": 181,
     "unresolved-model-reports": 39
   },
   "knownIssues": [
@@ -216,7 +216,7 @@
       "benchmark": "robodojo",
       "model": "Simate-beta",
       "relation": "unresolved",
-      "reason": "The official adapter README does not provide a paper."
+      "reason": "The adapter pins a training revision and supplies deployment instructions. It explicitly lists no paper or arXiv identifier."
     },
     {
       "benchmark": "robodojo",
@@ -631,7 +631,7 @@
       "benchmark": "robodojo",
       "model": "XIAOYU-AtomWAM",
       "relation": "unresolved",
-      "reason": "The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint."
+      "reason": "The Runwu adapter still marks its paper and arXiv identifier as pending. Its name alone cannot identify the XIAOYU submission or establish an exact paper."
     },
     {
       "benchmark": "robodojo",
@@ -641,9 +641,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-31",
-    "robodojo": "All 100 simulation and 14 hardware entries match. Galbot-RUA now has a public adapter. PhysicalRSI links its implementation. Neither establishes an exact benchmark paper.",
-    "robotwin": "All 39 entries match. ReCAST-WAM, TideWAM, ED-WAM and AirDive use different training or evaluation conditions and are separate from official ranks.",
-    "libero": "Checked suite selection, trial counts, goal edits, training and bandwidth conditions against original tables. Community-only claims still require primary evidence."
+    "checkedAt": "2027-01-01",
+    "robodojo": "All 100 simulation and 14 hardware rows match the published data. The Runwu adapter lists its report as forthcoming. EffectWAM has a pinned Large checkpoint. Neso and VLMotion results have separate paper protocols.",
+    "robotwin": "All 39 official entries match. InternW0, KineBridge-WAM and VLMotion results retain the original training splits, sensor configurations or test subset.",
+    "libero": "Rechecked the primary LIBERO project and individual model tables. Split four-suite, subset, camera, initialization, perturbation and Long protocols. GR00T N1.6 and 3DWMT-ABC remain provisional."
   }
 }

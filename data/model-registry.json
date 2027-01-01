@@ -127,7 +127,7 @@
       "https://mmlab.hk/research/PhysicalRSI",
       "https://github.com/PhysicalRSI/PhysicalRSI"
     ],
-    "verifiedAt": "2026-12-31"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "robodojo:Awomo-0.5",
@@ -162,15 +162,16 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The official adapter README does not provide a paper.",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": "The adapter pins a training revision and supplies deployment instructions. It explicitly lists no paper or arXiv identifier.",
+    "method": "Uses a memory policy with native training and self-contained joint-space inference on the ARX X5.",
+    "limits": "The adapter pins a training revision and supplies deployment instructions. It explicitly lists no paper or arXiv identifier.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Simate_beta/README.md",
-      "https://github.com/SIPAILab/simate-beta"
+      "https://github.com/SIPAILab/simate-beta",
+      "https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Simate_beta"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "robodojo:Rex-M1 Preview",
@@ -2799,7 +2800,7 @@
       "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md",
       "https://huggingface.co/nvidia/GR00T-N1.6-3B"
     ],
-    "verifiedAt": "2026-12-28"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "libero:thinkact",
@@ -2870,7 +2871,7 @@
       "https://vlaleaderboard.com/benchmark/libero",
       "https://github.com/solofang/3DWMT"
     ],
-    "verifiedAt": "2026-12-28"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "libero:rotvla",
@@ -3661,7 +3662,7 @@
       "https://linhxkkkk.github.io/galbot-rua-blog/",
       "https://robodojo-benchmark.com/assets/index-DjXTle01.js"
     ],
-    "verifiedAt": "2026-12-31"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "robodojo:EffectWAM-Preview",
@@ -3682,9 +3683,11 @@
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
       "https://github.com/haocui1715/xx-wam-mem-0.5-preview",
-      "https://arxiv.org/html/2611.32053"
+      "https://arxiv.org/html/2611.32053",
+      "https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/XX_WAM_MEM",
+      "https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/6791123ac4ba235b2340b3918ff0aed35a69cec7/weights/robodojo_release_20K_44nodes_261123_s020000"
     ],
-    "verifiedAt": "2026-12-30"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "robodojo:HWM-0",
@@ -3720,15 +3723,17 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint.",
-    "method": "The official site classifies this as a world action model.",
-    "limits": "The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint.",
+    "unresolvedReason": "The Runwu adapter still marks its paper and arXiv identifier as pending. Its name alone cannot identify the XIAOYU submission or establish an exact paper.",
+    "method": "The board identifies a world action model. The Runwu adapter provides joint control for the ARX X5.",
+    "limits": "The Runwu adapter still marks its paper and arXiv identifier as pending. Its name alone cannot identify the XIAOYU submission or establish an exact paper.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
-      "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js"
+      "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
+      "https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Runwu_AtomWAM",
+      "https://github.com/saltedfisssh/Runwu-AtomWAM"
     ],
-    "verifiedAt": "2026-12-30"
+    "verifiedAt": "2027-01-01"
   },
   {
     "id": "robodojo:GigaBrain-Harness",

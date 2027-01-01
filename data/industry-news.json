@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-31",
-  "verifiedAt": "2026-12-31",
+  "coverageEnd": "2027-01-01",
+  "verifiedAt": "2027-01-01",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -23,10 +23,13 @@
     "Meituan",
     "Meta",
     "Microsoft",
+    "MolinX",
     "NeoteAI",
+    "Noetix Robotics",
     "NVIDIA",
     "NVIDIA (academic collaboration)",
     "Physical Intelligence",
+    "Primotion",
     "RoboScience",
     "Runway",
     "StellarEdge AI",
@@ -34,9 +37,117 @@
     "Tencent",
     "Tencent Robotics X (collaboration)",
     "Xiaomi",
-    "XPeng Robotics"
+    "XPeng Robotics",
+    "ZYT"
   ],
   "entries": [
+    {
+      "paperId": "2612-49170",
+      "date": "2026-12-31",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "firstSubmission": "2026-12-30",
+      "companies": [
+        "MolinX"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Uses one model as a subtask planner and a feedback controller. The controller adjusts motion from fresh camera views and returns an outcome before replanning.",
+      "companyEvidence": "The company release log and the dedicated branch both link the dated 19-page MolinX Team technical report. It details training, execution and measured transfer.",
+      "sources": [
+        "https://github.com/molinx-ai/Neso/tree/neso-flash",
+        "https://raw.githubusercontent.com/molinx-ai/Neso/neso-flash/assets/Neso_Flash.pdf",
+        "https://arxiv.org/abs/2612.49170",
+        "https://arxiv.org/html/2612.49170",
+        "https://github.com/molinx-ai/Neso"
+      ],
+      "verifiedAt": "2027-01-01",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/molinx-ai/Neso/tree/neso-flash",
+        "documentUrl": "https://raw.githubusercontent.com/molinx-ai/Neso/neso-flash/assets/Neso_Flash.pdf",
+        "sections": [
+          "Planner and actor roles",
+          "Hierarchical reinforcement learning",
+          "Table 1, paired tasks and suite variants",
+          "Throughput study"
+        ],
+        "scope": "Across 160 LIBERO episodes the authors report 4.17 times the action throughput of Neso-27B. Table 1 reports 75% and 0% success on two distinct RoboDojo tasks.",
+        "checkedAt": "2027-01-01",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2027-01-01"
+    },
+    {
+      "paperId": "2612-50262",
+      "date": "2026-12-31",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-31",
+      "companies": [
+        "ZYT"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Combines a mobility agent that reasons about space while moving with an optional general-purpose planner for route decomposition and verification.",
+      "companyEvidence": "ZYT identifies the document as its MoBoT-0.5 technical report in the official project metadata. The 30-page ZYT AI Team manuscript links this site and details the training process, runtime system and experiments.",
+      "sources": [
+        "https://zyt-aim.github.io/ZYT-MoBoT-0.5/",
+        "https://arxiv.org/pdf/2612.50262",
+        "https://arxiv.org/abs/2612.50262",
+        "https://arxiv.org/html/2612.50262"
+      ],
+      "verifiedAt": "2027-01-01",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://zyt-aim.github.io/ZYT-MoBoT-0.5/",
+        "documentUrl": "https://arxiv.org/pdf/2612.50262",
+        "sections": [
+          "System architecture and planning",
+          "Table 1, spatial data",
+          "Table 2, navigation",
+          "Table 3, spatial reasoning"
+        ],
+        "scope": "Table 2 reports 80.2% on R2R and 87.5% on RxR for Flash. Lite has separate scores and costs. The timeline uses the initial submission date.",
+        "checkedAt": "2027-01-01",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2027-01-01"
+    },
+    {
+      "paperId": "2612-49308",
+      "date": "2026-12-30",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "firstSubmission": "2026-12-30",
+      "companies": [
+        "Primotion"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Encodes a pair of video frames into seven latent action vectors and uses them to supervise motion generation and robot policies without command labels for pretraining.",
+      "companyEvidence": "Primotion publishes a dated 57-page technical report and the corresponding training and evaluation code. The contribution section identifies Primotion as the lead affiliation.",
+      "sources": [
+        "https://github.com/primotion-ai/OpenLAM",
+        "https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf",
+        "https://arxiv.org/abs/2612.49308",
+        "https://arxiv.org/pdf/2612.49308",
+        "https://primotion-ai.github.io/OpenLAM/"
+      ],
+      "verifiedAt": "2027-01-01",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/primotion-ai/OpenLAM",
+        "documentUrl": "https://primotion-ai.github.io/OpenLAM/OpenLAM.pdf",
+        "sections": [
+          "Section 2, data construction",
+          "Section 5, representation learning and downstream tests",
+          "Tables 11 and 12, LIBERO",
+          "Section 8, author affiliations"
+        ],
+        "scope": "The study pretrains on 72 million frame pairs and evaluates latent action retrieval, video generation, simulated control and robot transfer.",
+        "checkedAt": "2027-01-01",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2027-01-01"
+    },
     {
       "paperId": "2612-44337",
       "date": "2026-12-28",
@@ -55,7 +166,7 @@
         "https://arxiv.org/abs/2612.44337",
         "https://arxiv.org/html/2612.44337"
       ],
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2027-01-01",
       "reportEvidence": {
         "kind": "model-report",
         "officialUrl": "https://github.com/dexmal/opendm",
@@ -90,7 +201,7 @@
         "https://arxiv.org/abs/2612.44398",
         "https://arxiv.org/html/2612.44398"
       ],
-      "verifiedAt": "2026-12-30",
+      "verifiedAt": "2027-01-01",
       "reportEvidence": {
         "kind": "model-report",
         "officialUrl": "https://www.genmo.ai/blog/mochi2",
@@ -106,6 +217,41 @@
         "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
       },
       "discoveredAt": "2026-12-30"
+    },
+    {
+      "paperId": "2612-44790",
+      "date": "2026-12-28",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-28",
+      "companies": [
+        "Noetix Robotics"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Maps human and robot trajectories onto a common skeleton to pretrain a motion policy between task reasoning and low-level tracking.",
+      "companyEvidence": "The Noetix Robotics release checklist marks the Scalabot technical report as published and links this exact manuscript separately from the blog. It includes the data pipeline, training and controlled evaluations.",
+      "sources": [
+        "https://github.com/Noetix-Robotics/HERON-E0",
+        "https://arxiv.org/pdf/2612.44790",
+        "https://arxiv.org/abs/2612.44790",
+        "https://arxiv.org/html/2612.44790"
+      ],
+      "verifiedAt": "2027-01-01",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/Noetix-Robotics/HERON-E0",
+        "documentUrl": "https://arxiv.org/pdf/2612.44790",
+        "sections": [
+          "Unified motion pretraining",
+          "Table 1, motion data",
+          "Table 2, mixture comparison",
+          "Table 3, RoboCasa-GR1"
+        ],
+        "scope": "Motion transfer and policy adaptation are tested under alternative pretraining mixtures and fine-tuning scopes. The implementation and checkpoint releases remain pending.",
+        "checkedAt": "2027-01-01",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2027-01-01"
     },
     {
       "paperId": "2612-41881",
@@ -906,6 +1052,42 @@
         "checkedAt": "2026-12-11",
         "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
       }
+    },
+    {
+      "paperId": "2612-02557",
+      "date": "2026-11-30",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "firstSubmission": "2026-12-01",
+      "companies": [
+        "MolinX"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Trains a language model to use a robot through reinforcement learning on executable manipulation tasks and evaluates transfer to unseen scenarios.",
+      "companyEvidence": "MolinX dates the Neso release to November 30 and explicitly links the 37-page team technical report. It documents the tool interface, learning procedure and evaluation.",
+      "sources": [
+        "https://github.com/molinx-ai/Neso",
+        "https://arxiv.org/pdf/2612.02557",
+        "https://arxiv.org/abs/2612.02557",
+        "https://arxiv.org/html/2612.02557",
+        "https://molinx.com/research/neso/"
+      ],
+      "verifiedAt": "2027-01-01",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/molinx-ai/Neso",
+        "documentUrl": "https://arxiv.org/pdf/2612.02557",
+        "sections": [
+          "Reinforcement learning pipeline",
+          "Table 1, LIBERO",
+          "Table 2, RoboDojo subsets",
+          "Table 3, physical trials"
+        ],
+        "scope": "The 4B and 27B models use executable tools. Three simulated dual-arm tasks, geometric assistance and real hardware are reported separately.",
+        "checkedAt": "2027-01-01",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      },
+      "discoveredAt": "2027-01-01"
     },
     {
       "paperId": "2611-37948",
@@ -9176,12 +9358,975 @@
       "name": "Xiaomi-Robotics-2",
       "paper": null,
       "project": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
-      "reason": "The December 30 research page labels the report as coming soon. The linked GitHub repository currently contains a license and README. Recheck for a complete report.",
+      "reason": "On January 1 the December 30 project page still marked the report as coming soon. The GitHub file listing contains a README and license only.",
       "sources": [
         "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
         "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
       ],
-      "checkedAt": "2026-12-31"
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Ora",
+      "paper": "https://arxiv.org/abs/2612.49210",
+      "project": "https://ora-omni.github.io",
+      "reason": "The Amazon FAR repository and project page identify the implementation but mark the technical report as forthcoming. Keep the arXiv research paper in the catalog.",
+      "sources": [
+        "https://arxiv.org/html/2612.49210",
+        "https://arxiv.org/abs/2612.49210",
+        "https://ora-omni.github.io",
+        "https://github.com/amazon-far/Ora"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "AnthroVLA",
+      "paper": "https://arxiv.org/abs/2612.49157",
+      "project": "https://galaxygeneralrobotics.github.io/anthrovla/",
+      "reason": "The Galbot collaboration reports hardware experiments. Its project page did not establish a formal corporate report release.",
+      "sources": [
+        "https://arxiv.org/html/2612.49157",
+        "https://arxiv.org/abs/2612.49157",
+        "https://galaxygeneralrobotics.github.io/anthrovla/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "QMimic",
+      "paper": "https://arxiv.org/abs/2612.49114",
+      "project": "https://thomasbi.me/qmimic",
+      "reason": "The paper describes a control study. No separate formal company report release was established for QMimic.",
+      "sources": [
+        "https://arxiv.org/html/2612.49114",
+        "https://arxiv.org/abs/2612.49114",
+        "https://thomasbi.me/qmimic"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "A2G",
+      "paper": "https://arxiv.org/abs/2612.49133",
+      "project": "https://Liwei-Zhu.github.io/A2G/",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for A2G.",
+      "sources": [
+        "https://arxiv.org/html/2612.49133",
+        "https://arxiv.org/abs/2612.49133",
+        "https://Liwei-Zhu.github.io/A2G/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Interject",
+      "paper": "https://arxiv.org/abs/2612.48327",
+      "project": "https://modaxiansheng.github.io/Interject-Project/",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for Interject.",
+      "sources": [
+        "https://arxiv.org/html/2612.48327",
+        "https://arxiv.org/abs/2612.48327",
+        "https://modaxiansheng.github.io/Interject-Project/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "ActMirror",
+      "paper": "https://arxiv.org/abs/2612.48047",
+      "project": "https://bear-ty.github.io/ActMirror_page/",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for ActMirror.",
+      "sources": [
+        "https://arxiv.org/html/2612.48047",
+        "https://arxiv.org/abs/2612.48047",
+        "https://bear-ty.github.io/ActMirror_page/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "VLMotion",
+      "paper": "https://arxiv.org/abs/2612.44968",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for VLMotion.",
+      "sources": [
+        "https://arxiv.org/html/2612.44968",
+        "https://arxiv.org/abs/2612.44968"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "S²Ctrl",
+      "paper": "https://arxiv.org/abs/2612.45130",
+      "project": "https://chujie-wang.github.io/S2Ctrl/",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for S²Ctrl.",
+      "sources": [
+        "https://arxiv.org/html/2612.45130",
+        "https://arxiv.org/abs/2612.45130",
+        "https://chujie-wang.github.io/S2Ctrl/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "PiVLA",
+      "paper": "https://arxiv.org/abs/2612.49205",
+      "project": "https://pivla-robot.github.io/",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for PiVLA.",
+      "sources": [
+        "https://arxiv.org/html/2612.49205",
+        "https://arxiv.org/abs/2612.49205",
+        "https://pivla-robot.github.io/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "AuthActBench",
+      "paper": "https://arxiv.org/abs/2612.49213",
+      "project": null,
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for AuthActBench.",
+      "sources": [
+        "https://arxiv.org/html/2612.49213",
+        "https://arxiv.org/abs/2612.49213"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "ASTER",
+      "paper": "https://arxiv.org/abs/2612.49319",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for ASTER.",
+      "sources": [
+        "https://arxiv.org/html/2612.49319",
+        "https://arxiv.org/abs/2612.49319"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "RecoverScope",
+      "paper": "https://arxiv.org/abs/2612.49571",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for RecoverScope.",
+      "sources": [
+        "https://arxiv.org/html/2612.49571",
+        "https://arxiv.org/abs/2612.49571"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "DexFacet",
+      "paper": "https://arxiv.org/abs/2612.49599",
+      "project": "https://aus.bot/research/dexfacet/",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for DexFacet.",
+      "sources": [
+        "https://arxiv.org/html/2612.49599",
+        "https://arxiv.org/abs/2612.49599",
+        "https://aus.bot/research/dexfacet/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Budget-adaptive deployment",
+      "paper": "https://arxiv.org/abs/2612.49644",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for Budget-adaptive deployment.",
+      "sources": [
+        "https://arxiv.org/html/2612.49644",
+        "https://arxiv.org/abs/2612.49644"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "RoGE",
+      "paper": "https://arxiv.org/abs/2612.49708",
+      "project": null,
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for RoGE.",
+      "sources": [
+        "https://arxiv.org/html/2612.49708",
+        "https://arxiv.org/abs/2612.49708"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "DexGenTransfer",
+      "paper": "https://arxiv.org/abs/2612.49752",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for DexGenTransfer.",
+      "sources": [
+        "https://arxiv.org/html/2612.49752",
+        "https://arxiv.org/abs/2612.49752"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "TermiAgent-RSI",
+      "paper": "https://arxiv.org/abs/2612.49828",
+      "project": null,
+      "reason": "The research manuscript describes an agent within GCWM 1.5. A complete organizational report release for this exact agent was not established.",
+      "sources": [
+        "https://arxiv.org/html/2612.49828",
+        "https://arxiv.org/abs/2612.49828"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Simulation practice",
+      "paper": "https://arxiv.org/abs/2612.49850",
+      "project": null,
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for Simulation practice.",
+      "sources": [
+        "https://arxiv.org/html/2612.49850",
+        "https://arxiv.org/abs/2612.49850"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Midmotion",
+      "paper": "https://arxiv.org/abs/2612.49881",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for Midmotion.",
+      "sources": [
+        "https://arxiv.org/html/2612.49881",
+        "https://arxiv.org/abs/2612.49881"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Auto-Adapter",
+      "paper": "https://arxiv.org/abs/2612.49914",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for Auto-Adapter.",
+      "sources": [
+        "https://arxiv.org/html/2612.49914",
+        "https://arxiv.org/abs/2612.49914"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Consequence-grounded actions",
+      "paper": "https://arxiv.org/abs/2612.49918",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for Consequence-grounded actions.",
+      "sources": [
+        "https://arxiv.org/html/2612.49918",
+        "https://arxiv.org/abs/2612.49918"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "InsertHarness",
+      "paper": "https://arxiv.org/abs/2612.49932",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for InsertHarness.",
+      "sources": [
+        "https://arxiv.org/html/2612.49932",
+        "https://arxiv.org/abs/2612.49932"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "KineBridge-WAM",
+      "paper": "https://arxiv.org/abs/2612.49933",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for KineBridge-WAM.",
+      "sources": [
+        "https://arxiv.org/html/2612.49933",
+        "https://arxiv.org/abs/2612.49933"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "DOTS",
+      "paper": "https://arxiv.org/abs/2612.49972",
+      "project": "https://dots-humanoid.pages.dev/",
+      "reason": "The paper describes a control study. No separate formal company report release was established for DOTS.",
+      "sources": [
+        "https://arxiv.org/html/2612.49972",
+        "https://arxiv.org/abs/2612.49972",
+        "https://dots-humanoid.pages.dev/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "OnCue",
+      "paper": "https://arxiv.org/abs/2612.49986",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for OnCue.",
+      "sources": [
+        "https://arxiv.org/html/2612.49986",
+        "https://arxiv.org/abs/2612.49986"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "MemoWrist",
+      "paper": "https://arxiv.org/abs/2612.49995",
+      "project": "https://memowrist.github.io",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for MemoWrist.",
+      "sources": [
+        "https://arxiv.org/html/2612.49995",
+        "https://arxiv.org/abs/2612.49995",
+        "https://memowrist.github.io"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "StickRUA",
+      "paper": "https://arxiv.org/abs/2612.50021",
+      "project": "https://stickrua.github.io",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for StickRUA.",
+      "sources": [
+        "https://arxiv.org/html/2612.50021",
+        "https://arxiv.org/abs/2612.50021",
+        "https://stickrua.github.io"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "OccluAfford",
+      "paper": "https://arxiv.org/abs/2612.50029",
+      "project": "https://occluafford.github.io",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for OccluAfford.",
+      "sources": [
+        "https://arxiv.org/html/2612.50029",
+        "https://arxiv.org/abs/2612.50029",
+        "https://occluafford.github.io"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "ConCap",
+      "paper": "https://arxiv.org/abs/2612.50045",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for ConCap.",
+      "sources": [
+        "https://arxiv.org/html/2612.50045",
+        "https://arxiv.org/abs/2612.50045"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "RoboLesson",
+      "paper": "https://arxiv.org/abs/2612.50057",
+      "project": null,
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for RoboLesson.",
+      "sources": [
+        "https://arxiv.org/html/2612.50057",
+        "https://arxiv.org/abs/2612.50057"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "DexTactile-Harness",
+      "paper": "https://arxiv.org/abs/2612.50100",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for DexTactile-Harness.",
+      "sources": [
+        "https://arxiv.org/html/2612.50100",
+        "https://arxiv.org/abs/2612.50100"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "EchoLoco",
+      "paper": "https://arxiv.org/abs/2612.50194",
+      "project": null,
+      "reason": "The paper describes a control study. No separate formal company report release was established for EchoLoco.",
+      "sources": [
+        "https://arxiv.org/html/2612.50194",
+        "https://arxiv.org/abs/2612.50194"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Conditional motion families",
+      "paper": "https://arxiv.org/abs/2612.50214",
+      "project": null,
+      "reason": "The paper describes a control study. No separate formal company report release was established for Conditional motion families.",
+      "sources": [
+        "https://arxiv.org/html/2612.50214",
+        "https://arxiv.org/abs/2612.50214"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "KalmanAgent",
+      "paper": "https://arxiv.org/abs/2612.50234",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for KalmanAgent.",
+      "sources": [
+        "https://arxiv.org/html/2612.50234",
+        "https://arxiv.org/abs/2612.50234"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "ARMS",
+      "paper": "https://arxiv.org/abs/2612.50263",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for ARMS.",
+      "sources": [
+        "https://arxiv.org/html/2612.50263",
+        "https://arxiv.org/abs/2612.50263"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "DUO",
+      "paper": "https://arxiv.org/abs/2612.50302",
+      "project": "https://duo-gripper.github.io",
+      "reason": "The paper describes a control study. No separate formal company report release was established for DUO.",
+      "sources": [
+        "https://arxiv.org/html/2612.50302",
+        "https://arxiv.org/abs/2612.50302",
+        "https://duo-gripper.github.io"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Robometrics",
+      "paper": "https://arxiv.org/abs/2612.50307",
+      "project": null,
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for Robometrics.",
+      "sources": [
+        "https://arxiv.org/html/2612.50307",
+        "https://arxiv.org/abs/2612.50307"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "L²WAM",
+      "paper": "https://arxiv.org/abs/2612.50474",
+      "project": "https://llwam.github.io",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for L²WAM.",
+      "sources": [
+        "https://arxiv.org/html/2612.50474",
+        "https://arxiv.org/abs/2612.50474",
+        "https://llwam.github.io"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Touch selection",
+      "paper": "https://arxiv.org/abs/2612.50477",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for Touch selection.",
+      "sources": [
+        "https://arxiv.org/html/2612.50477",
+        "https://arxiv.org/abs/2612.50477"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "FlowTether",
+      "paper": "https://arxiv.org/abs/2612.50536",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for FlowTether.",
+      "sources": [
+        "https://arxiv.org/html/2612.50536",
+        "https://arxiv.org/abs/2612.50536"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "SnakeVLA",
+      "paper": "https://arxiv.org/abs/2612.50583",
+      "project": "https://snakevla.github.io/",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for SnakeVLA.",
+      "sources": [
+        "https://arxiv.org/html/2612.50583",
+        "https://arxiv.org/abs/2612.50583",
+        "https://snakevla.github.io/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "π0.5 on Arc Pro B70",
+      "paper": "https://arxiv.org/abs/2612.50598",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for π0.5 on Arc Pro B70.",
+      "sources": [
+        "https://arxiv.org/html/2612.50598",
+        "https://arxiv.org/abs/2612.50598"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "SafeRuna",
+      "paper": "https://arxiv.org/abs/2612.50642",
+      "project": null,
+      "reason": "The paper describes a control study. No separate formal company report release was established for SafeRuna.",
+      "sources": [
+        "https://arxiv.org/html/2612.50642",
+        "https://arxiv.org/abs/2612.50642"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "TaskJev",
+      "paper": "https://arxiv.org/abs/2612.50648",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for TaskJev.",
+      "sources": [
+        "https://arxiv.org/html/2612.50648",
+        "https://arxiv.org/abs/2612.50648"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "RoboMME-Tempo",
+      "paper": "https://arxiv.org/abs/2612.50651",
+      "project": null,
+      "reason": "The paper presents an evaluation and a mitigation method. The cited GR-SAC repository is a different work.",
+      "sources": [
+        "https://arxiv.org/html/2612.50651",
+        "https://arxiv.org/abs/2612.50651"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "StateKV",
+      "paper": "https://arxiv.org/abs/2612.50662",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for StateKV.",
+      "sources": [
+        "https://arxiv.org/html/2612.50662",
+        "https://arxiv.org/abs/2612.50662"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "PoseAdapt",
+      "paper": "https://arxiv.org/abs/2612.50682",
+      "project": "https://cnjianliu.github.io/PoseAdapt/",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for PoseAdapt.",
+      "sources": [
+        "https://arxiv.org/html/2612.50682",
+        "https://arxiv.org/abs/2612.50682",
+        "https://cnjianliu.github.io/PoseAdapt/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "GraspProg",
+      "paper": "https://arxiv.org/abs/2612.50692",
+      "project": "https://rpm-lab-umn.github.io/graspprog/",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for GraspProg.",
+      "sources": [
+        "https://arxiv.org/html/2612.50692",
+        "https://arxiv.org/abs/2612.50692",
+        "https://rpm-lab-umn.github.io/graspprog/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "NYU-FrodoBots-27K",
+      "paper": "https://arxiv.org/abs/2612.50803",
+      "project": "https://ai4ce.github.io/NYU-FrodoBots-27K",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for NYU-FrodoBots-27K.",
+      "sources": [
+        "https://arxiv.org/html/2612.50803",
+        "https://arxiv.org/abs/2612.50803",
+        "https://ai4ce.github.io/NYU-FrodoBots-27K"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "AutoStriking",
+      "paper": "https://arxiv.org/abs/2612.50881",
+      "project": null,
+      "reason": "The paper describes a control study. No separate formal company report release was established for AutoStriking.",
+      "sources": [
+        "https://arxiv.org/html/2612.50881",
+        "https://arxiv.org/abs/2612.50881"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "GraphSim",
+      "paper": "https://arxiv.org/abs/2612.49119",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for GraphSim.",
+      "sources": [
+        "https://arxiv.org/html/2612.49119",
+        "https://arxiv.org/abs/2612.49119"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "tenkai",
+      "paper": "https://arxiv.org/abs/2612.49310",
+      "project": null,
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for tenkai.",
+      "sources": [
+        "https://arxiv.org/html/2612.49310",
+        "https://arxiv.org/abs/2612.49310"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Visual place recognition audit",
+      "paper": "https://arxiv.org/abs/2612.49549",
+      "project": null,
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for Visual place recognition audit.",
+      "sources": [
+        "https://arxiv.org/html/2612.49549",
+        "https://arxiv.org/abs/2612.49549"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "IRL4IDM",
+      "paper": "https://arxiv.org/abs/2612.47745",
+      "project": "https://leihhhuang.github.io/irl4idm/",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for IRL4IDM.",
+      "sources": [
+        "https://arxiv.org/html/2612.47745",
+        "https://arxiv.org/abs/2612.47745",
+        "https://leihhhuang.github.io/irl4idm/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "π₀ captioning audit",
+      "paper": "https://arxiv.org/abs/2612.47722",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for π₀ captioning audit.",
+      "sources": [
+        "https://arxiv.org/html/2612.47722",
+        "https://arxiv.org/abs/2612.47722"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Honeybee Tree",
+      "paper": "https://arxiv.org/abs/2612.47689",
+      "project": "https://robotzld-lab.github.io/HoneyBee_Tree",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for Honeybee Tree.",
+      "sources": [
+        "https://arxiv.org/html/2612.47689",
+        "https://arxiv.org/abs/2612.47689",
+        "https://robotzld-lab.github.io/HoneyBee_Tree"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "SHSE",
+      "paper": "https://arxiv.org/abs/2612.47561",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for SHSE.",
+      "sources": [
+        "https://arxiv.org/html/2612.47561",
+        "https://arxiv.org/abs/2612.47561"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Visual robustness margins",
+      "paper": "https://arxiv.org/abs/2612.47505",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for Visual robustness margins.",
+      "sources": [
+        "https://arxiv.org/html/2612.47505",
+        "https://arxiv.org/abs/2612.47505"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Outcome grounding",
+      "paper": "https://arxiv.org/abs/2612.47408",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for Outcome grounding.",
+      "sources": [
+        "https://arxiv.org/html/2612.47408",
+        "https://arxiv.org/abs/2612.47408"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "COPC",
+      "paper": "https://arxiv.org/abs/2612.48454",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for COPC.",
+      "sources": [
+        "https://arxiv.org/html/2612.48454",
+        "https://arxiv.org/abs/2612.48454"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "S²-JEPA",
+      "paper": "https://arxiv.org/abs/2612.48468",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for S²-JEPA.",
+      "sources": [
+        "https://arxiv.org/html/2612.48468",
+        "https://arxiv.org/abs/2612.48468"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "RASP",
+      "paper": "https://arxiv.org/abs/2612.47916",
+      "project": "https://timing-aware-detachable-task-planning.github.io",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for RASP.",
+      "sources": [
+        "https://arxiv.org/html/2612.47916",
+        "https://arxiv.org/abs/2612.47916",
+        "https://timing-aware-detachable-task-planning.github.io"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "MXI-Heft",
+      "paper": "https://arxiv.org/abs/2612.44851",
+      "project": null,
+      "reason": "The paper describes a control study. No separate formal company report release was established for MXI-Heft.",
+      "sources": [
+        "https://arxiv.org/html/2612.44851",
+        "https://arxiv.org/abs/2612.44851"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Physical inference audit",
+      "paper": "https://arxiv.org/abs/2612.42983",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for Physical inference audit.",
+      "sources": [
+        "https://arxiv.org/html/2612.42983",
+        "https://arxiv.org/abs/2612.42983"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Surgical world modeling",
+      "paper": "https://arxiv.org/abs/2612.48626",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for Surgical world modeling.",
+      "sources": [
+        "https://arxiv.org/html/2612.48626",
+        "https://arxiv.org/abs/2612.48626"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "COMB",
+      "paper": "https://arxiv.org/abs/2612.48739",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for COMB.",
+      "sources": [
+        "https://arxiv.org/html/2612.48739",
+        "https://arxiv.org/abs/2612.48739"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "TetrisDog XR",
+      "paper": "https://arxiv.org/abs/2612.48208",
+      "project": null,
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for TetrisDog XR.",
+      "sources": [
+        "https://arxiv.org/html/2612.48208",
+        "https://arxiv.org/abs/2612.48208"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Policy-to-controller contract",
+      "paper": "https://arxiv.org/abs/2612.47760",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for Policy-to-controller contract.",
+      "sources": [
+        "https://arxiv.org/html/2612.47760",
+        "https://arxiv.org/abs/2612.47760"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Agentic meta-prompting",
+      "paper": "https://arxiv.org/abs/2612.47575",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for Agentic meta-prompting.",
+      "sources": [
+        "https://arxiv.org/html/2612.47575",
+        "https://arxiv.org/abs/2612.47575"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "LoopSync",
+      "paper": "https://arxiv.org/abs/2612.35269",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for LoopSync.",
+      "sources": [
+        "https://arxiv.org/html/2612.35269",
+        "https://arxiv.org/abs/2612.35269"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Solver dependency audit",
+      "paper": "https://arxiv.org/abs/2612.32182",
+      "project": null,
+      "reason": "The paper describes an agent study. No separate formal company report release was established for Solver dependency audit.",
+      "sources": [
+        "https://arxiv.org/html/2612.32182",
+        "https://arxiv.org/abs/2612.32182"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "EgoOddball",
+      "paper": "https://arxiv.org/abs/2611.38981",
+      "project": null,
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for EgoOddball.",
+      "sources": [
+        "https://arxiv.org/html/2611.38981",
+        "https://arxiv.org/abs/2611.38981"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "DiNBV-Grasp",
+      "paper": "https://arxiv.org/abs/2611.36201",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for DiNBV-Grasp.",
+      "sources": [
+        "https://arxiv.org/html/2611.36201",
+        "https://arxiv.org/abs/2611.36201"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Entangle",
+      "paper": "https://arxiv.org/abs/2611.28732",
+      "project": "https://entangle-robotics.github.io/",
+      "reason": "The model repository identifies a distilled checkpoint. Its Motubrain report concerns a different release.",
+      "sources": [
+        "https://arxiv.org/html/2611.28732",
+        "https://arxiv.org/abs/2611.28732",
+        "https://entangle-robotics.github.io/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "ImpedanceMimic",
+      "paper": "https://arxiv.org/abs/2611.19153",
+      "project": "https://impedancemimic.github.io/ImpedanceMimic/",
+      "reason": "The paper describes a control study. No separate formal company report release was established for ImpedanceMimic.",
+      "sources": [
+        "https://arxiv.org/html/2611.19153",
+        "https://arxiv.org/abs/2611.19153",
+        "https://impedancemimic.github.io/ImpedanceMimic/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Uncertainty-triggered reasoning",
+      "paper": "https://arxiv.org/abs/2610.05025",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for Uncertainty-triggered reasoning.",
+      "sources": [
+        "https://arxiv.org/html/2610.05025",
+        "https://arxiv.org/abs/2610.05025"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "InternW0",
+      "paper": "https://arxiv.org/abs/2609.27656",
+      "project": "https://sage-physicalai.github.io/internw0/",
+      "reason": "The Shanghai AI Laboratory team publishes a model study and code. The release does not establish an issuing company.",
+      "sources": [
+        "https://arxiv.org/html/2609.27656",
+        "https://arxiv.org/abs/2609.27656",
+        "https://sage-physicalai.github.io/internw0/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "MS-MEM",
+      "paper": "https://arxiv.org/abs/2609.02493",
+      "project": null,
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for MS-MEM.",
+      "sources": [
+        "https://arxiv.org/pdf/2609.02493",
+        "https://arxiv.org/abs/2609.02493"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "PACE",
+      "paper": "https://arxiv.org/abs/2608.15026",
+      "project": null,
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for PACE.",
+      "sources": [
+        "https://arxiv.org/html/2608.15026",
+        "https://arxiv.org/abs/2608.15026"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Robot table tennis physics",
+      "paper": "https://arxiv.org/abs/2606.28805",
+      "project": "https://ace.ai.sony/",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for Robot table tennis physics.",
+      "sources": [
+        "https://arxiv.org/html/2606.28805",
+        "https://arxiv.org/abs/2606.28805",
+        "https://ace.ai.sony/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "CKT-WAM",
+      "paper": "https://arxiv.org/abs/2605.06247",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for CKT-WAM.",
+      "sources": [
+        "https://arxiv.org/html/2605.06247",
+        "https://arxiv.org/abs/2605.06247"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "ReFineVLA",
+      "paper": "https://arxiv.org/abs/2604.17800",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for ReFineVLA.",
+      "sources": [
+        "https://arxiv.org/html/2604.17800",
+        "https://arxiv.org/abs/2604.17800"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "AssemblyHands-X",
+      "paper": "https://arxiv.org/abs/2509.23888",
+      "project": "https://tatsubanno.github.io/assemblyhands-x/",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for AssemblyHands-X.",
+      "sources": [
+        "https://arxiv.org/html/2509.23888",
+        "https://arxiv.org/abs/2509.23888",
+        "https://tatsubanno.github.io/assemblyhands-x/"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "LoopNav",
+      "paper": "https://arxiv.org/abs/2505.22976",
+      "project": null,
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for LoopNav.",
+      "sources": [
+        "https://arxiv.org/html/2505.22976",
+        "https://arxiv.org/abs/2505.22976"
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "name": "Quadrotor transformer",
+      "paper": "https://arxiv.org/abs/2612.49425",
+      "project": null,
+      "reason": "The paper describes a policy study. No separate formal company report release was established for Quadrotor transformer.",
+      "sources": [
+        "https://arxiv.org/html/2612.49425",
+        "https://arxiv.org/abs/2612.49425"
+      ],
+      "checkedAt": "2027-01-01"
     }
   ],
   "coverage": [
@@ -9424,6 +10569,39 @@
       "pending": [
         "Xiaomi-Robotics-2"
       ]
+    },
+    {
+      "company": "MolinX",
+      "names": [
+        "Neso",
+        "Neso-Flash"
+      ],
+      "pending": [],
+      "status": "verified-reports"
+    },
+    {
+      "company": "Primotion",
+      "names": [
+        "OpenLAM"
+      ],
+      "pending": [],
+      "status": "verified-reports"
+    },
+    {
+      "company": "Noetix Robotics",
+      "names": [
+        "HERON-E0"
+      ],
+      "pending": [],
+      "status": "verified-reports"
+    },
+    {
+      "company": "ZYT",
+      "names": [
+        "ZYT-MoBoT-0.5"
+      ],
+      "pending": [],
+      "status": "verified-reports"
     }
   ],
   "inclusionStandard": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify."

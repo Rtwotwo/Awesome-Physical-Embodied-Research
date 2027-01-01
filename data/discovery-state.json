@@ -1,32 +1,32 @@
 {
   "adfeed": {
-    "lastAttempt": "2026-12-31",
+    "lastAttempt": "2027-01-01",
     "status": "failed",
     "retryFrom": "2026-11-23"
   },
   "arxiv-embodied": {
-    "lastAttempt": "2026-12-31",
+    "lastAttempt": "2027-01-01",
     "status": "partial",
     "retryFrom": "2026-11-23"
   },
   "arxiv-robotics": {
-    "lastAttempt": "2026-12-31",
+    "lastAttempt": "2027-01-01",
     "status": "complete",
-    "lastSuccess": "2026-12-31",
+    "lastSuccess": "2027-01-01",
     "retryFrom": null
   },
   "embodied-heart": {
-    "lastAttempt": "2026-12-31",
+    "lastAttempt": "2027-01-01",
     "status": "partial",
     "retryFrom": "2026-11-24"
   },
   "physical-ai-heart": {
-    "lastAttempt": "2026-12-31",
+    "lastAttempt": "2027-01-01",
     "status": "failed",
     "retryFrom": "2026-11-24"
   },
   "qbitai": {
-    "lastAttempt": "2026-12-31",
+    "lastAttempt": "2027-01-01",
     "status": "partial",
     "retryFrom": "2026-11-24"
   }

@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-31. This catalog covers **171 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2027-01-01. This catalog covers **181 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -67,6 +67,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboIAD](https://jam-cc.github.io/Embodied-AD/) | 64,896 images of 1,352 objects from 40 categories | Anomaly detection by category |
 | [NeoSim](https://research.neoteai.com/n0-foundation/) | Four single-arm and eight bimanual tasks | Success rate |
 | [NeoReal](https://research.neoteai.com/n0-foundation/) | Ten physical tasks in the foundation report | Task success and partial progress |
+| [LIBERO-RAND](https://memowrist.github.io) | 500 demonstrations and five evaluation seeds | Success by camera and floor height |
+| [DexJoCo2 · selected tasks](https://arxiv.org/abs/2612.50100) | 20 seeds per task and 220 attempts per method | Success under matched step budgets |
 
 ### Long-Horizon and Memory
 
@@ -98,6 +100,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [REGAIN](https://regain-robotics.github.io/) | 12,368 paired records from nine policies, 38 tasks and four simulators | Detection, local repair, rescues and harms reported separately |
 | [TOWER](https://tower-benchmark.com) | Six task families and twelve configurations with 6,000 demonstrations in each setting | Operation success, disturbance and sequence progress |
 | [ThinkTime-Bench](https://vincent-leon.github.io/ThinkTime-Bench/) | 60 tasks, 26 confirmatory tasks and an eight-task repeat across three seeds | Task performance and efficiency |
+| [RoboMME-Tempo](https://arxiv.org/abs/2612.50651) | 16 tasks, 320 base episodes and 17 timing conditions, yielding 5,440 rollouts per row | Success by timing condition |
 
 ### Embodied Navigation
 
@@ -119,6 +122,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [MapNavBench](https://muxin-zhou.github.io/MapNavBench) | 1,120 episodes and five map fidelity levels | Navigation success by map and world condition |
 | [RG-VLN](https://arxiv.org/abs/2612.47997) | Over 6,000 navigation episodes | Success, path efficiency and distance to goal |
 | [OceanGym](https://arxiv.org/abs/2509.26536) | 85 scenes | Task performance by scenario |
+| [NYU-FrodoBots-27K](https://ai4ce.github.io/NYU-FrodoBots-27K) | Over 27,000 hours of navigation and a held-out robot test | AUROC at a specified warning horizon |
+| [LoopNav](https://arxiv.org/abs/2505.22976) | 200 hours of trajectories with paired actions | Spatial consistency score (SGCS) |
 
 ### Humanoid and Whole-Body Control
 
@@ -138,6 +143,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [SIMPLE](https://github.com/physical-superintelligence-lab/SIMPLE) | 16 tasks across 50 indoor scenes with over 1,000 objects | Successful trials at each randomization level |
 | [HumanoidArena](https://humanoidarena.github.io) | Seven tasks requiring leg coordination | Success rate and drop after tracker substitution |
 | [BEHAVIOR Humanoid](https://behavior-humanoid.stanford.edu/) | 50 tasks, with 20 trials per policy in the main multitask comparison | Task success and ordered substage progress |
+| [Robometrics](https://arxiv.org/abs/2612.50307) | 150 tasks covering 50 capabilities in five domains | Score across developmental tasks |
+| [SafeRuna](https://arxiv.org/abs/2612.50642) | Seven venues and four challenge conditions per method | Safe success and success weighted by tracking |
 
 ### Simulation and Robustness
 
@@ -185,6 +192,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboNCAP](https://blog.yanghai.xyz/RoboNCAP-Project/) | 350 matched groups on 28 tasks, comprising 110 near, 120 blocking and 120 mediated encounters | Clean success, contact, recovery and indirect activation rates |
 | [HomeHazard3D](https://arxiv.org/abs/2612.46049) | 14 models evaluated across six categories of direct and indirect risk | Unsafe action and failure rates, lower is better for both |
 | [VisuoSelf](https://arxiv.org/abs/2612.48206) | Two formats and three levels | Identification accuracy |
+| [EgoOddball](https://arxiv.org/abs/2611.38981) | 816 episodes in the termination study and 1,248 in the Carrot and Spoon comparison | Prediction margin over clock and state baselines |
 
 ### Household and Mobile Manipulation
 
@@ -203,6 +211,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [JoyBench 1.0](https://arxiv.org/abs/2612.41875) | 20 tasks with ten stationary, five single-room mobile and five cross-room mobile tasks | Task success by mobility group |
 | [EmbSocialBench](https://yutoshibata07.github.io/EmbSocialBench/) | 121 scenarios in eight categories | Appropriateness of proposed and executed actions |
 | [HomeSafe-Bench](https://arxiv.org/abs/2603.11975) | 438 cases across six household functions | Detection and response latency |
+| [AuthActBench](https://arxiv.org/abs/2612.49213) | 384 kitchen cases, 6,120 house cases and 7,346 multi-candidate cases | Correct act, inspect or abstain decisions |
+| [RoGE](https://arxiv.org/abs/2612.49708) | 36 settings in six kitchen activities, 540 configurations and 3,240 trials per policy seed | Task completion under goal and scene changes |
 
 ### Real-World Evaluation
 
@@ -2272,6 +2282,126 @@ Measures both intermediate progress and final success with different ways of enc
 
 [Source 1](https://research.neoteai.com/n0-foundation/) · [Source 2](https://research.neoteai.com/assets/n0-foundation-report.pdf) · [Source 3](https://arxiv.org/abs/2608.29601) · [Source 4](https://arxiv.org/html/2608.29601)
 
+### AuthActBench
+
+[Paper / report](https://arxiv.org/abs/2612.49213) · benchmark
+
+Tests whether a robot can identify which object it may act on and seek evidence when an identifier is ambiguous.
+
+**Protocol.** Simulated households
+
+**Limits.** The 6,120 two-candidate household cases and 7,346 multi-candidate cases have different action spaces. API evaluations cover a subset.
+
+[Source 1](https://arxiv.org/html/2612.49213) · [Source 2](https://arxiv.org/abs/2612.49213)
+
+### RoGE
+
+[Paper / report](https://arxiv.org/abs/2612.49708) · benchmark
+
+Separates goal changes from environmental changes to measure when an agent must abandon part of an existing plan.
+
+**Protocol.** RoboCasa365
+
+**Limits.** The oracle checks task design across 540 configurations. Its privileged information is unavailable to evaluated policies.
+
+[Source 1](https://arxiv.org/html/2612.49708) · [Source 2](https://arxiv.org/abs/2612.49708)
+
+### Robometrics
+
+[Paper / report](https://arxiv.org/abs/2612.50307) · benchmark
+
+Tests a simulated humanoid on developmental tasks with demonstrations and interactions in its own scene.
+
+**Protocol.** Real-time simulation
+
+**Limits.** The suite has 150 tasks. Real-time evaluation in simulation cannot establish performance on a physical humanoid.
+
+[Source 1](https://arxiv.org/html/2612.50307) · [Source 2](https://arxiv.org/abs/2612.50307)
+
+### SafeRuna
+
+[Paper / report](https://arxiv.org/abs/2612.50642) · benchmark
+
+Tests whether a humanoid can preserve prescribed motion as people enter its path or spatial restrictions change.
+
+**Protocol.** MuJoCo
+
+**Limits.** Safety and reference tracking are measured separately across four conditions. The tests use simulated human motion.
+
+[Source 1](https://arxiv.org/html/2612.50642) · [Source 2](https://arxiv.org/abs/2612.50642)
+
+### RoboMME-Tempo
+
+[Paper / report](https://arxiv.org/abs/2612.50651) · benchmark
+
+Changes execution timing while preserving event order and tests whether a visual state graph can replace time-indexed memory.
+
+**Protocol.** Simulated manipulation
+
+**Limits.** The timing study uses 320 base episodes across 17 conditions. The standard RoboMME comparison uses 800 episodes. The two means are distinct.
+
+[Source 1](https://arxiv.org/html/2612.50651) · [Source 2](https://arxiv.org/abs/2612.50651)
+
+### NYU-FrodoBots-27K
+
+[Paper / report](https://arxiv.org/abs/2612.50803) · benchmark
+
+Aligns video, commands and robot states with human-verified critical events to evaluate early warning during sidewalk navigation.
+
+**Protocol.** Sidewalk robot recordings
+
+**Limits.** A frozen-feature probe reaches 0.73 AUROC one second before flips on held-out robots. This does not measure avoided incidents.
+
+[Source 1](https://arxiv.org/html/2612.50803) · [Source 2](https://arxiv.org/abs/2612.50803) · [Source 3](https://ai4ce.github.io/NYU-FrodoBots-27K)
+
+### LoopNav
+
+[Paper / report](https://arxiv.org/abs/2505.22976) · [Official code](https://github.com/Kevin-lkw/LoopNav) · benchmark
+
+Uses action-labeled loops through a virtual environment to test whether a generated scene remains spatially consistent on return.
+
+**Protocol.** Minecraft navigation loops
+
+**Limits.** The data cover 200 hours in Minecraft. Spatial consistency under revisits does not establish navigation success in a physical building.
+
+[Source 1](https://arxiv.org/html/2505.22976) · [Source 2](https://arxiv.org/abs/2505.22976)
+
+### EgoOddball
+
+[Paper / report](https://arxiv.org/abs/2611.38981) · [Official code](https://github.com/xli431/egooddball-benchmark) · benchmark
+
+Compares visual failure monitors with elapsed-time and state-action baselines under different termination rules.
+
+**Protocol.** Offline robot trajectories
+
+**Limits.** On 1,248 Carrot and Spoon episodes the visual increment is 0.0035 AUROC. The study does not establish that intervention prevents failure.
+
+[Source 1](https://arxiv.org/html/2611.38981) · [Source 2](https://arxiv.org/abs/2611.38981)
+
+### LIBERO-RAND
+
+[Paper / report](https://arxiv.org/abs/2612.49995) · benchmark
+
+Tests control with shifted object positions, a raised or lowered floor and changes to the external camera viewpoint.
+
+**Protocol.** Randomized target and distractor placement
+
+**Limits.** Table 2 of MemoWrist averages both floor-height directions. Methods without the external camera carry over their unchanged score for the viewpoint test.
+
+[Source 1](https://arxiv.org/html/2612.49995) · [Source 2](https://arxiv.org/abs/2612.49995) · [Source 3](https://memowrist.github.io)
+
+### DexJoCo2 · selected tasks
+
+[Paper / report](https://arxiv.org/abs/2612.50100) · benchmark
+
+Compares visual demonstrations with a package of visual and tactile guidance at matched control budgets.
+
+**Protocol.** Eleven selected contact tasks
+
+**Limits.** Table 4 of DexTactile-Harness selects eleven tasks. The result does not establish a full benchmark average.
+
+[Source 1](https://arxiv.org/html/2612.50100) · [Source 2](https://arxiv.org/abs/2612.50100)
+
 ## Remaining exact-report gaps
 
 39 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
@@ -2282,7 +2412,7 @@ Measures both intermediate progress and final success with different ways of enc
 | robodojo | GO-3 Nano Preview | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
 | robodojo | WALL-OSS-1.0-lite | The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified. |
 | robodojo | PhysicalRSI | The project discusses the October evaluation. The adapter leaves the paper unspecified, and a current code release alone cannot identify the exact run. |
-| robodojo | Simate-beta | The official adapter README does not provide a paper. |
+| robodojo | Simate-beta | The adapter pins a training revision and supplies deployment instructions. It explicitly lists no paper or arXiv identifier. |
 | robodojo | Rex-M1 Preview | The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model. |
 | robodojo | Liber-0 Preview | The official adapter README marks the paper as pending. |
 | robodojo | Liber-0 Lite | The official adapter README marks the paper as pending. |
@@ -2315,7 +2445,7 @@ Measures both intermediate progress and final success with different ways of enc
 | robodojo | HyperBrain-RSI | The official asterisk flags task-specific tools. The generated board data give 86.13% success and the static chart gives 86.12%. This snapshot uses the generated data. No exact paper verified. |
 | robodojo | Riemann-RUA | The RGB evaluation adapter and 27B weights do not identify a paper. The data file gives 54.34% success and the embedded site snapshot gives 54.33%. Both exclude Open. |
 | robodojo | Galbot-RUA | The adapter and research blog describe the agent. No formal paper identifying the exact leaderboard version was verified. |
-| robodojo | XIAOYU-AtomWAM | The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint. |
+| robodojo | XIAOYU-AtomWAM | The Runwu adapter still marks its paper and arXiv identifier as pending. Its name alone cannot identify the XIAOYU submission or establish an exact paper. |
 | robodojo | GigaBrain-Harness | Four categories excluding Open yield 93.86 progress and 92.48% success. A related GigaBrain report does not identify this harness. |
 
 Follow-up checks prioritize these identities and source conflicts. No missing report is filled with a predecessor solely to make the table look complete.

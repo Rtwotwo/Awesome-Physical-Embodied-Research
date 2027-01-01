@@ -3777,5 +3777,227 @@
       "https://arxiv.org/html/2608.29601"
     ],
     "verifiedAt": "2026-12-31"
+  },
+  {
+    "id": "authactbench",
+    "name": "AuthActBench",
+    "category": "Household and Mobile Manipulation",
+    "track": "Action eligibility",
+    "setting": "Simulated households",
+    "primaryMetric": "Correct act, inspect or abstain decisions",
+    "homepage": "https://arxiv.org/abs/2612.49213",
+    "paper": "https://arxiv.org/abs/2612.49213",
+    "code": null,
+    "scale": "384 kitchen cases, 6,120 house cases and 7,346 multi-candidate cases",
+    "access": "See primary source",
+    "description": "Tests whether a robot can identify which object it may act on and seek evidence when an identifier is ambiguous.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The 6,120 two-candidate household cases and 7,346 multi-candidate cases have different action spaces. API evaluations cover a subset.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.49213",
+      "https://arxiv.org/abs/2612.49213"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "roge",
+    "name": "RoGE",
+    "category": "Household and Mobile Manipulation",
+    "track": "Replanning after changes",
+    "setting": "RoboCasa365",
+    "primaryMetric": "Task completion under goal and scene changes",
+    "homepage": "https://arxiv.org/abs/2612.49708",
+    "paper": "https://arxiv.org/abs/2612.49708",
+    "code": null,
+    "scale": "36 settings in six kitchen activities, 540 configurations and 3,240 trials per policy seed",
+    "access": "See primary source",
+    "description": "Separates goal changes from environmental changes to measure when an agent must abandon part of an existing plan.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The oracle checks task design across 540 configurations. Its privileged information is unavailable to evaluated policies.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.49708",
+      "https://arxiv.org/abs/2612.49708"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "robometrics",
+    "name": "Robometrics",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "General humanoid skills",
+    "setting": "Real-time simulation",
+    "primaryMetric": "Score across developmental tasks",
+    "homepage": "https://arxiv.org/abs/2612.50307",
+    "paper": "https://arxiv.org/abs/2612.50307",
+    "code": null,
+    "scale": "150 tasks covering 50 capabilities in five domains",
+    "access": "See primary source",
+    "description": "Tests a simulated humanoid on developmental tasks with demonstrations and interactions in its own scene.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The suite has 150 tasks. Real-time evaluation in simulation cannot establish performance on a physical humanoid.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.50307",
+      "https://arxiv.org/abs/2612.50307"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "saferuna",
+    "name": "SafeRuna",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Human-aware tracking",
+    "setting": "MuJoCo",
+    "primaryMetric": "Safe success and success weighted by tracking",
+    "homepage": "https://arxiv.org/abs/2612.50642",
+    "paper": "https://arxiv.org/abs/2612.50642",
+    "code": null,
+    "scale": "Seven venues and four challenge conditions per method",
+    "access": "See primary source",
+    "description": "Tests whether a humanoid can preserve prescribed motion as people enter its path or spatial restrictions change.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Safety and reference tracking are measured separately across four conditions. The tests use simulated human motion.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.50642",
+      "https://arxiv.org/abs/2612.50642"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "robomme-tempo",
+    "name": "RoboMME-Tempo",
+    "category": "Long-Horizon and Memory",
+    "track": "Robust event memory",
+    "setting": "Simulated manipulation",
+    "primaryMetric": "Success by timing condition",
+    "homepage": "https://arxiv.org/abs/2612.50651",
+    "paper": "https://arxiv.org/abs/2612.50651",
+    "code": null,
+    "scale": "16 tasks, 320 base episodes and 17 timing conditions, yielding 5,440 rollouts per row",
+    "access": "See primary source",
+    "description": "Changes execution timing while preserving event order and tests whether a visual state graph can replace time-indexed memory.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The timing study uses 320 base episodes across 17 conditions. The standard RoboMME comparison uses 800 episodes. The two means are distinct.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.50651",
+      "https://arxiv.org/abs/2612.50651"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "nyu-frodobots-27k",
+    "name": "NYU-FrodoBots-27K",
+    "category": "Embodied Navigation",
+    "track": "Critical-event anticipation",
+    "setting": "Sidewalk robot recordings",
+    "primaryMetric": "AUROC at a specified warning horizon",
+    "homepage": "https://ai4ce.github.io/NYU-FrodoBots-27K",
+    "paper": "https://arxiv.org/abs/2612.50803",
+    "code": null,
+    "scale": "Over 27,000 hours of navigation and a held-out robot test",
+    "access": "See primary source",
+    "description": "Aligns video, commands and robot states with human-verified critical events to evaluate early warning during sidewalk navigation.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "A frozen-feature probe reaches 0.73 AUROC one second before flips on held-out robots. This does not measure avoided incidents.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.50803",
+      "https://arxiv.org/abs/2612.50803",
+      "https://ai4ce.github.io/NYU-FrodoBots-27K"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "loopnav",
+    "name": "LoopNav",
+    "category": "Embodied Navigation",
+    "track": "Spatial consistency",
+    "setting": "Minecraft navigation loops",
+    "primaryMetric": "Spatial consistency score (SGCS)",
+    "homepage": "https://arxiv.org/abs/2505.22976",
+    "paper": "https://arxiv.org/abs/2505.22976",
+    "code": "https://github.com/Kevin-lkw/LoopNav",
+    "scale": "200 hours of trajectories with paired actions",
+    "access": "See primary source",
+    "description": "Uses action-labeled loops through a virtual environment to test whether a generated scene remains spatially consistent on return.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The data cover 200 hours in Minecraft. Spatial consistency under revisits does not establish navigation success in a physical building.",
+    "protocolSources": [
+      "https://arxiv.org/html/2505.22976",
+      "https://arxiv.org/abs/2505.22976"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "egooddball",
+    "name": "EgoOddball",
+    "category": "Simulation and Robustness",
+    "track": "Failure monitoring",
+    "setting": "Offline robot trajectories",
+    "primaryMetric": "Prediction margin over clock and state baselines",
+    "homepage": "https://arxiv.org/abs/2611.38981",
+    "paper": "https://arxiv.org/abs/2611.38981",
+    "code": "https://github.com/xli431/egooddball-benchmark",
+    "scale": "816 episodes in the termination study and 1,248 in the Carrot and Spoon comparison",
+    "access": "See primary source",
+    "description": "Compares visual failure monitors with elapsed-time and state-action baselines under different termination rules.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "On 1,248 Carrot and Spoon episodes the visual increment is 0.0035 AUROC. The study does not establish that intervention prevents failure.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.38981",
+      "https://arxiv.org/abs/2611.38981"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "libero-rand",
+    "name": "LIBERO-RAND",
+    "category": "Manipulation and Generalization",
+    "track": "Spatial robustness",
+    "setting": "Randomized target and distractor placement",
+    "primaryMetric": "Success by camera and floor height",
+    "homepage": "https://memowrist.github.io",
+    "paper": "https://arxiv.org/abs/2612.49995",
+    "code": null,
+    "scale": "500 demonstrations and five evaluation seeds",
+    "access": "See primary source",
+    "description": "Tests control with shifted object positions, a raised or lowered floor and changes to the external camera viewpoint.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 2 of MemoWrist averages both floor-height directions. Methods without the external camera carry over their unchanged score for the viewpoint test.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.49995",
+      "https://arxiv.org/abs/2612.49995",
+      "https://memowrist.github.io"
+    ],
+    "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "dexjoco2-subset",
+    "name": "DexJoCo2 · selected tasks",
+    "category": "Manipulation and Generalization",
+    "track": "Visuotactile control",
+    "setting": "Eleven selected contact tasks",
+    "primaryMetric": "Success under matched step budgets",
+    "homepage": "https://arxiv.org/abs/2612.50100",
+    "paper": "https://arxiv.org/abs/2612.50100",
+    "code": null,
+    "scale": "20 seeds per task and 220 attempts per method",
+    "access": "See primary source",
+    "description": "Compares visual demonstrations with a package of visual and tactile guidance at matched control budgets.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Table 4 of DexTactile-Harness selects eleven tasks. The result does not establish a full benchmark average.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.50100",
+      "https://arxiv.org/abs/2612.50100"
+    ],
+    "verifiedAt": "2027-01-01"
   }
 ]

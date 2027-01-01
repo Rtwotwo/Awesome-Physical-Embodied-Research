@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 404.
+Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 438.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -58,7 +58,7 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | WALL-OSS-1.0-lite | [52.15 Score / 45.57% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Updated December 29 to 52.15 progress and 45.57% success. The exact technical report remains unverified. |
 | VPP2 | [39.26 Score / 32.26% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [VPP2](https://arxiv.org/abs/2610.10270) | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | Awomo-0.5 | [35.34 Score / 29.64% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [Awomo-0.5](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) | official-snapshot; Score measures task progress; SR measures complete-task success. |
-| Simate-beta | [33.95 Score / 27.96% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
+| Simate-beta | [33.95 Score / 27.96% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The adapter pins a training revision and supplies deployment instructions. It explicitly lists no paper or arXiv identifier. |
 | Rex-M1 Preview | [33.79 Score / 27.44% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | VPP2-Preview | [31.4 Score / 25.62% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [VPP2](https://arxiv.org/abs/2610.10270) (family reference) | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | InternW0-Δ | [30.77 Score / 23.91% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [InternW0-Δ](https://arxiv.org/abs/2609.31394) | official-snapshot; Score measures task progress; SR measures complete-task success. |
@@ -119,7 +119,7 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | WALL-WM-2.0-Preview | [44.8 Score / 38.51% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | EffectWAM-Preview | [47.45 Score / 41.97% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [EffectWAM](https://arxiv.org/abs/2611.32053) | official-snapshot; The authors identify Large s020000 as the preview. The released 6,300 episodes over 42 tasks and three seeds yield 47.45 progress and 41.97% success. The original paper run differs. |
 | HWM-0 | [48.15 Score / 41.29% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [HWM-0](https://arxiv.org/abs/2612.24933) (family reference) | official-snapshot; Table 2 reports 48.20 progress and 40.89% success. The board reports 48.15 and 41.29%. The exact run is unresolved and HWM-0 Preview is a separate entry. |
-| XIAOYU-AtomWAM | [50.28 Score / 43.62% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint. |
+| XIAOYU-AtomWAM | [50.28 Score / 43.62% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The Runwu adapter still marks its paper and arXiv identifier as pending. Its name alone cannot identify the XIAOYU submission or establish an exact paper. |
 
 ### realworld · Policy
 
@@ -456,6 +456,32 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | AirDive | [62.29% · Five abilities](https://arxiv.org/html/2612.47757) | [AirDive](https://arxiv.org/abs/2612.47757) | primary-table-checked; Checked Table 2. Task-specific controllers. RGB-D task-specific controllers on five abilities. |
+
+### Primary · VLMotion · RGB-D
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| VLMotion · GPT-6.3-Astra high | [30% · 42 tasks](https://arxiv.org/html/2612.44968) | [VLMotion](https://arxiv.org/abs/2612.44968) | primary-table-checked; Checked Table 2. RoboDawn harness and RGB-D observations, 210 episodes across 42 tasks. |
+| VLMotion · 6.1-sol max | [17.6% · 42 tasks](https://arxiv.org/html/2612.44968) | [VLMotion](https://arxiv.org/abs/2612.44968) | primary-table-checked; Checked Table 2. RoboDawn harness and RGB-D observations, 210 episodes across 42 tasks. |
+
+### Primary · Neso-Flash · General Pick-up
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso-Flash · General Pick-up | [75 Score / 75% SR](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Single-task zero-shot transfer. Score denotes process reward and success denotes task completion. |
+
+### Primary · Neso-Flash · Stack Bowls
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso-Flash · Stack Bowls | [2.3 Score / 0% SR](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Single-task zero-shot transfer. Score denotes process reward and success denotes task completion. |
+
+### Primary · Neso · Three tasks
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso · 4B | [2.9 Score / 2.9% SR](https://arxiv.org/html/2612.02557) | [Neso](https://arxiv.org/abs/2612.02557) | primary-table-checked; Checked Table 2. Zero-shot transfer on Solve Equation, General Pick-up and Stack Bowls. Flash uses a smaller set. |
+| Neso · 27B | [25.9 Score / 25.1% SR](https://arxiv.org/html/2612.02557) | [Neso](https://arxiv.org/abs/2612.02557) | primary-table-checked; Checked Table 2. Zero-shot transfer on Solve Equation, General Pick-up and Stack Bowls. Flash uses a smaller set. |
 
 ## RoboTwin 2.0
 
@@ -1208,6 +1234,31 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | TideWAM | [83.12% · Clean only](https://arxiv.org/html/2612.47704) | [TideWAM](https://arxiv.org/abs/2612.47704) | primary-table-checked; Checked Table II. Joint training across tasks. Only the clean test under clean training is reported here. |
+
+### Primary · VLMotion · Hard
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| VLMotion · GPT-6.3-Astra high | [80.8% · Hard only](https://arxiv.org/html/2612.44968) | [VLMotion](https://arxiv.org/abs/2612.44968) | primary-table-checked; Checked Table 1. RoboDawn with frozen agents, no demonstrations. 50 tasks and 250 episodes. |
+| VLMotion · 6.1-sol max | [46.4% · Hard only](https://arxiv.org/html/2612.44968) | [VLMotion](https://arxiv.org/abs/2612.44968) | primary-table-checked; Checked Table 1. RoboDawn with frozen agents, no demonstrations. 50 tasks and 250 episodes. |
+
+### Primary · InternW0 · Full
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| InternW0 · Full | [93.12% · Clean and randomized](https://arxiv.org/html/2609.27656) | [InternW0](https://arxiv.org/abs/2609.27656) | primary-table-checked; Checked Table 4. Clean and randomized training data, 100 rollouts per task per split across 50 tasks. |
+
+### Primary · InternW0 · Clean training
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| InternW0 · Clean training | [75.6% · Clean and randomized](https://arxiv.org/html/2609.27656) | [InternW0](https://arxiv.org/abs/2609.27656) | primary-table-checked; Checked Table 5. Only clean training data, with separate clean and randomized evaluation. |
+
+### Primary · KineBridge-WAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| KineBridge-WAM | [92.73% · Clean and randomized](https://arxiv.org/html/2612.49933) | [KineBridge-WAM](https://arxiv.org/abs/2612.49933) | primary-table-checked; Checked Table 2. Action-only inference. The visual-depth pathway supports training. |
 
 ## LIBERO
 
@@ -2199,6 +2250,78 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | CR-VLA | [87.6% · Long only](https://arxiv.org/html/2612.48262) | [CR-VLA](https://arxiv.org/abs/2612.48262) | primary-table-checked; Checked Table 1. Lowest bandwidth input on LIBERO-Long. The robustness average covers other conditions. |
 | CR-VLA baseline | [42.8% · Long only](https://arxiv.org/html/2612.48262) | [CR-VLA](https://arxiv.org/abs/2612.48262) | primary-table-checked; Checked Table 1. Lowest bandwidth input on LIBERO-Long. The robustness average covers other conditions. |
 
+### Primary · OpenWAM + OpenLAM
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| OpenWAM + OpenLAM | [99.4% · Four suites](https://arxiv.org/pdf/2612.49308) | [OpenLAM](https://arxiv.org/abs/2612.49308) | primary-table-checked; Checked Table 11. The downstream controller uses latent action supervision. Long denotes LIBERO-10. |
+
+### Primary · InternW0
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| InternW0 | [98.6% · Four suites](https://arxiv.org/html/2609.27656) | [InternW0](https://arxiv.org/abs/2609.27656) | primary-table-checked; Checked Table 2. Original InternW0 model. The separate InternW0-Δ publication describes a different version. |
+
+### Primary · L²WAM · Four loops
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| L²WAM · Four loops | [96% · Four suites](https://arxiv.org/html/2612.50474) | [L²WAM](https://arxiv.org/abs/2612.50474) | primary-table-checked; Checked Table 1. Two blocks, four loops, warm start 0.75 and noise 0.2. One checkpoint and 500 rollouts per suite. |
+
+### Primary · FlowTether · Student size
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| FlowTether · 0.24B | [94.6% · Four suites](https://arxiv.org/html/2612.50536) | [FlowTether](https://arxiv.org/abs/2612.50536) | primary-table-checked; Checked Table 1. SmolVLA student with 37M trainable parameters. No teacher intervention during evaluation. |
+| FlowTether · 0.45B | [97.3% · Four suites](https://arxiv.org/html/2612.50536) | [FlowTether](https://arxiv.org/abs/2612.50536) | primary-table-checked; Checked Table 1. SmolVLA student with 100M trainable parameters. No teacher intervention during evaluation. |
+
+### Primary · PACE · Long only
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PACE | [83.3% · Long only](https://arxiv.org/html/2608.15026) | [PACE](https://arxiv.org/abs/2608.15026) | primary-table-checked; Checked Table 1. Long-horizon evaluation. Critic error is reported in separate units. |
+
+### Primary · IRL4IDM · Task subset
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| IRL4IDM | [84% · Four tasks](https://arxiv.org/html/2612.47745) | [IRL4IDM](https://arxiv.org/abs/2612.47745) | primary-table-checked; Checked Table II. The test covers four individual manipulation tasks. Their mean does not represent all four suites. |
+
+### Primary · S²Ctrl · Standard
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Direct · RLinf | [88.55% · Four suites](https://arxiv.org/html/2612.45130) | [S²Ctrl](https://arxiv.org/abs/2612.45130) | primary-table-checked; Checked Table 1c. Standard LIBERO. The two methods share 2,000 matched initial states. |
+| S²Ctrl | [88.3% · Four suites](https://arxiv.org/html/2612.45130) | [S²Ctrl](https://arxiv.org/abs/2612.45130) | primary-table-checked; Checked Table 1c. Standard LIBERO. The two methods share 2,000 matched initial states. |
+
+### Primary · Neso-Flash · Spatial
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso-Flash · Spatial | [67.8% · Spatial only](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied. |
+
+### Primary · Neso-Flash · Goal
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso-Flash · Goal | [37.8% · Goal only](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied. |
+
+### Primary · B70 · 0 ms
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| π0.5 · B70 · Fine-tuned | [96.1% · Four suites](https://arxiv.org/html/2612.50598) | [π0.5 on Arc Pro B70](https://arxiv.org/abs/2612.50598) | primary-table-checked; Checked Table III. Intel Arc Pro B70 with 500 episodes per suite at the 0 ms setting. The published LeRobot row uses a sibling checkpoint. |
+| π0.5 · B70 · FoldQuant W4A4 | [97.2% · Four suites](https://arxiv.org/html/2612.50598) | [π0.5 on Arc Pro B70](https://arxiv.org/abs/2612.50598) | primary-table-checked; Checked Table III. Intel Arc Pro B70 with 500 episodes per suite at the 0 ms setting. The published LeRobot row uses a sibling checkpoint. |
+| π0.5 · B70 · W4A4 + W2A8 | [98.1% · Four suites](https://arxiv.org/html/2612.50598) | [π0.5 on Arc Pro B70](https://arxiv.org/abs/2612.50598) | primary-table-checked; Checked Table III. Intel Arc Pro B70 with 500 episodes per suite at the 0 ms setting. The published LeRobot row uses a sibling checkpoint. |
+
+### Primary · B70 · 100 ms
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| π0.5 · B70 · Fine-tuned | [97% · Four suites](https://arxiv.org/html/2612.50598) | [π0.5 on Arc Pro B70](https://arxiv.org/abs/2612.50598) | primary-table-checked; Checked Table III. Intel Arc Pro B70 with 500 episodes per suite at the 100 ms setting. The published LeRobot row uses a sibling checkpoint. |
+| π0.5 · B70 · FoldQuant W4A4 | [98.2% · Four suites](https://arxiv.org/html/2612.50598) | [π0.5 on Arc Pro B70](https://arxiv.org/abs/2612.50598) | primary-table-checked; Checked Table III. Intel Arc Pro B70 with 500 episodes per suite at the 100 ms setting. The published LeRobot row uses a sibling checkpoint. |
+| π0.5 · B70 · W4A4 + W2A8 | [97.3% · Four suites](https://arxiv.org/html/2612.50598) | [π0.5 on Arc Pro B70](https://arxiv.org/abs/2612.50598) | primary-table-checked; Checked Table III. Intel Arc Pro B70 with 500 episodes per suite at the 100 ms setting. The published LeRobot row uses a sibling checkpoint. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -2560,6 +2683,38 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | AirDive | [80.75% · Shared starts](https://arxiv.org/html/2612.47757) | [AirDive](https://arxiv.org/abs/2612.47757) | primary-table-checked; Checked Table 2. Task-specific controllers. One more success than the comparison system on 800 shared starts. |
+
+### Primary · S²Ctrl · Four perturbations
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Direct · RLinf | [62.5% · Perturbation test](https://arxiv.org/html/2612.45130) | [S²Ctrl](https://arxiv.org/abs/2612.45130) | primary-table-checked; Checked Table 1a. 8,000 pairs across position, task, object and language changes. Smaller steering studies have separate budgets. |
+| S²Ctrl | [65.81% · Perturbation test](https://arxiv.org/html/2612.45130) | [S²Ctrl](https://arxiv.org/abs/2612.45130) | primary-table-checked; Checked Table 1a. 8,000 pairs across position, task, object and language changes. Smaller steering studies have separate budgets. |
+
+### Primary · Interject · Rotation
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Interject · Held out | [58.59% · Matched starts](https://arxiv.org/html/2612.48327) | [Interject](https://arxiv.org/abs/2612.48327) | primary-table-checked; Checked Table 2. 2,048 matched starts per adapter, 24 training tasks per adapter. Unassisted π0.5 succeeds on 61.04% of the same starts. |
+| Interject · Familiar | [64.99% · Matched starts](https://arxiv.org/html/2612.48327) | [Interject](https://arxiv.org/abs/2612.48327) | primary-table-checked; Checked Table 2. 2,048 matched starts per adapter, 24 training tasks per adapter. Unassisted π0.5 succeeds on 61.04% of the same starts. |
+
+### Primary · ARMS · Five perturbations
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| ARMS | [58.7% · Object, swap, language, task and environment](https://arxiv.org/html/2612.50263) | [ARMS](https://arxiv.org/abs/2612.50263) | primary-table-checked; Checked Table 1. Routes between π0 and π0.5. Pooled 2,000 episodes, 400 per perturbation. |
+
+### Primary · Neso-Flash · Spatial
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso-Flash · Spatial | [65.4% · Spatial only](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied. |
+
+### Primary · Neso-Flash · Goal
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso-Flash · Goal | [32.2% · Goal only](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied. |
 
 ## LIBERO-Plus
 
@@ -2979,6 +3134,30 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | ERVLA · No choice with knowledge insulation | [75.7% · Seven perturbations](https://arxiv.org/html/2606.03784) | [ERVLA](https://arxiv.org/abs/2606.03784) | primary-table-checked; Checked Table 3. Post-training on LIBERO with zero-shot transfer. The total is the reported aggregate across seven perturbations. |
 | ERVLA · Choice without knowledge truncation | [84.3% · Seven perturbations](https://arxiv.org/html/2606.03784) | [ERVLA](https://arxiv.org/abs/2606.03784) | primary-table-checked; Checked Table 3. Post-training on LIBERO with zero-shot transfer. The total is the reported aggregate across seven perturbations. |
 
+### Primary · OpenLAM · Transfer
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| OpenWAM + OpenLAM | [71% · Seven perturbations](https://arxiv.org/pdf/2612.49308) | [OpenLAM](https://arxiv.org/abs/2612.49308) | primary-table-checked; Checked Table 12. Seven perturbation types with OpenWAM as the downstream policy. |
+
+### Primary · CKT-WAM · Transfer
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CKT-WAM | [86.1% · Seven perturbations](https://arxiv.org/html/2605.06247) | [CKT-WAM](https://arxiv.org/abs/2605.06247) | primary-table-checked; Checked Table 1. Zero-shot transfer to seven perturbation categories. |
+
+### Primary · Neso-Flash · Spatial
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso-Flash · Spatial | [63.6% · Spatial only](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied. |
+
+### Primary · Neso-Flash · Goal
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Neso-Flash · Goal | [34.1% · Goal only](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied. |
+
 ## RMBench
 
 ### Primary · Hierarchical visual and action memory
@@ -3025,6 +3204,12 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 |---|---|---|---|
 | TideWAM | [85.56% · Nine tasks](https://arxiv.org/html/2612.47704) | [TideWAM](https://arxiv.org/abs/2612.47704) | primary-table-checked; Checked Table I. The nine-task aggregate includes one task with zero success. |
 
+### Primary · OnCue · History
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| OnCue | [84% · Nine tasks](https://arxiv.org/html/2612.49986) | [OnCue](https://arxiv.org/abs/2612.49986) | primary-table-checked; Checked Table 1. Nine tasks and 100 trials per task. |
+
 ## RoboCasa365
 
 ### Primary · OmniBrain-0 task macro average
@@ -3040,6 +3225,30 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | AirDive | [68.89% · Atomic](https://arxiv.org/html/2612.47757) | [AirDive](https://arxiv.org/abs/2612.47757) | primary-table-checked; Checked Table 2. Task-specific controllers. Atomic task setting. |
+
+### Primary · VLMotion + HexaShell · Household
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| VLMotion + HexaShell | [97.2% · 50 tasks](https://arxiv.org/html/2612.44968) | [VLMotion](https://arxiv.org/abs/2612.44968) | primary-table-checked; Checked Table 3. 50 mobile single-arm RGB-only tasks. GPT-6.3-Astra high with HexaShell. Seen 97.1%, unseen 97.5%. |
+
+### Primary · TermiAgent-RSI · Household
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| TermiAgent-RSI | [93.2% · 50 tasks](https://arxiv.org/html/2612.49828) | [TermiAgent-RSI](https://arxiv.org/abs/2612.49828) | primary-table-checked; Checked Table 1. 30 trials each for 50 tasks. 1,398 successes over 1,500 attempts, including 448 of 480 unseen composites. |
+
+### Primary · ConCap · Household
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| ConCap | [93.8% · 50 tasks](https://arxiv.org/html/2612.50045) | [ConCap](https://arxiv.org/abs/2612.50045) | primary-table-checked; Checked Table 1b. Initial states 20 to 29. Atomic, seen and unseen composite tasks. The comparison rows use other settings. |
+
+### Primary · ARMS · Household
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| ARMS | [52.44% · 50 tasks](https://arxiv.org/html/2612.50263) | [ARMS](https://arxiv.org/abs/2612.50263) | primary-table-checked; Checked Table 1. 50 seeds per task across 2,500 episodes. Routing between GR00T N1.5 and π0.5. |
 
 ## BEHAVIOR-1K / 2026 Challenge
 
@@ -3091,6 +3300,34 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 |---|---|---|---|
 | Verifiable Experience · v304 | [79.3% · Dynamic perturbations](https://arxiv.org/html/2612.41881) | [Verifiable Experience](https://arxiv.org/abs/2612.41881) | primary-table-checked; Checked Table 6, panel A. Frozen full evaluation with 8,068 of 10,170 successes. Excludes development runs and the 56-episode blind subset. |
 
+## VLN-CE
+
+### Primary · A2G · R2R
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| A2G · R2R | [82.1% · R2R Val-Unseen](https://arxiv.org/html/2612.49133) | [A2G](https://arxiv.org/abs/2612.49133) | primary-table-checked; Checked Table 1. The graph uses five percent of the training split. Monocular RGB. Local odometry supports progress detection. |
+
+### Primary · MoBoT 0.5 · R2R
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| MoBoT 0.5 Lite · R2R | [78.9% · R2R](https://arxiv.org/html/2612.50262) | [ZYT-MoBoT-0.5](https://arxiv.org/abs/2612.50262) | primary-table-checked; Checked Table 2. Single camera view per step. The separate navigation cost combines two suites. |
+| MoBoT 0.5 Flash · R2R | [80.2% · R2R](https://arxiv.org/html/2612.50262) | [ZYT-MoBoT-0.5](https://arxiv.org/abs/2612.50262) | primary-table-checked; Checked Table 2. Single camera view per step. The separate navigation cost combines two suites. |
+
+### Primary · A2G · RxR
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| A2G · RxR | [84.2% · RxR Val-Unseen](https://arxiv.org/html/2612.49133) | [A2G](https://arxiv.org/abs/2612.49133) | primary-table-checked; Checked Table 1. Direct transfer from R2R without additional RxR training. Monocular RGB. Local odometry supports progress detection. |
+
+### Primary · MoBoT 0.5 · RxR
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| MoBoT 0.5 Lite · RxR | [79.1% · RxR](https://arxiv.org/html/2612.50262) | [ZYT-MoBoT-0.5](https://arxiv.org/abs/2612.50262) | primary-table-checked; Checked Table 2. Single camera view per step. The separate navigation cost combines two suites. |
+| MoBoT 0.5 Flash · RxR | [87.5% · RxR](https://arxiv.org/html/2612.50262) | [ZYT-MoBoT-0.5](https://arxiv.org/abs/2612.50262) | primary-table-checked; Checked Table 2. Single camera view per step. The separate navigation cost combines two suites. |
+
 ## LIBERO-Occ
 
 ### Primary · Occlusion with pointmap inputs
@@ -3104,6 +3341,18 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | Viewpoint Imagination | [65.05% · Spatial / Goal / Object / LIBERO-10](https://arxiv.org/html/2606.10862) | [LIBERO-Occ](https://arxiv.org/abs/2606.10862) | primary-table-checked; Checked Table 2, Ours row. Occluded evaluation with a generated view. The ground-truth complementary view baseline is excluded. |
+
+### Primary · KineBridge-WAM · No wrist camera
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| KineBridge-WAM · No wrist camera | [66.4% · Four occlusion suites](https://arxiv.org/html/2612.49933) | [KineBridge-WAM](https://arxiv.org/abs/2612.49933) | primary-table-checked; Checked Table 1. Spatial, Goal, Object and LIBERO-10 in the source. Wrist-camera availability is fixed per row. Sensor input recorded per condition. |
+
+### Primary · KineBridge-WAM · Wrist camera
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| KineBridge-WAM · Wrist camera | [84.55% · Four occlusion suites](https://arxiv.org/html/2612.49933) | [KineBridge-WAM](https://arxiv.org/abs/2612.49933) | primary-table-checked; Checked Table 1. Spatial, Goal, Object and LIBERO-10 in the source. Wrist-camera availability is fixed per row. Sensor input recorded per condition. |
 
 ## LIBERO-Mem
 
@@ -3165,6 +3414,18 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 |---|---|---|---|
 | GrimoDex | [80.3% · All 26 tasks](https://arxiv.org/html/2612.28344) | [GrimoDex](https://arxiv.org/abs/2612.28344) | primary-table-checked; Checked Table 1. Tactile input and task transfer enabled, 50 episodes per category. The composite score is 86.4 and measures additional outcomes. |
 
+### Primary · DexTactile · All
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DexTactile-Harness · All | [88.5% · All](https://arxiv.org/html/2612.50100) | [DexTactile-Harness](https://arxiv.org/abs/2612.50100) | primary-table-checked; Checked Table 3. 115 successes over 130 attempts. Standard step budget, visual and tactile demonstrations. |
+
+### Primary · DexTactile · Matched
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DexTactile-Harness · Matched | [88.5% · Matched](https://arxiv.org/html/2612.50100) | [DexTactile-Harness](https://arxiv.org/abs/2612.50100) | primary-table-checked; Checked Table 3. 69 successes over 78 matched attempts. Standard step budget, visual and tactile demonstrations. |
+
 ## RoboSynChallenge
 
 ### Primary · 2026 physical finals
@@ -3204,6 +3465,19 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | State-WAM | [53.75% · Four suites](https://arxiv.org/html/2612.36341) | [State-WAM](https://arxiv.org/abs/2612.36341) | primary-table-checked; Checked Table 1. Unweighted mean of imitation, permanence, reference and counting. |
+
+### Primary · RoboMME-Tempo · Standard
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| TDSG · Standard | [67.13% · 800 episodes](https://arxiv.org/html/2612.50651) | [RoboMME-Tempo](https://arxiv.org/abs/2612.50651) | primary-table-checked; Checked Table 3a. Standard timing with π0.5. The paired gain uses 799 episodes, distinct from this mean. |
+| FrameSamp+Modul · Standard | [46.38% · 800 episodes](https://arxiv.org/html/2612.50651) | [RoboMME-Tempo](https://arxiv.org/abs/2612.50651) | primary-table-checked; Checked Table 3a. Standard timing with π0.5. The paired gain uses 799 episodes, distinct from this mean. |
+
+### Primary · StateKV · Active memory
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| StateKV · 512 slots | [56.9% · 800 episodes](https://arxiv.org/html/2612.50662) | [StateKV](https://arxiv.org/abs/2612.50662) | primary-table-checked; Checked Table 2. 512 active memory slots, 16 tasks and 50 trials per task. |
 
 ## Nav2Manip-Bench
 
@@ -3383,6 +3657,49 @@ Checked: 2026-12-31. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 |---|---|---|---|
 | π0.5 · NeoForce | [32.5% · Ten physical tasks](https://arxiv.org/html/2608.29601) | [N0-Foundation](https://arxiv.org/abs/2608.29601) | primary-table-checked; Checked Table 3. Ten physical tasks. The same row reports 47.5 partial progress. |
 
+## RoboMME-Tempo
+
+### Primary · RoboMME-Tempo · Matched backbone
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| TDSG | [64.39% · 5,440 rollouts](https://arxiv.org/html/2612.50651) | [RoboMME-Tempo](https://arxiv.org/abs/2612.50651) | primary-table-checked; Checked Table 3a. π0.5 backbone with timing changes, 320 base episodes and 17 conditions. |
+| FrameSamp+Modul | [31.86% · 5,440 rollouts](https://arxiv.org/html/2612.50651) | [RoboMME-Tempo](https://arxiv.org/abs/2612.50651) | primary-table-checked; Checked Table 3a. π0.5 backbone with timing changes, 320 base episodes and 17 conditions. |
+
+## LIBERO-RAND
+
+### Primary · MemoWrist · Easy
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| MemoWrist · Easy | [96.8% · Easy](https://arxiv.org/html/2612.49995) | [MemoWrist](https://arxiv.org/abs/2612.49995) | primary-table-checked; Checked Table 2. Wrist-only PointmapVLA with five seeds. The height setting pools changes of plus and minus eight centimeters. |
+
+### Primary · MemoWrist · Hard
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| MemoWrist · Hard | [85.2% · Hard](https://arxiv.org/html/2612.49995) | [MemoWrist](https://arxiv.org/abs/2612.49995) | primary-table-checked; Checked Table 2. Wrist-only PointmapVLA with five seeds. The height setting pools changes of plus and minus eight centimeters. |
+
+### Primary · MemoWrist · Unchanged
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| MemoWrist · Unchanged | [97.2% · Unchanged](https://arxiv.org/html/2612.49995) | [MemoWrist](https://arxiv.org/abs/2612.49995) | primary-table-checked; Checked Table 2. Wrist-only PointmapVLA with five seeds. The height setting pools changes of plus and minus eight centimeters. |
+
+### Primary · MemoWrist · Floor height
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| MemoWrist · Floor height | [86.2% · Floor height](https://arxiv.org/html/2612.49995) | [MemoWrist](https://arxiv.org/abs/2612.49995) | primary-table-checked; Checked Table 2. Wrist-only PointmapVLA with five seeds. The height setting pools changes of plus and minus eight centimeters. |
+
+## DexJoCo2 · selected tasks
+
+### Primary · DexTactile · Contact subset
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DexTactile-Harness | [90.5% · Eleven tasks](https://arxiv.org/html/2612.50100) | [DexTactile-Harness](https://arxiv.org/abs/2612.50100) | primary-table-checked; Checked Table 4. 199 successes over 220 episodes under the same step budget as visual guidance. |
+
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
 ## Complete model-to-paper mapping
@@ -3398,7 +3715,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | VPP2 | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.10270) |
 | robodojo | PhysicalRSI | unresolved | The project discusses the October evaluation. The adapter leaves the paper unspecified, and a current code release alone cannot identify the exact run. |
 | robodojo | Awomo-0.5 | exact_model_report | [Paper / report](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) |
-| robodojo | Simate-beta | unresolved | The official adapter README does not provide a paper. |
+| robodojo | Simate-beta | unresolved | The adapter pins a training revision and supplies deployment instructions. It explicitly lists no paper or arXiv identifier. |
 | robodojo | Rex-M1 Preview | unresolved | The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model. |
 | robodojo | VPP2-Preview | family_report | [Paper / report](https://arxiv.org/abs/2610.10270) |
 | robodojo | InternW0-Δ | exact_model_report | [Paper / report](https://arxiv.org/abs/2609.31394) |
@@ -3579,7 +3896,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | Galbot-RUA | unresolved | The adapter and research blog describe the agent. No formal paper identifying the exact leaderboard version was verified. |
 | robodojo | EffectWAM-Preview | exact_model_report | [Paper / report](https://arxiv.org/abs/2611.32053) |
 | robodojo | HWM-0 | family_report | [Paper / report](https://arxiv.org/abs/2612.24933) |
-| robodojo | XIAOYU-AtomWAM | unresolved | The board reports 50.28 progress and 43.62% success. The Runwu_AtomWAM identifier does not establish a paper or checkpoint. |
+| robodojo | XIAOYU-AtomWAM | unresolved | The Runwu adapter still marks its paper and arXiv identifier as pending. Its name alone cannot identify the XIAOYU submission or establish an exact paper. |
 | robodojo | GigaBrain-Harness | unresolved | Four categories excluding Open yield 93.86 progress and 92.48% success. A related GigaBrain report does not identify this harness. |
 
 [Structured results](../data/leaderboard.json) · [Model registry](../data/model-registry.json) · [Official snapshots](../data/leaderboard-sources/) · [Verification audit](../data/benchmark-audit.json)

@@ -66,7 +66,7 @@ readme += '<p align="center"><strong>A research map for embodied intelligence.</
 readme += `<p align="center"><strong>${papers.length}</strong> papers &nbsp;·&nbsp; <strong>${datasets.length}</strong> datasets &nbsp;·&nbsp; <strong>${benchmarks.length}</strong> benchmarks<br><sub>Updated ${reviewDate} · Primary metadata checked · Source-linked model notes</sub></p>\n\n`;
 readme += '<p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>\n\n';
 readme += '## Industry Research News\n\n';
-readme += '[2026 company technical reports](News/README.md) · [Model analysis](docs/model-landscape-2026.md) · Blogs are discovery sources, not research entries.\n\n';
+readme += '[Company technical reports](News/README.md) · [Model analysis](docs/model-landscape-2026.md) · Blogs are discovery sources, not research entries.\n\n';
 readme += `<details open>\n<summary><strong>Company technical reports</strong> · ${industryNews.entries.length} complete reports</summary>\n\n`;
 readme += '**On our radar** · ' + industryNews.watchlist.map(html).join(' · ') + '\n\n';
 readme += `<sub>Since ${html(industryNews.coverageStart)} · Complete official reports link to a research track. Ordinary method papers remain in the catalog. Dates use the first arXiv submission or the labeled official release date.</sub>\n\n`;

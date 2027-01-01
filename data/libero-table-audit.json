@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -4412,7 +4412,7 @@
       "location": "Table 5",
       "score": 75.14,
       "details": {},
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2027-01-01"
     },
     {
       "resultId": "libero:primary:alpha-brain-2",
@@ -5285,6 +5285,445 @@
         "long": 79.8
       },
       "checkedAt": "2026-12-31"
+    },
+    {
+      "resultId": "libero:primary:openlam",
+      "outcome": "primary-table-checked",
+      "protocol": "The downstream controller uses latent action supervision. Long denotes LIBERO-10.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/pdf/2612.49308",
+      "location": "Table 11",
+      "score": 99.4,
+      "details": {
+        "spatial": 99.8,
+        "object": 100,
+        "goal": 99.2,
+        "long": 98.4
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:internw0-original",
+      "outcome": "primary-table-checked",
+      "protocol": "Original InternW0 model. The separate InternW0-Δ publication describes a different version.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2609.27656",
+      "location": "Table 2",
+      "score": 98.6,
+      "details": {
+        "spatial": 99.4,
+        "object": 99.4,
+        "goal": 98.6,
+        "long": 97
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:l2wam",
+      "outcome": "primary-table-checked",
+      "protocol": "Two blocks, four loops, warm start 0.75 and noise 0.2. One checkpoint and 500 rollouts per suite.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50474",
+      "location": "Table 1",
+      "score": 96,
+      "details": {
+        "spatial": 94.6,
+        "object": 98.6,
+        "goal": 98.2,
+        "long": 92.6
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:flowtether-946",
+      "outcome": "primary-table-checked",
+      "protocol": "SmolVLA student with 37M trainable parameters. No teacher intervention during evaluation.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50536",
+      "location": "Table 1",
+      "score": 94.6,
+      "details": {
+        "spatial": 95.2,
+        "object": 99.2,
+        "goal": 95.4,
+        "long": 88.6
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:flowtether-973",
+      "outcome": "primary-table-checked",
+      "protocol": "SmolVLA student with 100M trainable parameters. No teacher intervention during evaluation.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50536",
+      "location": "Table 1",
+      "score": 97.3,
+      "details": {
+        "spatial": 96.8,
+        "object": 99,
+        "goal": 95.8,
+        "long": 97.6
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-plus:primary:openlam",
+      "outcome": "primary-table-checked",
+      "protocol": "Seven perturbation types with OpenWAM as the downstream policy.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/pdf/2612.49308",
+      "location": "Table 12",
+      "score": 71,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-plus:primary:ckt-wam",
+      "outcome": "primary-table-checked",
+      "protocol": "Zero-shot transfer to seven perturbation categories.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2605.06247",
+      "location": "Table 1",
+      "score": 86.1,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:pace",
+      "outcome": "primary-table-checked",
+      "protocol": "Long-horizon evaluation. Critic error is reported in separate units.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2608.15026",
+      "location": "Table 1",
+      "score": 83.3,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:irl4idm",
+      "outcome": "primary-table-checked",
+      "protocol": "The test covers four individual manipulation tasks. Their mean does not represent all four suites.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.47745",
+      "location": "Table II",
+      "score": 84,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:s2ctrl-direct",
+      "outcome": "primary-table-checked",
+      "protocol": "Standard LIBERO. The two methods share 2,000 matched initial states.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.45130",
+      "location": "Table 1c",
+      "score": 88.55,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-pro:primary:s2ctrl-direct",
+      "outcome": "primary-table-checked",
+      "protocol": "8,000 pairs across position, task, object and language changes. Smaller steering studies have separate budgets.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.45130",
+      "location": "Table 1a",
+      "score": 62.5,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:s2ctrl-s2ctrl",
+      "outcome": "primary-table-checked",
+      "protocol": "Standard LIBERO. The two methods share 2,000 matched initial states.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.45130",
+      "location": "Table 1c",
+      "score": 88.3,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-pro:primary:s2ctrl-s2ctrl",
+      "outcome": "primary-table-checked",
+      "protocol": "8,000 pairs across position, task, object and language changes. Smaller steering studies have separate budgets.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.45130",
+      "location": "Table 1a",
+      "score": 65.81,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-pro:primary:interject-held",
+      "outcome": "primary-table-checked",
+      "protocol": "2,048 matched starts per adapter, 24 training tasks per adapter. Unassisted π0.5 succeeds on 61.04% of the same starts.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.48327",
+      "location": "Table 2",
+      "score": 58.59,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-pro:primary:interject-familiar",
+      "outcome": "primary-table-checked",
+      "protocol": "2,048 matched starts per adapter, 24 training tasks per adapter. Unassisted π0.5 succeeds on 61.04% of the same starts.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.48327",
+      "location": "Table 2",
+      "score": 64.99,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-occ:primary:kinebridge-no-wrist",
+      "outcome": "primary-table-checked",
+      "protocol": "Spatial, Goal, Object and LIBERO-10 in the source. Wrist-camera availability is fixed per row.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49933",
+      "location": "Table 1",
+      "score": 66.4,
+      "details": {
+        "spatial": 78.8,
+        "object": 87.2,
+        "goal": 65,
+        "long": 34.6
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-occ:primary:kinebridge-wrist",
+      "outcome": "primary-table-checked",
+      "protocol": "Spatial, Goal, Object and LIBERO-10 in the source. Wrist-camera availability is fixed per row.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49933",
+      "location": "Table 1",
+      "score": 84.55,
+      "details": {
+        "spatial": 92.8,
+        "object": 95.4,
+        "goal": 86.8,
+        "long": 63.2
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-pro:primary:arms",
+      "outcome": "primary-table-checked",
+      "protocol": "Routes between π0 and π0.5. Pooled 2,000 episodes, 400 per perturbation.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50263",
+      "location": "Table 1",
+      "score": 58.7,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:neso-flash-spatial",
+      "outcome": "primary-table-checked",
+      "protocol": "Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49170",
+      "location": "Table 1",
+      "score": 67.8,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:neso-flash-goal",
+      "outcome": "primary-table-checked",
+      "protocol": "Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49170",
+      "location": "Table 1",
+      "score": 37.8,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-pro:primary:neso-flash-spatial",
+      "outcome": "primary-table-checked",
+      "protocol": "Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49170",
+      "location": "Table 1",
+      "score": 65.4,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-pro:primary:neso-flash-goal",
+      "outcome": "primary-table-checked",
+      "protocol": "Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49170",
+      "location": "Table 1",
+      "score": 32.2,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-plus:primary:neso-flash-spatial",
+      "outcome": "primary-table-checked",
+      "protocol": "Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49170",
+      "location": "Table 1",
+      "score": 63.6,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-plus:primary:neso-flash-goal",
+      "outcome": "primary-table-checked",
+      "protocol": "Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49170",
+      "location": "Table 1",
+      "score": 34.1,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-rand:primary:memowrist-easy",
+      "outcome": "primary-table-checked",
+      "protocol": "Wrist-only PointmapVLA with five seeds. The height setting pools changes of plus and minus eight centimeters.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49995",
+      "location": "Table 2",
+      "score": 96.8,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-rand:primary:memowrist-hard",
+      "outcome": "primary-table-checked",
+      "protocol": "Wrist-only PointmapVLA with five seeds. The height setting pools changes of plus and minus eight centimeters.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49995",
+      "location": "Table 2",
+      "score": 85.2,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-rand:primary:memowrist-unchanged",
+      "outcome": "primary-table-checked",
+      "protocol": "Wrist-only PointmapVLA with five seeds. The height setting pools changes of plus and minus eight centimeters.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49995",
+      "location": "Table 2",
+      "score": 97.2,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero-rand:primary:memowrist-height",
+      "outcome": "primary-table-checked",
+      "protocol": "Wrist-only PointmapVLA with five seeds. The height setting pools changes of plus and minus eight centimeters.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.49995",
+      "location": "Table 2",
+      "score": 86.2,
+      "details": {},
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:b70-ft-0",
+      "outcome": "primary-table-checked",
+      "protocol": "Intel Arc Pro B70 with 500 episodes per suite at the 0 ms setting. The published LeRobot row uses a sibling checkpoint.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50598",
+      "location": "Table III",
+      "score": 96.1,
+      "details": {
+        "spatial": 98.4,
+        "object": 98.4,
+        "goal": 97.6,
+        "long": 90
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:b70-ft-100",
+      "outcome": "primary-table-checked",
+      "protocol": "Intel Arc Pro B70 with 500 episodes per suite at the 100 ms setting. The published LeRobot row uses a sibling checkpoint.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50598",
+      "location": "Table III",
+      "score": 97,
+      "details": {
+        "spatial": 98.2,
+        "object": 97.4,
+        "goal": 98.4,
+        "long": 94.2
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:b70-fold-0",
+      "outcome": "primary-table-checked",
+      "protocol": "Intel Arc Pro B70 with 500 episodes per suite at the 0 ms setting. The published LeRobot row uses a sibling checkpoint.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50598",
+      "location": "Table III",
+      "score": 97.2,
+      "details": {
+        "spatial": 97.8,
+        "object": 99.2,
+        "goal": 96.6,
+        "long": 95.2
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:b70-fold-100",
+      "outcome": "primary-table-checked",
+      "protocol": "Intel Arc Pro B70 with 500 episodes per suite at the 100 ms setting. The published LeRobot row uses a sibling checkpoint.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50598",
+      "location": "Table III",
+      "score": 98.2,
+      "details": {
+        "spatial": 98.6,
+        "object": 99.4,
+        "goal": 99,
+        "long": 95.8
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:b70-hybrid-0",
+      "outcome": "primary-table-checked",
+      "protocol": "Intel Arc Pro B70 with 500 episodes per suite at the 0 ms setting. The published LeRobot row uses a sibling checkpoint.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50598",
+      "location": "Table III",
+      "score": 98.1,
+      "details": {
+        "spatial": 99,
+        "object": 98.6,
+        "goal": 98.2,
+        "long": 96.6
+      },
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:b70-hybrid-100",
+      "outcome": "primary-table-checked",
+      "protocol": "Intel Arc Pro B70 with 500 episodes per suite at the 100 ms setting. The published LeRobot row uses a sibling checkpoint.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50598",
+      "location": "Table III",
+      "score": 97.3,
+      "details": {
+        "spatial": 97.4,
+        "object": 98.8,
+        "goal": 97.2,
+        "long": 96
+      },
+      "checkedAt": "2027-01-01"
     }
   ]
 }
