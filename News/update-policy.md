@@ -16,6 +16,10 @@ Run `npm run collect`, then search ADFeed, Heart of Embodied Intelligence, Heart
 
 Record a paper-specific English focus and a dataset review for every catalog entry. Use full names for research terms such as vision-language-action, while preserving official paper, model, and dataset names. Link each documented data use to its primary paper or official documentation and record the section, table, or page. Distinguish training, evaluation, simulation, analysis inputs, and new data releases. Display only verified dataset and benchmark names, separated by commas. Leave the display cell blank when no name is verified. Keep source locations and evidence limits in the structured review.
 
+## Paper lists
+
+Keep every reviewed paper in the JSON catalog and on the website. The main README paper tables include papers with a verified official GitHub repository at any release stage and all complete company reports admitted to News. The generator places other papers in [the separate reading list](../PAPERS_WITHOUT_GITHUB.md). Verify repository ownership and the exact work before moving an entry. Only released implementations count toward the public code totals. Regenerate and check both lists after any release review.
+
 ## Company News: complete technical reports only
 
 News covers 2026-01-01 through the run date. Include complete reports formally released by major technology companies or established embodied-AI companies, including full model, system, platform, and safety technical reports. A qualifying document must have an official organizational release, accessible report body, substantive technical methods/system description, and evaluation or measured evidence with conditions. Record these checks in `reportEvidence`.

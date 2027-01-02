@@ -1,5 +1,7 @@
 """Validate the catalog's identities, provenance, generated files and references."""
 import json,re,sys
+from collections import Counter
+from html import unescape
 from pathlib import Path
 from datetime import date
 from urllib.parse import urlsplit,unquote
@@ -111,10 +113,23 @@ for m in load('model-registry.json'):
 for p in papers:
     if p.get('analysis'):check(bool(p['analysis']['approach']) and bool(p['analysis']['limits']) and all(url(u) for u in p['analysis']['sources']), 'Incomplete model note')
 readme=(ROOT/'README.md').read_text(encoding='utf-8')
-check(f'<strong>{len(papers)}</strong> papers' in readme,'README count is stale; run npm run readme')
-check(readme.count('<details')==readme.count('</details>'),'Unbalanced README folds')
-for p in papers: check(p['paper'] in readme,f'Missing README paper {p["id"]}')
-for filename in ('README.md','index.html'):
+separate=(ROOT/'PAPERS_WITHOUT_GITHUB.md').read_text(encoding='utf-8')
+check('[Papers without a verified GitHub repository](PAPERS_WITHOUT_GITHUB.md)' in readme,'Missing separate reading list')
+def main_eligible(paper):
+    link=paper.get('code') if paper['codeStatus']=='released' else paper.get('githubRepo')
+    return paper['id'] in news_ids or bool(re.match(r'https://github\.com/[^/]+/[^/?#]+',link or '',re.I))
+
+main_count=sum(main_eligible(p) for p in papers)
+check(f'<strong>{main_count}</strong> papers' in readme,'README count is stale')
+check(f'**{len(papers)-main_count} papers**' in separate,'Reading list count is stale')
+for main,document in [(True,readme),(False,separate)]:
+    check(document.count('<details')==document.count('</details>'),'Unbalanced paper folds')
+    # Only inspect paper tables. Company News can cite the same paper again.
+    tables=document.partition('\n## Papers\n')[2].partition('\n## Public Datasets\n')[0] if main else document
+    found=Counter(unescape(url) for url in re.findall(r'<a href="([^"]+)" title="Read paper">',tables))
+    expected=Counter(p['paper'] for p in papers if main_eligible(p)==main)
+    check(found==expected,f'Paper placement or duplication error in {"README" if main else "reading list"}')
+for filename in ('README.md','PAPERS_WITHOUT_GITHUB.md','index.html'):
     text=(ROOT/filename).read_text(encoding='utf-8')
     references=re.findall(r'(?:href|src)="([^"#]+)"|\]\(([^\s)#]+)',text)
     for pair in references:

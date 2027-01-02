@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 438.
+Checked: 2027-01-02. RoboDojo: 100 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 454.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -482,6 +482,13 @@ Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 |---|---|---|---|
 | Neso · 4B | [2.9 Score / 2.9% SR](https://arxiv.org/html/2612.02557) | [Neso](https://arxiv.org/abs/2612.02557) | primary-table-checked; Checked Table 2. Zero-shot transfer on Solve Equation, General Pick-up and Stack Bowls. Flash uses a smaller set. |
 | Neso · 27B | [25.9 Score / 25.1% SR](https://arxiv.org/html/2612.02557) | [Neso](https://arxiv.org/abs/2612.02557) | primary-table-checked; Checked Table 2. Zero-shot transfer on Solve Equation, General Pick-up and Stack Bowls. Flash uses a smaller set. |
+
+### Primary · Physical RSI Gym · Held-out success
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| HarnessPAI · GPT-6.2 Astra | [92.6% · Six tasks](https://arxiv.org/html/2612.50975) | [Physical RSI Gym](https://arxiv.org/abs/2612.50975) | primary-table-checked; Checked Table 4. Final success of the adapted agent on six tasks. The official board uses a different protocol. |
+| HarnessPAI · DeepSeek-V4.1-Flash | [61.4% · Six tasks](https://arxiv.org/html/2612.50975) | [Physical RSI Gym](https://arxiv.org/abs/2612.50975) | primary-table-checked; Checked Table 4. Final success of the adapted agent on six tasks. The official board uses a different protocol. |
 
 ## RoboTwin 2.0
 
@@ -1259,6 +1266,36 @@ Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | KineBridge-WAM | [92.73% · Clean and randomized](https://arxiv.org/html/2612.49933) | [KineBridge-WAM](https://arxiv.org/abs/2612.49933) | primary-table-checked; Checked Table 2. Action-only inference. The visual-depth pathway supports training. |
+
+### Primary · WoI-RUA · Expert pruning
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| WoI-RUA · DeepSeek · 384 experts | [57.6% · 50 tasks · 500 episodes](https://arxiv.org/pdf/2612.51082) | [WoI-RUA](https://arxiv.org/abs/2612.51082) | primary-table-checked; Checked Table 1. DeepSeek V4.1 Flash 1214 with the same harness. First three seeds overlap expert selection. |
+| WoI-RUA · DeepSeek · 128 experts | [56% · 50 tasks · 500 episodes](https://arxiv.org/pdf/2612.51082) | [WoI-RUA](https://arxiv.org/abs/2612.51082) | primary-table-checked; Checked Table 1. DeepSeek V4.1 Flash 1214 with the same harness. First three seeds overlap expert selection. |
+
+### Primary · RoboITT · Failure replay
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RoboITT · Base | [57.21% · Clean and randomized](https://arxiv.org/html/2612.51119) | [RoboITT](https://arxiv.org/abs/2612.51119) | primary-table-checked; Checked Tables 1 and 6. π₀.₅ on 50 tasks. A 60,000-step base and 20,000 steps per correction round. Each split uses 100 trials per task. |
+| RoboITT · Hyb-R1 | [66.62% · Clean and randomized](https://arxiv.org/html/2612.51119) | [RoboITT](https://arxiv.org/abs/2612.51119) | primary-table-checked; Checked Tables 1 and 6. π₀.₅ on 50 tasks. A 60,000-step base and 20,000 steps per correction round. Each split uses 100 trials per task. |
+| RoboITT · Hyb-R2 | [70.21% · Clean and randomized](https://arxiv.org/html/2612.51119) | [RoboITT](https://arxiv.org/abs/2612.51119) | primary-table-checked; Checked Tables 1 and 6. π₀.₅ on 50 tasks. A 60,000-step base and 20,000 steps per correction round. Each split uses 100 trials per task. |
+
+### Primary · CFG-DAgger · Correction budgets
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| CFG-DAgger · 0% corrections | [71.21% · Seven tasks · 200 scenes each](https://arxiv.org/pdf/2612.51021) | [CFG-DAgger](https://arxiv.org/abs/2612.51021) | primary-table-checked; Checked Table 1. π₀.₅ with guidance scale 2.0. The teleoperated correction fraction varies and failure segments are retained. |
+| CFG-DAgger · 25% corrections | [78.14% · Seven tasks · 200 scenes each](https://arxiv.org/pdf/2612.51021) | [CFG-DAgger](https://arxiv.org/abs/2612.51021) | primary-table-checked; Checked Table 1. π₀.₅ with guidance scale 2.0. The teleoperated correction fraction varies and failure segments are retained. |
+| CFG-DAgger · 100% corrections | [87.86% · Seven tasks · 200 scenes each](https://arxiv.org/pdf/2612.51021) | [CFG-DAgger](https://arxiv.org/abs/2612.51021) | primary-table-checked; Checked Table 1. π₀.₅ with guidance scale 2.0. The teleoperated correction fraction varies and failure segments are retained. |
+
+### Primary · PhySpark · Fixed scenes
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PhySpark · Pretrained | [81.6% · Seven tasks · 100 scenes each](https://arxiv.org/html/2612.08573) | [PhySpark](https://arxiv.org/abs/2612.08573) | primary-table-checked; Checked Tables 2 and G2. Cosmos 3 Nano policy at update 7,500. The two policies see the same fixed scenes. |
+| PhySpark · Physics post-training | [89.9% · Seven tasks · 100 scenes each](https://arxiv.org/html/2612.08573) | [PhySpark](https://arxiv.org/abs/2612.08573) | primary-table-checked; Checked Tables 2 and G2. Cosmos 3 Nano policy at update 7,500. The two policies see the same fixed scenes. |
 
 ## LIBERO
 
@@ -2322,6 +2359,34 @@ Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | π0.5 · B70 · FoldQuant W4A4 | [98.2% · Four suites](https://arxiv.org/html/2612.50598) | [π0.5 on Arc Pro B70](https://arxiv.org/abs/2612.50598) | primary-table-checked; Checked Table III. Intel Arc Pro B70 with 500 episodes per suite at the 100 ms setting. The published LeRobot row uses a sibling checkpoint. |
 | π0.5 · B70 · W4A4 + W2A8 | [97.3% · Four suites](https://arxiv.org/html/2612.50598) | [π0.5 on Arc Pro B70](https://arxiv.org/abs/2612.50598) | primary-table-checked; Checked Table III. Intel Arc Pro B70 with 500 episodes per suite at the 100 ms setting. The published LeRobot row uses a sibling checkpoint. |
 
+### Primary · DreamOne · Familiar tasks
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DreamOne · Cosmos3-Nano | [94.7% · Four suites](https://arxiv.org/html/2612.51192) | [DreamOne](https://arxiv.org/abs/2612.51192) | primary-table-checked; Checked Table 1. Cosmos3-Nano with 40 familiar tasks and 50 evaluation trials per task. Iterations update weights using selected generated videos. |
+| DreamOne · Iteration 1 | [95.6% · Four suites](https://arxiv.org/html/2612.51192) | [DreamOne](https://arxiv.org/abs/2612.51192) | primary-table-checked; Checked Table 1. Cosmos3-Nano with 40 familiar tasks and 50 evaluation trials per task. Iterations update weights using selected generated videos. |
+| DreamOne · Iteration 2 | [94.5% · Four suites](https://arxiv.org/html/2612.51192) | [DreamOne](https://arxiv.org/abs/2612.51192) | primary-table-checked; Checked Table 1. Cosmos3-Nano with 40 familiar tasks and 50 evaluation trials per task. Iterations update weights using selected generated videos. |
+
+### Primary · DreamOne · Unseen compositions
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DreamOne · Cosmos3-Nano · OOD | [5% · LIBERO-OOD · Three suites](https://arxiv.org/html/2612.51192) | [DreamOne](https://arxiv.org/abs/2612.51192) | primary-table-checked; Checked Table 1. Cosmos3-Nano on 30 tasks with 50 trials each. The three held-out suites omit Long. Expert video supervision is a separate experiment. |
+| DreamOne · Iteration 1 · OOD | [25.1% · LIBERO-OOD · Three suites](https://arxiv.org/html/2612.51192) | [DreamOne](https://arxiv.org/abs/2612.51192) | primary-table-checked; Checked Table 1. Cosmos3-Nano on 30 tasks with 50 trials each. The three held-out suites omit Long. Expert video supervision is a separate experiment. |
+| DreamOne · Iteration 2 · OOD | [38.3% · LIBERO-OOD · Three suites](https://arxiv.org/html/2612.51192) | [DreamOne](https://arxiv.org/abs/2612.51192) | primary-table-checked; Checked Table 1. Cosmos3-Nano on 30 tasks with 50 trials each. The three held-out suites omit Long. Expert video supervision is a separate experiment. |
+
+### Primary · DLAM · Latent actions
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| π₀ + DLAM | [99% · Four suites](https://arxiv.org/html/2607.27138) | [DLAM](https://arxiv.org/abs/2607.27138) | primary-table-checked; Checked Table 2. Four equally weighted suites with ten tasks each. The paper rounds the reported average after aggregation. |
+
+### Primary · CAL-LBLP · Best of 16
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| π₀.₅ + CAL-LBLP | [90.1% · Four suites](https://arxiv.org/html/2611.39337) | [CAL-LBLP](https://arxiv.org/abs/2611.39337) | primary-table-checked; Checked Appendix J, Table 16. Fence selection over sixteen action chunks. Ten tasks and 500 episodes per suite. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -2716,6 +2781,32 @@ Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 |---|---|---|---|
 | Neso-Flash · Goal | [32.2% · Goal only](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied. |
 
+### Primary · Geometry access · Full geometry
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Composer · Full geometry | [92% · 200 tasks](https://arxiv.org/html/2612.51095) | [Geometry robustness](https://arxiv.org/abs/2612.51095) | primary-table-checked; Checked Matched geometry comparison, LIBERO-PRO row. GPT-6.2 Astra in the Composer harness. One matched episode per task. The agent has access to depth, calibration and projection tools. |
+
+### Primary · Geometry access · RGB and proprioception
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Composer · RGB and proprioception | [87.5% · 200 tasks](https://arxiv.org/html/2612.51095) | [Geometry robustness](https://arxiv.org/abs/2612.51095) | primary-table-checked; Checked Matched geometry comparison, LIBERO-PRO row. GPT-6.2 Astra in the Composer harness. One matched episode per task. The agent keeps proprioception while depth, calibration and projection tools are removed. |
+
+### Primary · WoI-RUA · Expert pruning
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| WoI-RUA · DeepSeek · 384 experts | [60.3% · 80 tasks](https://arxiv.org/pdf/2612.51082) | [WoI-RUA](https://arxiv.org/abs/2612.51082) | primary-table-checked; Checked Table 1. DeepSeek V4.1 Flash 1214, 1-bit weights. Expert usage measured on RoboTwin. Matched 400-episode test, five episodes per task. |
+| WoI-RUA · DeepSeek · 128 experts | [58.5% · 80 tasks](https://arxiv.org/pdf/2612.51082) | [WoI-RUA](https://arxiv.org/abs/2612.51082) | primary-table-checked; Checked Table 1. DeepSeek V4.1 Flash 1214, 1-bit weights. Expert usage measured on RoboTwin. Matched 400-episode test, five episodes per task. |
+
+### Primary · Physical RSI Gym · Held-out success
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| HarnessPAI · GPT-6.2 Astra | [99.2% · Eight tasks](https://arxiv.org/html/2612.50975) | [Physical RSI Gym](https://arxiv.org/abs/2612.50975) | primary-table-checked; Checked Table 4. Final success over eight tasks with separate development and test episodes. Method-specific token budgets. |
+| HarnessPAI · DeepSeek-V4.1-Flash | [99.2% · Eight tasks](https://arxiv.org/html/2612.50975) | [Physical RSI Gym](https://arxiv.org/abs/2612.50975) | primary-table-checked; Checked Table 4. Final success over eight tasks with separate development and test episodes. Method-specific token budgets. |
+
 ## LIBERO-Plus
 
 ### Primary · PAD seven perturbations
@@ -2997,7 +3088,7 @@ Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
-| Intuit-WAM · Fast-WAM | [86.7% · Spatial · 210 cases](https://arxiv.org/html/2612.39582) | [Intuit-WAM](https://arxiv.org/abs/2612.39582) | primary-table-checked; Checked Table 5. 30 tasks per shift dimension. The compact model in Table 3 uses a different budget. |
+| Intuit-WAM · Fast-WAM | [86.7% · Spatial · 210 cases](https://arxiv.org/pdf/2612.39582v1) | [Intuit-WAM](https://arxiv.org/abs/2612.39582) | primary-table-checked; Checked Table 5. 30 tasks per shift dimension. The compact model in Table 3 uses a different budget. |
 
 ### Primary · Joint training
 
@@ -3158,6 +3249,18 @@ Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 |---|---|---|---|
 | Neso-Flash · Goal | [34.1% · Goal only](https://arxiv.org/html/2612.49170) | [Neso-Flash](https://arxiv.org/abs/2612.49170) | primary-table-checked; Checked Table 1. Spatial is in-domain. Goal tests new objectives. No four-suite mean is implied. |
 
+### Primary · Intuit-WAM v2 · Single model
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Intuit-WAM v2 · Single model | [97.2% · Seven perturbations](https://arxiv.org/html/2612.39582v2) | [Intuit-WAM](https://arxiv.org/abs/2612.39582) | primary-table-checked; Checked Table 1. Evaluated on all 1,518 perturbed tasks. One reader and memory across 40 base tasks. |
+
+### Primary · Intuit-WAM v2 · Per suite
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Intuit-WAM v2 · Per suite | [98.1% · Seven perturbations](https://arxiv.org/html/2612.39582v2) | [Intuit-WAM](https://arxiv.org/abs/2612.39582) | primary-table-checked; Checked Table 1. Evaluated on all 1,518 perturbed tasks. Separate readers and memories by suite. |
+
 ## RMBench
 
 ### Primary · Hierarchical visual and action memory
@@ -3291,6 +3394,14 @@ Checked: 2027-01-01. RoboDojo: 100 simulation / 14 real-world records; RoboTwin:
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | RUA-R1 · Stage 2 | [66.7% · All tiers](https://arxiv.org/html/2612.41437v2) | [RUA-R1](https://arxiv.org/abs/2612.41437) | primary-table-checked; Version 2, Table 14. Task success across difficulty tiers. Native subgoal score is 78.7. |
+
+### Primary · Instruction routing · DROID checkpoint
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Cosmos 3 Nano · Default | [35.4% · 120 tasks · Two episodes each](https://arxiv.org/html/2612.51037) | [Instruction routing](https://arxiv.org/abs/2612.51037) | primary-table-checked; Checked Table 3. Released Cosmos3-Nano-Policy-DROID checkpoint. Only instruction phrasing changes. |
+| Cosmos 3 Nano · Vague | [24.6% · 120 tasks · Two episodes each](https://arxiv.org/html/2612.51037) | [Instruction routing](https://arxiv.org/abs/2612.51037) | primary-table-checked; Checked Table 3. Released Cosmos3-Nano-Policy-DROID checkpoint. Only instruction phrasing changes. |
+| Cosmos 3 Nano · Specific | [43.3% · 120 tasks · Two episodes each](https://arxiv.org/html/2612.51037) | [Instruction routing](https://arxiv.org/abs/2612.51037) | primary-table-checked; Checked Table 3. Released Cosmos3-Nano-Policy-DROID checkpoint. Only instruction phrasing changes. |
 
 ## LIBERO-Pro2.0
 
@@ -3708,7 +3819,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 
 | Benchmark | Model | Paper relationship | Source / open issue |
 |---|---|---|---|
-| robodojo | GigaBrain-0.8-WAM-Preview | unresolved | The official board identifies this preview by name. No matching 0.8 preview report was verified. |
+| robodojo | GigaBrain-0.8-WAM-Preview | unresolved | GigaAI marks the paper and arXiv identifier as pending. The cited GigaWorld-Policy-0.5 predecessor cannot establish this preview checkpoint. |
 | robodojo | GO-3 Nano Preview | unresolved | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
 | robodojo | EmbodiedEvo | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.18867) |
 | robodojo | WALL-OSS-1.0-lite | unresolved | The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified. |

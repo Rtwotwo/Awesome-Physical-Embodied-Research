@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "coverage": {
     "robodojo-sim": 100,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 438,
-    "benchmark-resources": 181,
+    "libero-primary-tables": 454,
+    "benchmark-resources": 184,
     "unresolved-model-reports": 39
   },
   "knownIssues": [
@@ -475,7 +475,7 @@
       "benchmark": "robodojo",
       "model": "GigaBrain-0.8-WAM-Preview",
       "relation": "unresolved",
-      "reason": "Official board entry. No report for the exact preview checkpoint was verified."
+      "reason": "GigaAI marks the paper and arXiv identifier as pending. The cited GigaWorld-Policy-0.5 predecessor cannot establish this preview checkpoint."
     },
     {
       "benchmark": "robodojo",
@@ -641,9 +641,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2027-01-01",
-    "robodojo": "All 100 simulation and 14 hardware rows match the published data. The Runwu adapter lists its report as forthcoming. EffectWAM has a pinned Large checkpoint. Neso and VLMotion results have separate paper protocols.",
-    "robotwin": "All 39 official entries match. InternW0, KineBridge-WAM and VLMotion results retain the original training splits, sensor configurations or test subset.",
-    "libero": "Rechecked the primary LIBERO project and individual model tables. Split four-suite, subset, camera, initialization, perturbation and Long protocols. GR00T N1.6 and 3DWMT-ABC remain provisional."
+    "checkedAt": "2027-01-02",
+    "robodojo": "All 100 simulation and 14 hardware rows match. Physical RSI Gym reports final success on a six-task subset. Its paper does not identify the PhysicalRSI submission.",
+    "robotwin": "All 39 official rows match. Kept the 50-task failure replay and agent pruning studies apart from the seven-task correction and physics tests.",
+    "libero": "Checked primary tables for familiar and unseen suites, best-of-16 action selection, agent geometry inputs, expert pruning and adaptation. Pinned the previous Intuit-WAM observation to v1 and kept v2 protocols separate."
   }
 }

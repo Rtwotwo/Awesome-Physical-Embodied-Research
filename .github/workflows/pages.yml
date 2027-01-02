@@ -11,6 +11,7 @@ on:
       - docs/**
       - index.html
       - README.md
+      - PAPERS_WITHOUT_GITHUB.md
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -40,7 +41,7 @@ jobs:
       - name: Stage public research hub only
         run: |
           mkdir -p _site
-          cp -R assets benchmark data News docs config index.html README.md LICENSE NOTICE CONTRIBUTING.md _site/
+          cp -R assets benchmark data News docs config index.html README.md PAPERS_WITHOUT_GITHUB.md LICENSE NOTICE CONTRIBUTING.md _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -3999,5 +3999,72 @@
       "https://arxiv.org/abs/2612.50100"
     ],
     "verifiedAt": "2027-01-01"
+  },
+  {
+    "id": "physical-rsi-gym",
+    "name": "Physical RSI Gym",
+    "category": "Simulation and Robustness",
+    "track": "Robot-use agent adaptation",
+    "setting": "Separate development and held-out episodes. Compare successive agent versions within tasks and transfer across paired tasks.",
+    "primaryMetric": "Final success, improvement gain, sustainability, instability and transfer",
+    "homepage": "https://github.com/SAIL-Research-Lab/RSI-Gym",
+    "paper": "https://arxiv.org/abs/2612.50975",
+    "code": null,
+    "scale": "Seven integrated methods. Main tests use eight LIBERO-PRO tasks and six RoboDojo tasks in seven pairs.",
+    "access": "See primary source",
+    "description": "Separates agent code and skill edits from evaluation services to measure improvement, regression and transfer across tasks.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark-platform",
+    "limitations": "Seven methods have different execution modes and token costs. The main tests cover eight LIBERO-PRO and six RoboDojo tasks. A better final score can hide regressions.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.50975",
+      "https://arxiv.org/abs/2612.50975"
+    ],
+    "verifiedAt": "2027-01-02"
+  },
+  {
+    "id": "dunphybench",
+    "name": "DunphyBench",
+    "category": "Long-Horizon and Memory",
+    "track": "Household exploration and preference memory",
+    "setting": "Inspect ProcTHOR houses with a first-person view and minimap. Choose a single house within a 1,200-step budget.",
+    "primaryMetric": "Fraction of sessions satisfying every user requirement",
+    "homepage": "https://dunphy-bench.github.io",
+    "paper": "https://arxiv.org/abs/2608.01456",
+    "code": "https://github.com/dunphy-bench/DunphyBench",
+    "scale": "20 candidate houses per decision. Ten models and twelve memory or tool settings across 18,000 sessions.",
+    "access": "See primary source",
+    "description": "Tests whether an exploring agent can retain evidence about candidate homes and select one satisfying all user preferences.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The agent receives first-person views and a minimap. The final choice is evaluated against simulator predicates.",
+    "protocolSources": [
+      "https://arxiv.org/html/2608.01456",
+      "https://arxiv.org/abs/2608.01456",
+      "https://dunphy-bench.github.io"
+    ],
+    "verifiedAt": "2027-01-02"
+  },
+  {
+    "id": "interaction-contrast",
+    "name": "Scene change recognition under viewpoint and lighting shifts",
+    "category": "Simulation and Robustness",
+    "track": "Scene change recognition",
+    "setting": "Rank object changes against nuisance variation under matched poses and revisits. Preserve the spatial scoring unit for each set.",
+    "primaryMetric": "Area under the receiver operating characteristic curve",
+    "homepage": "https://arxiv.org/abs/2612.49893",
+    "paper": "https://arxiv.org/abs/2612.49893",
+    "code": null,
+    "scale": "9,311 pairs across six test sets including two ProcTHOR conditions.",
+    "access": "See primary source",
+    "description": "Adds interaction contrast to visual prediction so that moved objects can be distinguished from changes in lighting or viewpoint.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Pairwise discrimination over six test sets measures change recognition. Control success is outside this evaluation.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.49893",
+      "https://arxiv.org/abs/2612.49893"
+    ],
+    "verifiedAt": "2027-01-02"
   }
 ]

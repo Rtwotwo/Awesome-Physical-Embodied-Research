@@ -1,6 +1,6 @@
 # Industry Research News
 
-Coverage: **2026-01-01—2027-01-01**. **86** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2027-01-02**. **87** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -14,6 +14,7 @@ Coverage: **2026-01-01—2027-01-01**. **86** complete company technical reports
 | 2026-12-28 (report release) | Dexmal | [DM1-Flash](https://dexmal.github.io/opendm/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf) | Trains a five-billion-parameter controller on demonstrations paired with reasoning to combine text reading, task planning and dexterous error correction. |
 | 2026-12-28 | Genmo | [Mochi 2](https://www.genmo.ai/blog/mochi2/mochi2.pdf) | A causal next-frame model predicts synchronized views and robot actions, supporting both action-conditioned simulation and closed-loop control from a shared checkpoint. |
 | 2026-12-28 | Noetix Robotics | [HERON-E0](https://arxiv.org/pdf/2612.44790) | Maps human and robot trajectories onto a common skeleton to pretrain a motion policy between task reasoning and low-level tracking. |
+| 2026-12-28 | AGIBOT | [XMan-VLA](https://arxiv.org/pdf/2612.44350v2) | Adapts a policy to the AgiBot X2 with image-free motion training, target-region supervision, timestamp alignment and grasp recovery. |
 | 2026-12-25 (report release) | Synthoid.ai | [Verifiable Experience](https://www.synthoid.cn/verifiable-experience-rsi/paper/Scaling_Physical_Intelligence_Technical_Report.pdf) | Evolves local controllers in calibrated simulation using deployment observations, then uses hardware errors to refine the simulator. Search runs offline. |
 | 2026-12-24 (report release) | Light Origins | [LightManip-0](https://www.lightorigins.com/en/blog/lightmanip-0) | Generates spatial plans and discrete actions in one autoregressive sequence. Light Origins uses held-out action loss to choose data mixtures and reinforces recovery behavior in simulated rollouts. |
 | 2026-12-24 (report release) | KRAFTON AI | [DexHarness](https://krafton.ai/blog/dexharness/dexharness-technical-report.pdf) | A coding agent revises shared perception and hand-motion tools from rollout failures, then optimizes one skill per task with frozen controller weights. |
@@ -156,6 +157,7 @@ Report links lead to primary documents; official release evidence and inclusion 
 
 ## Maintenance audit
 
+- [2027-01-02](2027-01-02.md)
 - [2027-01-01](2027-01-01.md)
 - [2026-12-31](2026-12-31.md)
 - [2026-12-30](2026-12-30.md)

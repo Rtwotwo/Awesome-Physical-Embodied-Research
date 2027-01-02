@@ -10,14 +10,15 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The official board identifies this preview by name. No matching 0.8 preview report was verified.",
-    "method": "Official simulation Policy entry from GigaAI.",
+    "unresolvedReason": "GigaAI marks the paper and arXiv identifier as pending. The cited GigaWorld-Policy-0.5 predecessor cannot establish this preview checkpoint.",
+    "method": "The GigaBrain 0.8 adapter describes DynamicMoT inference for the ARX X5 in RoboDojo.",
     "limits": "The board reports task progress and full success separately. Exact training recipe and physical evaluation are unverified.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "https://robodojo-benchmark.com/leaderboard?bench=sim"
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GigaBrain_08_WAM/README.md"
     ],
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "robodojo:GO-3 Nano Preview",
@@ -191,7 +192,7 @@
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Rex_M1_preview/README.md"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "robodojo:VPP2-Preview",
@@ -254,7 +255,7 @@
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Liber_0_preview/README.md"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "robodojo:Liber-0 Lite",
@@ -274,7 +275,7 @@
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Liber_0_lite/README.md"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "robodojo:GPT-6-Astra",
@@ -1251,7 +1252,7 @@
       "https://www.spirit-ai.com/en/research/spirit-v1-8",
       "https://github.com/Spirit-AI-Team/spirit-v1.5"
     ],
-    "verifiedAt": "2026-12-23"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "robodojo:TinyVLA",
@@ -1613,7 +1614,7 @@
       "https://github.com/ffanyt/Mibot-RUA-Preview",
       "https://github.com/ffanyt/Mibot-RUA-Preview/blob/main/CITATION.cff"
     ],
-    "verifiedAt": "2026-12-28"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "robodojo:WorldScape Policy 2.5-Preview",
@@ -2800,7 +2801,7 @@
       "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md",
       "https://huggingface.co/nvidia/GR00T-N1.6-3B"
     ],
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "libero:thinkact",
@@ -2871,7 +2872,7 @@
       "https://vlaleaderboard.com/benchmark/libero",
       "https://github.com/solofang/3DWMT"
     ],
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "libero:rotvla",
@@ -3660,9 +3661,10 @@
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Galbot_RUA",
       "https://linhxkkkk.github.io/galbot-rua-blog/",
-      "https://robodojo-benchmark.com/assets/index-DjXTle01.js"
+      "https://robodojo-benchmark.com/assets/index-DjXTle01.js",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Galbot_RUA/README.md"
     ],
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "robodojo:EffectWAM-Preview",
@@ -3731,9 +3733,10 @@
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "https://robodojo-benchmark.com/assets/index-B5lVxjXY.js",
       "https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/Runwu_AtomWAM",
-      "https://github.com/saltedfisssh/Runwu-AtomWAM"
+      "https://github.com/saltedfisssh/Runwu-AtomWAM",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Runwu_AtomWAM/README.md"
     ],
-    "verifiedAt": "2027-01-01"
+    "verifiedAt": "2027-01-02"
   },
   {
     "id": "robodojo:GigaBrain-Harness",

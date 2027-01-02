@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -3081,11 +3081,11 @@
     {
       "resultId": "libero-plus:primary:intuit-spatial",
       "outcome": "primary-table-checked",
-      "source": "https://arxiv.org/html/2612.39582",
+      "source": "https://arxiv.org/pdf/2612.39582v1",
       "location": "Table 5",
       "score": 86.7,
       "details": {},
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2027-01-02",
       "protocol": "30 tasks per shift dimension. The compact model in Table 3 uses a different budget.",
       "metric": "Success (%)"
     },
@@ -5724,6 +5724,219 @@
         "long": 96
       },
       "checkedAt": "2027-01-01"
+    },
+    {
+      "resultId": "libero:primary:dreamone-base",
+      "outcome": "primary-table-checked",
+      "protocol": "Cosmos3-Nano with 40 familiar tasks and 50 evaluation trials per task. Iterations update weights using selected generated videos.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.51192",
+      "location": "Table 1",
+      "score": 94.7,
+      "details": {
+        "spatial": 96.4,
+        "object": 98.6,
+        "goal": 93.4,
+        "long": 90.4
+      },
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero:primary:dreamone-ood-base",
+      "outcome": "primary-table-checked",
+      "protocol": "Cosmos3-Nano on 30 tasks with 50 trials each. The three held-out suites omit Long. Expert video supervision is a separate experiment.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.51192",
+      "location": "Table 1",
+      "score": 5.0,
+      "details": {
+        "spatial": 7.2,
+        "object": 0,
+        "goal": 7.8
+      },
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero:primary:dreamone-iter1",
+      "outcome": "primary-table-checked",
+      "protocol": "Cosmos3-Nano with 40 familiar tasks and 50 evaluation trials per task. Iterations update weights using selected generated videos.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.51192",
+      "location": "Table 1",
+      "score": 95.6,
+      "details": {
+        "spatial": 96.6,
+        "object": 98.8,
+        "goal": 94.4,
+        "long": 92.6
+      },
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero:primary:dreamone-ood-iter1",
+      "outcome": "primary-table-checked",
+      "protocol": "Cosmos3-Nano on 30 tasks with 50 trials each. The three held-out suites omit Long. Expert video supervision is a separate experiment.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.51192",
+      "location": "Table 1",
+      "score": 25.1,
+      "details": {
+        "spatial": 34.4,
+        "object": 1.4,
+        "goal": 39.6
+      },
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero:primary:dreamone-iter2",
+      "outcome": "primary-table-checked",
+      "protocol": "Cosmos3-Nano with 40 familiar tasks and 50 evaluation trials per task. Iterations update weights using selected generated videos.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.51192",
+      "location": "Table 1",
+      "score": 94.5,
+      "details": {
+        "spatial": 93.6,
+        "object": 99,
+        "goal": 94.6,
+        "long": 90.8
+      },
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero:primary:dreamone-ood-iter2",
+      "outcome": "primary-table-checked",
+      "protocol": "Cosmos3-Nano on 30 tasks with 50 trials each. The three held-out suites omit Long. Expert video supervision is a separate experiment.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.51192",
+      "location": "Table 1",
+      "score": 38.3,
+      "details": {
+        "spatial": 38.4,
+        "object": 10.4,
+        "goal": 66
+      },
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero:primary:pi0-dlam",
+      "outcome": "primary-table-checked",
+      "protocol": "Four equally weighted suites with ten tasks each. The paper rounds the reported average after aggregation.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2607.27138",
+      "location": "Table 2",
+      "score": 99,
+      "details": {
+        "spatial": 99.6,
+        "object": 99.8,
+        "goal": 99.6,
+        "long": 97
+      },
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero:primary:cal-lblp",
+      "outcome": "primary-table-checked",
+      "protocol": "Fence selection over sixteen action chunks. Ten tasks and 500 episodes per suite.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2611.39337",
+      "location": "Appendix J, Table 16",
+      "score": 90.1,
+      "details": {
+        "spatial": 96,
+        "object": 92.6,
+        "goal": 90.6,
+        "long": 81.2
+      },
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero-plus:primary:intuit-v2-shared",
+      "outcome": "primary-table-checked",
+      "protocol": "Evaluated on all 1,518 perturbed tasks. One reader and memory across 40 base tasks.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.39582v2",
+      "location": "Table 1",
+      "score": 97.2,
+      "details": {},
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero-plus:primary:intuit-v2-per-suite",
+      "outcome": "primary-table-checked",
+      "protocol": "Evaluated on all 1,518 perturbed tasks. Separate readers and memories by suite.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.39582v2",
+      "location": "Table 1",
+      "score": 98.1,
+      "details": {},
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero-pro:primary:composer-full",
+      "outcome": "primary-table-checked",
+      "protocol": "GPT-6.2 Astra in the Composer harness. One matched episode per task. The agent has access to depth, calibration and projection tools.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.51095",
+      "location": "Matched geometry comparison, LIBERO-PRO row",
+      "score": 92,
+      "details": {},
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero-pro:primary:composer-rgb",
+      "outcome": "primary-table-checked",
+      "protocol": "GPT-6.2 Astra in the Composer harness. One matched episode per task. The agent keeps proprioception while depth, calibration and projection tools are removed.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.51095",
+      "location": "Matched geometry comparison, LIBERO-PRO row",
+      "score": 87.5,
+      "details": {},
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero-pro:primary:woi-base",
+      "outcome": "primary-table-checked",
+      "protocol": "DeepSeek V4.1 Flash 1214, 1-bit weights. Expert usage measured on RoboTwin. Matched 400-episode test, five episodes per task.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/pdf/2612.51082",
+      "location": "Table 1",
+      "score": 60.3,
+      "details": {},
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero-pro:primary:woi-pruned",
+      "outcome": "primary-table-checked",
+      "protocol": "DeepSeek V4.1 Flash 1214, 1-bit weights. Expert usage measured on RoboTwin. Matched 400-episode test, five episodes per task.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/pdf/2612.51082",
+      "location": "Table 1",
+      "score": 58.5,
+      "details": {},
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero-pro:primary:rsi-gym-astra",
+      "outcome": "primary-table-checked",
+      "protocol": "Final success over eight tasks with separate development and test episodes. Method-specific token budgets.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50975",
+      "location": "Table 4",
+      "score": 99.2,
+      "details": {},
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "resultId": "libero-pro:primary:rsi-gym-deepseek",
+      "outcome": "primary-table-checked",
+      "protocol": "Final success over eight tasks with separate development and test episodes. Method-specific token budgets.",
+      "metric": "Success (%)",
+      "source": "https://arxiv.org/html/2612.50975",
+      "location": "Table 4",
+      "score": 99.2,
+      "details": {},
+      "checkedAt": "2027-01-02"
     }
   ]
 }

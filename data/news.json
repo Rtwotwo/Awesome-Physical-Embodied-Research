@@ -116,6 +116,25 @@
     ]
   },
   {
+    "id": "industry-2612-44350",
+    "paperId": "2612-44350",
+    "title": "XMan-VLA",
+    "published": "2026-12-28",
+    "discovered": "2027-01-02",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/pdf/2612.44350v2",
+    "summary": "Adapts a policy to the AgiBot X2 with image-free motion training, target-region supervision, timestamp alignment and grasp recovery.",
+    "company": "AGIBOT",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://xman-vla.github.io/",
+      "https://arxiv.org/pdf/2612.44350v2",
+      "https://arxiv.org/abs/2612.44350",
+      "https://arxiv.org/pdf/2612.44350"
+    ]
+  },
+  {
     "id": "industry-2612-41881",
     "paperId": "2612-41881",
     "title": "Verifiable Experience",

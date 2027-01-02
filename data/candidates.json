@@ -4741,24 +4741,6 @@
     ]
   },
   {
-    "id": "2611-36860",
-    "title": "FlashRFCL: Demonstration-Efficient Sparse Reward RL via Reverse-Forward Curriculum Learning in High-Throughput GPU Simulation",
-    "url": "https://arxiv.org/abs/2611.36860",
-    "authors": [
-      "Yong Woo Choi",
-      "Stone Tao",
-      "Henrik I. Christensen"
-    ],
-    "published": "2026-11-27",
-    "updated": "2026-11-27",
-    "abstract": "Solving complex tasks using reinforcement learning (RL) from sparse rewards and demonstrations is appealing since one can avoid reward shaping. However, past approaches often require heavy curriculum engineering, extensive training time, and/or infeasible amounts of demonstrations. In this paper, we investigate how scalable RL algorithms, high-throughput GPU simulations, and demonstration-based auto-curricula can address these challenges. We show that our method, FlashRFCL, can solve a variety of high-dimensional robotic tasks faster in addition to relying on just a single demonstration each. We perform extensive ablation studies on the design choices of FlashRFCL, highlighting how each component impacts training speed and performance compared to prior work.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-08",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2611-36861",
     "title": "UltimateFlow: Frame-Guided Event Optical Flow with Depth Foundation Priors",
     "url": "https://arxiv.org/abs/2611.36861",
@@ -6185,32 +6167,6 @@
     "published": "2026-11-28",
     "updated": "2026-11-28",
     "abstract": "World action models (WAMs) use predictive world representations to guide robotic action generation. However, appearance-oriented prediction supervises motion only indirectly, while token-wise attention does not explicitly turn world information into shared modulation of action-layer updates. We introduce BFA-WAM, a framework that combines explicit future-motion supervision with world-conditioned action refinement. RGB-flow fusion (RFF) allows action queries to attend jointly to current RGB features and flow-supervised future features, linking anticipated displacement to visible objects and their spatial context. The world model jointly learns future RGB and optical-flow prediction, with an additional one-step flow reconstruction objective supervising future-motion features under the input conditions used at deployment. Complementing token-wise feature retrieval, world-conditioned modulation (WCM) uses separate observation and motion branches to summarize observed RGB and future-flow features. These summaries produce layer-wise shifts, scales, and gates shared across action positions, conditioning action refinement on the observed scene and anticipated motion. At inference, a single world-model pass supplies both the attention cache and modulation residuals, which are reused throughout action denoising without decoding future frames or estimating optical flow online. Extensive experiments across multiple benchmarks demonstrate the strong performance of BFA-WAM. Code is available at https://bfa-wam.github.io/.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-08",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2611-38517",
-    "title": "Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies",
-    "url": "https://arxiv.org/abs/2611.38517",
-    "authors": [
-      "Guangyu Huang",
-      "Ye Lin",
-      "Mingyu Liu",
-      "Yue Hu",
-      "Haokai Zhang",
-      "Jinze Lu",
-      "Hengyu Zhao",
-      "Liyang Li",
-      "Jing Liu",
-      "Hao Chen",
-      "Chunhua Shen"
-    ],
-    "published": "2026-11-28",
-    "updated": "2026-11-28",
-    "abstract": "Action-editing methods refine frozen robot policies via online reinforcement learning, typically one task at a time. We test whether a single shared editor transfers to editor-held-out tasks, on which the base policy was fine-tuned but no editor was trained. On LIBERO-130, editors trained on 112 source tasks under three recipes raise mean held-out success from 23.3% to 50.0-57.6% with no update on those tasks. Each base-editor episode pair is rescued, kept, harmed, or still failed, and the gain is rescue minus harm. Rescue grows and harm falls with source breadth, while the source-task ranking of six 16-task recipes does not carry over to held-out tasks. Gains concentrate on tasks the base rarely solves, and harm on tasks it solves at least half the time. Harm follows correction size: soft-penalty recipes harm 4.9-6.2% of held-out episodes, against 10.2% with output bounds, and halving the correction at inference lowers harm. A fixed source-mean correction nearly matches the bounded editor but falls 12.0-18.1 points below the soft-penalty editors, which depend on live context. In single-task adaptation, pretraining halves critic loss under every recipe; offline source replay more than doubles retained source success under the additive soft penalty without lowering target success, while the bounded recipe stays below the base. With a different base and simulator (RoboTwin), a four-task editor repeats the narrow-source pattern of two-task LIBERO editors: it raises source-task success from 74.6% to 84.1% and lowers it on 12 others. ReSOP, our asynchronous system, trains the 112-task bounded editor in 167 GPU-hours.",
     "status": "pending-primary-review",
     "discoveredAt": "2026-12-08",
     "discoveredVia": [
@@ -9771,23 +9727,6 @@
     "published": "2026-11-30",
     "updated": "2026-11-30",
     "abstract": "Vision-language-action (VLA) policies are developed mostly in quasi-static scenes and degrade sharply once the target object moves. The action chunks that realize the same grasp differ for every object velocity, and standard fine-tuning leaves the policy to learn this dependence from limited motion diversity. We propose Kinematic Residual Adaptation (KRA), which removes the predictable part of this dependence from the learning problem. KRA integrates a planning-time constant-acceleration forecast into object displacement over the action horizon and subtracts it from the translational targets of each demonstrated chunk. It then fine-tunes a pretrained flow-based VLA on the residual chunks and restores the same displacement after sampling. Training and generation are linked by an exact, invertible change of action coordinates that keeps the backbone's flow-matching objective and sampler. During execution, bounded velocity innovation adds a displacement-error correction without re-querying the policy. With simulator-state velocity, KRA raises the average success of a velocity-conditioned DynamicVLA on a low-clutter variant of the Dynamic Object Manipulation benchmark from 25.9\\% to 30.8\\%, improves three other VLA backbones, and increases moving-target tracking coverage at training and held-out speeds.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-08",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2611-41702",
-    "title": "Which Configuration Can Do the Job? Certified Capability Prediction for Modular Robots That Split and Merge",
-    "url": "https://arxiv.org/abs/2611.41702",
-    "authors": [
-      "Liam Bray",
-      "Nicholas Cheng"
-    ],
-    "published": "2026-11-30",
-    "updated": "2026-11-30",
-    "abstract": "A modular robot team that splits and merges must know, before it reconfigures, which of its possible configurations can do a job. This is hard for two reasons. Docking hides weak modules, because healthy neighbours carry them, and a merge with another team creates a configuration that has never been driven. We introduce certified capability prediction: from one 12-s test drive of the current assembly, give a lower bound on how well every possible child or merge can move in each direction. A statistical guarantee limits the chance of certifying a configuration for a job it cannot do (an unsafe commitment). We show that the test drive observes only some of these answers; the rest are extrapolated through a model of the motors, and are only as right as that model. The certificate combines a learned estimator of each module's state, a physics simulation of each candidate and one calibrated safety margin. In a pre-registered simulation study with mecanum-wheeled modules, only 0.95% of test episodes contained an unsafe commitment, against a 10% limit. At each method's own bound, our certificate certified 72.8% of capable faulty modules left alone after a split, against 51.8% for the best prior method, with fewer unsafe commitments. A compositional version certified 90.8% of capable merges of modules never docked together.",
     "status": "pending-primary-review",
     "discoveredAt": "2026-12-08",
     "discoveredVia": [
@@ -14741,28 +14680,6 @@
     "published": "2026-12-03",
     "updated": "2026-12-10",
     "abstract": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks. We ask what a small pretrained VLA is worth on a single narrow task with a consumer GPU. We compare SmolVLA (450M parameters) with Diffusion Policy trained from scratch on PushT, using 100 evaluation episodes on fixed start positions, three training seeds for every headline configuration and paired significance tests. The answer depends on what is held equal and on how each method is configured. At equal training steps SmolVLA wins clearly (42% vs. 10% success) and needs fewer demonstrations. Its default recipe, however, keeps the vision encoder frozen: it collapses under pixel noise and without its training instruction, and at equal training compute Diffusion Policy matches it. Adapting only the vision encoder makes SmolVLA the most accurate and most robust policy in our study (68% success, 54-61% under perturbations) and at least as good as Diffusion Policy at equal compute. Conversely, Diffusion Policy's apparent inference cost disappears with a 10-step DDIM sampler (212 ms per action chunk on a laptop GPU). On a second task with rendered 3D scenes (ALOHA transfer cube), the frozen recipe matches the task-specific ACT, even when the images are reduced to PushT's resolution, so whether to adapt the encoder depends on the target images rather than on the VLA. There, simply blurring the input in training and evaluation raises the frozen recipe from 74% to 89%: its full-resolution features are dominated by fine pixel detail. We release code, configurations and per-episode results.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-08",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2612-05666",
-    "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
-    "url": "https://arxiv.org/abs/2612.05666",
-    "authors": [
-      "Gangyang Li",
-      "Weitao Zhang",
-      "Hongwu Wang",
-      "Hongzhe Shi",
-      "Chenhao Yu",
-      "Zhongyuan Wang",
-      "Shaqi Luo"
-    ],
-    "published": "2026-12-03",
-    "updated": "2026-12-03",
-    "abstract": "Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads. However, conventional imitation learning relies on kinematic-only demonstrations lacking synchronized forces, whereas heuristic synthetic forces in simulation fail to capture realistic motion-force phase coupling and often degrade unloaded tracking fidelity. We present Thor2, a force-aware whole-body control framework learned from synchronized motion-force demonstrations. Our portable acquisition system integrates VR motion capture with bimanual 3-axis force sensing to record spatiotemporally aligned whole-body poses and hand forces, which undergo dynamics-feasible scaling and are mixed with large-scale open-source motions under random hand perturbations. Through a four-stage progressive training paradigm, Thor2 introduces a bounded feature-space residual branch to mitigate representational interference during load adaptation, paired with a state estimator that implicitly infers force-aware latents from observation history without hand force sensors at deployment. On the Unitree G1, Thor2 preserves unloaded tracking fidelity while raising simulated loaded tracking success to 85.3% (7.2 percentage points above the strongest baseline), and transfers zero-shot from simulation to the real robot for diverse forceful tasks. Beneath high-level vision-language-action (VLA) policies, Thor2 further boosts closed-loop autonomous manipulation success in simulated dynamic cart pushing and pulling by up to 50 percentage points.",
     "status": "pending-primary-review",
     "discoveredAt": "2026-12-08",
     "discoveredVia": [
@@ -29092,27 +29009,6 @@
     ]
   },
   {
-    "id": "2612-28310",
-    "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
-    "url": "https://arxiv.org/abs/2612.28310",
-    "authors": [
-      "Shengyuan Wang",
-      "Chunjia Zhu",
-      "Fengli Xu",
-      "Wei Wu",
-      "Chen Gao",
-      "Yong Li"
-    ],
-    "published": "2026-12-17",
-    "updated": "2026-12-17",
-    "abstract": "Bimanual piano playing is a demanding test of dexterous manipulation. Reinforcement learning for this task typically trains a separate model-free policy for each piece over millions of environment steps, and the contact physics it acquires remains implicit in a value function tied to that piece's score. Different pieces, however, share the same hand and key dynamics and differ only in the score, which also specifies the reward directly. We introduce PianoDream, a differentiable world-model reinforcement learning method that learns a single score-independent model of these dynamics and turns a score into motion by differentiating its reward through a few predicted steps. Three designs adapt it to contact-rich control: idle fingers are prepared before their notes, short rollouts cover the near-term effects of each action, and state values are learned at real states for the current policy. Across the 12 ETUDE-12 pieces, PianoDream reaches a mean F1 of 0.785, compared with 0.561 for DroQ, scores higher on every piece, and reaches 0.522 after only 64k environment steps, compared with 0.122. One multi-piece PianoDream policy plays ten held-out pieces zero-shot with F1 0.516, compared with 0.270 for DroQ. Our analysis bounds the policy-gradient error by model and critic errors, explaining why a few model steps from real states suffice and why experience transfers across pieces only with reachable goals.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-20",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-28315",
     "title": "Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation",
     "url": "https://arxiv.org/abs/2612.28315",
@@ -37008,29 +36904,6 @@
     ]
   },
   {
-    "id": "2612-44305",
-    "title": "Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting",
-    "url": "https://arxiv.org/abs/2612.44305",
-    "authors": [
-      "Juhan Park",
-      "Yeoncheol Jang",
-      "joong Gil Kim",
-      "Hansol Park",
-      "Junha Cha",
-      "Kyungjae Lee",
-      "Yong-Jae Kim",
-      "Sungjoon Choi"
-    ],
-    "published": "2026-12-28",
-    "updated": "2026-12-31",
-    "abstract": "Unsupervised hand retargeting trains a feed-forward map from the operator's hand, the leader, to a robot hand, the follower, using geometric objectives alone. These objectives constrain fingertip positions but leave the hand posture ambiguous. The robot may bend at a different joint from the operator, causing grasps such as finger wrapping to fail. Direct joint-angle transfer is also limited by differences in the number of actuated joints, joint coupling, and link proportions. We instead align the hands through joint semantics in a form compatible with the follower's structure. Corresponding joints share the same fraction of their flexion ranges, pooled onto the joints each finger actuates. A 6-D keypoint captures finger bending, while a pinch capture radius considers only detectable contacts. This alignment complements the fingertip objectives by determining the otherwise unspecified posture while preserving fingertip motion and contact. Across eight robot hands with four serial and four coupled-joint structures, driven by a glove and an optical tracker, our method achieves flexion correlations of $0.88$ and $0.91$, compared with $0.47$ and $0.58$ for fingertip-only mapping. Direct joint-angle transfer reduces the correlation by $0.14$ and loses one-third to one-half of the contact. The method preserves fingertip motion, contact, and continuity with one MLP pass per frame and runs live on a bimanual humanoid.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-30",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-44311",
     "title": "Collaborative Human-Robot Manipulation for Composite Layup Applications",
     "url": "https://arxiv.org/abs/2612.44311",
@@ -37059,34 +36932,6 @@
     "published": "2026-12-28",
     "updated": "2026-12-28",
     "abstract": "Can a robot policy trained on color images perform the same tasks using depth images alone? We use paired color (RGB) and depth images to adapt the visual encoder of $π_{0.5}$, a vision-language-action model already trained on the LIBERO tasks. For each patch of a depth image, the new encoder learns to reproduce the feature vector that the original encoder assigns to the corresponding color patch. This training uses no action labels and leaves the language and action components unchanged. In 2,000 matched simulation trials, the success rates are 96.3% for depth alone and 96.2% for RGB. With image pairs from one demonstration per task, success averages 95.1% across five demonstration subsets. On LIBERO-Plus, changing the camera viewpoint produces the largest gap: the depth policy trails RGB by 8.3 percentage points. Under strong synthetic depth noise, adding noise during training raises success from 38.0% to 78.1%.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-30",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2612-44350",
-    "title": "XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation",
-    "url": "https://arxiv.org/abs/2612.44350",
-    "authors": [
-      "Guodong Zhang",
-      "Fangyu Sun",
-      "Ao Shen",
-      "Tengyu Hou",
-      "Zhongyuan Liu",
-      "Zhengyuan Xie",
-      "Yilong Chen",
-      "Haonan Li",
-      "Yeyan Zhang",
-      "Siyuan He",
-      "Shoujing Zhu",
-      "Zhihui Peng",
-      "Chengcheng Xu"
-    ],
-    "published": "2026-12-28",
-    "updated": "2026-12-31",
-    "abstract": "Adapting a pretrained vision-language-action (VLA) model to a humanoid requires the robot to coordinate its body, identify the requested object, and recover from errors during execution. We present XMan-VLA, a three-stage system for autonomous drink retrieval on the AgiBot X2. First, we align the policy to X2's kinematics using language-conditioned motion data without images. Second, we fine-tune it on robot demonstrations with target-region supervision, action-validity masks, and a kinematic loss. Third, we align action chunks with observation timestamps, incorporate expert corrections through dataset aggregation (DAgger), and train a grasp expert with online reinforcement learning. In X-sim, XMan-VLA with $π_{0.5}$ and ground-truth bounding boxes retrieves the requested drink in 98 of 100 trials, compared with 40 of 100 for direct fine-tuning. Mean completion time on successful trials falls from 24.0 to 12.6 s. To the best of our knowledge, XMan-VLA is the first VLA-based humanoid manipulation system to enter commercial operation at retail kiosks for autonomous drink service. Using online product localization, it operates in more than four cities in China and has fulfilled 98% of more than 10,000 real customer requests without operator intervention.",
     "status": "pending-primary-review",
     "discoveredAt": "2026-12-30",
     "discoveredVia": [
@@ -38973,23 +38818,6 @@
     ]
   },
   {
-    "id": "2612-48653",
-    "title": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
-    "url": "https://arxiv.org/abs/2612.48653",
-    "authors": [
-      "Jiachen Zeng",
-      "Xiaoxiao Long"
-    ],
-    "published": "2026-12-30",
-    "updated": "2026-12-30",
-    "abstract": "A solver may need a different solution for every input even when the rules for finding one stay the same. In Heuristic Learning, proposed by Jiayi Weng, a coding agent studies execution traces and encodes what it learns from feedback in the solver itself. We study this approach in motion retargeting, robot arm planning, multi-object tracking, and camera motion estimation. We introduce two extensions. Joint optimization across modules evaluates combinations of programs by task outcome without passing gradients between modules. Incremental module replacement compares implementations on identical inputs to identify which decisions a simple rule can take over and which capabilities it must preserve. We include both extensions in a reusable agent Skill that pairs recurring failures with experiments to diagnose them. We also test rapid adaptation and generalization across robots. A large language model (LLM) adapted the retargeter to a new robot in one revision. On held-out layouts, the planner's mean solve time was lower after five LLM revisions than after one. On 17 indoor videos, we re-evaluated a 758-line geometric camera motion solver on two CPU cores against WildPose, a 1.045-billion-parameter network on an A10 GPU and four CPU cores. The solver achieved 34.25% lower mean absolute trajectory error at 6.42 times the inference speed of WildPose.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2026-12-31",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-48680",
     "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
     "url": "https://arxiv.org/abs/2612.48680",
@@ -39284,23 +39112,6 @@
     ]
   },
   {
-    "id": "2612-50035",
-    "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
-    "url": "https://arxiv.org/abs/2612.50035",
-    "authors": [
-      "Gal Versano",
-      "Itzik Klein"
-    ],
-    "published": "2026-12-31",
-    "updated": "2026-12-31",
-    "abstract": "Legged robots often operate in environments where GNSS is unavailable (such as indoors or underground) and where other sensors, such as cameras and LiDAR, suffer from degraded performance due to challenging operational conditions (e.g., darkness, dust, or high dynamics). Under these conditions, navigation relies solely on inertial sensors and leg odometry. In the latter, velocity measurements are corrupted by contact detection errors, foot deformation, and kinematic model inaccuracies, causing position error to accumulate with traveled distance. To enhance leg odometry performance, we propose QR-DOV, a DeepONet-aided framework that provides velocity updates to the navigation unscented Kalman filter without using external sensors. The branch network encodes a window of joint states, foot contacts, and inertial measurements, and the trunk network encodes the time within the window, so the network represents the body velocity as a continuous function of time. The network is trained with a window-end Sobolev loss, which matches both the velocity and its acceleration at the end of the window, and a velocity constraint sets the lateral and vertical velocities to zero when they are small. To further improve the performance, we employ velocity constraints. We evaluate our approach on two different datasets, with over 244 minutes and 5.6km of real-world recordings, using cross-validation in which the test data are never seen during training. Our approach reduces the position error by 43.9% compared with leg odometry and by 26.5% compared with a learning-based neural measurement network. These results show that by removing the dependency on external perception, our approach preserves navigational reliability under severe environmental degradation, where standard sensing pipelines become unreliable.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2027-01-01",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-50044",
     "title": "Metamorphic Tensegrity Robot with Large Deformation and Variable Stiffness Capabilities",
     "url": "https://arxiv.org/abs/2612.50044",
@@ -39330,22 +39141,6 @@
     "published": "2026-12-31",
     "updated": "2026-12-31",
     "abstract": "A robotic endoscope may need to move before an external cue identifies which grasper jaw to inspect. Two crops of the same image can require different initial rotations. Because digital panning is rate-limited, extending a close-up can exclude paths that otherwise meet the alignment deadline. Working backward from both inspections, we identify feasible initial crop centers and construct a shared framing sequence until the cue. Matching motion bounds with feasible trajectories yields the minimum initial rotation for a required hold or the latest release within an angular budget. We screened 64 assemblies across four closed-loop CoppeliaSim tasks with 13 calibrated viewpoints, selecting at most one crop pair per assembly. In 17 assemblies, all with added occlusion and a late cue, shifting the crop center alone increased the required rotation. Allowing a shorter hold reduced initial rotation by 1.94° on average. The median hold reduction was 60 ms, and the minimum margin against image drift narrowed in 16 cases. Holding the shifted crop one frame beyond the predicted limit ruled out every path within the original angular budget. Releasing it at the limit restored the original camera trajectory and correction command for either jaw in all 17 assemblies.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2027-01-01",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2612-50084",
-    "title": "Heterogeneous Multi-Robot Air-Ground Collaborative SLAM",
-    "url": "https://arxiv.org/abs/2612.50084",
-    "authors": [
-      "Haichuan Li"
-    ],
-    "published": "2026-12-31",
-    "updated": "2026-12-31",
-    "abstract": "Aerial and ground robots explore scenes from complementary sides: UAVs cover large areas quickly and look over buildings and canopy, while UGVs move under the trees and along the facades. A team that combines them maps large sites faster and more completely than either kind of robot alone, provided that all robots build one global map. Collaborative SLAM merges the robots' maps through inter-robot loop closures, places that different robots recognize as the same. Between UAVs and UGVs this recognition is the hard part, because the same object looks entirely different from the two viewpoints: a tree is a crown from 25\\,m above and a trunk from the street, a building a roof for one robot and a facade for the other. The robots fail to agree that they have seen the same place, or agree on the wrong one, and a single wrong loop corrupts the shared map. We observe that, although the two views differ almost everywhere, they share the top layer of a scene: wherever a structure rises above the ground, the ground robot sees it from below and the UAV from above. \\name{} is a heterogeneous multi-robot collaborative LiDAR SLAM system built on this observation. Each robot runs its own local SLAM; every robot communicates with every other robot and searches its submaps for loops with a training-free detector that describes and verifies places by their top layer, on submaps of both robots, confirmed by the querying robot's neighboring keyframes; and one pose graph merges all robots, without any initial guess of their relative poses. In simulation and in real-world experiments, \\name{} finds inter-robot loops between UAVs and ground robots where existing place recognition finds almost none, and merges a team of two UAVs and two ground robots into one consistent map without a single wrong loop.",
     "status": "pending-primary-review",
     "discoveredAt": "2027-01-01",
     "discoveredVia": [
@@ -39407,46 +39202,6 @@
     ]
   },
   {
-    "id": "2612-50580",
-    "title": "Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches",
-    "url": "https://arxiv.org/abs/2612.50580",
-    "authors": [
-      "Tolga Demirdal",
-      "Bora Güneş",
-      "Arda Alnıak",
-      "Afşar Saranlı",
-      "M. Mert Ankaralı",
-      "Sinan Kalkan",
-      "A. Aydın Alatan"
-    ],
-    "published": "2026-12-31",
-    "updated": "2026-12-31",
-    "abstract": "Deep Patch Visual Odometry (DPVO) has shown that tracking a sparse set of image patches with a recurrent network yields accurate camera motion at a fraction of the cost of dense optical flow. As a monocular method, however, it cannot recover metric scale. In this paper, we present OGAM-VO, a learned stereo visual odometry system that extends sparse patch tracking to a calibrated stereo pair. For each patch, we introduce a single additional correspondence in the right image of the same stereo pair, which makes metric scale and patch depth observable without camera motion. Previous systems obtain this correspondence either with a network trained on monocular video or with a matching step outside the network. In contrast, we design and train the recurrent update operator for this stereo correspondence. The operator encodes the correlation along the epipolar line with a dedicated encoder, aggregates stereo and temporal information for each patch, and is trained on synthetic stereo sequences through a differentiable bundle adjustment. With a single network trained only on synthetic images, OGAM-VO achieves a mean scale error below 0.6% on sequences recorded with a car, a legged robot, an aerial vehicle, and a handheld rig. It obtains a mean absolute trajectory error of 0.166 m on 16 legged-robot sequences of M3ED and 1.09 m on KITTI 00-10. On an NVIDIA Jetson AGX Orin, it runs in real time on all four evaluated datasets.",
-    "status": "pending-primary-review",
-    "discoveredAt": "2027-01-01",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
-    "id": "2612-50728",
-    "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
-    "url": "https://arxiv.org/abs/2612.50728",
-    "authors": [
-      "Yoshihiro Sato",
-      "Sunhwi Kang",
-      "Katsushi Ikeuchi"
-    ],
-    "published": "2026-12-31",
-    "updated": "2026-12-31",
-    "abstract": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-Behavior Tree Generator (LFO-BTG) as the next-generation evolution of this paradigm. Rather than maintaining TSS, we adopt the open execution engine of Graph-as-Policies (GaP) solely as a deterministic runtime for typed Directed Acyclic Graphs (workflow.json), replacing GaP's multi-stage inference engine with a single model-agnostic VLM agent. The executed skills come from our first-principles LfO skill library (SKILL.md), grounded in LfO 2.0: grasping skills from Yoshikawa's closure theory (3 categories) and manipulation skills from Kuhn-Tucker contact-state transitions (12 skills). Experiments show modern VLMs can directly compose these principled skills for tasks such as bottle transfer and pick-handover-insert without human demonstrations. Through video-based closed-loop self-debugging, a single VLM agent combines skill refinement and graph operand updates, completing a three-subgraph workflow in 2-3 turns (1-2 minutes) versus 27 API calls for GaP's native generator. A T-shirt folding study highlights where human-in-the-loop intervention remains useful for deformable objects. Code and skills: https://github.com/katsushi-ikeuchi/LFO-BTG",
-    "status": "pending-primary-review",
-    "discoveredAt": "2027-01-01",
-    "discoveredVia": [
-      "arXiv Robotics"
-    ]
-  },
-  {
     "id": "2612-50734",
     "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
     "url": "https://arxiv.org/abs/2612.50734",
@@ -39483,6 +39238,25 @@
     "abstract": "We present docslab, a framework for adding live access to robots via websites. The main contribution is a TypeScript package that automatically converts appropriately labeled HTML elements into code editors that can stream video and send commands to remotely managed robots. Robots are wrapped and served by hardshare, an open source project for sharing hardware with properties useful for experimentation: isolation and replicability. To support educators and HRI researchers who may not be familiar with web development (HTML, JavaScript, React, etc.), we provide integrations of docslab with popular documentation generators. In particular, docslab integrates with Sphinx, which is widely used in the scientific Python and robotics communities. For applications that involve creating new graphical user interfaces, components from docslab can be applied separately. By simplifying remote access to robots in websites, we believe that docslab will facilitate more HRI research.",
     "status": "pending-primary-review",
     "discoveredAt": "2027-01-01",
+    "discoveredVia": [
+      "arXiv Robotics"
+    ]
+  },
+  {
+    "id": "2612-50983",
+    "title": "Continuum Robot Dynamics: Unifying Structures, Coriolis Factorizations, and Efficient Algorithms",
+    "url": "https://arxiv.org/abs/2612.50983",
+    "authors": [
+      "Caleb Rucker",
+      "Samuel Tobin",
+      "Carter Hatch",
+      "Patrick Wensing"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "abstract": "A prominent dynamic modeling paradigm for soft and continuum robots is based on parameterizing the Cosserat strain variables in terms of basis functions (known as the geometric variable-strain (GVS) approach). With the basis-function coefficients as generalized coordinates, this approach derives the dynamics by projecting the continuous Newton-Euler equations for a Cosserat rod into the generalized coordinate space. In this paper, we show that the same variable-strain dynamic model arises using only the Euler-Lagrange equation, and that the continuous Newton-Euler form is recovered by applying the adjoint method to calculate the Euler-Lagrange terms. In the process, we correct a published formula for the Jacobian time derivative and discuss methods for efficient integration of model terms, including continuum analogs of leading methods in rigid-body dynamics, facilitated again by the adjoint method. We further explore Coriolis factorizations for GVS models. We show that the main published form of the Coriolis matrix does not satisfy the passivity property, and we characterize the set of admissible factorizations which do. We then provide the unique Christoffel-consistent Coriolis matrix which has additional desirable properties in control and simulation. We illustrate the benefit of using the Christoffel-consistent Coriolis matrix in a passivity-based control example. This set of developments unifies and enhances the current understanding of continuum robot dynamics, makes simulating them more accessible and efficient, and paves the way for advanced control schemes.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2027-01-02",
     "discoveredVia": [
       "arXiv Robotics"
     ]

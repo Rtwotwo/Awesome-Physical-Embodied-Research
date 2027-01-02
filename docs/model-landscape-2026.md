@@ -1,6 +1,21 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2027-01-01. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2027-01-02. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+
+## January 2, 2027 · What changes during adaptation?
+
+[Physical RSI Gym](https://arxiv.org/html/2612.50975) measures several versions of an agent on held-out episodes. Table 4 gives HarnessPAI with two different language models the same final success of 99.2% on eight LIBERO-PRO tasks. The corresponding six-task RoboDojo results are 92.6% and 61.4%. The agents edit programs or reusable skills. Their token budgets and starting capabilities differ. A final score alone cannot capture the regressions along a trajectory.
+
+[RoboITT](https://arxiv.org/html/2612.51119) changes policy weights. Replaying a failed trajectory allows a correction before the visible error and another at its onset. The second hybrid round reaches 83.28% on clean RoboTwin tasks and 57.14% under randomization. The separate hardware mean of 84% covers five tasks with 20 trials each. [CFG-DAgger](https://arxiv.org/pdf/2612.51021) instead conditions a policy on positive and negative segments. Its 78.14% result uses seven tasks, a 25% teleoperation budget and guidance strength 2.0.
+
+[DreamOne](https://arxiv.org/html/2612.51192) uses generated videos to update a shared action and video model. With Cosmos3-Nano, success on three unseen suites rises from 5.0% to 25.1% and then 38.3%. The four familiar suites average 94.7%, 95.6% and 94.5% at the corresponding checkpoints. These figures describe training on selected video predictions. They do not show the cost of generating video at each control step. [The instruction intervention study](https://arxiv.org/html/2612.51037) instead changes what attention queries can read during inference. On RoboLab, masking language for video queries in layers 7–13 reduces Nano success to 11.2% from 35.4% with default instructions.
+
+### Sensors, models and denominators
+
+- [Geometry access](https://arxiv.org/html/2612.51095) changes the information available at execution. With full geometry, the Composer agent completes 184 of 200 LIBERO-PRO tasks. With RGB and proprioception it completes 175. The separate camera errors use smaller task sets.
+- [WoI-RUA](https://arxiv.org/pdf/2612.51082) ranks experts on RoboTwin and removes weights without retraining. DeepSeek V4.1 Flash 1214 retains 128 of 384 routed experts per layer. GPU weight storage drops from 140 to 51 GB in the reported setup. RoboTwin evaluation overlaps the calibration seeds. The 400 LIBERO-Pro episodes provide a separate transfer check.
+- [Intuit-WAM v1](https://arxiv.org/pdf/2612.39582v1) pairs Fast-WAM with memory on 210 Spatial cases. The 86.7% result in Table 5 has a narrower scope than [version 2](https://arxiv.org/html/2612.39582v2), where one shared model reaches 97.2% and suite-specific readers and memories reach 98.1% across 1,518 LIBERO-Plus cases.
+- [XMan-VLA](https://arxiv.org/pdf/2612.44350v2) teaches X2 motion without images before introducing target supervision and execution feedback. The simulation supplies target boxes. The kiosk must localize each product online and can retry within an order.
 
 ## Reading the three model indexes
 

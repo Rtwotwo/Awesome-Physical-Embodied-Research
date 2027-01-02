@@ -9,6 +9,17 @@ const [papers, datasets, benchmarks, industryNews] = await Promise.all([
   readJson('papers.json'), readJson('datasets.json'), readJson('benchmarks.json'), readJson('industry-news.json')
 ]);
 
+// A repository or report determines placement. Release depth determines the badge.
+const reportIds = new Set(industryNews.entries.map(entry => entry.paperId));
+const mainPapers = [];
+const readingList = [];
+for (const paper of papers) {
+  const { url } = codeRelease(paper);
+  const hasRepository = /^https:\/\/github\.com\/[^/]+\/[^/?#]+/i.test(url || '');
+  const target = hasRepository || reportIds.has(paper.id) ? mainPapers : readingList;
+  target.push(paper);
+}
+
 const tracks = [
   ['humanoid', 'Humanoid and Whole-Body Control'],
   ['vla', 'Vision-Language-Action Models'],
@@ -63,7 +74,7 @@ const reviewDate = process.env.CATALOG_REVIEW_DATE || papers.map(p => p.verified
 const trackAnchor = (title) => title.toLowerCase().replace(/&/g, '').replace(/ /g, '-').replace(/[^a-z0-9-]/g, '');
 let readme = '<p align="center"><img src="assets/branding/embodied-research-logo.svg" alt="Embodied Research — Awesome Autonomous Embodied Research" width="360"></p>\n\n';
 readme += '<p align="center"><strong>A research map for embodied intelligence.</strong><br><sub>Explore papers, implementations, datasets, and evaluation benchmarks.</sub></p>\n\n';
-readme += `<p align="center"><strong>${papers.length}</strong> papers &nbsp;·&nbsp; <strong>${datasets.length}</strong> datasets &nbsp;·&nbsp; <strong>${benchmarks.length}</strong> benchmarks<br><sub>Updated ${reviewDate} · Primary metadata checked · Source-linked model notes</sub></p>\n\n`;
+readme += `<p align="center"><strong>${mainPapers.length}</strong> papers &nbsp;·&nbsp; <strong>${datasets.length}</strong> datasets &nbsp;·&nbsp; <strong>${benchmarks.length}</strong> benchmarks<br><sub>Updated ${reviewDate} · Primary metadata checked · Source-linked model notes</sub></p>\n\n`;
 readme += '<p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>\n\n';
 readme += '## Industry Research News\n\n';
 readme += '[Company technical reports](News/README.md) · [Model analysis](docs/model-landscape-2026.md) · Blogs are discovery sources, not research entries.\n\n';
@@ -95,7 +106,7 @@ readme += '## Research Tracks\n\n';
 const trackLabels = ['Humanoid Control','Vision-Language-Action Models','World Models','Robot-Use Agents','Robot Learning and Self-Improvement','Data and Perception'];
 readme += '| ' + tracks.map(([,title],i)=>`[**${trackLabels[i]}**](#${trackAnchor(title)})`).join(' | ') + ' |\n';
 readme += '|'+ tracks.map(() => ':---:|').join('') + '\n';
-readme += '| ' + tracks.map(([track])=>`${papers.filter(p=>p.track===track).length} papers`).join(' | ') + ' |\n\n';
+readme += '| ' + tracks.map(([track])=>`${mainPapers.filter(p=>p.track===track).length} papers`).join(' | ') + ' |\n\n';
 readme += '<details>\n<summary><strong>Resource Guide</strong> · Datasets, evaluation protocols, and tools</summary>\n\n';
 readme += 'Humanoid control covers locomotion and whole-body skills. Other tracks cover vision-language-action models, robot-use agents, robot learning and self-improvement, data, spatial perception, and navigation.\n\n';
 readme += '**Datasets** · ' + datasetCategories.map(title=>`[${title}](#${anchor(title)})`).join(' · ') + '\n\n';
@@ -109,29 +120,49 @@ readme += ['![Paper](assets/icons/paper.svg) Paper', ...codeLegend, '![Project](
 readme += '[Code availability audit](data/code-audit.json) records source and implementation checks. License information is recorded when verified.\n\n';
 readme += '<sub>Newest first · 2024 and earlier grouped together · Dataset names verified against papers; unknowns left blank.</sub>\n\n';
 
-for (const [track, title] of tracks) {
-  const trackPapers = papers.filter((item) => item.track === track);
-  const codeCount = trackPapers.filter((paper) => paper.openSource && paper.code).length;
-  readme += `### ${title}\n\n`;
-  readme += `_${trackPapers.length} papers; ${codeCount} with a verified public code link._\n\n`;
-  const years = [...new Set(trackPapers.filter(p => p.year > 2024).map(p => p.year))].sort((a, b) => b - a);
-  const groups = years.map(year => ({ label: String(year), items: trackPapers.filter(p => p.year === year), open: year === years[0] }));
-  const earlier = trackPapers.filter(p => p.year <= 2024);
-  if (earlier.length) groups.push({ label: '2024 and earlier', items: earlier, open: false });
-  for (const group of groups) {
-    readme += `<details${group.open ? ' open' : ''}>\n<summary><strong>${group.label}</strong> · ${group.items.length} papers</summary>\n\n`;
-    readme += '| **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |\n';
-    readme += '|---|---|---|---|:---:|\n';
-    for (const paper of group.items) {
-      const yearVenue = paper.venue === String(paper.year) ? String(paper.year) : esc(paper.venue);
-      const methodTitle = `**${esc(paper.name)}**` + (paper.name === paper.title ? '' : `<br><sub>${html(paper.title)}</sub>`);
-      const focus = html(paper.focus);
-      const datasetNames = (paper.datasets || []).map(html).join(', ');
-      readme += `| ${methodTitle} | ${yearVenue} | ${focus} | ${datasetNames} | ${paperResources(paper)} |\n`;
+function paperTables(items) {
+  let out = '';
+  for (const [track, title] of tracks) {
+    const trackPapers = items.filter((item) => item.track === track);
+    if (!trackPapers.length) continue;
+    const codeCount = trackPapers.filter((paper) => paper.openSource && paper.code).length;
+    out += `### ${title}\n\n`;
+    out += `_${trackPapers.length} papers; ${codeCount} with a verified public code link._\n\n`;
+    const years = [...new Set(trackPapers.filter(p => p.year > 2024).map(p => p.year))].sort((a, b) => b - a);
+    const groups = years.map(year => ({ label: String(year), items: trackPapers.filter(p => p.year === year), open: year === years[0] }));
+    const earlier = trackPapers.filter(p => p.year <= 2024);
+    if (earlier.length) groups.push({ label: '2024 and earlier', items: earlier, open: false });
+    for (const group of groups) {
+      out += `<details${group.open ? ' open' : ''}>\n<summary><strong>${group.label}</strong> · ${group.items.length} papers</summary>\n\n`;
+      out += '| **Method / Paper** | **Venue** | **Focus** | **Datasets** | **Links** |\n';
+      out += '|---|---|---|---|:---:|\n';
+      for (const paper of group.items) {
+        const yearVenue = paper.venue === String(paper.year) ? String(paper.year) : esc(paper.venue);
+        const methodTitle = `**${esc(paper.name)}**` + (paper.name === paper.title ? '' : `<br><sub>${html(paper.title)}</sub>`);
+        const focus = html(paper.focus);
+        const datasetNames = (paper.datasets || []).map(html).join(', ');
+        out += `| ${methodTitle} | ${yearVenue} | ${focus} | ${datasetNames} | ${paperResources(paper)} |\n`;
+      }
+      out += '\n</details>\n\n';
     }
-    readme += '\n</details>\n\n';
   }
+  return out;
 }
+
+readme += '[Papers without a verified GitHub repository](PAPERS_WITHOUT_GITHUB.md) · Separate reading list\n\n';
+readme += `The main tables include papers with a verified GitHub repository and complete company technical reports. The [full catalog](data/papers.json) contains ${papers.length} papers across both lists.\n\n`;
+readme += paperTables(mainPapers);
+
+let separate = '# Papers without a verified GitHub repository\n\n';
+separate += '[← Main catalog](README.md#papers) · [Author lists and dataset notes](data/papers.json) · [Code availability audit](data/code-audit.json)\n\n';
+separate += `These **${readingList.length} papers** have primary sources but no verified public GitHub repository for the work. Code may be available elsewhere.\n\n`;
+separate += 'Papers move to the main catalog when a repository is verified. Complete company technical reports can appear there without a repository.\n\n';
+separate += '## Research tracks\n\n| Track | Papers |\n|:---|---:|\n';
+for (const [track, title] of tracks) {
+  const count = readingList.filter(item => item.track === track).length;
+  if (count) separate += `| [${title}](#${trackAnchor(title)}) | ${count} |\n`;
+}
+separate += '\n' + paperTables(readingList);
 
 readme += '## Public Datasets\n\n';
 readme += 'Dataset access terms and releases follow the original providers. The source and inspiration repositories are listed in Acknowledgements.\n\n';
@@ -174,4 +205,5 @@ readme += '\n## Acknowledgements\n\n';
 readme += 'Layout and frontend adapted from [Awesome Autonomous Driving Research](https://github.com/Rtwotwo/Awesome-Autonomous-Driving-Research). Initial discovery is based on the owner-provided Humaniod Robotics bibliography; records are checked against primary metadata. ADFeed and public media archives supply discovery leads, not verification evidence. See [NOTICE](NOTICE).\n';
 
 await writeFile(join(root, 'README.md'), readme, 'utf8');
-console.log(`Rendered README for ${papers.length} papers, ${datasets.length} datasets, and ${benchmarks.length} benchmarks.`);
+await writeFile(join(root, 'PAPERS_WITHOUT_GITHUB.md'), separate.trimEnd() + '\n', 'utf8');
+console.log(`Rendered ${mainPapers.length} main papers, ${readingList.length} reading list papers, ${datasets.length} datasets, and ${benchmarks.length} benchmarks.`);

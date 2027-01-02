@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2027-01-01",
-  "previousEntryCount": 794,
-  "includedCount": 86,
-  "catalogOnlyCount": 708,
+  "checkedAt": "2027-01-02",
+  "previousEntryCount": 839,
+  "includedCount": 87,
+  "catalogOnlyCount": 752,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -11108,6 +11108,575 @@
         "checkedAt": "2027-01-01",
         "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
       }
+    },
+    {
+      "paperId": "2612-50975",
+      "name": "Physical RSI Gym",
+      "paper": "https://arxiv.org/abs/2612.50975",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.50975",
+        "https://arxiv.org/abs/2612.50975"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The evaluation platform compares multiple agent methods. A separate company technical report was not established."
+    },
+    {
+      "paperId": "2612-51021",
+      "name": "CFG-DAgger",
+      "paper": "https://arxiv.org/abs/2612.51021",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/pdf/2612.51021",
+        "https://arxiv.org/abs/2612.51021"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for CFG-DAgger."
+    },
+    {
+      "paperId": "2612-51037",
+      "name": "Instruction routing",
+      "paper": "https://arxiv.org/abs/2612.51037",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.51037",
+        "https://arxiv.org/abs/2612.51037"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for Instruction routing."
+    },
+    {
+      "paperId": "2612-51062",
+      "name": "CarryMPC",
+      "paper": "https://arxiv.org/abs/2612.51062",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.51062",
+        "https://arxiv.org/abs/2612.51062"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a control study. No separate formal company report release was established for CarryMPC."
+    },
+    {
+      "paperId": "2612-51071",
+      "name": "TANDEM",
+      "paper": "https://arxiv.org/abs/2612.51071",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/pdf/2612.51071",
+        "https://arxiv.org/abs/2612.51071"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for TANDEM."
+    },
+    {
+      "paperId": "2612-51082",
+      "name": "WoI-RUA",
+      "paper": "https://arxiv.org/abs/2612.51082",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/pdf/2612.51082",
+        "https://arxiv.org/abs/2612.51082",
+        "https://nvlabs.github.io/USDCraft/woi-rua/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "NVIDIA releases a study of expert removal with a reproducible harness. The experiment does not constitute a formal company model report."
+    },
+    {
+      "paperId": "2612-51095",
+      "name": "Geometry robustness",
+      "paper": "https://arxiv.org/abs/2612.51095",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.51095",
+        "https://arxiv.org/abs/2612.51095",
+        "https://qingxiangzhu0618.github.io/Geometry-robustness-blog/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for Geometry robustness."
+    },
+    {
+      "paperId": "2612-51119",
+      "name": "RoboITT",
+      "paper": "https://arxiv.org/abs/2612.51119",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.51119",
+        "https://arxiv.org/abs/2612.51119",
+        "https://wozengyi.github.io/RoboITT/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for RoboITT."
+    },
+    {
+      "paperId": "2612-51122",
+      "name": "LaFreeWM",
+      "paper": "https://arxiv.org/abs/2612.51122",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.51122",
+        "https://arxiv.org/abs/2612.51122"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for LaFreeWM."
+    },
+    {
+      "paperId": "2612-51192",
+      "name": "DreamOne",
+      "paper": "https://arxiv.org/abs/2612.51192",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.51192",
+        "https://arxiv.org/abs/2612.51192",
+        "https://projects.thelabone.org/dreamone/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The author site and manuscript describe a method for adapting existing systems without an identified organizational report release."
+    },
+    {
+      "paperId": "2612-44350",
+      "name": "XMan-VLA",
+      "paper": "https://arxiv.org/abs/2612.44350",
+      "previousPublicationType": null,
+      "sources": [
+        "https://xman-vla.github.io/",
+        "https://arxiv.org/pdf/2612.44350v2",
+        "https://arxiv.org/abs/2612.44350",
+        "https://arxiv.org/pdf/2612.44350"
+      ],
+      "decision": "include-complete-report",
+      "reason": "The AGIBOT X-Lab project page publishes the paper and component data. The linked 26-page document identifies itself as the XMan-VLA technical report from AGIBOT X-Lab and includes training, runtime control, ablations and deployment measurements.",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://xman-vla.github.io/",
+        "documentUrl": "https://arxiv.org/pdf/2612.44350v2",
+        "sections": [
+          "Pages 4 to 5, motion alignment",
+          "Pages 6 to 9, target supervision, execution and recovery",
+          "Section 5 and Tables 1 and 2, simulation and deployment"
+        ],
+        "scope": "With target boxes in X-sim, the full pi-0.5 configuration completed 98 of 100 retrievals. The separate field measurement covers over 10,000 customer orders with online localization and automatic retries.",
+        "checkedAt": "2027-01-02",
+        "verificationScope": "Release identity, technical body and selected author-reported measurements checked."
+      }
+    },
+    {
+      "paperId": "2612-49811",
+      "name": "SCGNav",
+      "paper": "https://arxiv.org/abs/2612.49811",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/pdf/2612.49811",
+        "https://arxiv.org/abs/2612.49811"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for SCGNav."
+    },
+    {
+      "paperId": "2612-08573",
+      "name": "PhySpark",
+      "paper": "https://arxiv.org/abs/2612.08573",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.08573",
+        "https://arxiv.org/abs/2612.08573",
+        "https://physpark-nv.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The authors publish a post-training study and project page. A formal company report for this method was not established."
+    },
+    {
+      "paperId": "2512-25072",
+      "name": "Choice Policies",
+      "paper": "https://arxiv.org/abs/2512.25072",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2512.25072",
+        "https://arxiv.org/abs/2512.25072",
+        "https://choice-policy.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a control study. No separate formal company report release was established for Choice Policies."
+    },
+    {
+      "paperId": "2601-11076",
+      "name": "A3D",
+      "paper": "https://arxiv.org/abs/2601.11076",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2601.11076",
+        "https://arxiv.org/abs/2601.11076"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for A3D."
+    },
+    {
+      "paperId": "2603-08544",
+      "name": "ProReFF",
+      "paper": "https://arxiv.org/abs/2603.08544",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2603.08544",
+        "https://arxiv.org/abs/2603.08544"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for ProReFF."
+    },
+    {
+      "paperId": "2603-26660",
+      "name": "Ruka-v2",
+      "paper": "https://arxiv.org/abs/2603.26660",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2603.26660",
+        "https://arxiv.org/abs/2603.26660",
+        "https://ruka-hand-v2.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a control study. No separate formal company report release was established for Ruka-v2."
+    },
+    {
+      "paperId": "2609-07096",
+      "name": "RoboDreamer",
+      "paper": "https://arxiv.org/abs/2609.07096",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2609.07096",
+        "https://arxiv.org/abs/2609.07096"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a control study. No separate formal company report release was established for RoboDreamer."
+    },
+    {
+      "paperId": "2610-34453",
+      "name": "ARPG",
+      "paper": "https://arxiv.org/abs/2610.34453",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2610.34453",
+        "https://arxiv.org/abs/2610.34453",
+        "https://arpg-project.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for ARPG."
+    },
+    {
+      "paperId": "2610-39287",
+      "name": "OpenFlyV2",
+      "paper": "https://arxiv.org/abs/2610.39287",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/pdf/2610.39287",
+        "https://arxiv.org/abs/2610.39287",
+        "https://shailab-ipec.github.io/OpenFlyV2/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for OpenFlyV2."
+    },
+    {
+      "paperId": "2611-16728",
+      "name": "EgoX",
+      "paper": "https://arxiv.org/abs/2611.16728",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2611.16728",
+        "https://arxiv.org/abs/2611.16728",
+        "https://egox-dream.github.io"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for EgoX."
+    },
+    {
+      "paperId": "2611-38517",
+      "name": "ReSOP",
+      "paper": "https://arxiv.org/abs/2611.38517",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2611.38517",
+        "https://arxiv.org/abs/2611.38517",
+        "https://huang2202.github.io/sharing-corrections/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for ReSOP."
+    },
+    {
+      "paperId": "2612-05666",
+      "name": "Thor2",
+      "paper": "https://arxiv.org/abs/2612.05666",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.05666",
+        "https://arxiv.org/abs/2612.05666"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a control study. No separate formal company report release was established for Thor2."
+    },
+    {
+      "paperId": "2612-28310",
+      "name": "PianoDream",
+      "paper": "https://arxiv.org/abs/2612.28310",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.28310",
+        "https://arxiv.org/abs/2612.28310",
+        "https://pianodream.github.io"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for PianoDream."
+    },
+    {
+      "paperId": "2612-44305",
+      "name": "Hand posture retargeting",
+      "paper": "https://arxiv.org/abs/2612.44305",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.44305",
+        "https://arxiv.org/abs/2612.44305"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a control study. No separate formal company report release was established for Hand posture retargeting."
+    },
+    {
+      "paperId": "2612-39254",
+      "name": "MV-JEPA",
+      "paper": "https://arxiv.org/abs/2612.39254",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.39254",
+        "https://arxiv.org/abs/2612.39254"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for MV-JEPA."
+    },
+    {
+      "paperId": "2608-01456",
+      "name": "DunphyBench",
+      "paper": "https://arxiv.org/abs/2608.01456",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2608.01456",
+        "https://arxiv.org/abs/2608.01456",
+        "https://dunphy-bench.github.io"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for DunphyBench."
+    },
+    {
+      "paperId": "2604-10506",
+      "name": "STCR-Tag",
+      "paper": "https://arxiv.org/abs/2604.10506",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2604.10506",
+        "https://arxiv.org/abs/2604.10506"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for STCR-Tag."
+    },
+    {
+      "paperId": "2612-34797",
+      "name": "MaxCD",
+      "paper": "https://arxiv.org/abs/2612.34797",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.34797",
+        "https://arxiv.org/abs/2612.34797",
+        "https://max-comp-diffusion.github.io/"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for MaxCD."
+    },
+    {
+      "paperId": "2612-49737",
+      "name": "IGIS",
+      "paper": "https://arxiv.org/abs/2612.49737",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.49737",
+        "https://arxiv.org/abs/2612.49737"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for IGIS."
+    },
+    {
+      "paperId": "2612-49893",
+      "name": "Interaction contrast",
+      "paper": "https://arxiv.org/abs/2612.49893",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.49893",
+        "https://arxiv.org/abs/2612.49893"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for Interaction contrast."
+    },
+    {
+      "paperId": "2607-27138",
+      "name": "DLAM",
+      "paper": "https://arxiv.org/abs/2607.27138",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2607.27138",
+        "https://arxiv.org/abs/2607.27138"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a policy study. No separate formal company report release was established for DLAM."
+    },
+    {
+      "paperId": "2610-23615",
+      "name": "HIJP",
+      "paper": "https://arxiv.org/abs/2610.23615",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2610.23615",
+        "https://arxiv.org/abs/2610.23615"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for HIJP."
+    },
+    {
+      "paperId": "2611-36860",
+      "name": "FlashRFCL",
+      "paper": "https://arxiv.org/abs/2611.36860",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2611.36860",
+        "https://arxiv.org/abs/2611.36860"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for FlashRFCL."
+    },
+    {
+      "paperId": "2611-39337",
+      "name": "CAL-LBLP",
+      "paper": "https://arxiv.org/abs/2611.39337",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2611.39337",
+        "https://arxiv.org/abs/2611.39337"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for CAL-LBLP."
+    },
+    {
+      "paperId": "2612-48653",
+      "name": "Heuristic Learning",
+      "paper": "https://arxiv.org/abs/2612.48653",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.48653",
+        "https://arxiv.org/abs/2612.48653"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for Heuristic Learning."
+    },
+    {
+      "paperId": "2612-49238",
+      "name": "OS-JEPA",
+      "paper": "https://arxiv.org/abs/2612.49238",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/pdf/2612.49238",
+        "https://arxiv.org/abs/2612.49238"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an experimental model. No separate formal company report release was established for OS-JEPA."
+    },
+    {
+      "paperId": "2612-50035",
+      "name": "QR-DOV",
+      "paper": "https://arxiv.org/abs/2612.50035",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.50035",
+        "https://arxiv.org/abs/2612.50035"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for QR-DOV."
+    },
+    {
+      "paperId": "2612-50065",
+      "name": "Residual flight control",
+      "paper": "https://arxiv.org/abs/2612.50065",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/pdf/2612.50065",
+        "https://arxiv.org/abs/2612.50065"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for Residual flight control."
+    },
+    {
+      "paperId": "2612-50084",
+      "name": "HeteSLAM",
+      "paper": "https://arxiv.org/abs/2612.50084",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/pdf/2612.50084",
+        "https://arxiv.org/abs/2612.50084"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for HeteSLAM."
+    },
+    {
+      "paperId": "2612-50345",
+      "name": "SPARTAN",
+      "paper": "https://arxiv.org/abs/2612.50345",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.50345",
+        "https://arxiv.org/abs/2612.50345"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for SPARTAN."
+    },
+    {
+      "paperId": "2612-50580",
+      "name": "OGAM-VO",
+      "paper": "https://arxiv.org/abs/2612.50580",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.50580",
+        "https://arxiv.org/abs/2612.50580"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for OGAM-VO."
+    },
+    {
+      "paperId": "2612-50728",
+      "name": "LFO-BTG",
+      "paper": "https://arxiv.org/abs/2612.50728",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2612.50728",
+        "https://arxiv.org/abs/2612.50728"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes an agent study. No separate formal company report release was established for LFO-BTG."
+    },
+    {
+      "paperId": "2610-21199",
+      "name": "LIN-SLAM",
+      "paper": "https://arxiv.org/abs/2610.21199",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2610.21199",
+        "https://arxiv.org/abs/2610.21199"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a perception, data or evaluation study. No separate formal company report release was established for LIN-SLAM."
+    },
+    {
+      "paperId": "2611-41702",
+      "name": "CapXfer",
+      "paper": "https://arxiv.org/abs/2611.41702",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/html/2611.41702",
+        "https://arxiv.org/abs/2611.41702"
+      ],
+      "decision": "exclude-from-news",
+      "reason": "The paper describes a robot learning method. No separate formal company report release was established for CapXfer."
     }
   ]
 }

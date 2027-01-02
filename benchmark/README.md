@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2027-01-01. This catalog covers **181 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2027-01-02. This catalog covers **184 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -101,6 +101,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [TOWER](https://tower-benchmark.com) | Six task families and twelve configurations with 6,000 demonstrations in each setting | Operation success, disturbance and sequence progress |
 | [ThinkTime-Bench](https://vincent-leon.github.io/ThinkTime-Bench/) | 60 tasks, 26 confirmatory tasks and an eight-task repeat across three seeds | Task performance and efficiency |
 | [RoboMME-Tempo](https://arxiv.org/abs/2612.50651) | 16 tasks, 320 base episodes and 17 timing conditions, yielding 5,440 rollouts per row | Success by timing condition |
+| [DunphyBench](https://dunphy-bench.github.io) | 20 candidate houses per decision. Ten models and twelve memory or tool settings across 18,000 sessions. | Fraction of sessions satisfying every user requirement |
 
 ### Embodied Navigation
 
@@ -193,6 +194,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [HomeHazard3D](https://arxiv.org/abs/2612.46049) | 14 models evaluated across six categories of direct and indirect risk | Unsafe action and failure rates, lower is better for both |
 | [VisuoSelf](https://arxiv.org/abs/2612.48206) | Two formats and three levels | Identification accuracy |
 | [EgoOddball](https://arxiv.org/abs/2611.38981) | 816 episodes in the termination study and 1,248 in the Carrot and Spoon comparison | Prediction margin over clock and state baselines |
+| [Physical RSI Gym](https://github.com/SAIL-Research-Lab/RSI-Gym) | Seven integrated methods. Main tests use eight LIBERO-PRO tasks and six RoboDojo tasks in seven pairs. | Final success, improvement gain, sustainability, instability and transfer |
+| [Scene change recognition under viewpoint and lighting shifts](https://arxiv.org/abs/2612.49893) | 9,311 pairs across six test sets including two ProcTHOR conditions. | Area under the receiver operating characteristic curve |
 
 ### Household and Mobile Manipulation
 
@@ -2402,13 +2405,49 @@ Compares visual demonstrations with a package of visual and tactile guidance at 
 
 [Source 1](https://arxiv.org/html/2612.50100) · [Source 2](https://arxiv.org/abs/2612.50100)
 
+### Physical RSI Gym
+
+[Paper / report](https://arxiv.org/abs/2612.50975) · benchmark-platform
+
+Separates agent code and skill edits from evaluation services to measure improvement, regression and transfer across tasks.
+
+**Protocol.** Separate development and held-out episodes. Compare successive agent versions within tasks and transfer across paired tasks.
+
+**Limits.** Seven methods have different execution modes and token costs. The main tests cover eight LIBERO-PRO and six RoboDojo tasks. A better final score can hide regressions.
+
+[Source 1](https://arxiv.org/html/2612.50975) · [Source 2](https://arxiv.org/abs/2612.50975)
+
+### DunphyBench
+
+[Paper / report](https://arxiv.org/abs/2608.01456) · [Official code](https://github.com/dunphy-bench/DunphyBench) · benchmark
+
+Tests whether an exploring agent can retain evidence about candidate homes and select one satisfying all user preferences.
+
+**Protocol.** Inspect ProcTHOR houses with a first-person view and minimap. Choose a single house within a 1,200-step budget.
+
+**Limits.** The agent receives first-person views and a minimap. The final choice is evaluated against simulator predicates.
+
+[Source 1](https://arxiv.org/html/2608.01456) · [Source 2](https://arxiv.org/abs/2608.01456) · [Source 3](https://dunphy-bench.github.io)
+
+### Scene change recognition under viewpoint and lighting shifts
+
+[Paper / report](https://arxiv.org/abs/2612.49893) · benchmark
+
+Adds interaction contrast to visual prediction so that moved objects can be distinguished from changes in lighting or viewpoint.
+
+**Protocol.** Rank object changes against nuisance variation under matched poses and revisits. Preserve the spatial scoring unit for each set.
+
+**Limits.** Pairwise discrimination over six test sets measures change recognition. Control success is outside this evaluation.
+
+[Source 1](https://arxiv.org/html/2612.49893) · [Source 2](https://arxiv.org/abs/2612.49893)
+
 ## Remaining exact-report gaps
 
 39 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
-| robodojo | GigaBrain-0.8-WAM-Preview | The official board identifies this preview by name. No matching 0.8 preview report was verified. |
+| robodojo | GigaBrain-0.8-WAM-Preview | GigaAI marks the paper and arXiv identifier as pending. The cited GigaWorld-Policy-0.5 predecessor cannot establish this preview checkpoint. |
 | robodojo | GO-3 Nano Preview | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
 | robodojo | WALL-OSS-1.0-lite | The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified. |
 | robodojo | PhysicalRSI | The project discusses the October evaluation. The adapter leaves the paper unspecified, and a current code release alone cannot identify the exact run. |

@@ -45,6 +45,8 @@ The initial catalog is an abstract-level index, not a systematic review. Officia
 - `refresh_leaderboards.py` uses bounded network calls, input validation and atomic candidate writes. It does not promote external data directly to published results.
 - `render_research.mjs` deterministically generates the News timeline, model notes and complete benchmark registry from JSON. No runtime framework or npm dependencies are required.
 
+The README and [separate reading list](../PAPERS_WITHOUT_GITHUB.md) use the same renderer and partition the catalog by verified GitHub repository and report status. The website keeps the complete set. Validation checks the exact primary links on both sides, including duplicates and report exceptions.
+
 The benchmark guide is generated from resource protocols and limitations. Validation enforces English publication content and formal-report News evidence; raw discovery candidates are retained separately from reader-facing content. News scope decisions are auditable in `data/news-scope-audit.json`.
 
 `sync_research.mjs` derives News cards and paper-level benchmark evidence before rendering. `render_benchmarks.mjs` generates the protocol guide. CI verifies all derived documents and data projections remain deterministic.
